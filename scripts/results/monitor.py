@@ -9,7 +9,8 @@ changes and the run never fails because of it.
 
 collect writes DIR/monitor.json and appends the section "Monitoring" to DIR/reports/run.md (the page about the run).
 issue opens one issue (label "monitoring") when a value is past its threshold (THRESHOLDS). While it is open, a later
-run comments only for a value the issue does not name yet; with every value within its threshold it does nothing. The thresholds say when to act: batching the
+run comments only for a value the issue does not name yet; with every value within its threshold it does nothing. It also looks
+in run.json of the same results folder for a weekly source that gave nothing for two weeks. The thresholds say when to act: batching the
 merges from about 300 boxes, something about the size of the repository from about 500.
 """
 import json
@@ -274,10 +275,6 @@ def main(argv):
 		out = option("--out") or "out"
 		now = _time(option("--now")) if option("--now") else None
 		values = measure(gh_api, repo, now)
-		try:
-			values["silent_sources"] = silent_sources(out, now or datetime.now(timezone.utc))
-		except (OSError, ValueError, KeyError, TypeError, ImportError) as error:  # information only: never stop the run
-			values["errors"].append(f"silent_sources: {type(error).__name__}")
 		with open(os.path.join(out, "monitor.json"), "w", encoding="utf-8") as file:
 			json.dump(values, file, indent=1)
 			file.write("\n")
@@ -294,6 +291,12 @@ def main(argv):
 	except (OSError, ValueError) as error:
 		print(f"monitoring: {path} not readable ({type(error).__name__})")
 		return 0
+	# Only here, not in collect: run.json names the sources at the end of a run (dvbgen run-info finish), after collect.
+	folder = Path(path).resolve().parent
+	try:
+		values["silent_sources"] = silent_sources(folder.parent if folder.name == "state" else folder, datetime.now(timezone.utc))
+	except (OSError, ValueError, KeyError, TypeError, ImportError) as error:  # information only: never stop the run
+		print(f"monitoring: silent sources not measured ({type(error).__name__})")
 	issue(values, repo, os.environ.get("GH_TOKEN", ""), "--dry-run" in argv)
 	return 0
 

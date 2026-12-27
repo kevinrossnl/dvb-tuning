@@ -43,7 +43,7 @@ python3 scripts/checks/perf_budget.py results tree.json
 **After a new format, or growth that is meant:** run the last command with `--write` and say why in the commit. A test asks for a
 recorded size of every format.
 
-The branch is about 45 MB with 4300 files (December 2026). The limit of 1.5 times leaves room for new countries and sources.
+The branch is about 52 MB with 5100 files (December 2026). The limit of 1.5 times leaves room for new countries and sources.
 
 **The largest files that people or programs open** (December 2026):
 
