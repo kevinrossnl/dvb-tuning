@@ -1,0 +1,17 @@
+{
+	"about": "Kosovo: the channels in the allotment plan for 470 to 694 MHz of December 2024 (a plan, no measurement), entered by hand (dvbgen/official/parsers/terrestrial_xk_ratel.py). rows: the three rows of table 2, with the name in the plan, the channel per multiplex and the sites table 3 has for them. channels: all of them together. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"XK\").",
+	"format": 1,
+	"country": "XK",
+	"name": "Kosovo",
+	"system": "DVB-T2",
+	"checked": "2026-12-23",
+	"sources": {
+		"channels": "https://www.ratel.rs/storage/upload/2024/12/Pravilnik-plan-raspodele-frekvencija-%281%29.pdf"
+	},
+	"rows": [
+		{"official": "КОСОВО И МЕТОХИЈА", "multiplexes": {"1": 21, "2": 31, "3": 46, "4": 48, "5": 44}, "sites": ["ГОЛЕШ", "ЦВИЉЕН"]},
+		{"official": "КОСОВО И МЕТОХИЈА Ц", "multiplexes": {"6": 47}, "sites": ["ЦВИЉЕН"]},
+		{"official": "КОСОВО И МЕТОХИЈА Г", "multiplexes": {"6": 37}, "sites": ["ГОЛЕШ"]}
+	],
+	"channels": [21, 31, 37, 44, 46, 47, 48]
+}

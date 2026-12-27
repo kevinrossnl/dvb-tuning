@@ -1,0 +1,100 @@
+{
+	"about": "Georgia: the channel of the three commercial multiplexes (MUX B, MUX D and MUX E) per transmitter site, from the annexes of their licences, entered by hand (dvbgen/official/parsers/terrestrial_ge_comcom.py). One region per zone of the regulator with the channels of its sites; the names of the zones are ours, the annexes only number them. number, official: the number and the name of the site in the annexes. The sites 43 to 50 are to be built later (no power and no coordinates yet): their channels are planned ones, for the feed only. The public multiplex is in none of these licences, so there is a scan list and no list of all channels in use. system null: DVB-T or DVB-T2. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-overseas.md, \"GE\").",
+	"format": 1,
+	"country": "GE",
+	"system": null,
+	"planned_note": "a site that is to be built later: the licence has no power and no coordinates for it",
+	"checked": "2026-12-23",
+	"sources": {
+		"MUX B (decision of 3 September 2020)": "https://comcom.ge/uploads/other/6/6219.pdf",
+		"MUX D and the zones (decision of 8 July 2021)": "https://comcom.ge/uploads/other/8/8075.pdf",
+		"MUX E (annex 2 of the licence from 17 June 2025 to 17 June 2035)": "https://matsne.gov.ge/ka/document/view/6532667/0"
+	},
+	"scan_list": [21, 48],
+	"areas": [
+		{"zone": "1", "name": "Tbilisi", "channels": [21, 26, 28], "sites": [
+			{"number": 36, "name": "Sagarejo", "official": "საგარეჯო", "B": 21, "D": 28, "E": 26},
+			{"number": 37, "name": "Tbilisi", "official": "თბილისი", "B": 21, "D": 28, "E": 26},
+			{"number": 51, "name": "Kojori", "official": "კოჯორი", "B": 21, "D": 28, "E": 26},
+			{"number": 55, "name": "Mtskheta", "official": "მცხეთა", "B": 21, "D": 28, "E": 26}]},
+		{"zone": "2", "name": "Kakheti", "channels": [21, 22, 26, 28, 34, 36, 43, 44, 47], "sites": [
+			{"number": 35, "name": "Kvareli", "official": "ყვარელი", "B": 21, "D": 28, "E": 26},
+			{"number": 39, "name": "Tsivi", "official": "ცივი", "B": 21, "D": 28, "E": 26},
+			{"number": 40, "name": "Dedoplistsqaro", "official": "დედოფლისწყარო", "B": 22, "D": 47, "E": 43},
+			{"number": 41, "name": "Lagodekhi", "official": "ლაგოდეხი", "B": 22, "D": 47, "E": 43},
+			{"number": 42, "name": "Sighnaghi", "official": "სიღნაღი", "B": 22, "D": 47, "E": 43},
+			{"number": 57, "name": "Pankisi", "official": "პანკისი", "B": 34, "D": 44, "E": 36},
+			{"number": 62, "name": "Arboshiki", "official": "არბოშიკი", "B": 21, "D": 28, "E": 26}]},
+		{"zone": "3", "name": "Dusheti and Tianeti", "channels": [21, 26, 28], "sites": [
+			{"number": 29, "name": "Dusheti", "official": "დუშეთი", "B": 21, "D": 28, "E": 26},
+			{"number": 38, "name": "Tianeti", "official": "თიანეთი", "B": 21, "D": 28, "E": 26}]},
+		{"zone": "4", "name": "Kazbegi and Gudauri", "channels": [27, 36, 41], "sites": [
+			{"number": 31, "name": "Kazbegi", "official": "ყაზბეგი", "B": 27, "D": 41, "E": 36},
+			{"number": 56, "name": "Gudauri", "official": "გუდაური", "B": 27, "D": 41, "E": 36}]},
+		{"zone": "5", "name": "Shida Kartli", "channels": [21, 26, 28, 31, 33, 45], "planned": [22, 25, 37], "sites": [
+			{"number": 27, "name": "Bekami", "official": "ბეკამი", "B": 21, "D": 28, "E": 26},
+			{"number": 30, "name": "Gori", "official": "გორი", "B": 21, "D": 28, "E": 26},
+			{"number": 49, "name": "Tskhinvali", "official": "ცხინვალი", "B": 22, "D": 37, "E": 25, "planned": true},
+			{"number": 50, "name": "Java", "official": "ჯავა", "B": 22, "D": 37, "E": 25, "planned": true},
+			{"number": 59, "name": "Kaspi", "official": "კასპი", "B": 21, "D": 28, "E": 26},
+			{"number": 69, "name": "Zvare", "official": "ზვარე", "B": 31, "D": 45, "E": 33}]},
+		{"zone": "6", "name": "Kvemo Kartli", "channels": [21, 26, 27, 28, 33, 36], "sites": [
+			{"number": 32, "name": "Bolnisi", "official": "ბოლნისი", "B": 27, "D": 36, "E": 33},
+			{"number": 33, "name": "Dmanisi", "official": "დმანისი", "B": 27, "D": 36, "E": 33},
+			{"number": 34, "name": "Tsalka", "official": "წალკა", "B": 27, "D": 36, "E": 33},
+			{"number": 52, "name": "Marneuli", "official": "მარნეული", "B": 21, "D": 28, "E": 26},
+			{"number": 58, "name": "Manglisi", "official": "მანგლისი", "B": 21, "D": 28, "E": 26}]},
+		{"zone": "7", "name": "Samtskhe-Javakheti", "channels": [21, 26, 28, 32, 41], "sites": [
+			{"number": 19, "name": "Abastumani", "official": "აბასთუმანი", "B": 21, "D": 41, "E": 32},
+			{"number": 20, "name": "Akhalkalaki", "official": "ახალქალაქი", "B": 21, "D": 41, "E": 32},
+			{"number": 21, "name": "Akhaltsikhe", "official": "ახალციხე", "B": 21, "D": 41, "E": 32},
+			{"number": 22, "name": "Aspindza", "official": "ასპინძა", "B": 21, "D": 41, "E": 32},
+			{"number": 24, "name": "Ninotsminda", "official": "ნინოწმინდა", "B": 21, "D": 41, "E": 32},
+			{"number": 26, "name": "Bakuriani", "official": "ბაკურიანი", "B": 21, "D": 28, "E": 26},
+			{"number": 28, "name": "Borjomi", "official": "ბორჯომი", "B": 21, "D": 28, "E": 26}]},
+		{"zone": "8", "name": "Imereti", "channels": [21, 23, 32, 41, 43, 48], "sites": [
+			{"number": 10, "name": "Chiatura", "official": "ჭიათურა", "B": 21, "D": 41, "E": 32},
+			{"number": 13, "name": "Kutaisi", "official": "ქუთაისი", "B": 21, "D": 41, "E": 32},
+			{"number": 17, "name": "Sachkhere", "official": "საჩხერე", "B": 21, "D": 41, "E": 32},
+			{"number": 18, "name": "Tkibuli", "official": "ტყიბული", "B": 21, "D": 41, "E": 32},
+			{"number": 53, "name": "Martvili", "official": "მარტვილი", "B": 21, "D": 41, "E": 32},
+			{"number": 54, "name": "Zestaponi", "official": "ზესტაფონი", "B": 21, "D": 41, "E": 32},
+			{"number": 60, "name": "Kharagauli", "official": "ხარაგაული", "B": 23, "D": 43, "E": 48}]},
+		{"zone": "9", "name": "Racha", "channels": [21, 29, 32, 36, 41, 47], "sites": [
+			{"number": 8, "name": "Ambrolauri", "official": "ამბროლაური", "B": 21, "D": 41, "E": 32},
+			{"number": 16, "name": "Oni", "official": "ონი", "B": 21, "D": 41, "E": 32},
+			{"number": 61, "name": "Patara Oni", "official": "პატარა ონი", "B": 29, "D": 47, "E": 36},
+			{"number": 65, "name": "Sadmeli", "official": "სადმელი", "B": 21, "D": 41, "E": 32},
+			{"number": 66, "name": "Kvatskhuti", "official": "კვაცხუთი", "B": 21, "D": 41, "E": 32},
+			{"number": 67, "name": "Mravaldzali", "official": "მრავალძალი", "B": 21, "D": 41, "E": 32}]},
+		{"zone": "10", "name": "Tsageri and Lentekhi", "channels": [21, 32, 41], "sites": [
+			{"number": 9, "name": "Tsageri", "official": "ცაგერი", "B": 21, "D": 41, "E": 32},
+			{"number": 14, "name": "Lentekhi", "official": "ლენტეხი", "B": 21, "D": 41, "E": 32}]},
+		{"zone": "11", "name": "Samegrelo", "channels": [21, 27, 30, 32, 33, 36, 40, 41], "sites": [
+			{"number": 1, "name": "Jvari", "official": "ჯვარი", "B": 30, "D": 36, "E": 33},
+			{"number": 2, "name": "Tsalenjikha", "official": "წალენჯიხა", "B": 30, "D": 36, "E": 33},
+			{"number": 3, "name": "Zugdidi", "official": "ზუგდიდი", "B": 30, "D": 36, "E": 33},
+			{"number": 6, "name": "Poti", "official": "ფოთი", "B": 27, "D": 40, "E": 33},
+			{"number": 11, "name": "Chkhorotsqu", "official": "ჩხოროწყუ", "B": 21, "D": 41, "E": 32},
+			{"number": 63, "name": "Urta", "official": "ურთა", "B": 27, "D": 36, "E": 33}]},
+		{"zone": "12", "name": "Mestia", "channels": [21, 32, 41], "sites": [
+			{"number": 15, "name": "Mestia", "official": "მესტია", "B": 21, "D": 41, "E": 32}]},
+		{"zone": "13", "name": "Guria", "channels": [21, 27, 32, 33, 36, 41], "sites": [
+			{"number": 5, "name": "Ozurgeti", "official": "ოზურგეთი", "B": 27, "D": 36, "E": 33},
+			{"number": 12, "name": "Chokhatauri", "official": "ჩოხატაური", "B": 21, "D": 41, "E": 32},
+			{"number": 64, "name": "Talakha", "official": "ტალახა", "B": 21, "D": 41, "E": 32}]},
+		{"zone": "14", "name": "Adjara", "channels": [21, 27, 32, 33, 36, 41], "sites": [
+			{"number": 4, "name": "Batumi", "official": "ბათუმი", "B": 27, "D": 36, "E": 33},
+			{"number": 7, "name": "Keda", "official": "ქედა", "B": 27, "D": 36, "E": 33},
+			{"number": 23, "name": "Khulo", "official": "ხულო", "B": 21, "D": 41, "E": 32},
+			{"number": 25, "name": "Shuakhevi", "official": "შუახევი", "B": 21, "D": 41, "E": 32},
+			{"number": 68, "name": "Khelvachauri", "official": "ხელვაჩაური", "B": 27, "D": 36, "E": 33}]},
+		{"zone": "15", "name": "Sokhumi and Gali", "channels": [], "planned": [28, 40, 43, 48], "sites": [
+			{"number": 43, "name": "Sokhumi", "official": "სოხუმი", "B": 28, "D": 48, "E": 43, "planned": true},
+			{"number": 44, "name": "Gudauta", "official": "გუდაუთა", "B": 28, "D": 48, "E": 43, "planned": true},
+			{"number": 45, "name": "Gagra", "official": "გაგრა", "B": 28, "D": 48, "E": 43, "planned": true},
+			{"number": 46, "name": "Gali", "official": "გალი", "B": 28, "D": 43, "E": 40, "planned": true},
+			{"number": 47, "name": "Ochamchire", "official": "ოჩამჩირე", "B": 28, "D": 43, "E": 40, "planned": true},
+			{"number": 48, "name": "Tkvarcheli", "official": "ტყვარჩელი", "B": 28, "D": 43, "E": 40, "planned": true}]}
+	]
+}

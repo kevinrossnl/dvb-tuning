@@ -1,0 +1,5 @@
+{
+	"about": "Corrections of satellites.xml made by hand by the maintainers, one per entry, each with the reason and the evidence (a link, or where it was seen). \"add\": the line as it should be (a missing transponder or wrong values), a vote of the source \"maintainers' corrections\" that outweighs all other sources together; \"remove\": the lines it matches (frequency within 1 MHz and polarization, plus any other field given) are left out. Format: schemas/corrections.schema.json; how they count: docs/how-it-works/sources-and-weights.md, \"Maintainers' corrections\"; see curated/satellites/README.md.",
+	"format": 1,
+	"corrections": []
+}

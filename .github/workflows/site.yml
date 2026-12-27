@@ -1,0 +1,119 @@
+name: site
+# The website of the published data (docs/maintainers/website.md): pages per satellite position and per country, change feeds
+# (Atom), the history series, the quality per source, the JSON lists (a draft) and the search page with its
+# data set, built by dvbgen/site.py from the results branch and the history branch. Nothing it
+# builds is committed to a branch: the site is uploaded as the artifact "site" of the run (download it, open
+# index.html). The job deploy publishes the same files on GitHub Pages, only when the repository variable PAGES_ENABLED is
+# "true" (not set: no deployment), from main and never from a private repository: docs/maintainers/website.md, "Website".
+# Runs after every results run, on a change of the site code in main, and by hand.
+on:
+  workflow_run:
+    workflows: [results]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["dvbgen/site.py", "dvbgen/site.css", "dvbgen/history.py", "dvbgen/atom.py", "dvbgen/changes.py",
+      "dvbgen/layout.py", "dvbgen/dataset.py", "dvbgen/site_data.py", "dvbgen/tuning_list.py", "dvbgen/tuning_site.py", "dvbgen/search_data.py",
+      "dvbgen/search/**", "dvbgen/source_quality.py", "schemas/json-api.schema.json", "tests/results/test_site.py",
+      "tests/results/test_tuning_site.py", "tests/results/test_search_data.py", ".github/workflows/site.yml"]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  build:
+    # A newer run replaces a build that still runs; a deployment has a group of its own and is never cut off.
+    concurrency:
+      group: site
+      cancel-in-progress: true
+    # Reads only branches of this repository: read rights, no stored credentials; the token reaches git only in the
+    # step that fetches the branches (scripts/common/git_read_auth.sh).
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+      - name: The library of the search page (sql.js, pinned by its checksum; downloaded once per version)
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: sqljs
+          key: sqljs-${{ hashFiles('dvbgen/search_data.py') }}
+      - name: Download the library when the cache does not have it (without it the search page says it can not search)
+        run: python3 scripts/results/search_data.py library sqljs || echo "::warning::no library for the search page"
+      # The browser test of the search page: when the code changes or by hand, not after every results run.
+      - name: Headless browser (Playwright, pinned version with hashes)
+        if: github.event_name != 'workflow_run'
+        run: |
+          pip install -q --require-hashes -r requirements-playwright.txt --only-binary ':all:'
+          python3 -m playwright install --with-deps --only-shell chromium
+      - name: Tests of the site (links, feeds, no service or receiver names, the JSON files, the search page)
+        run: SQLJS_DIR="$PWD/sqljs" python3 -m pytest -q tests/results/test_site.py tests/results/test_tuning_site.py tests/results/test_search_data.py
+      - name: The results branch and the history branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          . scripts/common/git_read_auth.sh
+          results=$(scripts/common/fetch_branch.sh results)  # an error stops the run
+          if [ "$results" != found ]; then echo "::error::no results branch yet"; exit 1; fi
+          mkdir -p /tmp/results
+          git archive --format=tar FETCH_HEAD | tar -x -C /tmp/results
+          # The history: text files only, every commit (the series and the feeds start at its first run).
+          if git ls-remote --exit-code --quiet origin refs/heads/history >/dev/null; then
+            git fetch -q origin "+refs/heads/history:refs/remotes/origin/history"
+          else
+            echo "no history branch: the series start with the next run"
+          fi
+      - name: Build the site
+        env:
+          REPO: ${{ github.repository }}
+          SITE_URL: ${{ vars.SITE_URL || '' }}
+        run: |
+          set -eu
+          set -- --results /tmp/results --out _site --repo "$REPO" --base-url "$SITE_URL"
+          if git rev-parse -q --verify refs/remotes/origin/history >/dev/null; then
+            set -- "$@" --history . --history-ref refs/remotes/origin/history
+          fi
+          if [ -f sqljs/sql-wasm.wasm ]; then set -- "$@" --sqljs sqljs; fi
+          python3 -m dvbgen site "$@"
+      - name: The built site (download, unpack and open index.html)
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: site
+          path: _site/
+          if-no-files-found: error
+          retention-days: 7
+      # The same folder for the deployment, only when there is one: built from the published files after the tests of the
+      # site passed, and "dvbgen site" stops when a service or receiver name is in it.
+      - name: The built site for GitHub Pages
+        if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !github.event.repository.private
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site/
+          retention-days: 1
+  # GitHub Pages: off until the repository variable PAGES_ENABLED is "true". One step, no checkout and no code of this
+  # repository: it publishes the artifact github-pages of the build of this run. pages and id-token are all it may write.
+  deploy:
+    needs: build
+    if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the site on GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

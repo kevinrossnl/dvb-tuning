@@ -1,0 +1,42 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-region-ids-v1",
+	"title": "The stable IDs of the regions and providers: curated/<terrestrial|cables>/region-ids.json",
+	"description": "Made once by scripts/results/region_ids.py, never computed again. dvbgen/region_ids.py decides.",
+	"x-files": ["curated/terrestrial/region-ids.json", "curated/cables/region-ids.json"],
+	"type": "object",
+	"required": ["about", "format", "regions"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"regions": {
+			"type": "array",
+			"description": "The regions or providers.",
+			"items": {
+				"type": "object",
+				"description": "A region or provider.",
+				"required": ["id", "key"],
+				"properties": {
+					"id": {"type": "string", "minLength": 1, "description": "The stable ID.", "pattern": "^[a-z]{2}(:[A-Za-z0-9-]+){1,2}$"},
+					"key": {"type": "string", "minLength": 1, "description": "Its network key now.", "pattern": "^[A-Z]{2}-\\S+$"},
+					"former_keys": {
+						"type": "array",
+						"description": "The network keys it had before.",
+						"items": {"type": "string", "minLength": 1, "description": "A network key.", "pattern": "^[A-Z]{2}-\\S+$"},
+						"minItems": 1,
+						"uniqueItems": true
+					},
+					"former_names": {
+						"type": "array",
+						"description": "The names it had in the lists of this project before.",
+						"items": {"type": "string", "minLength": 1, "description": "A name.", "pattern": "\\S"},
+						"minItems": 1,
+						"uniqueItems": true
+					}
+				},
+				"additionalProperties": false
+			}
+		}
+	},
+	"additionalProperties": false
+}

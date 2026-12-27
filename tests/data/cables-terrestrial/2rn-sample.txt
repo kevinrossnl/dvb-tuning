@@ -1,0 +1,32 @@
+  Digital Television Transmission Network
+                       From September 2019
+
+
+
+Main Stations
+
+                                                                MAX
+                                 MUX 1       MUX 2    Aerial
+  Site             County                                       ERP
+                                  CH.         CH.    Polarity
+                                                                kW
+  KIPPURE          Wicklow         34         35        H       125
+
+  SPUR HILL        Cork            45         39        H       50
+
+  THREE ROCK       Dublin          30         33        H       125
+
+Relay Stations
+                                                          MAX
+                               MUX 1   MUX 2    Aerial
+Site               County       CH.     CH.    Polarity
+                                                          ERP
+                                                          kW
+Bantry             Cork         33      36     V&H         2
+Cnoc an Óir        Kerry        47      44        V       1.5
+Dooncarton         Mayo         27      32     V&H        0.5
+Mt. Gabriel      Cork         37      31     V&H         0.5
+                           DTT Channels / Frequencies:
+      CH.            MHz             CH.            MHz             CH.             MHz
+      21             474              31             554             41             634
+      22             482              32             562             42             642

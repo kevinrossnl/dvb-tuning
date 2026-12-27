@@ -1,0 +1,5 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "ax-artv", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Ålands Radio och TV", "terms": "© Ålands Radio & TV Ab; no licence stated; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "AX-smedsbole", "name": "Smedsböle", "centre_frequency": 506000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "AX-smedsbole", "name": "Smedsböle", "centre_frequency": 530000000, "bandwidth": 0, "system": 1}
+ ]}

@@ -1,0 +1,7 @@
+# Channel Lists Update for Neutrino from cron (busybox crond): `channel-lists-update-neutrino.sh cron` adds such a line
+# itself, with a moment of its own; or copy the line below into the crontab of root (crontab -e).
+# Choose your own moment: a minute, an hour between 01:00 and 06:00 and a day of the week of your own (the example runs
+# on Wednesday at 02:37), so that not every box asks GitHub at the same minute. The lists change at most once a day.
+# -q writes only the log (/tmp/channel-lists-update-neutrino.log); zapit reads changed lists again (pzapit -c).
+# crond must run on the box: many Neutrino images start it only when /etc/init.d/crond (or busybox-cron) is enabled.
+37 2 * * 3 /var/tuxbox/plugins/channel-lists-update-neutrino.sh -q

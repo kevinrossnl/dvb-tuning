@@ -1,0 +1,5 @@
+# A series of its own: `pytest tests` does not collect it (collect_ignore in tests/conftest.py).
+[tool.pytest.ini_options]
+python_files = ["farm_*.py"]
+testpaths = ["."]
+addopts = "-p no:cacheprovider --dut-impact=reversible"

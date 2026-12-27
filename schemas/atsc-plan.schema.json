@@ -1,0 +1,44 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-atsc-plan-v1",
+	"title": "The television channels per country with ATSC: curated/atsc/plan.json",
+	"description": "The channel numbers terrestrial television may use, per country. dvbgen/sources/atsc.py decides.",
+	"x-files": ["curated/atsc/plan.json"],
+	"type": "object",
+	"required": ["about", "format", "countries"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"countries": {
+			"type": "object",
+			"description": "The countries, ISO 3166-1 alpha-2.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "object",
+				"description": "The channels of a country.",
+				"required": ["channels", "reference", "url", "checked"],
+				"properties": {
+					"channels": {
+						"type": "array",
+						"description": "Runs of channels: the first and the last one, in order.",
+						"items": {
+							"type": "array",
+							"minItems": 2,
+							"maxItems": 2,
+							"items": {"type": "integer", "minimum": 2, "maximum": 69},
+							"description": "The first and the last channel of a run."
+						},
+						"minItems": 1
+					},
+					"reference": {"type": "string", "minLength": 1, "description": "The document that gives the channels.", "pattern": "\\S"},
+					"url": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "Its address."},
+					"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day it was last compared."},
+					"note": {"type": "string", "minLength": 1, "description": "What else there is to know."}
+				},
+				"additionalProperties": false
+			},
+			"minProperties": 1
+		}
+	},
+	"additionalProperties": false
+}

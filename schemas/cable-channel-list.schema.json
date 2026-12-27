@@ -1,0 +1,53 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-cable-channel-list-v1",
+	"title": "The channels of one cable network: curated/cables/<cc>-<name>.json",
+	"description": "A list entered by hand from a document of the provider. The parser of the network in dvbgen/official/parsers/ decides.",
+	"x-files": ["curated/cables/[a-z][a-z]-*.json"],
+	"type": "object",
+	"required": ["about", "format", "country", "name", "checked", "source", "symbol_rate", "frequencies"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+		"name": {"type": "string", "minLength": 1, "description": "The name of the provider."},
+		"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the file was compared with the document."},
+		"source": {
+			"type": "object",
+			"description": "The document.",
+			"required": ["title", "url"],
+			"properties": {
+				"title": {"type": "string", "minLength": 1, "description": "Its title and date."},
+				"url": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "Its address."}
+			},
+			"additionalProperties": false
+		},
+		"symbol_rate": {"type": "integer", "description": "The symbol rate in kBd.", "minimum": 1000, "maximum": 7200},
+		"frequencies": {
+			"type": "object",
+			"description": "The centre frequencies per modulation.",
+			"propertyNames": {"pattern": "^(16|32|64|128|256)$"},
+			"additionalProperties": {
+				"type": "array",
+				"description": "The frequencies in MHz.",
+				"items": {"type": "number", "minimum": 47, "maximum": 1218},
+				"minItems": 1,
+				"uniqueItems": true
+			},
+			"minProperties": 1
+		},
+		"left_out": {
+			"type": "object",
+			"description": "Channels of the document that are not in the list, by reason.",
+			"propertyNames": {"pattern": "\\S"},
+			"additionalProperties": {
+				"type": "array",
+				"description": "The frequencies in MHz.",
+				"items": {"type": "number", "minimum": 47, "maximum": 1218},
+				"minItems": 1,
+				"uniqueItems": true
+			}
+		}
+	},
+	"additionalProperties": false
+}

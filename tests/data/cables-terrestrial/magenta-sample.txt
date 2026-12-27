@@ -1,0 +1,30 @@
+ Aktivierungsdaten
+ CI+Modul:                                                   Regionale Netzwerk-IDs
+
+ Bitte beachte, dass                  Wien + Region Wien Umgebung:             43168
+                                      Region Wr. Neustadt/Baden:               43170
+ nicht jedes TV Gerät
+                                      Region Oberösterreich West:              43179
+ alle Aktivierungsdaten               Region Oberösterreich Ennstal:           43180
+ zur Installation benötigt.           Region Graz und Umgebung:                43173
+ On Demand und der                    Region Klagenfurt + Umgebung, Friesach: 43175
+ TV Guide sind mit CI+                Region Tirol:		                          43177
+                                      Region Lienz:		                          43176
+ nicht verfügbar.
+                                      Region Vorarlberg:		                     00511
+
+
+  Netzwerk-ID: nach Region		                  Basisfrequenz MHz     Basisfrequenz KHz
+
+  Wien und Region Wien Umgebung: 		                         466               466000
+  Region Wr. Neustadt/Baden:			                             338               338000
+  Region Oberösterreich West:			                            474               474000
+  Region Oberösterreich Ennstal:		                          474               474000
+  Region Graz und Umgebung: 		                              418               418000
+  Region Klagenfurt und Umgebung, Friesach:                 418               418000
+  Region Tirol: 				                                        410               410000
+  Region Lienz: 				                                        346               346000
+  Region Vorarlberg: 				                                   306               306000
+  Symbolrate: 6900, QAM-Modulation: 256
+
+Stand April 2019

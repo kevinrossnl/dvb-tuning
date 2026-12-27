@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "gi-freeview", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Gibraltar Freeview, in the Gibraltar Chronicle of 24 September 2020", "terms": "© Gibraltar Chronicle; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "GI-gibraltar", "name": "Gibraltar", "centre_frequency": 546000000, "bandwidth": 0}
+ ]}

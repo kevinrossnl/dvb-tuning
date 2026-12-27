@@ -1,0 +1,414 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-changes-v1",
+	"title": "What changed in a list: metadata/<kind>-changes.json and metadata/<kind>-changes-full.json",
+	"description": "The last change of satellites.xml, cables.xml, terrestrial.xml or atsc.xml (dvbgen/changes.py, dvbgen/network_changes.py; docs/data/changes.md). The full file has every line; the small one, for receivers, is at most 128 KB.",
+	"x-published": [
+		"metadata/*-changes.json",
+		"metadata/*-changes-full.json"
+	],
+	"type": "object",
+	"required": [
+		"format",
+		"generated",
+		"checked",
+		"summary",
+		"first_version",
+		"counts"
+	],
+	"additionalProperties": false,
+	"properties": {
+		"format": {
+			"const": 1,
+			"description": "The version of this format. It only goes up when a field changes its meaning or goes away."
+		},
+		"generated": {
+			"type": "string",
+			"description": "When the change was made, in UTC.",
+			"pattern": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} UTC$"
+		},
+		"checked": {
+			"type": "string",
+			"description": "When a run last compared. Later than \"generated\": nothing changed since.",
+			"pattern": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} UTC$"
+		},
+		"delivery": {
+			"enum": [
+				"cable",
+				"terrestrial",
+				"atsc"
+			],
+			"description": "Not for satellites: the kind of list."
+		},
+		"file": {
+			"enum": [
+				"cables.xml",
+				"terrestrial.xml",
+				"atsc.xml"
+			],
+			"description": "Not for satellites: the list."
+		},
+		"old_created": {
+			"type": "string",
+			"description": "Only for satellites: the time in the head of the list of before; empty without one."
+		},
+		"new_created": {
+			"type": "string",
+			"description": "Only for satellites: the time in the head of the new list."
+		},
+		"summary": {
+			"type": "string",
+			"description": "The change in one sentence.",
+			"minLength": 1
+		},
+		"first_version": {
+			"type": "boolean",
+			"description": "There was no list of before."
+		},
+		"counts": {
+			"description": "The numbers of the whole change, also of what the small file left out.",
+			"type": "object",
+			"additionalProperties": false,
+			"required": [
+				"new_transponders",
+				"removed_transponders",
+				"changed_transponders"
+			],
+			"properties": {
+				"new_transponders": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "New transponders."
+				},
+				"removed_transponders": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Removed transponders."
+				},
+				"changed_transponders": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Changed transponders."
+				},
+				"satellites": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Satellites with a change."
+				},
+				"new_satellites": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "New satellites."
+				},
+				"removed_satellites": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Removed satellites."
+				},
+				"renamed_satellites": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Satellites with another name."
+				},
+				"networks": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Providers, regions or lists with a change."
+				},
+				"new_networks": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "New ones."
+				},
+				"removed_networks": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Removed ones."
+				}
+			}
+		},
+		"satellites": {
+			"type": "array",
+			"description": "Only for satellites: the satellites with a change.",
+			"items": {
+				"type": "object",
+				"description": "A satellite.",
+				"required": [
+					"position",
+					"name",
+					"status",
+					"new",
+					"removed",
+					"changed",
+					"lines"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"position": {
+						"type": "integer",
+						"description": "As in satellites.xml: tenths of a degree, west negative, C band one step and Ka band two steps further out."
+					},
+					"name": {
+						"type": "string",
+						"description": "The name in the list, or the last one it had.",
+						"minLength": 1
+					},
+					"status": {
+						"enum": [
+							"new",
+							"removed",
+							"changed"
+						],
+						"description": "new: not in the list of before. removed: not in the list any more."
+					},
+					"new": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of new transponders."
+					},
+					"removed": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of removed transponders."
+					},
+					"changed": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of changed transponders."
+					},
+					"lines": {
+						"type": "array",
+						"description": "What changed, one sentence per transponder, to show to a person.",
+						"items": {
+							"type": "string"
+						}
+					},
+					"more_lines": {
+						"type": "integer",
+						"minimum": 1,
+						"description": "Only in the small file: the number of lines that were left out."
+					},
+					"why": {
+						"type": "array",
+						"description": "Only in the full file: the reason of every removed line.",
+						"items": {
+							"$ref": "#/$defs/why"
+						},
+						"minItems": 1
+					},
+					"renamed_from": {
+						"type": "string",
+						"description": "The name of before.",
+						"minLength": 1
+					},
+					"sources": {
+						"type": "array",
+						"description": "Who gave the new and changed lines. Receivers are one name, without who.",
+						"items": {
+							"type": "string"
+						}
+					}
+				}
+			}
+		},
+		"networks": {
+			"type": "array",
+			"description": "Not for satellites: the providers, regions or lists with a change.",
+			"items": {
+				"type": "object",
+				"description": "A cable provider, a terrestrial region or an ATSC list.",
+				"required": [
+					"key",
+					"name",
+					"status",
+					"new",
+					"removed",
+					"changed",
+					"lines"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"key": {
+						"type": "string",
+						"description": "The network key, <ISO country>-<name>.",
+						"pattern": "^[A-Z]{2}-\\S+$"
+					},
+					"name": {
+						"type": "string",
+						"description": "The name in the list, or the last one it had.",
+						"minLength": 1
+					},
+					"status": {
+						"enum": [
+							"new",
+							"removed",
+							"changed"
+						],
+						"description": "new: not in the list of before. removed: not in the list any more."
+					},
+					"new": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of new transponders."
+					},
+					"removed": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of removed transponders."
+					},
+					"changed": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of changed transponders."
+					},
+					"lines": {
+						"type": "array",
+						"description": "What changed, one sentence per transponder, to show to a person.",
+						"items": {
+							"type": "string"
+						}
+					},
+					"more_lines": {
+						"type": "integer",
+						"minimum": 1,
+						"description": "Only in the small file: the number of lines that were left out."
+					},
+					"why": {
+						"type": "array",
+						"description": "Only in the full file: the reason of every removed line.",
+						"items": {
+							"$ref": "#/$defs/why"
+						},
+						"minItems": 1
+					},
+					"now_in": {
+						"type": "array",
+						"description": "Where the channels of a region that is gone are now: IDs of the regions file, or keys for ATSC.",
+						"items": {
+							"type": "string",
+							"minLength": 1
+						},
+						"minItems": 1
+					}
+				}
+			}
+		},
+		"kept": {
+			"type": "integer",
+			"minimum": 0,
+			"description": "Only for satellites: the transponders that no source lists any more and that stay for a few days."
+		},
+		"remove_after_days": {
+			"type": "integer",
+			"minimum": 0,
+			"description": "Only for satellites: how many days they stay."
+		},
+		"not_listed": {
+			"type": "integer",
+			"minimum": 0,
+			"description": "Only in the small file: the satellites or networks that were left out."
+		},
+		"full_file": {
+			"type": "string",
+			"description": "Only in the small file: the path of the full file.",
+			"pattern": "^metadata/(satellites|cables|terrestrial|atsc)-changes-full\\.json$"
+		}
+	},
+	"oneOf": [
+		{
+			"required": [
+				"satellites"
+			]
+		},
+		{
+			"required": [
+				"networks",
+				"delivery",
+				"file"
+			]
+		}
+	],
+	"dependentRequired": {
+		"not_listed": [
+			"full_file"
+		],
+		"full_file": [
+			"not_listed"
+		]
+	},
+	"$defs": {
+		"why": {
+			"type": "object",
+			"description": "Why a line left.",
+			"required": [
+				"line",
+				"reason",
+				"last_sources"
+			],
+			"additionalProperties": false,
+			"properties": {
+				"line": {
+					"type": "string",
+					"description": "The line, as in \"lines\".",
+					"minLength": 1
+				},
+				"reason": {
+					"enum": [
+						"too_few_sources",
+						"complete_list",
+						"above_band",
+						"not_in_use",
+						"correction",
+						"region_moved",
+						"same_line",
+						"list_put_back"
+					],
+					"description": "too_few_sources: not enough sources list it any more; complete_list: the complete official list does not have it; above_band: outside the TV band there; not_in_use: the channel is no longer in use there; correction: the maintainers took it out; region_moved: its region went to another one that has it; same_line: it is one line with another one now; list_put_back: the maintainers put a list of before back."
+				},
+				"last_sources": {
+					"type": "array",
+					"description": "The sources that listed it in the last run in which it had enough of them; empty: not known.",
+					"items": {
+						"type": "string"
+					}
+				},
+				"source": {
+					"type": "string",
+					"description": "complete_list: the official list that does not have it."
+				},
+				"read": {
+					"type": "string",
+					"description": "complete_list: the day that list was read.",
+					"pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+				},
+				"listed_by": {
+					"type": "array",
+					"description": "The sources that still list it. With too_few_sources and without this field: none.",
+					"items": {
+						"type": "string"
+					},
+					"minItems": 1
+				},
+				"weight": {
+					"type": "number",
+					"minimum": 0,
+					"description": "too_few_sources: what those sources weigh together."
+				},
+				"needed": {
+					"type": "number",
+					"minimum": 0,
+					"description": "too_few_sources: the weight a line needs."
+				},
+				"limit_mhz": {
+					"type": "number",
+					"minimum": 0,
+					"description": "above_band: the end of the TV band in that country, in MHz."
+				},
+				"note": {
+					"type": "string",
+					"description": "The words of the maintainers (correction), the line it is one with now (same_line), or the television system of the country when a DVB-T tuner can not receive it (not_in_use)."
+				}
+			}
+		}
+	}
+}

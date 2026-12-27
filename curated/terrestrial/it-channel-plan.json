@@ -1,0 +1,93 @@
+{
+	"about": "Italy: the channel of every national network (1-11) and of the local networks of the first level in each group of provinces, from the national frequency plan of AGCOM (PNAF), and of the local networks of the second level in the three areas of decision 93/26/CONS (second_level), entered by hand (dvbgen/official/parsers/terrestrial_it_agcom.py). A plan, no measurement. A table counts only with \"checked\": the day somebody compared every value of it with the PDF itself. How a table is entered: docs/sources/cables-terrestrial-by-hand.md, \"IT\".",
+	"format": 1,
+	"country": "IT",
+	"documents": {
+		"162/20/CONS": "https://www.agcom.it/sites/default/files/migration/attachment/Allegato%205-5-2020.pdf",
+		"43/22/CONS": "https://www.agcom.it/sites/default/files/migration/attachment/Allegato%2018-2-2022.pdf",
+		"253/22/CONS": "https://www.agcom.it/sites/default/files/migration/attachment/Allegato%204-8-2022.pdf",
+		"93/26/CONS": "https://www.agcom.it/sites/default/files/media/allegato/2026/Allegato%201%20Delibera%2093-26-CONS.pdf"
+	},
+	"replaced": {
+		"Liguria": "43/22/CONS",
+		"Lazio": "43/22/CONS",
+		"Friuli-Venezia Giulia": "253/22/CONS",
+		"Abruzzo-Molise": "253/22/CONS",
+		"Puglia-Basilicata": "253/22/CONS",
+		"Calabria": "253/22/CONS"
+	},
+	"not_in_tables": {"PC": "Piacenza is in no table of the three decisions (table 8, Emilia-Romagna, does not name it), so it is in no region"},
+	"tables": [
+		{"area": "Piemonte", "document": "162/20/CONS", "page": 1, "checked": "2026-12-22", "second_level": {"document": "93/26/CONS", "page": 1, "checked": "2026-12-23", "note": "network 3 is new: its rights of use are still to be assigned by tender", "networks": {"1": {"channel": 27, "provinces": ["AT", "CN", "TO"]}, "2": {"channel": 29, "provinces": ["AT"]}, "3": {"channel": 28, "provinces": ["AL", "BI", "NO", "VB", "VC"], "planned": true}}}, "groups": [
+			{"provinces": ["TO", "CN", "AT"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 30, "9": 38, "10": 33, "11": 23}, "local": {"1": 41}},
+			{"provinces": ["AL", "BI", "NO", "VB", "VC"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 45, "7": 26, "8": 30, "9": 38, "10": 25, "11": 23}, "local": {"1": 21}}]},
+		{"area": "Valle d'Aosta", "document": "162/20/CONS", "page": 2, "checked": "2026-12-22", "groups": [
+			{"provinces": ["AO"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 38, "10": 33, "11": 23}, "local": {"1": 27, "2": 31}}]},
+		{"area": "Lombardia e Piemonte orientale", "document": "162/20/CONS", "page": 3, "checked": "2026-12-22", "note": "The table names no provinces. Here: those of Lombardia without Mantova (in the table of Veneto). Eastern Piemonte is under Piemonte, whose table has the same national channels there but another local network.", "groups": [
+			{"provinces": ["BG", "BS", "CO", "CR", "LC", "LO", "MB", "MI", "PV", "SO", "VA"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 45, "7": 26, "8": 30, "9": 38, "10": 25, "11": 23}, "local": {"1": 22, "2": 34}}]},
+		{"area": "Trentino-Alto Adige", "document": "162/20/CONS", "page": 4, "checked": "2026-12-22", "note": "The local networks 4a-1 to 4a-3 and 4b-1 to 4b-3 are the tables 4a and 4b (page 5). The local channel 27 may not be used at the border sites of Bolzano; no other channel is given.", "groups": [
+			{"provinces": ["TN"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 45, "7": 26, "8": 43, "9": 38, "10": 25, "11": 24}, "local": {"1": 27, "4a-1": 35, "4a-2": 39, "4a-3": 41}},
+			{"provinces": ["BZ"], "national": {"1": 29, "2": 40, "3": 46, "4": 28, "5": 48, "6": 45, "7": 26, "8": 30, "9": 38, "10": 25, "11": 31}, "local": {"1": 27, "4b-1": 21, "4b-2": 34, "4b-3": 42}, "sites": [
+				{"network": "1", "channel": 36, "site": "Malles Venosta"},
+				{"network": "4", "channel": 22, "site": "Malles Venosta, San Candido, Plan de Corones, Prato alla Drava"},
+				{"network": "5", "channel": 43, "site": "Malles Venosta"},
+				{"network": "7", "channel": 39, "site": "Malles Venosta"},
+				{"network": "10", "channel": 23, "site": "San Candido, Plan de Corones, Prato alla Drava"},
+				{"network": "11", "channel": 33, "site": "Malles Venosta"},
+				{"network": "local 4b-3", "channel": 35, "site": "Alta Val Venosta, Curon Venosta, Solda"},
+				{"network": "local 4b-3", "channel": 41, "site": "Malles Venosta"}]}]},
+		{"area": "Veneto", "document": "162/20/CONS", "page": 6, "checked": "2026-12-22", "groups": [
+			{"provinces": ["VE", "VI", "VR", "PD", "RO", "TV"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["BL"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["MN"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}}]},
+		{"area": "Friuli-Venezia Giulia", "document": "253/22/CONS", "page": 1, "checked": "2026-12-22", "groups": [
+			{"provinces": ["GO", "PN", "TS", "UD"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}, "sites": [
+				{"network": "5", "channel": 34, "site": "Tarvisio, M.te Prisnig, M.te Santo di Lussari"},
+				{"network": "8", "channel": 29, "site": "Tarvisio, M.te Prisnig, M.te Santo di Lussari"},
+				{"network": "11", "channel": 28, "site": "Tarvisio, M.te Prisnig, M.te Santo di Lussari"}]}]},
+		{"area": "Liguria", "document": "43/22/CONS", "page": 1, "checked": "2026-12-22", "groups": [
+			{"provinces": ["GE", "SP", "SV"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 38, "10": 33, "11": 23}, "local": {"1": 27}},
+			{"provinces": ["IM"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 38, "10": 33, "11": 23}, "local": {"1": 27}}]},
+		{"area": "Emilia-Romagna", "document": "162/20/CONS", "page": 9, "checked": "2026-12-22", "groups": [
+			{"provinces": ["BO", "FE", "FC", "MO", "RA", "RN"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}},
+			{"provinces": ["PR", "RE"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 29}}]},
+		{"area": "Toscana", "document": "162/20/CONS", "page": 10, "checked": "2026-12-22", "groups": [
+			{"provinces": ["GR", "LI", "LU", "MS", "PI"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 30, "9": 38, "10": 33, "11": 23}, "local": {"1": 41}},
+			{"provinces": ["SI"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 30, "9": 38, "10": 33, "11": 23}, "local": {"1": 41}},
+			{"provinces": ["FI", "PO", "PT"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 41}},
+			{"provinces": ["AR"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 45, "9": 38, "10": 25, "11": 24}, "local": {"1": 41}}]},
+		{"area": "Umbria", "document": "162/20/CONS", "page": 11, "checked": "2026-12-22", "groups": [
+			{"provinces": ["PG"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 43}},
+			{"provinces": ["TR"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 37, "9": 38, "10": 33, "11": 23}, "local": {"1": 43}}]},
+		{"area": "Marche", "document": "162/20/CONS", "page": 12, "checked": "2026-12-22", "groups": [
+			{"provinces": ["AN", "AP", "FM", "MC", "PU"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}}]},
+		{"area": "Lazio", "document": "43/22/CONS", "page": 2, "checked": "2026-12-22", "groups": [
+			{"provinces": ["RM", "LT", "VT"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 30, "9": 38, "10": 33, "11": 23}, "local": {"1": 27}},
+			{"provinces": ["RI"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 45, "9": 38, "10": 25, "11": 24}, "local": {"1": 27}},
+			{"provinces": ["FR"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 27}}]},
+		{"area": "Abruzzo-Molise", "document": "253/22/CONS", "page": 2, "checked": "2026-12-22", "groups": [
+			{"provinces": ["CH", "PE", "TE", "CB"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}},
+			{"provinces": ["AQ", "IS"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 29}}]},
+		{"area": "Campania", "document": "162/20/CONS", "page": 15, "checked": "2026-12-22", "groups": [
+			{"provinces": ["NA", "CE"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 38, "10": 33, "11": 23}, "local": {"1": 41}},
+			{"provinces": ["AV", "BN", "SA"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 43, "9": 38, "10": 25, "11": 24}, "local": {"1": 41}}]},
+		{"area": "Puglia-Basilicata", "document": "253/22/CONS", "page": 3, "checked": "2026-12-22", "groups": [
+			{"provinces": ["BA", "BT", "BR", "FG", "LE", "TA"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["PZ"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["MT"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 30, "9": 38, "10": 25, "11": 24}, "local": {"1": 42}}]},
+		{"area": "Calabria", "document": "253/22/CONS", "page": 4, "checked": "2026-12-22", "groups": [
+			{"provinces": ["CS"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}},
+			{"provinces": ["CZ", "KR"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}},
+			{"provinces": ["VV"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}},
+			{"provinces": ["RC"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 26, "8": 37, "9": 38, "10": 25, "11": 24}, "local": {"1": 32}}]},
+		{"area": "Sicilia", "document": "162/20/CONS", "page": 18, "checked": "2026-12-22", "second_level": {"document": "93/26/CONS", "page": 1, "checked": "2026-12-23", "note": "network 5 is new: its rights of use are still to be assigned by tender", "networks": {"1": {"channel": 32, "provinces": ["AG", "CL", "EN", "PA", "RG", "TP"]}, "2": {"channel": 45, "provinces": ["PA"]}, "3": {"channel": 21, "provinces": ["ME"]}, "4": {"channel": 22, "provinces": ["ME"]}, "5": {"channel": 29, "provinces": ["CT", "SR"], "planned": true}}}, "groups": [
+			{"provinces": ["PA"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 27, "8": 37, "9": 41, "10": 35, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["ME"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 27, "8": 37, "9": 41, "10": 35, "11": 24}, "local": {"1": 42}},
+			{"provinces": ["TP"], "national": {"1": 36, "2": 40, "3": 46, "4": 31, "5": 48, "6": 47, "7": 27, "8": 37, "9": 28, "10": 35, "11": 34}, "local": {"1": 42}},
+			{"provinces": ["AG", "CL", "EN"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 27, "8": 37, "9": 41, "10": 35, "11": 34}, "local": {"1": 42}},
+			{"provinces": ["CT", "RG", "SR"], "national": {"1": 36, "2": 40, "3": 46, "4": 44, "5": 48, "6": 47, "7": 27, "8": 37, "9": 41, "10": 35, "11": 24}, "local": {"1": 42}}]},
+		{"area": "Sardegna", "document": "162/20/CONS", "page": 19, "checked": "2026-12-22", "second_level": {"document": "93/26/CONS", "page": 1, "checked": "2026-12-23", "note": "networks 3 and 4 are new: their rights of use are still to be assigned by tender", "networks": {"1": {"channel": 28, "provinces": ["NU", "OG"]}, "2": {"channel": 34, "provinces": ["NU", "OG"]}, "3": {"channel": 31, "provinces": ["CA", "CI", "VS"], "planned": true}, "4": {"channel": 27, "provinces": ["OR", "OT", "SS"], "planned": true}}}, "groups": [
+			{"provinces": ["NU", "OG", "OR", "OT", "SS"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 38, "10": 33, "11": 23}, "local": {"1": 41}},
+			{"provinces": ["CA", "CI", "VS"], "national": {"1": 36, "2": 40, "3": 46, "4": 32, "5": 42, "6": 47, "7": 26, "8": 43, "9": 29, "10": 21, "11": 24}, "local": {"1": 39}}]}
+	]
+}

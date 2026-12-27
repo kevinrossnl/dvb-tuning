@@ -1,0 +1,3707 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? "
+"1 : 2);\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Dalīties ar skenējumiem – 2. solis no 2: savienot ar GitHub"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Noskenējiet kodu ar tālruni vai atveriet %(url)s\n"
+"2. Piesakieties GitHub (vai bez maksas izveidojiet kontu) un ievadiet "
+"kodu augstāk.\n"
+"3. Nospiediet Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Kāpēc? Jūsu skenējumi nonāk projektā kā priekšlikums jūsu vārdā. "
+"Tādēļ uztvērējam jāspēj jūsu vietā izveidot kopiju (fork) un "
+"priekšlikumu."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Piezīme: GitHub dod šai sasaistei rakstīšanas piekļuvi visām jūsu "
+"publiskajām krātuvēm. Jūs vienmēr varat to atsaukt: github.com > "
+"Settings > Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Uzmanību: GitHub dod šim savienojumam rakstīšanas tiesības visās jūsu "
+"publiskajās krātuvēs, arī to workflow failos (lai fork būtu aktuāls). "
+"To var atsaukt jebkurā laikā: github.com > Settings > Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Jaunais satellites.xml ļoti atšķiras no tā, ko izmantojat tagad "
+"(%(new)d transponderi %(old)d vietā). Tā var būt kļūda projekta "
+"sarakstā. Tomēr instalēt? Jūs vienmēr varat atgriezties ar "
+"'%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Darbojas ieplānotais uzdevums; mēģiniet vēlāk."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Notiek ieraksts; mēģiniet vēlreiz, kad tas beigsies."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Aizvērt"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Iestatīt no tālruņa"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Noskenējiet kodu ar tālruni (tajā pašā tīklā, kur uztvērējs) vai "
+"atveriet šo adresi:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Aizpildiet tur iestatījumus un nospiediet Saglabāt. Saite darbojas, "
+"kamēr šis ekrāns ir atvērts, ne ilgāk par 10 minūtēm."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Saite der vienam tālrunim un vienai saglabāšanai."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Lejupielādē satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Atjaunot iepriekšējo satellites.xml?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 nolasa satellites.xml, kad startē GUI. Restartēt GUI tagad?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Noņemt piekļuves pilnvaru no šī uztvērēja? Augšupielāde apstāsies, "
+"līdz ievadīsiet jaunu. Atsauciet to arī GitHub, ja tā varēja "
+"nopludināt."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Pilnvara ir noņemta."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Pārbauda savienojumu ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Augšupielādē ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Veikt pilnu izvēlēto satelītu skenēšanu tagad? Pašreizējais kanāls "
+"tiek apturēts. Kanālu saraksts vispirms tiek saglabāts un pēc "
+"skenēšanas atjaunots; tas var ilgt daudzas minūtes."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Pārbaudīt izvēlēto satelītu transponderus tagad? Pašreizējais kanāls "
+"pārbaudes laikā tiek apturēts; kanālu saraksts nemainās."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Savienot ar GitHub"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Pilnvara TV"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Pilnvara ar tālruni"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Jaunais %(file)s ļoti atšķiras no tā, ko izmantojat tagad (%(new)d "
+"transponderi %(old)d vietā). Tā var būt kļūda projekta sarakstā. "
+"Tomēr instalēt? Jūs vienmēr varat atgriezties ar '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Jaunais satellites.xml ļoti atšķiras no tā, ko izmantojat tagad "
+"(trūkst %(missing)d no %(total)d pozīcijām). Tā var būt kļūda "
+"projekta sarakstā. Tomēr instalēt? Jūs vienmēr varat atgriezties ar "
+"'%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Augšupielādēt kastes kanālu sarakstu (%(count)d transponderi, "
+"%(positions)s) kā uztvērēju %(name)s?\n"
+"\n"
+"Tas kļūs publisks pull request uz %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Jaunumi"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "jā"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Notiek pašpārbaude ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Spraudņa versija: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Sīkāk"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Ziņot par problēmu"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Noskenējiet kodu ar tālruni. Lapa rāda atskaiti ar pogu, lai ar to "
+"atvērtu GitHub problēmu (vajadzīgs GitHub konts), un pogu tās "
+"kopēšanai. Atskaitē nav pilnvaras, IP adrešu vai sērijas numuru."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Noskenējiet kodu, lai GitHub atvērtu jaunu problēmu ar īsu "
+"kopsavilkumu (vajadzīgs GitHub konts). Ielīmējiet problēmā pilnu "
+"ziņojumu no spraudņa tālruņa lapas (Pārbaudīt un ziņot par problēmu). "
+"Tajā nav pilnvaras, IP adrešu, resursdatoru nosaukumu vai sērijas "
+"numuru."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Nav sākts: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif prasa uztvērēja lietotājvārdu un paroli."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Iestatījumi saglabāti no tālruņa (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Nav savienots: dalīšanās paliek izslēgta."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Savienot vēlreiz"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Noņemt šī uztvērēja savienojumu"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Atjaunot"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Jā"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Nē"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Atpakaļ"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Saglabāt izmaiņas?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Iestatījumi saglabāti no tālruņa (pārņemti)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr ""
+"Noņemt projekta satellites.xml, lai atkal tiktu izmantots uztvērēja "
+"fails?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Atjaunot iepriekšējo %(file)s?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 nolasa %(files)s, kad startē GUI. Restartēt GUI tagad?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Iestatījumu lapai vajag OpenWebif, kas šajā uztvērējā nav instalēts "
+"vai nedarbojas."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Jaunais %(file)s ļoti atšķiras no tā, ko izmantojat tagad (trūkst "
+"%(missing)d no %(total)d tīkliem). Tā var būt kļūda projekta "
+"sarakstā. Tomēr instalēt? Jūs vienmēr varat atgriezties ar "
+"'%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Kanāli: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "Arī kabeļa vai antenas dati: tie aptuveni parāda, kur jūs dzīvojat."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Augšupielādēt pēdējo skenējumu (%(when)s: %(count)d transponderi, "
+"%(positions)s) kā uztvērēju %(name)s?\n"
+"\n"
+"Tas kļūs publisks pull request uz %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "nē"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "nezināms"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Uztvērējiem nav iestatīti satelīti."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Uztveršanas tests: kura pozīcija?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Uztver %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Viss kārtībā (%(count)d pārbaudes)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Kaste: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Attēls: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Tjūneri: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr "Lietot šīs izmaiņas, kas veiktas Channel Lists Update tīmekļa lapā?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Gaida tālruni ... (atlicis %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Nav saglabāts: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Iestatījumi pa to laiku tika mainīti tālruņa lapā. Tomēr saglabāt šī "
+"ekrāna vērtības?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Iestatījumi pa to laiku tika mainīti tālruņa lapā. ZAĻĀ jautā, pirms "
+"tos pārraksta."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "Noņemt projekta %(file)s, lai atkal tiktu izmantots uztvērēja fails?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Šis attēls nevar skenēt; lamedb5 augšupielāde un satellites.xml "
+"atjaunināšana tomēr darbojas."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Nav ieplānotas skenēšanas"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Gaida GitHub ... (atlicis %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Pieprasa kodu no GitHub ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "uztvērēji netika atrasti"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "satellites.xml nav transponderu pozīcijai %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Pašpārbaude pēc atjauninājuma atrada problēmu."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request no mana forka"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (tikai krātuves uzturētājs)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Nākamā ieplānotā skenēšana: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Pieteikšanās ar GitHub: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Uztveršanas tests (DZELTENĀ) noskaņo līdz %(count)d vienas pozīcijas "
+"transponderiem, tikai brīvā uztvērējā."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Kļūda: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Pieteicies: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Pieteikšanās atcelta."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "motors"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "neizdevās nolasīt uztvērēju: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "NEIZDEVĀS: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Pašpārbaude neizdevās: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Uztvērējs %(tuner)s: %(old)s tika sadalīts vairākos reģionos. Kuru "
+"jūs lietojat?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Neizvēlēties; lietot %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Uztur satellites.xml, cables.xml un terrestrial.xml aktuālus"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Uztur satellites.xml, cables.xml un terrestrial.xml aktuālus; pēc "
+"izvēles dalieties ar to, ko atrod šis uztvērējs"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Atgūt nokavētu laiku"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Vienmēr"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "tikai %(minutes)d min laikā"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Savs iestatījums (skatiet iestatījumu failu)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Laipni lūdzam! Vai šim spraudnim uzturēt jūsu uztvērēja sarakstus "
+"aktuālus?\n"
+"\n"
+"Tas ir satelītu un frekvenču saraksts, ko izmanto kanālu meklēšana "
+"(satellites.xml).\n"
+"• Reizi nedēļā, kamēr uztvērējs ir gaidstāvē. Televizors paliek "
+"izslēgts.\n"
+"• Jūsu kanāli un izlase paliek nemainīti.\n"
+"• Vienmēr varat atgriezties pie saraksta, kas nāca ar jūsu ierīci."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Iestatījumus neizdevās nolasīt. Spraudnis tagad izmanto noklusējuma "
+"iestatījumus.\n"
+"\n"
+"Vecais fails ir saglabāts: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Jā, uzturēt aktuālu"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Nē, ne tagad"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Pieteikšanās ar GitHub vēl nav pieejama. Tā vietā izmantojiet "
+"piekļuves pilnvaru: fine-grained pilnvaru tikai jūsu forkam (skatiet "
+"lietotāja ceļvedi)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Pārbauda %(position)s: %(done)d no %(total)d transponderiem, uztverti "
+"%(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Pilna %(position)s meklēšana: līdz šim atrasti kanāli: %(services)d."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Atlikušas ne vairāk kā %(minutes)d min."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Aizverot šo ekrānu, meklēšana tiek apturēta."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "Šie teksti ir mašīntulkojums; uzlabojumi ir gaidīti GitHub."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Piekļuves pilnvara iestatīta"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Vēl nav savienots ar GitHub: pierakstieties ar GitHub vai ielīmējiet "
+"piekļuves pilnvaru."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Pierakstīties ar GitHub ar kodu/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Tikai publiskām krātuvēm: GitHub piešķir pierakstīšanās rakstīšanas "
+"tiesības jūsu publiskajās krātuvēs."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Vai ielīmējiet piekļuves pilnvaru"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Klasiskā pilnvara: scope public_repo (repo privātai krātuvei), plus "
+"workflow, lai automātiski atjauninātu jūsu fork. Vai fine-grained "
+"pilnvara tikai jūsu fork: Contents un Pull requests lasīšana un "
+"rakstīšana."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Ieguldījumi tiek sūtīti kā pull request no jūsu forka."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Aizpildās automātiski pēc sasaistes; vajadzīgs tikai, ja jūsu forks "
+"ir citā kontā."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Kopienas repozitorija zars, kas saņem jūsu pull request; atstājiet kā "
+"ir."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Zars, kurā raksta tieši; tikai repozitorija uzturētājiem."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Savienots kā %(login)s ar pierakstīšanos"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Savienots kā %(login)s ar piekļuves pilnvaru"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Savienots ar pierakstīšanos"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• un nosūta rezultātu projektam kā priekšlikumu jūsu vārdā.\n"
+"Publisks: jūsu GitHub vārds, uztvērēja nosaukums un valsts, šķīvju "
+"izmēri, uztvertie transponderi un to signāls.\n"
+"Nekad: ko skatāties, ieraksti, izlase, jūsu IP adrese."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Publisks arī: jūsu GitHub konta numurs un tjūnera nosaukums."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr ""
+"Publisks ir arī tas, ko pakalpojumu sniedzēji pārraida par šiem "
+"transponderiem."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Izmēģina arī frekvences, ko paziņo pakalpojumu sniedzēji un kuru "
+"sarakstā vēl nav."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"izmēģina arī frekvences, ko paziņo pakalpojumu sniedzēji un kuru "
+"sarakstā vēl nav"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Izstrādātājiem: mainiet tikai tad, ja zināt, ko darāt"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Sūtīt arī kanālus"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Automātiski atjaunināt manu fork"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Iesl.: spraudnis pats uztur jūsu fork aktuālu (ar tiesībām "
+"\"workflow\", ko pieprasa savienošana). Izsl.: ja fork atpaliek, "
+"spraudnis vienreiz lūgs github.com nospiest Sync fork."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"\"Automātiski atjaunināt manu fork\" ir ieslēgts. Tam GitHub jādod šim "
+"uztvērējam atļauja \"workflow\": sasaistīt vēlreiz tagad?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"vēlreiz piesakieties ar GitHub (vai piešķiriet pilnvarai atļauju "
+"\"workflow\"), lai spraudnis drīkstētu atjaunināt jūsu fork"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Nav nosūtīts: tavs fork atpaliek. Projekts ir kaut ko mainījis savās "
+"automātiskajās pārbaudēs. Tāpēc tava kopija (fork) GitHub vienreiz "
+"jāatjaunina. Uztvērējs to tagad nedrīkst izdarīt pats."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Izdarīšu pats"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Turpmāk automātiski"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Vēlāk"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Atver savu fork GitHub (noskenē kodu):\n"
+"%(url)s\n"
+"Tur nospied \"Sync fork\".\n"
+"Pēc tam nospied OK: Mēģināt vēlreiz."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Mēģināt vēlreiz"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Tava piekļuves pilnvara nedrīkst atjaunināt tavu fork: tai trūkst "
+"atļaujas \"workflow\" (klasiskā pilnvara: atzīmē workflow; fine-grained "
+"pilnvara: Workflows, lasīšana un rakstīšana). Izveido github.com "
+"pilnvaru ar to un nosūti ar tālruni."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "tavs fork GitHub atpaliek; tur nospied \"Sync fork\""
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Atvērt savu fork GitHub"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Jauna piekļuves pilnvara (ar atļauju \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Tur nospied \"Sync fork\". Uztvērējs nosūtīs skenēšanu vēlreiz nākamajā "
+"plānotajā skenēšanā vai uzreiz ar Sūtīt tagad televizorā. Lai tas "
+"notiktu automātiski: sadaļā Papildu ieslēdz \"Automātiski atjaunināt "
+"manu fork\" un piesaisti no jauna."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Kabelis un antena (pēc izvēles)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Pēc noklusējuma izslēgts. Pakalpojumu sniedzējs un reģions aptuveni "
+"parāda, kur jūs dzīvojat, un kļūst publiski; apdzīvotā vieta netiek "
+"sūtīta."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"tukšs = biežākais kanālu sniedzējs; ne sīkāk par reģionu, bez "
+"apdzīvotās vietas"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Sūtīt arī augšupielādēto transponderu kanālus (nosaukumus un ID); "
+"neko par pašu uztvērēju."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"Ar šo skenēšanas veidu no kabeļa vai antenas nekas netiek sūtīts: "
+"pilnā skenēšana meklē tikai satelītus."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Es to saprotu un vēlos kopīgot"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Valsts"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Šķīvis %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Motorizēts šķīvis %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Izvēlieties"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "vairāk nekā 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Nezinu"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Obligāti: šī šķīvja izmērs (\"Nezinu\" arī der). To nosūta kopā ar "
+"skenējumiem, lai varētu salīdzināt uztvērēju signāla vērtības."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr ""
+"Izvēlieties katra šķīvja izmēru: skenējumi tiek augšupielādēti tikai "
+"pēc tā izvēles."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Šķīvji"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Šķīvis %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "Šķīvji: %(count)d"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Uz kura šķīvja ir katrs satelīts"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Katra šķīvja izmērs. Obligāti; \"Nezinu\" arī der."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Satelīti ar vienādu numuru ir uz viena šķīvja. Mainiet, ja uztvērējs "
+"uzminēja nepareizi."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(izvēlieties valsti)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr ""
+"Izvēlieties uztvērēja valsti: skenējumi tiek augšupielādēti tikai pēc "
+"tās izvēles."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Atjaunot iepriekšējo satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Atkal izmantot uztvērēja sarakstu"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Atjaunināt arī %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Atjaunot iepriekšējo %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Atkal izmantot uztvērēja %(file)s"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Atjaunot savu %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Atjaunot savu %(file)s (to, kas bija pirms pirmā atjauninājuma)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"Jūsu %(file)s ir atjaunots; tas tiek izmantots pēc saskarnes "
+"restartēšanas"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Savienots, piesakoties ar GitHub. Nospiediet OK, lai savienotu "
+"vēlreiz vai noņemtu šī uztvērēja savienojumu."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Savienots ar piekļuves pilnvaru. Nospiediet OK, lai savienotu vēlreiz "
+"vai noņemtu šī uztvērēja savienojumu."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Vēl nav savienots: nospiediet OK, lai savienotu šo uztvērēju ar savu "
+"GitHub kontu."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Ieslēgt: vispirms precīzi redzēsiet, kas notiek un kas kļūst "
+"publisks, tad savienosiet savu GitHub kontu (vienreiz)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr ""
+"Izslēdzot tiek apturēta skenēšana un sūtīšana; savienojums paliek "
+"saglabāts."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Pilnvara nekad netiek rādīta, tikai punkti. Ievadiet to ar ciparu "
+"pogām vai USB tastatūru; vienkāršāk: Pilnvara ar tālruni."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Nedēļas diena, kad tas notiek."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "Sākas ap šo laiku, tikai kamēr uztvērējs ir gaidstāvē."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Ziņot par problēmām"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"nepilnīga: ne visas pozīcijas tika skenētas; tiek saglabāta pēdējā "
+"pilnā skenēšana"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d transponderi fiksējas ar nelielu rezervi virs nepieciešamā "
+"signāla. Precīzāk pavērsts šķīvis (vai lielāks šķīvis) vispirms "
+"palīdz tiem:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "un vēl %(count)d"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Šīs kastes noklusējums: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Visi satelīti"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Manas pozīcijas"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Redzamais loks %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Valstis failā %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Ieteikums: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Visas valstis"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Izvēlētās valstis"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Pierobeža"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr ""
+"Pie robežas? Izvēlieties \"Izvēlētās valstis\" un atzīmējiet arī "
+"%(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "valsts nav atrasta"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Kabeļa meklēšanas saraksti"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Īss (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Paplašināts (visi saraksti)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Pagaidām visi saraksti"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Katru %(day)s ap %(time)s, gaidstāvē:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Katru dienu ap %(time)s, gaidstāvē:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Tikai tad, kad palaižat paši:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "uztvērējs pārbauda zināmos transponderus (ap %(minutes)d min)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "uztvērējs pilnībā noskenē satelītus (līdz 45 min)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "uztvērējs ņem savu kanālu sarakstu (bez skenēšanas)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Kopīgot kabeļa transponderus un kanālus"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Kopīgot antenas transponderus un kanālus"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Kabeļa operators"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Antenas reģions vai operators"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Pēc katra atjauninājuma spraudnis palaiž savu pašpārbaudi. Ja tā "
+"atrod kļūdu, uztvērējs vienreiz parāda atskaiti ar QR kodu, lai jūs "
+"varētu atvērt issue GitHub. Nekas netiek nosūtīts automātiski."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Uztur satelītu sarakstu (un kabeļa vai antenas sarakstu, ja jums ir "
+"tāds uztvērējs) aktuālu. Konts nav vajadzīgs."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Palīdziet uzlabot sarakstu visiem: uztvērējs nosūta projektam "
+"uztvertos transponderus. Vajadzīgs bezmaksas GitHub konts."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Pārbaudiet, vai viss darbojas, vai izveidojiet atskaiti ziņojumam."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Iestatījumi, kas gandrīz nekad nav vajadzīgi."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"Gaidstāvē uztvērējs meklē jaunu sarakstu. Pēc tam tiek pārstartēta "
+"tikai ierīces programmatūra; televizors paliek izslēgts. Izvēlieties "
+"Ne automātiski, lai visu darītu paši."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Ja plānotajā laikā uztvērējs bija izslēgts vai aizņemts, "
+"atjaunināšana vai skenēšana tiek veikta vēlāk. Izvēlieties, cik ilgi "
+"pēc tam tas vēl ir atļauts."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Atgriezties pie iepriekšējā projekta saraksta vai pie saraksta, kas "
+"nāca ar ierīci."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Uztvērējs pats skenē ap izvēlēto laiku, tikai gaidstāvē. Ne "
+"automātiski: tikai tad, kad nospiežat Skenēt tagad."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Pēc atjaunināšanas gaidstāvē televizors vienreiz, uz desmit sekundēm, "
+"pēc uztvērēja ieslēgšanas parāda, kas mainījies jūsu satelītiem un "
+"reģioniem. Ja jums nekas nav mainījies, paziņojuma nav."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "No kurienes fails nāk repozitorijā; atstājiet tā."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Parāda QR kodu; aizpildiet iestatījumus tālrunī."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Publisks. 2 līdz 32 rakstzīmes: mazie burti, cipari un -. Bez istabas "
+"vai personas vārda."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Publisks. Kur atrodas uztvērējs."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "Izsl.: skenējums paliek uztvērējā, līdz nospiedīsiet Sūtīt tagad."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Kopienas repozitorijs (īpašnieks/repo); atstājiet tā."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Kad uztvērējs skenē un kurus satelītus."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Ātri: ap %(minutes)d minūtēm, kanālu saraksts nemainās. Rūpīgi: līdz "
+"45 minūtēm, kanālu saraksts pēc tam tiek atjaunots. Bez skenēšanas: "
+"nosūta ierīces kanālu sarakstu."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Kuri satelīti tiek skenēti."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr ""
+"Skenē arī pozīcijas, kuras sasniedz tikai pozicionētājs; antena "
+"griežas."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "nekas nav izvēlēts = visi"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Tas pats laiks un tās pašas pārbaudes kā satelītu sarakstam."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Kādus satelītus un valstis satur saraksti: mazāki saraksti ļauj "
+"vecākam uztvērējam startēt ātrāk."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Uztvērējā iestatītās pozīcijas vienmēr ir sarakstā."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr ""
+"Uztvērējā iestatīts reģions vai pakalpojumu sniedzējs vienmēr ir "
+"sarakstā."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Īsais pietiek lielākajai daļai uztvērēju; paplašinātais pievieno "
+"visus pārlases meklēšanas sarakstus."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Vienreiz instalē pilnos sarakstus, lai iestatītu jaunu uztvērēju, "
+"reģionu vai pakalpojumu sniedzēju; nākamais atjauninājums atkal ņem "
+"jūsu izvēli."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "uztvērēja satellites.xml"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "sākās ieraksts"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "uztvērējs tika ieslēgts"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "ekrāns tika aizvērts"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "tas nepabeidzās laikā"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Neizdevās (sīkāk pašpārbaudē)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "BRĪDINĀJUMS"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "KĻŪDA"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "INFO"
+
+#: layout.py:1396
+msgid "box"
+msgstr "uztvērējs"
+
+#: layout.py:1396
+msgid "image"
+msgstr "attēls"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "spraudnis"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "uztvērēji"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "grafiks"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "repozitorijs"
+
+#: layout.py:1398
+msgid "account"
+msgstr "konts"
+
+#: layout.py:1398
+msgid "space"
+msgstr "vieta"
+
+#: layout.py:1398
+msgid "state"
+msgstr "stāvoklis"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "signāls"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "plūsma"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "pulkstenis"
+
+#: layout.py:1399
+msgid "security"
+msgstr "drošība"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "kabelis/virszemes"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Atjaunināt sarakstus"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Dalīties ar skenējumiem"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Pārbaudīt un ziņot par problēmu"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Papildu"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Kad un ko"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Skenējamie satelīti"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Dalīties ar kabeli un antenu"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Dalīties ar skenējumiem – 1. solis no 2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Piekļuves pilnvara"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Šķīvja izmērs"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Satelīti pa šķīvjiem"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Kuri saraksti"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Izsl."
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Iesl. · nav savienots"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Iesl."
+
+#: layout.py:401
+msgid "not linked"
+msgstr "nav savienots"
+
+#: layout.py:402
+msgid "linked"
+msgstr "savienots"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "uztvērējiem nav iestatīti satelīti"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "pilna skenēšana, kanālu saraksts pēc tam atjaunots"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Atvērt"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Atcelt"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Saglabāt"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Atjaunināt tagad"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Sūtīt tagad"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Pārbaudīt savienojumu"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Skenēt tagad"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Piekrītu, tālāk"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Pašpārbaude"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Uztveršanas tests"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Ziņojums"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "kopienas satellites.xml"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "savs satellites.xml mapē /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: savs fails mapē /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Pēdējā skenēšana: nekad"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Pēdējā augšupielāde: nekad"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Pēdējā skenēšana: %(when)s, neizdevās"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Pēdējā augšupielāde: %(when)s, neizdevās"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "augšupielādēts"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Pēdējā augšupielāde: %(when)s, transponderi: %(count)d, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Automātiska atjaunināšana nav ieplānota"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Nākamā automātiskā atjaunināšana: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "notiek ierakstīšana"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "uztvērēja zibatmiņā nav vietas"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "uztvērēja zibatmiņa ir tikai lasāma"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"krātuve nav atrasta vai ir privāta (bez pilnvaras var lasīt tikai "
+"publisku krātuvi)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "piekļuves pilnvara netika pieņemta (401): pārbaudiet to iestatījumos"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"uztvērēja pulkstenis rāda nepareizi: iestatiet laiku (laika serveri) "
+"attēla iestatījumos"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"sasniegts GitHub ierobežojums šim interneta savienojumam; vēlāk tiks "
+"mēģināts vēlreiz"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub ir problēma (servera kļūda); vēlāk tiks mēģināts vēlreiz"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "serveris nav sasniedzams: pārbaudiet tīkla savienojumu"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "atjaunināšana vai augšupielāde jau notiek; mēģiniet vēlāk"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "nav instalēts: ļoti atšķiras no izmantotā faila"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "nav instalēts: ļoti atšķiras no lietotā satellites.xml"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "šodien jau augšupielādēts (ne vairāk kā reizi dienā katram uztvērējam)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "nav satelītu transponderu augšupielādei; vispirms veiciet skenēšanu"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "dalīšanās iestatījumi nav pilnīgi"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "nav brīva tjūnera"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "darbojas cits uzdevums; mēģiniet vēlāk"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml jau ir aktuāls"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr ""
+"Iepriekšējais satellites.xml ir atpakaļ; to izmantos pēc saskarnes "
+"restarta"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "Uztvērēja satellites.xml pēc GUI restartēšanas tiek atkal izmantots"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "Projekta saraksts pašlaik var būt kļūdains; gaidiet nākamo versiju."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Pārbaudiet savienojumu ar GitHub (Dalīties ar skenējumiem > GitHub) "
+"vai savienojiet vēlreiz."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Pārbaudiet uztvērēja tīkla savienojumu."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Atbrīvojiet nedaudz vietas uztvērējā."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Spraudņa atjauninājumi nenāk ar programmatūras atjauninājumu: "
+"instalējiet spraudni vēlreiz no projekta plūsmas."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Atjauniniet satellites.xml vai atkal izmantojiet uztvērēja failu."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Šim attēlam trūkst daļas, kas vajadzīga skenēšanai; satellites.xml "
+"atjaunināšana joprojām darbojas."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr "Restartējiet saskarni vai gaidiet restartu gaidstāvē."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Pārbaudiet uztvērēja tjūneru iestatījumus."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Ne automātiski"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Reizi nedēļā"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Katru dienu"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Ātri: zināmie transponderi"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Rūpīgi: pilna skenēšana"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Bez skenēšanas: ierīces kanālu saraksts"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Iesl. · reizi nedēļā"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Iesl. · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "visi %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d no %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Automātiska skenēšana"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Skenēšanas veids"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Uztvērēja nosaukums"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "kopienas satellites.xml, %(count)d satelīti (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: pēdējā atjaunināšana neizdevās (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: jauns fails pēc nākamā GUI restarta"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: uztvērēja fails"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: kopienas fails, %(count)d transponderi (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Pēdējā skenēšana: %(when)s, transponderi: %(count)d"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Pēdējā augšupielāde: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Ātrā skenēšana: izlaista %(count)d %(what)s frekvence, tjūneris ir "
+"iestatīts uz %(type)s"
+msgstr[1] ""
+"Ātrā skenēšana: izlaistas %(count)d %(what)s frekvences, tjūneris ir "
+"iestatīts uz %(type)s"
+msgstr[2] ""
+"Ātrā skenēšana: izlaistas %(count)d %(what)s frekvenču, tjūneris ir "
+"iestatīts uz %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Ātrā skenēšana: izlaista %(count)d DVB-T2 frekvence, tjūnerim nav "
+"DVB-T2"
+msgstr[1] ""
+"Ātrā skenēšana: izlaistas %(count)d DVB-T2 frekvences, tjūnerim nav "
+"DVB-T2"
+msgstr[2] ""
+"Ātrā skenēšana: izlaistas %(count)d DVB-T2 frekvenču, tjūnerim nav "
+"DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Vēl nav atjaunināts; nākamā pārbaude: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "taimeris sākas %(time)s, skenēšanai nepieciešamajā laikā"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr "krātuve vai fails nav atrasts, vai pilnvara to nevar nolasīt (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "pārtraukts: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Instalēts: %(satellites)d satelīti, %(transponders)d transponderi"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr "%(file)s instalēts: %(networks)d tīkli, %(transponders)d transponderi"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s jau ir aktuāls"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "Iepriekšējais %(file)s ir atpakaļ; to izmanto pēc GUI restarta"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "Uztvērēja %(file)s pēc GUI restartēšanas tiek atkal izmantots"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Augšupielādēts: pull request atvērts"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Augšupielādēts: pull request atjaunināts"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Augšupielādēts: atveriet pull request vienreiz GitHub"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Augšupielādēts: %(count)d transponderi"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Skenēšana pabeigta: %(found)d no %(total)d transponderiem uztverti, "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Pilnā skenēšana pabeigta: %(found)d transponderi, %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Pabeigts."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Neizdevās: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Satelīti"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Iesl. · katru dienu"
+
+#: layout.py:408
+msgid "quick"
+msgstr "ātri"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "rūpīgi"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "bez skenēšanas"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Automātiska atjaunināšana"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Rādīt jaunumus pēc atjaunināšanas"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Sūtīt uzreiz pēc skenēšanas"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Skenēt arī aiz pozicionētāja"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Augšupējā krātuve"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Augšupielādes režīms"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Avots (zars:ceļš)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "ieslēgts"
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Tagad lietots: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: pēdējā atjaunināšana neizdevās (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Pēdējā augšupielāde: %(when)s, nav nosūtīts: tavs fork atpaliek"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Pēdējā skenēšana: %(when)s, gatavs"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "nekas nav mainīts"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request atvērts"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request atjaunināts"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "atveriet pull request GitHub vietnē"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Dalīšanās ir izslēgta: nekas netiek skenēts vai augšupielādēts."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Dalīšanās ir izslēgta: nekas netiek skenēts."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d brīdinājums"
+msgstr[1] "%(count)d brīdinājumi"
+msgstr[2] "%(count)d brīdinājumu"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d kļūda"
+msgstr[1] "%(count)d kļūdas"
+msgstr[2] "%(count)d kļūdu"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "ātrā skenēšana šajā attēlā nav pieejama"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "pilnā skenēšana šajā attēlā nav pieejama"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "GUI restartēšana šajā attēlā nav pieejama"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Nekas nemainījās: repozitorijā jau ir šie %(count)d transponderi"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Cits"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Piezīme: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Diena"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Laiks"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Forka īpašnieks"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request uz zaru"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Zars"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr "Pēc nākamā saskarnes restarta: %(file)s (restarts %(when)s vai jūs)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Pēc nākamā saskarnes restarta: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "KĻŪDA: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Jaunumi (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "frekvence"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "simbolu ātrums"
+
+#: changes.py:104
+msgid "system"
+msgstr "sistēma"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "modulācija"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "joslas platums"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "konstelācija"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "koda ātrums"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "aizsargintervāls"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "pārraides režīms"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "hierarhija"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "inversija"
+
+#: changes.py:105
+msgid "lines"
+msgstr "rindas"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Jauns: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Noņemts: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Mainīts: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "nav izmaiņu"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: pievienoti transponderi: %(added)d, noņemti: %(removed)d"
+msgstr[1] "%(file)s: pievienoti transponderi: %(added)d, noņemti: %(removed)d"
+msgstr[2] "%(file)s: pievienoti transponderi: %(added)d, noņemti: %(removed)d"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Izmaiņas jūsu satelītiem un reģioniem:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Noņemts no %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Pārdēvēts (bija %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"aizstāj uztvērēja satellites.xml (satelīti: %(satellites)d, "
+"transponderi: %(transponders)d)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Satelītu saraksta jaunākā versija: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "Par šīs versijas izmaiņām nekas nav zināms."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s aizstāj uztvērēja failu (tīkli: %(networks)d, transponderi: "
+"%(transponders)d)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "pievienots: %(count)d"
+msgstr[1] "pievienoti: %(count)d"
+msgstr[2] "pievienoti: %(count)d"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "noņemts: %(count)d"
+msgstr[1] "noņemti: %(count)d"
+msgstr[2] "noņemti: %(count)d"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "mainīts: %(count)d"
+msgstr[1] "mainīti: %(count)d"
+msgstr[2] "mainīti: %(count)d"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "pavadoņi: jauni %(new)d, noņemti %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"transponderi: jauni %(new)d, noņemti %(removed)d, mainīti "
+"%(changed)d, pavadoņi: %(satellites)d"
+msgstr[1] ""
+"transponderi: jauni %(new)d, noņemti %(removed)d, mainīti "
+"%(changed)d, pavadoņi: %(satellites)d"
+msgstr[2] ""
+"transponderi: jauni %(new)d, noņemti %(removed)d, mainīti "
+"%(changed)d, pavadoņi: %(satellites)d"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: saraksts tagad atbilst jūsu valstu izvēlei"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Bez OpenWebif paroles ikviens jūsu tīklā var pilnībā vadīt šo "
+"uztvērēju, arī šo lapu; jautājums televizorā novērš kļūdas, nevis "
+"uzbrukumus."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "Šis nosaukums šeit nav zināms: atveriet lapu ar uztvērēja IP adresi."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr ""
+"Vēl nekas nav saglabāts: nospiediet Saglabāt, lai paturētu šos "
+"iestatījumus."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Pārbaudīts ar saglabāto kontu un krātuvi; to izmaiņas tiek izmantotas "
+"tikai pēc Saglabāt un Jā televizorā."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr "iestatījumi pa to laiku ir mainīti; šī lapa rāda, kādi tie ir tagad"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"saglabātā piekļuves pilnvara tika noņemta, jo mainījās augšupējā "
+"krātuve; ievadiet pilnvaru jaunajai"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "piekļuves pilnvaras joprojām trūkst"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "ievadiet piekļuves pilnvaru vēlreiz"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Ieteikums, all vai valstu kodi, piem. nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Jūsu lietotājvārds (forka īpašnieks)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "logam jābūt no 0 līdz %(max)d minūtēm"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"No šīs lapas %(signin)s vajag OpenWebif autentifikāciju; tā vietā "
+"sāciet to televizorā."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Pieteikties ar GitHub"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "valstij jābūt %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "nezināms grafiks"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "nezināms skenēšanas veids"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "nezināma diena"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "laikam jābūt HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "nezināms satellites.xml grafiks"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "satellites.xml avotam jābūt zars:ceļš"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(tukšs)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Šī lapa nav šifrēta: izmantojiet to tikai savā tīklā."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Iekopējiet zemāk esošo ziņojumu jaunā problēmā vai atveriet problēmu "
+"ar jau aizpildītu ziņojumu (vajadzīgs GitHub konts)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Atvērt GitHub problēmu ar šo atskaiti"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Kopēt atskaiti"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr ""
+"Atskaite ir par garu saitei: vispirms nokopējiet to un ielīmējiet "
+"problēmā."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Apstiprināts televizorā un lietots."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Noraidīts televizorā; nekas netika mainīts."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Netika laikus apstiprināts; nekas netika mainīts."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Atsaukts; nekas netika mainīts."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Pagaidiet minūti, pirms to palaižat vēlreiz."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Gaida apstiprinājumu televizorā: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Saglabāts. Gaida apstiprinājumu televizorā: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "vērtības nedrīkst saturēt rindu pārtraukumus vai vadības rakstzīmes"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: atļauts %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "nezināms šķīvja numurs"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "piekļuves pilnvarai jābūt vienā rindā bez atstarpēm"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "pierakstījies kā %(login)s; pilnvara ir saglabāta"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Diena (katru nedēļu)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Pilnvara tiek glabāta uztvērējā; ikviens ar root piekļuvi uztvērējam "
+"var to nolasīt. Piešķiriet tai pēc iespējas mazāk tiesību un "
+"atsauciet to GitHub, kad beidzat."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Palaiž spraudņa pašpārbaudi un izveido ziņojumu GitHub problēmai (bez "
+"pilnvaras, IP adresēm, resursdatoru nosaukumiem vai sērijas numuriem)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Pašpārbaude un ziņojums"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Aizmirst pilnvaru"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Nokopēts."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr ""
+"Režīms: izmaiņas tiek lietotas uzreiz (OpenWebif autentifikācija ir "
+"ieslēgta)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr ""
+"Režīms: izmaiņas tiek lietotas uzreiz (QR koda ekrāns ir atvērts "
+"televizorā)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Režīms: apstiprināt televizorā. Konta, repozitorija, satellites.xml "
+"avota izmaiņas un viss, kas liek uztvērējam vairāk skenēt vai sūtīt, "
+"tiek lietotas tikai pēc Jā televizorā; citas izmaiņas uzreiz."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Ieslēdziet OpenWebif autentifikāciju, lai šīs izmaiņas lietotu bez "
+"apstiprināšanas televizorā."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Gaida Jā televizorā (atlikušas %(minutes)d min)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Paskatieties televizorā un izvēlieties Jā."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr ""
+"Uztvērējs ir gaidstāvē: jautājums parādīsies, kad televizors tiks "
+"ieslēgts."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Šī lapa atsvaidzinās pati."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Šī veidlapa ir novecojusi vai nāk no citas lapas. Pārlādējiet lapu un "
+"mēģiniet vēlreiz."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Nav pārbaudīts: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Saglabāts."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "nezināms šķīvja izmērs"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "izmantojiet auto, all vai valstu kodus, piem. nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Kura pilnvara?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Atveriet šo lapu un ievadiet zemāk redzamo kodu:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Pašpārbaude šeit nav pieejama."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Pieteikšanās ar GitHub nav pieejama."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Šī saite vairs nedarbojas; atkal atveriet QR koda ekrānu TV, lai "
+"mainītu vēl."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "jauns pilnvaras kods"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "tiks noņemta"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "nezināma satelītu izvēle"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Gaida GitHub (atlikušas %(minutes)d min) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Šī saite jau ir izmantota."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Nav noņemts: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "P"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "O"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "T"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "C"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "Pk"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "S"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "Sv"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "pirmdiena"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "otrdiena"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "trešdiena"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "ceturtdiena"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "piektdiena"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "sestdiena"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "svētdiena"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; nākamā iespēja: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s šajā attēlā nav pieejams (trūkst: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: izslēgts"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "katru dienu %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "katru nedēļu %(day)s %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "tikai %(minutes)d minūšu laikā pēc laika"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "nokavēts laiks tiek atgūts, tiklīdz iespējams"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "neizdevās"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "noildze"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "ātrā skenēšana"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "pilnā skenēšana"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "saskarnes restartēšana"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"nav uztveršanas pozīcijā %(position)s (mēģināts: %(tried)s); "
+"meklēšana gaidstāvē tomēr var izdoties"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "augšējā josla"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "apakšējā josla"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"uztvērējs %(tuner)s (tiešraides TV) uztver %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"nav brīva uztvērēja pozīcijai %(position)s; tiešraides TV netiek "
+"pārtraukta, mēģiniet vēlreiz gaidstāvē vai citā kanālā"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"uztvērējs %(tuner)s uztver %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr "kabeli izmanto tiešraides TV (%(live)s); mēģiniet vēlreiz gaidstāvē"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Uztvērējs %(tuner)s: reģions vai pakalpojumu sniedzējs %(old)s tagad "
+"saucas %(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Uztvērējs %(tuner)s: %(old)s nav šajā sarakstā; tagad tiek lietots "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", nodrošinātāji: %(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", reģioni: %(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", saraksti: %(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s lejupielādēts un pārbaudīts ar SHA256SUMS: nodrošinātāji: "
+"%(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s lejupielādēts un pārbaudīts ar SHA256SUMS: reģioni: "
+"%(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s lejupielādēts un pārbaudīts ar SHA256SUMS: saraksti: "
+"%(networks)d, transponderi: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Uztvērējs %(tuner)s: %(old)s nav sarakstā. Izvēlieties reģionu vai "
+"pakalpojumu sniedzēju vēlreiz uztvērēja konfigurācijā."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Uztvērējs %(tuner)s: reģions vēl nav izvēlēts. Ieteikums: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 lasa %(path)s (šī projekta fails), izveidots "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 lasa %(path)s (attēla fails), izveidots %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "slots nezināms"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "slots 0 (saknes attēls)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "slots %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", pozīcijas: %(positions)d, transponderi: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "pēdējā skenēšana"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "pēdējā augšupielāde"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "pēdējā satellites.xml atjaunināšana"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "pēdējā cables.xml atjaunināšana"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "pēdējā terrestrial.xml atjaunināšana"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "pēdējā atsc.xml atjaunināšana"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s NEIZDEVĀS - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "nav"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "versija %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg atstāj plūsmu sertifikāta pārbaudi wget, un šis wget "
+"to var nedarīt (GNU Wget to dara)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"skenēšana ir ieslēgta, bet nevienam uztvērējam nav iestatīts "
+"satelīts, tāpēc katra skenēšana uzreiz apstājas: iestatiet uztvērējus "
+"sadaļā Izvēlne > Iestatījumi > Kanālu meklēšana > Uztvērēja "
+"konfigurācija vai izvēlieties avotu “Bez skenēšanas: ierīces kanālu "
+"saraksts”"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml lejupielādēts, %(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"lejupielāde iztur pārbaudes: satelīti: %(satellites)d, transponderi: "
+"%(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "satellites.xml atjaunināšana"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "nākamajā logā (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "tiklīdz uztvērējs ļauj"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif nav paroles, lai gan ir iestatīta piekļuves pilnvara: "
+"ikviens jūsu tīklā var vadīt šo uztvērēju, mainīt tā iestatījumus un "
+"atbildēt uz tā jautājumiem televizorā; ieslēdziet autentifikāciju "
+"OpenWebif (Iestatījumi, Iespējot HTTP autentifikāciju) un iestatiet "
+"root paroli (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "modelis nezināms (nav %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "attēls nezināms"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (vajadzīga %(minimum)s vai jaunāka)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "neeksistē ne %(ours)s, ne %(image)s"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: brīvi %(free)d MB"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"trūkst %(path)s: spraudņa atjauninājumi nenāk ar attēla "
+"programmatūras atjauninājumu"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s nav src rindas"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"“%(setting)s” ir ieslēgts, bet nevienam uztvērējam nav iestatīts "
+"satelīts, tāpēc katra skenēšana uzreiz apstājas: iestatiet uztvērējus "
+"sadaļā Izvēlne > Iestatījumi > Kanālu meklēšana > Uztvērēja "
+"konfigurācija"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (bez pilnvaras var lasīt tikai publisku repozitoriju)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "lejupielāde ļoti atšķiras no faila uztvērējā: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "savienojuma pārbaude"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "skenēšana"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"ir instalēts jauns satellites.xml, bet tas vēl nav aktīvs: saskarne "
+"gaidstāvē restartējas %(when)s, vai restartējiet to paši"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif prasa paroli"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "skenējumu kopīgošana ir izslēgta: konts nav vajadzīgs"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "nevar nolasīt ne %(ours)s, ne %(image)s"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: nekad"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"maza rezerve pēdējā skenēšanā (dB virs vajadzīgā SNR): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr "%(file)s: lejupielāde ļoti atšķiras no faila uztvērējā: %(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "lejupielāde tiktu noraidīta: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " un vēl %(count)d"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Lielākā daļa šī spraudņa vēl ir angļu valodā: jūsu valodas pakotne "
+"nav instalēta.\n"
+"\n"
+"Vai instalēt to tagad? Uztvērējam ir vajadzīgs interneta savienojums."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Instalēt valodas pakotni"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Spraudnis pārsvarā ir angļu valodā, līdz instalēsiet savas valodas "
+"pakotni."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Notiek valodas pakotnes instalēšana..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Valodas pakotne ir instalēta. Spraudnis tagad ir jūsu valodā."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Valodas pakotni neizdevās instalēt. Pārbaudiet uztvērēja interneta "
+"savienojumu un vēlāk mēģiniet vēlreiz ar \"%(line)s\"."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Kopīgot kabeļa vai antenas datus?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"GitHub kļūst publiski: jūsu konts, valsts un kabeļtelevīzijas "
+"pakalpojumu sniedzējs vai raidīšanas apgabals. No tā citi var "
+"aptuveni uzzināt, kur jūs dzīvojat. Tas paliek vēsturē arī tad, ja "
+"vēlāk pārtraucat."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"vispirms izveidojiet %(upstream)s fork vietnē github.com (poga Fork), "
+"dodiet pilnvarai piekļuvi šim fork (fine-grained pilnvara: Contents "
+"un Pull requests lasīšana un rakstīšana, tikai šajā krātuvē) un "
+"mēģiniet vēlreiz"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "divburtu valsts kods pēc ISO 3166-1, piemēram, NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"klasiskā pilnvara: scope workflow; fine-grained pilnvara: Workflows "
+"lasīšana un rakstīšana; Pierakstīties ar GitHub: pēc ieslēgšanas "
+"pierakstieties vēlreiz"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"piekļuves pilnvara nav derīga (tajā ir atstarpe, rindas pārnesums vai "
+"cita rakstzīme, kādas pilnvarai nekad nav): ievadiet to vēlreiz"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 burti, cipari, atstarpes un . & + ' ( ) -, sākot ar burtu vai "
+"ciparu"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"GitHub client_id nav iestatīts: device flow OAuth lietotne vēl nav "
+"reģistrēta (iestatiet github_client_id iestatījumos, skatiet README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "nepieciešama upstream krātuve (īpašnieks/repo)"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "īpašnieks un krātuve nedrīkst saturēt slīpsvītras vai atstarpes"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "režīmam jābūt pr vai direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"uztvērēja nosaukumam jābūt 2 līdz 32 mazajiem burtiem, cipariem vai "
+"'-', sākot ar burtu vai ciparu"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "uztvērēja valsts nav izvēlēta: izvēlieties to (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "antenai jābūt izmēram kā 80cm vai 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr ""
+"viena šķīvja izmērs nav izvēlēts: izvēlieties to sadaļā Dalīties ar "
+"skenējumiem"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "trūkst piekļuves pilnvaras"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"serveris nepieņēma piekļuves pilnvaru (401)%(more)s. Pārbaudiet "
+"pilnvaru iestatījumos."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"piekļuve liegta (403)%(more)s: pilnvarai vajag rakstīšanas tiesības "
+"krātuvē %(repo)s (fine-grained pilnvara ar Contents (un Pull "
+"requests) lasīšanu un rakstīšanu)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"nav atrasts (404)%(more)s: pārbaudiet īpašnieku un krātuvi, un vai "
+"pilnvara redz %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"konflikts (409)%(more)s: fails vai zars mainījās augšupielādes laikā, "
+"mēģiniet vēlreiz."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "serveris noraidīja pieprasījumu (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "nevar sasniegt %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "trūkst zara"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "zara nosaukums nav derīgs"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr ""
+"trūkst piekļuves pilnvaras (ievadiet pilnvaru vai ielieciet to "
+"%(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "neizdevās nolasīt pilnvaras lietotājvārdu; iestatiet fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "fine-grained pilnvara"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "pilnvara"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"pilnvarai nav workflow atļaujas: automātiski atjaunināt jūsu fork nav "
+"iespējams; kad jūsu fork atpaliek, spraudnis vienreiz lūgs nospiest "
+"Sync fork vietnē github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub noraidīja pierakstīšanos: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub nesāka pierakstīšanos (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "negaidīta GitHub atbilde (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "iestatījumi nav pilnīgi: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: nav zināms, vai tā drīkst mainīt workflow failus (GitHub to "
+"neziņo); Automātiski atjaunināt manu fork ir izslēgts: kad jūsu fork "
+"atpaliek, spraudnis vienreiz lūgs nospiest Sync fork vietnē github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"pilnvarai ir workflow atļauja: spraudnis var pats atjaunināt jūsu "
+"fork (Automātiski atjaunināt manu fork ir izslēgts, tāpēc tas to "
+"nedara)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Automātiski atjaunināt manu fork ir ieslēgts, bet pilnvarai nav "
+"workflow atļaujas: GitHub atsakās atjaunināt jūsu fork pēc workflow "
+"failu izmaiņām upstream. Dodiet pilnvarai šo atļauju (%(hint)s) vai "
+"izslēdziet iestatījumu un pēc pieprasījuma nospiediet Sync fork "
+"vietnē github.com"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow nav ieslēgts GitHub OAuth lietotnei (atzīmējiet \"Enable "
+"Device Flow\" tās iestatījumos)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr ""
+"GitHub nesāka pierakstīšanos (HTTP %(status)s) - pārbaudiet "
+"github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "pierakstīšanās atcelta"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "kods ir beidzies; sāciet pierakstīšanos no jauna"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "pierakstīšanās tika noraidīta GitHub"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow nav ieslēgts GitHub OAuth lietotnei"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "pilnvara pieņemta (lietotājs %(user)s, norādīts kā līdzautors)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s atrasts (noklusējuma zars %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s atrasts (noklusējuma zars nezināms)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: nav zināms, vai tā drīkst mainīt workflow failus (GitHub to "
+"neziņo); Automātiski atjaunināt manu fork ir ieslēgts: spraudnis "
+"mēģina un lūdz Sync fork vietnē github.com, ja GitHub atsakās"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "pilnvarai ir workflow atļauja: spraudnis var pats atjaunināt jūsu fork"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"augšupielādes nonāk fork zarā %(branch)s, ar pull request uz %(repo)s "
+"%(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "fork %(fork)s vēl nav; pirmā augšupielāde to izveidos"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"fine-grained pilnvara: GitHub neļauj tai atvērt pull request upstream "
+"krātuvē; pēc pirmās augšupielādes rezultāts dod saiti, lai to "
+"vienreiz atvērtu GitHub, nākamās augšupielādes to atjaunina"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "rakstīšanas tiesības"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "rakstīšanas tiesības neizdevās pārbaudīt; pirmā augšupielāde parādīs"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "zars %(branch)s pastāv"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr ""
+"zars %(branch)s vēl nepastāv; pirmā augšupielāde to izveidos no "
+"%(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (pilnvaras lietotājs ir vajadzīgs kā līdzautors)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "pilnvara pieder %(repo)s īpašniekam: izmantojiet režīmu direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "nav fork %(fork)s (vai pilnvarai nav tam piekļuves): %(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "fork %(fork)s atrasts"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"pilnvara var lasīt %(repo)s, bet nevar tajā rakstīt (režīms direct ir "
+"uzturētājam; izmantojiet režīmu pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s pastāv, bet nav %(repo)s fork"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "zars %(branch)s pastāv fork"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "zars %(branch)s vēl nepastāv fork"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "noklusējuma zars"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"pilnvara nevar rakstīt fork %(fork)s (tai tur vajag Contents lasīšanu "
+"un rakstīšanu)"

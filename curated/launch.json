@@ -1,0 +1,5 @@
+{
+	"about": "The state of the project before and after going public. pre_launch true: nothing is live yet, so scripts/checks/previous.py publishes a cables.xml or terrestrial.xml with many providers or regions gone (or far fewer lines) with a warning instead of refusing it, while the regions are set up after the official sources. Set to false at the launch (docs/maintainers/when-public.md).",
+	"format": 1,
+	"pre_launch": false
+}

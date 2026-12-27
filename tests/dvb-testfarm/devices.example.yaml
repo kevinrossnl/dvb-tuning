@@ -1,0 +1,16 @@
+# Copy to devices.yaml (not in git). All fields: docs/configuration.md of dvb-testfarm.
+devices:
+  pc:
+    kind: pc
+    impact: reversible # every test has a container of its own
+    settings:
+      cpus: 2
+      builds: [2801f1a328af7bc9b431dab30a2058bc0e41bc4b]
+
+  # Without an image the tests of the package are skipped.
+  image:
+    kind: image
+    impact: reversible
+    settings:
+      cpus: 2
+      file: ~/images/openatv-8.0.1-vusolo4k_usb.zip

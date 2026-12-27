@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino cables.xml (/var/tuxbox/config/cables.xml), made from the enigma2 lists of this run
+	File created on Friday, 18th of December 2026 12:00:00 [UTC]
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<cables>
+	<cable name="Annex C" flags="9">
+		<transponder frequency="333000" symbol_rate="5274000" fec_inner="9" modulation="5" system="0" />
+	</cable>
+</cables>

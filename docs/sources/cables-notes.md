@@ -1,0 +1,132 @@
+# Cable: notes per source
+
+What is special about the cable sources. Every feed: [Feeds](cables-terrestrial-feeds.md#cable). URL, terms and attribution of each source:
+[Attribution](attribution-cable.md). The reader is `dvbgen/official/parsers/cables_<country>_<name>.py`.
+
+For all of them: only frequency, symbol rate, modulation and IDs are taken. A value the provider does not give is never guessed, and one that
+looks like a slip is not put right.
+
+## Start frequencies
+
+Many providers publish only what a television asks for before a network scan: one frequency, the symbol rate, the modulation and sometimes
+the network ID. The feed then has **one line per network, not a list of its frequencies**. The name in `cables.xml` says so: "Glenten (start
+frequency)". The network scan of the receiver finds the other frequencies. The note is no part of the key, so the network stays the same
+when a full list comes. A provider that gives no symbol rate is left out.
+
+| Feed | Note |
+|---|---|
+| `at-magenta` | a start frequency per region; the guide is of 2019, so the values may be old |
+| `be-telenet`, `be-telenetcompact` | two documents with two frequencies: 322 MHz in the PDF for one brand of television, 290 MHz on the page for every television. When both give the same one, the page is refused, so one provider never counts twice |
+| `be-telenet`, `be-voo` | the network ID depends on the region or postcode, so it is not written |
+| `ch-breitband` | a page about the change of September 2023 |
+| `ch-leucom` | two networks: the Stafag area and Eschlikon |
+| `dk-jordrup` | a page without a date |
+| `hu-one` | the guide has a network ID per town, so none is written |
+| `hu-tarr` | one set for the whole network; the page has no date. The imprint says "all rights reserved" |
+| `lt-balticum`, `lt-balticumregion` | two networks: in the city and outside it. The document for outside the city repeats its own values under a question about the city; there the document for the city counts |
+| `mc-monacotelecom` | 64-QAM in every section but one, which gives 64 and 256 |
+| `nl-ziggo` | the network ID depends on the kind of customer, so it is not written. An older guide (2015, 164 MHz) is out of date and not used. robots.txt disallows the page for automated requests, so no workflow reads it |
+| `pl-toya` | a document of 2017 that is still on the site |
+| `ro-digi` | **an old guide:** the PDF is of March 2016, and the provider still links it |
+| `si-telemach` | a guide of 2020 |
+
+### Entered by hand
+
+Eleven of these are in `curated/cables/start-values.json`, with the page of the provider. After a comparison set `checked` of the entry and
+write the feed. Without a name at the end the command writes all of them:
+
+```
+python3 -c "import json, sys; from collections import Counter; from dvbgen.official import network_feed, registry
+text = open('curated/cables/start-values.json', encoding='utf-8').read(); days = {e['feed']: e['checked'] for e in json.loads(text)['networks']}
+for name in sys.argv[1:] or days:
+  s, day = registry.BY_NAME[name], days[name]
+  network_feed.write('inputs/feeds/' + s.feed, s.parse(text, Counter()), s.name, s.delivery, day, source_fetched=day + 'T00:00:00Z', attribution=s.attribution, terms=s.terms)" dk-glenten
+```
+
+## Symbol rate from another source
+
+A cable tuner needs a symbol rate, and these providers publish none. The terms and attribution of the feed say where it is from. For these
+lines the symbol rate confirms nothing; the frequencies do.
+
+- **Quickline** (`ch-quickline`): only the three partner networks that an open list has too, where every line has the same symbol rate:
+  Quickline GGSNet (from oe-alliance), Quickline EW Aarberg and interGGA (from dtv-scan-tables). The site has no terms of use; the general
+  terms are about its services.
+- **NetCologne** (`de-netcologne`): from oe-alliance. No modulation. The document has one slip (K30 with 564 instead of 546 MHz); such a row
+  stays in the feed with a status, not in the list. The imprint says nothing about re-use.
+- **Kaisanet** (`fi-kaisanet`): 6875, from [a post on darkball.net](https://darkball.net/plex-fritzbox-6490-cable-ja-kaisanetin-kaapeli-tv) of
+  10 December 2020 with the settings of this network up to 458 MHz. The post does not say where they come from, and **Kaisanet does not
+  confirm them.** Those lines are read, without a modulation. 466 to 490 MHz are left out.
+
+## Austria and Åland
+
+- **kabelplus** (`at-kabelplus`): the television table. The network keeps the name of the open lists, Kabelsignal Austria.
+- **RKM Mölltal** (`at-rkm`): the PDF leaves the programmes of Sky out, so a frequency with only those is not in it. The imprint says nothing
+  about re-use.
+- **Salzburg AG** (`at-salzburgag`): valid for Tennengau and the city of Salzburg, as the page says.
+- **Ålcom** (`ax-alcom`): two multiplexes (346 and 354 MHz) have no programmes on the page.
+
+## Germany
+
+- **Barmstedt** (`de-barmstedt`), **Stadtwerke Engen** (`de-engen`): every frequency, with its values. The [imprint of
+  Engen](https://www.stadtwerke-engen.de/impressum) forbids copying the content for commercial purposes.
+- **Dachau CityCom** (`de-dachau`): the frequencies of the programmes of Sky are not in it. The
+  [imprint](https://www.dachau-citycom.de/impressum) forbids copying the content for commercial purposes.
+- **Dittersdorf** (`de-dittersdorf`), entered by hand in `curated/cables/de-dittersdorf.json`. Left out: the channels marked as free, analogue
+  television, the test cameras and radio. The address has the month of the edition: look for a newer one on the page
+  [Kanäle](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm). Then
+  [write the feed](cables-terrestrial-by-hand.md#writing-a-feed).
+- **komro** (`de-komro`): the document gives one set of values for the whole network (Rosenheim, Penzberg and Engelsberg). The network keeps
+  the name of the open lists, komro Rosenheim, whose lines are of an older raster.
+- **MDCC** (`de-mdcc`): the network is changing to another channel raster. The download page links the list of the new one; that of the old
+  one is still kept up to date at its own address. So there are two networks, "MDCC Magdeburg" and "MDCC Magdeburg (old channel raster)".
+  The lists do not say which streets have which. When MDCC takes the old list away, the feed stops: then take it out of the parser.
+- **Oschatz** (`de-oschatz`): the tables are next to each other, so a frequency takes the values at the head of its own column.
+- **PŸUR** (`de-pyur`): only the upgraded backbone network. The list of Berlin has the same frequencies and is not read. TSIDs are left out:
+  some frequencies carry other regional streams in other places. The [legal notice](https://www.pyur.com/privat/rechtliche-hinweise) says
+  that the content is under copyright law.
+- **RFT kabel** (`de-rftkabel`): Brandenburg an der Havel, Potsdam and the other towns the document names.
+- **R-KOM** (`de-rkom`): Regensburg, Straubing, and Deggendorf with Plattling. A channel marked "frei" is left out, also where it still has a
+  modulation.
+- **wilhelm.tel** (`de-wilhelmtel`): says "QAM" without a number, so no modulation. The open lists have the provider under its former name
+  WTNET, mostly 1 MHz beside the frequencies of today, so it is a network of its own.
+
+## Finland and Estonia
+
+- **Elisa** (`fi-elisa`): one multiplex (354 MHz) has no programmes on the page. The open list has more frequencies; those stay. The terms of
+  the site are about its services.
+- **Elisa in Estonia** (`ee-elisa`): the service "Klassik", one of the older television services of the provider.
+- **Lounea** (`fi-lounea`): per area, which is a list of towns, every multiplex with its values.
+- **MPY** (`fi-mpy`): the last page has empty headings of bundles that are on the first one.
+- **Telia** (`fi-telia`): every channel bundle of its own network.
+
+## Other countries
+
+- **IDC** (Moldova, `md-idc`): the table for a television with its own tuner, partly in MHz and partly in kHz. **An old document:** the PDF
+  is of January 2015. The provider still links it, for homes on its fibre network.
+- **Dorfnetz** (Liechtenstein, `li-dorfnetz`): the frequency of every channel; the network ID, modulation and symbol rate are given once.
+- **Maxnet** (Kharkiv, `ua-maxnet`): the six frequencies for manual tuning. The page also gives 514 MHz as the first frequency of a scan; it
+  is not in that list, so it is no line.
+- **Telekabel** (North Macedonia, `mk-telekabel`): per town the multiplexes between "ДИГИТАЛНИ" and "АНАЛОГНИ", with the values and the Arena
+  frequencies of the [page of the premium channels](https://telekabel.com.mk/premium-kanali/). That page writes kHz as "Hz". Prilep and
+  Negotino are only there.
+- **ZW Media** (Zduńska Wola, `pl-zwmedia`): the site asks to name ZW Media, Zduńska Wola. The network also has DVB-T channels on its cable;
+  they are no lines of `cables.xml`.
+
+## Not used
+
+Looked at in December 2026, and not read.
+
+| Country | Provider | Why not |
+|---|---|---|
+| AT | LIWEST | no symbol rate |
+| CH | GGA Pratteln | terms: no passing on of data without consent |
+| CH | WWZ (Zug) | no official page with the scan settings found |
+| CH | Quickline, the other 19 partner networks | no symbol rate, and no open list has these networks |
+| DE | Vodafone | no start frequency, symbol rate or network ID published |
+| FR | Vialis (Colmar, Rosace, Val d'Argent) | no official page with the scan settings found |
+| HU | Vonyarcabel (Vonyarcvashegy) | the page with its scan settings is gone (HTTP 404) |
+| MT | [Melita](https://www.melita.com/help/television/cam-card/cam-card-general-information/) | the only symbol rate it gives is 6857, no usual value and possibly a slip |
+| NL | Kabelnoord | terms: no copying of any part of the site without consent |
+| PL | TVKG | no official page found |
+| SE | Sappa | the site answers a script with HTTP 403, also for robots.txt |
+| SK | [Slovanet](https://www.slovanet.net/pomoc-a-podpora/navody-a-postupy/), channel grid per town | the [terms of the site](https://www.slovanet.net/pravne-informacie/): personal, non-commercial use only, no copying without written consent. The ten DVB-C towns have no symbol rate; the other nine use DVB-T on the cable |

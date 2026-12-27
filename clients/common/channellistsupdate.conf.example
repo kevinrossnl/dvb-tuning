@@ -1,0 +1,98 @@
+# Channel Lists Update: copy to /etc/enigma2/channellistsupdate.conf and make it readable for root only
+# (chmod 600): it contains the access token. The plugin's setup screen writes this file too.
+[upload]
+# the format of this file; the plugin writes it and refuses a newer one
+config_version = 1
+# pr: your own token; the upstream repository is forked to your account, the files go to the branch receiver/<name>
+# of the fork and one pull request to upstream (pr_base) is opened or updated.
+mode = pr
+# The server is always GitHub (https://api.github.com). The upstream repository: the community repository, or a fork
+# of it on GitHub for tests.
+upstream = kevinrossnl/dvb-tuning
+# your user name (optional, else read from the token) and the branch the pull request goes to (empty: the default
+# branch of the upstream repository, asked from GitHub)
+fork_owner =
+pr_base =
+# The token is read from token_file (one line, chmod 600); token = ... here works too.
+# GitHub: a fine-grained token for your fork with Contents and Pull requests read and write (forking the first time
+#         needs a classic token with public_repo, or fork by hand once).
+token_file = /etc/enigma2/channellistsupdate.token
+# Client ID of your own GitHub OAuth App for "Sign in with GitHub" (device flow); empty = the plugin's built-in default.
+# Only set here: the setup screens and the settings page do not show it and keep it when they save.
+github_client_id =
+# Update my fork automatically: before a new branch the fork is brought up to date with upstream (merge-upstream).
+# no (default): the fork is left alone; when it is behind, you are asked once to press "Sync fork" on github.com.
+# yes: the token also needs the workflow permission (classic token: scope workflow; fine-grained: Workflows read and
+#      write; Sign in with GitHub then asks for it), with which it could change workflow files in all your repositories.
+sync_fork = no
+# Nickname of the receiver, 2-32 characters a-z, 0-9 and '-': inputs/receivers/<account>/<name>.lamedb5 and .json,
+# branch receiver/<name>
+# name: leave empty to use the box model (for example vusolo4k); no room or personal names
+name =
+# Country of the receiver as a two-letter ISO 3166-1 code (for example NL, DE, BE); it becomes public. No address, IP or
+# host name. Empty: the plugin proposes the country of the language or time zone of the box; the command line asks you
+# to fill it in.
+region =
+# dishes: the size of every dish, set by the plugin from the tuner setup: positions (tenths of a degree, west
+# negative; "m:" for a motor) = 45, 60, 65-70, 75-80, 85-90, 100, 120, >120 or unknown ("?" = not chosen yet: no
+# upload). With it the description has format 2 with the dish sizes and the signal values of the last quick scan.
+# Without it (the command line on its own): format 1 with the free text dish, for example 80cm (may stay empty).
+# dishes = 130,192,235,282=75-80
+dish =
+# Records the date of the last upload (at most one per receiver per day)
+state_file = /etc/enigma2/channellistsupdate/upload-state.json
+# What the command line uploads by default (the plugin uploads its scan result)
+file = /etc/enigma2/lamedb5
+# Send the services (channels) of the uploaded satellite transponders too: name, provider, IDs, type and the channel
+# number the network gives (never cached PIDs, CA IDs, flags or your own numbers); no = only the transponders
+services = yes
+# Drop cable/terrestrial transponders and their services. To share them, set only_satellite = no AND the opt-in below;
+# the box needs a tuner for it. Cable and terrestrial data tell roughly where you live: provider and region become
+# public on GitHub with your account and the country (never a town), and stay in the history when you stop later.
+# These settings alone share nothing: the TV, the settings page or the command line in a terminal shows this warning once
+# and needs your Yes.
+only_satellite = yes
+share_cable = no
+share_terrestrial = no
+# The provider (cable) and the region (terrestrial) for the description; empty = the provider most services name.
+# Region level at most, no town; 1-40 letters, digits, spaces and . & + ' ( ) -
+cable_provider =
+terrestrial_region =
+timeout = 60
+
+[scan]
+# Positions to check, e.g. 19.2E,23.5E,28.2E (empty: every satellite the tuners are configured for)
+positions =
+# off, daily or weekly (default weekly); runs only in standby, never during a recording or when a timer starts within the scan window
+schedule = weekly
+# 0 = Monday ... 6 = Sunday (weekly)
+weekday = 6
+time = 03:30
+# minutes after time in which the job may start; 0 = a missed time is caught up whenever possible (any time of day),
+# otherwise a missed window waits for the next scheduled time (at most 720)
+window = 0
+# scan: the transponder check, uploaded when upload = yes; lamedb: upload the box's own /etc/enigma2/lamedb5
+source = scan
+upload = yes
+# yes: also check positions that a tuner reaches only through a positioner (rotor, USALS); this turns the dish
+positioner = no
+# seconds to wait for a lock and for the tsid/onid of a transponder (raise lock_timeout for Unicable/JESS or FBC)
+lock_timeout = 6
+tsid_timeout = 4
+
+[satellites]
+# Update /etc/enigma2/satellites.xml from the community repository (no account or token needed): off, weekly or daily,
+# in standby only; enigma2 reads the new file after a GUI restart, which the plugin makes in standby (the box stays in
+# standby and the TV is not woken)
+schedule = off
+# 0 = Monday ... 6 = Sunday (weekly)
+weekday = 6
+time = 04:15
+# minutes after time in which the update and the GUI restart after it may happen; 0 = whenever possible. With a window
+# a restart that cannot happen in it waits for the next window (a restart by the user also uses the new file).
+window = 0
+source = results:formats/enigma2/satellites.xml
+whats_new = yes
+# yes: after every update the self-test runs; with a FAIL the box shows the report once with a QR code, so you can
+# open an issue yourself (docs/users/test-and-report.md). Nothing is sent by itself.
+report_problems = no

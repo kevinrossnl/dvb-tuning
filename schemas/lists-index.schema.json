@@ -1,0 +1,218 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-lists-index-v1",
+	"title": "The lists per country and per position: formats/enigma2/index.json",
+	"description": "Every part of satellites.xml, cables.xml and terrestrial.xml with its checksum (dvbgen/parts.py; docs/how-it-works/lists-per-country.md). The text has a fixed layout too: one part per line, the keys in this order.",
+	"x-published": [
+		"formats/enigma2/index.json"
+	],
+	"type": "object",
+	"required": [
+		"format",
+		"created",
+		"merge",
+		"lists",
+		"parts",
+		"zones",
+		"neighbours"
+	],
+	"additionalProperties": false,
+	"properties": {
+		"format": {
+			"const": 1,
+			"description": "The version of this format. It only goes up when a field changes its meaning or goes away."
+		},
+		"created": {
+			"type": "string",
+			"description": "The time in the head of the lists.",
+			"minLength": 1
+		},
+		"merge": {
+			"const": "common-then-parts-in-index-order",
+			"description": "How the parts make the full list again: the common part, then the others in the order of this file."
+		},
+		"lists": {
+			"type": "object",
+			"description": "The full lists.",
+			"additionalProperties": false,
+			"properties": {
+				"satellites": {
+					"$ref": "#/$defs/list"
+				},
+				"cables": {
+					"$ref": "#/$defs/list"
+				},
+				"terrestrial": {
+					"$ref": "#/$defs/list"
+				}
+			}
+		},
+		"parts": {
+			"type": "array",
+			"description": "The parts.",
+			"items": {
+				"type": "object",
+				"description": "A part.",
+				"required": [
+					"kind",
+					"code",
+					"group",
+					"name",
+					"alpha3",
+					"position",
+					"path",
+					"sha256",
+					"bytes",
+					"networks",
+					"transponders"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"kind": {
+						"enum": [
+							"satellites",
+							"cables",
+							"terrestrial"
+						],
+						"description": "The list it is a part of."
+					},
+					"code": {
+						"type": "string",
+						"description": "The name of the file without .xml: a country (nl), a position (19.2e), _common or _common-short.",
+						"pattern": "^(_common|_common-short|[a-z]{2}|\\d{1,3}\\.\\d[ew])$"
+					},
+					"group": {
+						"enum": [
+							"common",
+							"common-short",
+							"country",
+							"position"
+						],
+						"description": "common: for every country. common-short: a small part of common, so not for the full list."
+					},
+					"name": {
+						"type": "string",
+						"description": "The name to show.",
+						"minLength": 1
+					},
+					"alpha3": {
+						"type": "string",
+						"description": "The country in the list, ISO 3166-1 alpha-3; else empty.",
+						"pattern": "^([A-Z]{3})?$"
+					},
+					"position": {
+						"type": [
+							"integer",
+							"null"
+						],
+						"description": "As in satellites.xml; null for another list."
+					},
+					"path": {
+						"type": "string",
+						"description": "The file, next to index.json."
+					},
+					"sha256": {
+						"type": "string",
+						"description": "Its checksum.",
+						"pattern": "^[0-9a-f]{64}$"
+					},
+					"bytes": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "Its size."
+					},
+					"networks": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of satellites, providers or regions."
+					},
+					"transponders": {
+						"type": "integer",
+						"minimum": 0,
+						"description": "The number of transponders."
+					}
+				}
+			}
+		},
+		"zones": {
+			"type": "object",
+			"description": "Time zone -> country, to choose a country by itself.",
+			"additionalProperties": {
+				"type": "string",
+				"pattern": "^[a-z]{2}$"
+			}
+		},
+		"neighbours": {
+			"type": "object",
+			"description": "Country -> its neighbours that have a part.",
+			"propertyNames": {
+				"pattern": "^[a-z]{2}$"
+			},
+			"additionalProperties": {
+				"type": "array",
+				"items": {
+					"type": "string",
+					"pattern": "^[a-z]{2}$"
+				},
+				"minItems": 1
+			}
+		}
+	},
+	"$defs": {
+		"list": {
+			"type": "object",
+			"description": "A full list.",
+			"required": [
+				"path",
+				"sha256",
+				"bytes",
+				"networks",
+				"transponders",
+				"frozen",
+				"current_sha256",
+				"current_bytes"
+			],
+			"additionalProperties": false,
+			"properties": {
+				"path": {
+					"type": "string",
+					"description": "The file, next to index.json."
+				},
+				"sha256": {
+					"type": "string",
+					"description": "Its checksum.",
+					"pattern": "^[0-9a-f]{64}$"
+				},
+				"bytes": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "Its size."
+				},
+				"networks": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "The number of satellites, providers or regions."
+				},
+				"transponders": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "The number of transponders."
+				},
+				"frozen": {
+					"type": "boolean",
+					"description": "The list became larger than receivers accept. The file is the last smaller version; the parts are current."
+				},
+				"current_sha256": {
+					"type": "string",
+					"description": "The checksum of the current list: the parts put together.",
+					"pattern": "^[0-9a-f]{64}$"
+				},
+				"current_bytes": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "The size of the current list."
+				}
+			}
+		}
+	}
+}

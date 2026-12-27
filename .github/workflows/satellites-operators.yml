@@ -1,0 +1,283 @@
+name: satellites-operators
+# Weekly proposals for curated/satellites/operators.json in one pull request (never merged automatically; see docs/maintainers/,
+# "Weekly operators pull request"). scripts/satellites/operators_update.py compares the list with the CelesTrak data of the
+# position check (the copy in the GitHub Actions cache, downloaded again only when it is older than 24 hours; the
+# derived reference with the download dates is in the "cache" branch): satellites out
+# of service (marked uncertain; removed only when already uncertain and missing in two weekly runs), moved satellites
+# (new position), the inclination of satellites in an inclined orbit (information only, never a reason for
+# uncertain) and new objects of the operators, anywhere in the
+# world: added as uncertain only when our sources know TV transponders at their position (the last satellites.xml and
+# the per-source files of the "results" branch and the feeds in inputs/feeds; nothing extra is downloaded), else only
+# listed in the pull request. It never sets "checked". The fleet pages (scripts/satellites/check_operators.py: access compared with
+# fleet_access, names on the page compared with the list; for pages blocked by a bot protection the maintainers' fleet
+# lists in inputs/fleets/ instead) count for the reasons of the uncertain satellites: on the page with the CelesTrak
+# object in place, within 0.3 degree (any inclination) -> proposed as confirmed; else a more precise reason. Pages built
+# by scripts (fleet_access "script") are read with a headless browser (Playwright, version pinned below; one page at a
+# time with a pause, the User-Agent of the project, robots.txt respected, only the visible text, no cookies kept; a bot
+# protection is never worked around but reported as "blocked in the action"). For the operators with fleet_access
+# "sec" (EchoStar) scripts/satellites/sec_fleets.py asks the EDGAR API of the SEC for the newest 10-Q or 10-K and reads its
+# satellite table into inputs/fleets/ only when it is newer than the list we have (the copy in the cache branch): one
+# request a week, two a few times a year. User-Agent: the project with the URL of this repository and run, or the
+# secret SEC_USER_AGENT (name and contact e-mail; a secret, so the address is masked in the public logs); a refusal keeps the list we have. A new list
+# goes into the pull request.
+# Two jobs: "propose" fetches CelesTrak, the SEC reports and the fleet pages (with the headless browser) and
+# makes the proposals with read rights only and no stored credentials (the downloaded CelesTrak and ITU files go to the
+# Actions cache, never to a branch); "pull-request" only takes its artifact, saves the derived data in the cache
+# branch and opens or updates the pull request, without a browser or data of third parties.
+# Only a run on main does the second job; a run by hand on another branch ends with its artifacts.
+# The branch operators-update is rebuilt from main on every run, so this workflow force-pushes that bot branch (and only
+# that branch); one open pull request is updated, closed when nothing is left to propose. Without CelesTrak data
+# nothing happens. A push or pull request made with the workflow token starts no other workflows (the pull_request
+# run of tests waits for approval): the schema and curated/satellites/operators.md are checked here before the push, and
+# after it the job pull-request starts tests.yml on the bot branch itself (workflow_dispatch, which the workflow token
+# may start; actions: write in that job only), so the full tests show on the pull request without an extra secret.
+on:
+  schedule:
+    - cron: "17 5 * * 1"  # Mondays 05:17 UTC
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: operators
+  cancel-in-progress: false
+jobs:
+  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
+  # that can write or holds a credential follows PUBLISH_RUNNER instead.
+  propose:
+    # Reads third-party data (CelesTrak, the SEC, fleet pages in a headless browser): read rights only.
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      PLAYWRIGHT_VERSION: "1.66.0"  # the version in requirements-playwright.txt (tests/workflows/test_workflows.py)
+    outputs:
+      result: ${{ steps.propose.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Downloaded sources of the position check (GitHub Actions cache; never published)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/positions-sources.zip
+          key: positions-sources-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: positions-sources-
+      - name: Derived data of the cache branch (position reference, satellites missing in earlier runs, SEC fleet lists)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          mkdir -p /tmp/caches raw-cache/new
+          scripts/common/fetch_cache.sh sources-cache
+      - name: CelesTrak data (cache younger than 24 h, else download)
+        id: positions
+        run: |
+          python3 -u scripts/satellites/positions_sources_cached.py positions --cache raw-cache/positions-sources.zip \
+            --new-cache raw-cache/new/positions-sources.zip --reference sources-cache/positions-reference.json \
+            --new-reference /tmp/caches/positions-reference.json || echo "position check sources not available"
+          if [ -f raw-cache/new/positions-sources.zip ]; then
+            mv raw-cache/new/positions-sources.zip raw-cache/positions-sources.zip
+            echo "save=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the new download in the GitHub Actions cache (positions-sources)
+        if: steps.positions.outputs.save == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/positions-sources.zip
+          key: positions-sources-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: TV data (last satellites.xml and per-source files of the results branch; the feeds are in the checkout)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          mkdir -p /tmp/tv
+          # A results branch that can not be read stops the run; only one that does not exist leaves the feeds alone.
+          results=$(scripts/common/fetch_branch.sh results)
+          if [ "$results" = found ]; then
+            # (dvbgen/layout.py; of sources/ only the satellite files, never those in sources/cables/ and sources/terrestrial/)
+            git show FETCH_HEAD:formats/enigma2/satellites.xml > /tmp/tv/results.xml || rm -f /tmp/tv/results.xml
+            git ls-tree -z --name-only FETCH_HEAD sources/satellites/ | while IFS= read -r -d '' f; do
+              case $f in *.xml) git show "FETCH_HEAD:$f" > "/tmp/tv/$(basename "$f")" ;; esac
+            done
+          else
+            echo "no results branch: only the feeds count as TV data"
+          fi
+          ls -l /tmp/tv
+      - name: Headless browser for the fleet pages built by scripts (Playwright, pinned version with hashes)
+        run: pip install -q --require-hashes -r requirements-playwright.txt --only-binary ':all:'
+      - name: Cache of the headless browser
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ env.PLAYWRIGHT_VERSION }}-chromium-headless-shell-${{ runner.os }}
+      - name: Fleet pages built by scripts (fleet_access "script"; visible text only, robots.txt respected)
+        run: |
+          if python3 -m playwright install --with-deps --only-shell chromium; then
+            timeout 300 python3 scripts/satellites/fetch_script_pages.py curated/satellites/operators.json --out /tmp/script-pages.json \
+              || echo "pages built by scripts not read"
+          else
+            echo "::warning::headless browser not installed: pages built by scripts not read"
+          fi
+      - name: Fleet lists from the reports at the SEC (fleet_access "sec"; only when a newer report is filed)
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}  # a secret only: a variable would show the address in the public logs
+        run: |
+          python3 scripts/satellites/sec_fleets.py curated/satellites/operators.json --fleets inputs/fleets --cache sources-cache/sec-fleets.json \
+            --new-cache /tmp/sec-fleets.json --status /tmp/sec-status.json || echo "reports at the SEC not read"
+          if [ -f /tmp/sec-fleets.json ] && ! cmp -s /tmp/sec-fleets.json sources-cache/sec-fleets.json; then
+            cp /tmp/sec-fleets.json /tmp/caches/sec-fleets.json  # saved in the cache branch (operators/sec-fleets.json) by the job pull-request
+          fi
+      - name: Fleet pages (access and names on the page; nothing changed)
+        run: |
+          python3 scripts/satellites/check_operators.py curated/satellites/operators.json --json /tmp/fleet.json --rendered /tmp/script-pages.json || true
+      - name: Proposals
+        id: propose
+        run: |
+          if [ ! -f positions/celestrak-geo.json ]; then
+            # (the derived list of the cache branch has only the geostationary objects: not enough for the proposals)
+            echo "CelesTrak data not available: nothing done"
+            echo "result=none" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          itu=positions/itu.xlsx
+          [ -f "$itu" ] || itu=positions/itu-filings.json  # the derived list of the cache branch's reference
+          python3 scripts/satellites/operators_update.py --celestrak positions/celestrak-geo.json --index positions/index.json \
+            --state sources-cache/operators-missing.json --new-state /tmp/operators-missing.json \
+            --tv /tmp/tv --tv inputs/feeds --fleet /tmp/fleet.json --fleets inputs/fleets --sec /tmp/sec-status.json \
+            --itu "$itu" --body /tmp/pr-body.md > /tmp/proposals.txt
+          cat /tmp/proposals.txt
+          python3 scripts/satellites/operators_md.py
+          result=$(tail -n 1 /tmp/proposals.txt)
+          if [ "$result" = unchanged ] && [ -n "$(git status --porcelain -- inputs/fleets)" ]; then
+            echo "fleet list from a newer report at the SEC: pull request"
+            result=changed
+          fi
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+          # The satellites missing in this run (cache branch, for the removal after two runs), when they changed.
+          if ! cmp -s /tmp/operators-missing.json sources-cache/operators-missing.json; then
+            cp /tmp/operators-missing.json /tmp/caches/operators-missing.json
+          fi
+      - name: Check the proposed file (schema and curated/satellites/operators.md)
+        if: steps.propose.outputs.result == 'changed'
+        run: |
+          pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+          python3 -m pytest -q tests/generator/test_operators_md.py tests/generator/test_positions.py -k "operators_md or operators_file_is_complete"
+      - name: The proposals for the job pull-request
+        if: steps.propose.outputs.result == 'changed' || steps.propose.outputs.result == 'unchanged'
+        run: |
+          set -eu
+          mkdir -p proposal
+          cp curated/satellites/operators.json curated/satellites/operators.md proposal/
+          cp -r inputs/fleets proposal/fleets
+          cp /tmp/pr-body.md proposal/pr-body.md
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: steps.propose.outputs.result == 'changed' || steps.propose.outputs.result == 'unchanged'
+        with:
+          name: proposal
+          path: proposal/
+          retention-days: 7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: caches
+          path: /tmp/caches/
+          if-no-files-found: ignore
+          retention-days: 1
+  pull-request:
+    # Writes: the cache branch and the bot branch, and the pull request. No browser and no data of third parties: only
+    # the artifacts of "propose".
+    needs: propose
+    if: always() && needs.propose.result != 'skipped' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write  # gh workflow run tests.yml on the bot branch
+    env:
+      BRANCH: operators-update
+      RESULT: ${{ needs.propose.outputs.result }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false  # the token reaches git only in the push steps (git_read_auth.sh)
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        continue-on-error: true  # no new cache in this run: nothing to save
+        with:
+          name: caches
+          path: /tmp/caches
+      - name: Save the derived data in the cache branch (position reference, SEC fleet lists, satellites missing in this run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          git config --global --add safe.directory "$PWD"
+          day=$(date -u '+%Y-%m-%d')
+          scripts/common/save_cache.sh /tmp/caches/positions-reference.json positions/positions-reference.json "$(python3 scripts/common/commit_subject.py cache 'positions reference' "$day")" || echo "position reference not saved"
+          scripts/common/save_cache.sh /tmp/caches/sec-fleets.json operators/sec-fleets.json "$(python3 scripts/common/commit_subject.py cache 'sec fleets' "$day")" || echo "SEC fleet lists not saved in the cache"
+          scripts/common/save_cache.sh /tmp/caches/operators-missing.json operators/missing.json "$(python3 scripts/common/commit_subject.py cache 'operators missing' "$day")"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        if: needs.propose.result == 'success' && (env.RESULT == 'changed' || env.RESULT == 'unchanged')
+        with:
+          name: proposal
+          path: /tmp/proposal
+      - name: Pull request (one, kept up to date; never merged here)
+        if: needs.propose.result == 'success' && (env.RESULT == 'changed' || env.RESULT == 'unchanged')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          . scripts/common/git_read_auth.sh
+          cp /tmp/proposal/operators.json /tmp/proposal/operators.md curated/satellites/
+          cp -r /tmp/proposal/fleets/. inputs/fleets/
+          # Only the bot's own pull request (head in this repository): a pull request from a fork whose branch has the
+          # same name is never closed, edited or taken for the proposals.
+          pr=$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository --jq 'map(select(.isCrossRepository | not)) | .[0].number // empty')
+          cat /tmp/proposal/pr-body.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$RESULT" != changed ]; then
+            echo "nothing to propose"
+            if [ -n "$pr" ]; then
+              gh pr close "$pr" --delete-branch --comment "Nothing left to propose: curated/satellites/operators.json matches the CelesTrak data of $(date -u '+%Y-%m-%d')."
+            fi
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -B "$BRANCH"
+          git add curated/satellites/operators.json curated/satellites/operators.md inputs/fleets
+          git commit -q -m "$(python3 scripts/common/commit_subject.py operators "$(date -u '+%Y-%m-%d')")"
+          if git fetch -q origin "$BRANCH" 2>/dev/null && git diff --quiet FETCH_HEAD HEAD -- curated/ inputs/fleets \
+              && [ "$(git rev-parse FETCH_HEAD^)" = "$(git rev-parse HEAD^)" ]; then
+            echo "branch $BRANCH already has these proposals"
+            head=$(git rev-parse FETCH_HEAD)
+          else
+            # The bot branch is rebuilt from main on every run: force push of this branch only.
+            git push -q --force origin "HEAD:refs/heads/$BRANCH"
+            head=$(git rev-parse HEAD)
+          fi
+          title="Operators: weekly proposals from CelesTrak ($(date -u '+%Y-%m-%d'))"
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --title "$title" --body-file /tmp/proposal/pr-body.md
+          elif ! gh pr create --base main --head "$BRANCH" --title "$title" --body-file /tmp/proposal/pr-body.md; then
+            # Needs Settings > Actions > General > "Allow GitHub Actions to create and approve pull requests".
+            echo "::error::No pull request opened: allow GitHub Actions to create pull requests in the repository settings (docs/maintainers/operators-pr.md, \"Weekly operators pull request\"). The proposals are on branch $BRANCH and in the summary of this run."
+            exit 1
+          fi
+          # The push above starts no workflows: start the tests on the bot branch (its head commit, so the checks show
+          # on the pull request). An unchanged branch only when its head commit was not tested yet.
+          tested=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow tests.yml --commit "$head" --event workflow_dispatch \
+            --json databaseId --jq '.[0].databaseId // empty')
+          if [ -n "$tested" ]; then
+            echo "tests already started for $head (run $tested)"
+          else
+            gh workflow run tests.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
+            echo "tests started on $BRANCH ($head)"
+          fi

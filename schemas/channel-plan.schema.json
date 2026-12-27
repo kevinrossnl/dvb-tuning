@@ -1,0 +1,530 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-channel-plan-v1",
+	"title": "Channel plan of a country: curated/terrestrial/<cc>-channel-plan.json",
+	"description": "The television channels of a country as its regulator, network operator or broadcaster publishes them, entered by hand. Most countries have the structure \"common\": \"channels\" for the whole country, or \"areas\". Croatia, Slovenia, France and Italy have a structure of their own. The parsers in dvbgen/official/parsers/ decide.",
+	"x-files": ["curated/terrestrial/*-channel-plan.json"],
+	"type": "object",
+	"required": ["country"],
+	"properties": {"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."}},
+	"allOf": [
+		{"if": {"properties": {"country": {"const": "HR"}}, "required": ["country"]}, "then": {"$ref": "#/$defs/croatia"}},
+		{"if": {"properties": {"country": {"const": "SI"}}, "required": ["country"]}, "then": {"$ref": "#/$defs/slovenia"}},
+		{"if": {"properties": {"country": {"const": "FR"}}, "required": ["country"]}, "then": {"$ref": "#/$defs/france"}},
+		{"if": {"properties": {"country": {"const": "IT"}}, "required": ["country"]}, "then": {"$ref": "#/$defs/italy"}},
+		{"if": {"properties": {"country": {"enum": ["HR", "SI", "FR", "IT"]}}, "required": ["country"]}, "then": true, "else": {"$ref": "#/$defs/common"}}
+	],
+	"$defs": {
+		"common": {
+			"type": "object",
+			"required": ["about", "format", "country", "system", "checked", "sources"],
+			"properties": {
+				"about": {
+					"type": "string",
+					"minLength": 1,
+					"description": "What the file is and where it is from. It starts with the name of the country and \": \"; the text up to \"(dvbgen/\" is the summary in the readable version.",
+					"pattern": "^[^:]+: "
+				},
+				"format": {"const": 1, "description": "The version of this format."},
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"name": {"type": "string", "minLength": 1, "description": "The name of the only region, when the whole country has one list."},
+				"system": {"enum": ["DVB-T", "DVB-T2", null], "description": "The system the source gives; null when it does not say it (DVB-T or DVB-T2)."},
+				"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day a maintainer last compared the whole file with the source."},
+				"sources": {
+					"type": "object",
+					"minProperties": 1,
+					"description": "What was read, with its address: \"channels\" or a short description of the document.",
+					"additionalProperties": {
+						"anyOf": [
+							{"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The page or document."},
+							{
+								"type": "array",
+								"description": "More than one page.",
+								"items": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The page or document."},
+								"minItems": 1
+							}
+						]
+					}
+				},
+				"planned_note": {
+					"type": "string",
+					"minLength": 1,
+					"description": "Why the channels in \"planned\" are not in use, in our own words; needed with \"planned\"."
+				},
+				"rows": {
+					"type": "array",
+					"description": "How the document names the parts of the one list of the whole country; \"channels\" has all of them together. Not read for the lists.",
+					"minItems": 1,
+					"items": {
+						"type": "object",
+						"required": ["official", "multiplexes", "sites"],
+						"properties": {
+							"official": {"type": "string", "minLength": 1, "description": "The name in the document."},
+							"multiplexes": {
+								"type": "object",
+								"minProperties": 1,
+								"description": "The channel per multiplex.",
+								"additionalProperties": {"type": "integer", "minimum": 1, "maximum": 69, "description": "The channel of this multiplex."}
+							},
+							"sites": {"type": "array", "minItems": 1, "description": "The transmitter sites.", "items": {"type": "string", "minLength": 1, "description": "The name in the document."}}
+						},
+						"additionalProperties": false
+					}
+				},
+				"scan_list": {
+					"type": "array",
+					"description": "The first and the last channel of the scan list of the whole country, for a country of which not every channel in use is known.",
+					"items": {"type": "integer", "minimum": 1, "maximum": 69},
+					"minItems": 2,
+					"maxItems": 2
+				},
+				"channels": {
+					"type": "array",
+					"description": "The channels of the whole country, for a country without areas.",
+					"items": {"type": "integer", "minimum": 1, "maximum": 69},
+					"minItems": 1,
+					"uniqueItems": true
+				},
+				"areas": {
+					"type": "array",
+					"description": "The channels per area, for a country with more than one list.",
+					"items": {"$ref": "#/$defs/area"},
+					"minItems": 1
+				}
+			},
+			"additionalProperties": false,
+			"oneOf": [{"required": ["name", "channels"]}, {"required": ["areas"]}]
+		},
+		"area": {
+			"type": "object",
+			"description": "A region of terrestrial.xml: an area, a transmitter site or a municipality.",
+			"required": ["name", "channels"],
+			"properties": {
+				"name": {"type": "string", "minLength": 1, "description": "The name of the region in terrestrial.xml."},
+				"number": {"type": "string", "minLength": 1, "description": "The number of the area in the source."},
+				"zone": {"type": "string", "minLength": 1, "description": "The number of the zone in the source."},
+				"official": {"type": "string", "minLength": 1, "description": "The name as the source writes it."},
+				"area": {"type": "string", "minLength": 1, "description": "The administrative area it is in; the lists per area are made of it."},
+				"region": {"type": "string", "minLength": 1, "description": "The region it is in, only to find it; it makes no list."},
+				"places": {
+					"type": "array",
+					"description": "The municipalities it covers, as the source names them, to find your area.",
+					"items": {"type": "string", "minLength": 1, "description": "The name of a municipality."},
+					"minItems": 1,
+					"uniqueItems": true
+				},
+				"channels": {
+					"type": "array",
+					"description": "The channels in use or assigned. Empty when all its channels are planned.",
+					"items": {"type": "integer", "minimum": 1, "maximum": 69},
+					"uniqueItems": true
+				},
+				"planned": {
+					"type": "array",
+					"description": "Channels that are still to come (not assigned or not built yet): in the feed, in no list.",
+					"items": {"type": "integer", "minimum": 1, "maximum": 69},
+					"minItems": 1,
+					"uniqueItems": true
+				},
+				"multiplexes": {
+					"type": "object",
+					"description": "The channel per multiplex, by its name.",
+					"propertyNames": {"pattern": "^\\S.*$"},
+					"additionalProperties": {"type": "integer", "description": "The channel of this multiplex.", "minimum": 1, "maximum": 69},
+					"minProperties": 1
+				},
+				"sites": {"type": "array", "description": "The transmitter sites of the area.", "items": {"$ref": "#/$defs/site"}, "minItems": 1},
+				"final": {
+					"type": "object",
+					"description": "The channels of the single-frequency networks, per multiplex.",
+					"propertyNames": {"pattern": "^\\S.*$"},
+					"additionalProperties": {
+						"type": "array",
+						"minItems": 1,
+						"items": {"type": "integer", "minimum": 1, "maximum": 69},
+						"description": "The channels of this multiplex."
+					},
+					"minProperties": 1
+				},
+				"first_phase": {
+					"type": "array",
+					"description": "The sites that start on another channel than the one in \"final\".",
+					"items": {
+						"type": "object",
+						"description": "Sites with their first channel.",
+						"required": ["multiplex", "channel", "sites"],
+						"properties": {
+							"multiplex": {"type": "integer", "description": "The multiplex.", "minimum": 1},
+							"channel": {"type": "integer", "description": "The channel the sites start on.", "minimum": 1, "maximum": 69},
+							"sites": {
+								"type": "array",
+								"description": "The names of the sites.",
+								"items": {"type": "string", "minLength": 1, "description": "The name of a site."},
+								"minItems": 1,
+								"uniqueItems": true
+							}
+						},
+						"additionalProperties": false
+					}
+				},
+				"note": {"type": "string", "minLength": 1, "description": "What is special about this area."}
+			},
+			"additionalProperties": false
+		},
+		"site": {
+			"type": "object",
+			"description": "A transmitter site of an area, with the channel of every multiplex under its letter.",
+			"required": ["name"],
+			"properties": {
+				"number": {"type": "integer", "description": "The number of the site in the source.", "minimum": 1},
+				"name": {"type": "string", "minLength": 1, "description": "The name of the site."},
+				"official": {"type": "string", "minLength": 1, "description": "The name as the source writes it."},
+				"planned": {"const": true, "description": "The site is not built yet: its channels are planned ones."},
+				"note": {"type": "string", "minLength": 1, "description": "What is special about this site."}
+			},
+			"patternProperties": {"^[A-Z]$": {"type": "integer", "description": "The channel of the multiplex with this letter.", "minimum": 1, "maximum": 69}},
+			"additionalProperties": false
+		},
+		"croatia": {
+			"type": "object",
+			"required": ["about", "format", "country", "checked", "documents", "regions"],
+			"properties": {
+				"about": {
+					"type": "string",
+					"minLength": 1,
+					"description": "What the file is and where it is from. It starts with the name of the country and \": \"; the text up to \"(dvbgen/\" is the summary in the readable version.",
+					"pattern": "^[^:]+: "
+				},
+				"format": {"const": 1, "description": "The version of this format."},
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day a maintainer last compared the whole file with the source."},
+				"documents": {
+					"type": "array",
+					"description": "The documents the channels are from.",
+					"items": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The address of a document."},
+					"minItems": 1
+				},
+				"regions": {
+					"type": "array",
+					"description": "The digital regions and the local networks.",
+					"items": {
+						"type": "object",
+						"description": "A region of terrestrial.xml.",
+						"required": ["region", "name", "counties", "channels"],
+						"properties": {
+							"region": {"type": "string", "minLength": 1, "description": "The code of the region in the plan."},
+							"name": {"type": "string", "minLength": 1, "description": "The name of the region in terrestrial.xml."},
+							"counties": {"type": "string", "minLength": 1, "description": "The counties it covers."},
+							"channels": {
+								"type": "object",
+								"description": "The channel per multiplex, by its name.",
+								"propertyNames": {"pattern": "^\\S.*$"},
+								"additionalProperties": {"type": "integer", "description": "The channel of this multiplex.", "minimum": 21, "maximum": 69},
+								"minProperties": 1
+							},
+							"source": {"type": "string", "minLength": 1, "description": "Where this region is from, when it is in none of the documents."}
+						},
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"additionalProperties": false
+		},
+		"slovenia": {
+			"type": "object",
+			"required": ["about", "format", "country", "multiplex", "system", "checked", "sources", "areas"],
+			"properties": {
+				"about": {
+					"type": "string",
+					"minLength": 1,
+					"description": "What the file is and where it is from. It starts with the name of the country and \": \"; the text up to \"(dvbgen/\" is the summary in the readable version.",
+					"pattern": "^[^:]+: "
+				},
+				"format": {"const": 1, "description": "The version of this format."},
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"multiplex": {"type": "string", "minLength": 1, "description": "The multiplex the channels are of."},
+				"system": {"const": "DVB-T", "description": "The system."},
+				"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day a maintainer last compared the whole file with the source."},
+				"sources": {
+					"type": "object",
+					"minProperties": 1,
+					"description": "What was read, with its address: \"channels\" or a short description of the document.",
+					"additionalProperties": {
+						"anyOf": [
+							{"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The page or document."},
+							{
+								"type": "array",
+								"description": "More than one page.",
+								"items": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The page or document."},
+								"minItems": 1
+							}
+						]
+					}
+				},
+				"areas": {
+					"type": "array",
+					"description": "The programme areas.",
+					"items": {
+						"type": "object",
+						"description": "A region of terrestrial.xml.",
+						"required": ["area", "name", "main", "relays"],
+						"properties": {
+							"area": {"type": "string", "minLength": 1, "description": "The name of the area in the source."},
+							"name": {"type": "string", "minLength": 1, "description": "The name of the region in terrestrial.xml."},
+							"main": {"type": "integer", "description": "The channel of the main transmitters.", "minimum": 21, "maximum": 69},
+							"relays": {
+								"type": "array",
+								"description": "The channels of the small transmitters.",
+								"items": {"type": "integer", "minimum": 1, "maximum": 69},
+								"uniqueItems": true
+							}
+						},
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"additionalProperties": false
+		},
+		"france": {
+			"type": "object",
+			"required": ["about", "format", "country", "checked", "documents", "regions", "sites"],
+			"properties": {
+				"about": {
+					"type": "string",
+					"minLength": 1,
+					"description": "What the file is and where it is from. It starts with the name of the country and \": \"; the text up to \"(dvbgen/\" is the summary in the readable version.",
+					"pattern": "^[^:]+: "
+				},
+				"format": {"const": 1, "description": "The version of this format."},
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"checked": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day a maintainer last compared the whole file with the source."},
+				"documents": {
+					"type": "object",
+					"description": "The documents: the day of each one and its file name.",
+					"propertyNames": {"pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+					"additionalProperties": {"type": "string", "minLength": 1, "description": "The file name of the document."},
+					"minProperties": 1
+				},
+				"regions": {
+					"type": "array",
+					"description": "The regions of terrestrial.xml: neighbouring sites with the same channels.",
+					"items": {
+						"type": "object",
+						"description": "A region.",
+						"required": ["name", "sites"],
+						"properties": {
+							"name": {"type": "string", "minLength": 1, "description": "The name of the region."},
+							"sites": {
+								"type": "array",
+								"description": "The codes of its sites.",
+								"items": {"type": "string", "minLength": 1, "description": "The code of a site.", "pattern": "^A?\\d{4,5}$"},
+								"minItems": 1,
+								"uniqueItems": true
+							},
+							"note": {"type": "string", "minLength": 1, "description": "What is special about this region."}
+						},
+						"additionalProperties": false
+					},
+					"minItems": 1
+				},
+				"sites": {
+					"type": "array",
+					"description": "The transmitter sites.",
+					"items": {
+						"type": "object",
+						"description": "A transmitter site.",
+						"required": ["code", "name", "document", "channels"],
+						"properties": {
+							"code": {"type": "string", "minLength": 1, "description": "The code of the site in the plan.", "pattern": "^A?\\d{4,5}$"},
+							"name": {"type": "string", "minLength": 1, "description": "The name of the site."},
+							"document": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day of the document its channels are from."},
+							"channels": {
+								"type": "object",
+								"minProperties": 1,
+								"description": "The channel per network.",
+								"additionalProperties": false,
+								"properties": {
+									"R1": {"type": "integer", "description": "The channel of network R1.", "minimum": 21, "maximum": 48},
+									"R2": {"type": "integer", "description": "The channel of network R2.", "minimum": 21, "maximum": 48},
+									"R4": {"type": "integer", "description": "The channel of network R4.", "minimum": 21, "maximum": 48},
+									"R6": {"type": "integer", "description": "The channel of network R6.", "minimum": 21, "maximum": 48},
+									"R7": {"type": "integer", "description": "The channel of network R7.", "minimum": 21, "maximum": 48},
+									"R9": {"type": "integer", "description": "The channel of the UHD network R9 (DVB-T2).", "minimum": 21, "maximum": 48},
+									"local": {"type": "integer", "description": "The channel of the local network.", "minimum": 21, "maximum": 48}
+								}
+							},
+							"note": {"type": "string", "minLength": 1, "description": "What is special about this site."}
+						},
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"additionalProperties": false
+		},
+		"italy": {
+			"type": "object",
+			"required": ["about", "format", "country", "documents", "replaced", "tables"],
+			"properties": {
+				"about": {
+					"type": "string",
+					"minLength": 1,
+					"description": "What the file is and where it is from. It starts with the name of the country and \": \"; the text up to \"(dvbgen/\" is the summary in the readable version.",
+					"pattern": "^[^:]+: "
+				},
+				"format": {"const": 1, "description": "The version of this format."},
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"documents": {
+					"type": "object",
+					"description": "The decisions the tables are from, with the address of each one.",
+					"propertyNames": {"pattern": "^\\S+$"},
+					"additionalProperties": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The address of the document."},
+					"minProperties": 1
+				},
+				"replaced": {
+					"type": "object",
+					"description": "The areas whose table a later decision replaced, with that decision.",
+					"propertyNames": {"pattern": "^\\S.*$"},
+					"additionalProperties": {"type": "string", "minLength": 1, "description": "The number of the decision."}
+				},
+				"not_in_tables": {
+					"type": "object",
+					"description": "Provinces that are in no table, with the reason.",
+					"propertyNames": {"pattern": "^[A-Z]{2}$"},
+					"additionalProperties": {"type": "string", "minLength": 1, "description": "The reason."}
+				},
+				"tables": {
+					"type": "array",
+					"description": "The tables of the plan, one per area.",
+					"items": {
+						"type": "object",
+						"description": "The table of an area.",
+						"required": ["area", "document", "page", "checked", "groups"],
+						"properties": {
+							"area": {"type": "string", "minLength": 1, "description": "The name of the area."},
+							"document": {"type": "string", "minLength": 1, "description": "The decision the table is from."},
+							"page": {"type": "integer", "description": "The page of the document.", "minimum": 1},
+							"checked": {
+								"type": ["string", "null"],
+								"pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+								"description": "The day every value of the table was compared with the document; null: not yet, the table does not count."
+							},
+							"note": {"type": "string", "minLength": 1, "description": "What is special about this table."},
+							"groups": {
+								"type": "array",
+								"description": "The groups of provinces with the same channels.",
+								"items": {
+									"type": "object",
+									"description": "A group of provinces.",
+									"required": ["provinces", "national", "local"],
+									"properties": {
+										"provinces": {
+											"type": "array",
+											"description": "The codes of the provinces.",
+											"items": {"type": "string", "minLength": 1, "description": "The code of a province.", "pattern": "^[A-Z]{2}$"},
+											"minItems": 1,
+											"uniqueItems": true
+										},
+										"national": {
+											"type": "object",
+											"description": "The channel per national network; null: no channel here.",
+											"required": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"],
+											"additionalProperties": false,
+											"properties": {
+												"1": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 1."},
+												"2": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 2."},
+												"3": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 3."},
+												"4": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 4."},
+												"5": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 5."},
+												"6": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 6."},
+												"7": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 7."},
+												"8": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 8."},
+												"9": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 9."},
+												"10": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 10."},
+												"11": {"type": ["integer", "null"], "minimum": 21, "maximum": 48, "description": "The channel of national network 11."}
+											}
+										},
+										"local": {
+											"type": "object",
+											"description": "The channel per local network of the first level.",
+											"propertyNames": {"pattern": "^[0-9a-z-]+$"},
+											"additionalProperties": {"type": "integer", "description": "The channel of this local network.", "minimum": 21, "maximum": 48}
+										},
+										"system": {
+											"type": "object",
+											"description": "The system of a national network, where the plan names it.",
+											"propertyNames": {"pattern": "^([1-9]|1[01])$"},
+											"additionalProperties": {"enum": ["DVB-T", "DVB-T2"], "description": "The system."}
+										},
+										"sites": {
+											"type": "array",
+											"description": "Single sites with another channel.",
+											"items": {
+												"type": "object",
+												"description": "Sites with another channel for one network.",
+												"required": ["network", "channel", "site"],
+												"properties": {
+													"network": {"type": "string", "minLength": 1, "description": "The network: the number of a national one, or \"local\" and the number."},
+													"channel": {"type": "integer", "description": "The channel at these sites.", "minimum": 21, "maximum": 48},
+													"site": {"type": "string", "minLength": 1, "description": "The names of the sites."}
+												},
+												"additionalProperties": false
+											},
+											"minItems": 1
+										}
+									},
+									"additionalProperties": false
+								},
+								"minItems": 1
+							},
+							"second_level": {
+								"type": "object",
+								"description": "The local networks of the second level.",
+								"required": ["document", "page", "checked", "networks"],
+								"properties": {
+									"document": {"type": "string", "minLength": 1, "description": "The decision they are from."},
+									"page": {"type": "integer", "description": "The page of the document.", "minimum": 1},
+									"checked": {
+										"type": ["string", "null"],
+										"pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+										"description": "The day they were compared with the document; null: not yet, they do not count."
+									},
+									"note": {"type": "string", "minLength": 1, "description": "What is special about them."},
+									"networks": {
+										"type": "object",
+										"description": "The local networks, by number.",
+										"propertyNames": {"pattern": "^[0-9]+$"},
+										"additionalProperties": {
+											"type": "object",
+											"description": "A local network.",
+											"required": ["channel", "provinces"],
+											"properties": {
+												"channel": {"type": "integer", "description": "Its channel.", "minimum": 21, "maximum": 48},
+												"provinces": {
+													"type": "array",
+													"description": "The codes of the provinces.",
+													"items": {"type": "string", "minLength": 1, "description": "The code of a province.", "pattern": "^[A-Z]{2}$"},
+													"minItems": 1,
+													"uniqueItems": true
+												},
+												"planned": {"const": true, "description": "Its rights of use are still to be assigned."}
+											},
+											"additionalProperties": false
+										},
+										"minProperties": 1
+									}
+								},
+								"additionalProperties": false
+							}
+						},
+						"additionalProperties": false
+					},
+					"minItems": 1
+				}
+			},
+			"additionalProperties": false
+		}
+	}
+}

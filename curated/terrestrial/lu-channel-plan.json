@@ -1,0 +1,10 @@
+{
+	"about": "Luxembourg: the channel of the only terrestrial multiplex left (list of the regulator ILR, edition of 1 October 2026), entered by hand (dvbgen/official/parsers/terrestrial_lu_ilr.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"One list for the whole country\").",
+	"format": 1,
+	"country": "LU",
+	"name": "Dudelange",
+	"system": "DVB-T",
+	"checked": "2026-12-23",
+	"sources": {"channel": "https://www.ilr.lu/publications/liste-des-emetteurs-de-programmes-de-television/"},
+	"channels": [27]
+}

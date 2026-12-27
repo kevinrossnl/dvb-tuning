@@ -1,0 +1,10 @@
+{"format": "dvb-tuning-fleet-list", "version": 1, "operator": "Arabsat", "fetched": "2026-12-14",
+ "satellites": [
+  {"name": "Arabsat 5A", "position": 30.5},
+  {"name": "Arabsat 5C", "position": 20.0},
+  {"name": "Arabsat 6A", "position": 30.5},
+  {"name": "Badr-4", "position": 26.0},
+  {"name": "Badr-5", "position": 26.0},
+  {"name": "Badr-7", "position": 26.0},
+  {"name": "Badr-8", "position": 26.0}
+ ]}

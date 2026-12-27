@@ -1,0 +1,9 @@
+{
+	"about": "Test fixture for tests/test_positions.py.",
+	"operators": [
+		{"name": "SES", "fleet_url": "https://www.ses.com/", "checked": "2026-12-01", "object_prefixes": ["ASTRA"],
+			"satellites": [{"name": "Astra 1N", "position": 19.2}]},
+		{"name": "Eutelsat", "fleet_url": "https://www.eutelsat.com/", "checked": null, "object_prefixes": ["EUTELSAT"],
+			"satellites": [{"name": "Eutelsat Hotbird 13G", "position": 13.0, "uncertain": true}]}
+	]
+}

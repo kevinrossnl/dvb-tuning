@@ -1,0 +1,3715 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Jaa hakuja – vaihe 2/2: yhdistä GitHubiin"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Skannaa koodi puhelimella tai avaa %(url)s\n"
+"2. Kirjaudu GitHubiin (tai luo ilmainen tili) ja syötä yllä oleva "
+"koodi.\n"
+"3. Paina Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Miksi? Hakusi tulevat projektiin ehdotuksena omalla nimelläsi. Siksi "
+"vastaanottimen täytyy voida tehdä puolestasi kopio (fork) ja ehdotus."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Huomautus: GitHub antaa tälle yhdistämiselle kirjoitusoikeuden "
+"kaikkiin julkisiin tietovarastoihisi. Voit aina perua sen: github.com "
+"> Settings > Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Huom: GitHub antaa tälle yhteydelle kirjoitusoikeuden kaikkiin "
+"julkisiin repositorioihisi, myös niiden workflow-tiedostoihin (forkin "
+"pitämiseksi ajan tasalla). Voit perua sen milloin tahansa: github.com "
+"> Settings > Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Uusi satellites.xml eroaa paljon nyt käyttämästäsi (%(new)d "
+"transponderia %(old)d sijaan). Se voi olla virhe projektin listassa. "
+"Asennetaanko silti? Voit aina palata takaisin kohdasta '%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Ajastettu tehtävä on käynnissä; yritä myöhemmin uudelleen."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Tallennus on käynnissä; yritä uudelleen, kun se on valmis."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Sulje"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Asetukset puhelimella"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Lue koodi puhelimella (samassa verkossa kuin vastaanotin) tai avaa "
+"tämä osoite:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Täytä asetukset siellä ja paina Tallenna. Linkki toimii niin kauan "
+"kuin tämä näkymä on auki, enintään 10 minuuttia."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Linkki toimii yhdellä puhelimella ja yhdellä tallennuksella."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Ladataan satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Palautetaanko edellinen satellites.xml?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr ""
+"enigma2 lukee satellites.xml:n käyttöliittymän käynnistyessä. "
+"Käynnistetäänkö käyttöliittymä nyt uudelleen?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Poistetaanko käyttöoikeustunnus tästä vastaanottimesta? Lähetykset "
+"loppuvat, kunnes annat uuden. Peru se myös GitHubissa, jos se on "
+"voinut vuotaa."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Tunnus poistettiin."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Testataan yhteyttä ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Lähetetään ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Tehdäänkö valituille satelliiteille täysi haku nyt? Nykyinen kanava "
+"pysäytetään. Kanavalista tallennetaan ensin ja palautetaan haun "
+"jälkeen; tämä voi kestää monta minuuttia."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Tarkistetaanko valittujen satelliittien transponderit nyt? Nykyinen "
+"kanava pysäytetään tarkistuksen ajaksi; kanavalista ei muutu."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Yhdistä GitHubiin"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Tunnus TV:ssä"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Tunnus puhelimella"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Uusi %(file)s eroaa paljon nyt käyttämästäsi (%(new)d transponderia "
+"%(old)d sijaan). Se voi olla virhe projektin listassa. Asennetaanko "
+"silti? Voit aina palata takaisin kohdasta '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Uusi satellites.xml eroaa paljon nyt käyttämästäsi "
+"(%(missing)d/%(total)d sijaintia puuttuu). Se voi olla virhe "
+"projektin listassa. Asennetaanko silti? Voit aina palata takaisin "
+"kohdasta '%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Ladataanko boksin kanavalista (%(count)d transponderia, "
+"%(positions)s) vastaanottimena %(name)s?\n"
+"\n"
+"Se tulee julkiseksi pull requestissa kohteeseen %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Uutta"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "kyllä"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Itsetesti käynnissä ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Lisäosan versio: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Tiedot"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Ilmoita ongelmasta"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Skannaa koodi puhelimella. Sivu näyttää raportin sekä painikkeen, "
+"jolla avaat sen kanssa GitHub-issuen (GitHub-tili tarvitaan), ja "
+"painikkeen sen kopioimiseen. Raportissa ei ole tunnusta, "
+"IP-osoitteita eikä sarjanumeroita."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Lue koodi avataksesi GitHubiin uuden vikailmoituksen lyhyellä "
+"yhteenvedolla (GitHub-tili tarvitaan). Liitä ilmoitukseen koko "
+"raportti lisäosan puhelinsivulta (Testaa ja ilmoita ongelmasta). Se "
+"ei sisällä tunnusta, IP-osoitteita, isäntänimiä eikä sarjanumeroita."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Ei käynnistetty: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif kysyy vastaanottimen käyttäjätunnusta ja salasanaa."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Asetukset tallennettu puhelimesta (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Ei yhdistetty: jakaminen pysyy pois päältä."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Yhdistä uudelleen"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Poista tämän vastaanottimen yhteys"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Palauta"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Kyllä"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Ei"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Takaisin"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Tallennetaanko muutokset?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Asetukset tallennettu puhelimesta (otettu käyttöön)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr ""
+"Poistetaanko projektin satellites.xml, jotta vastaanottimen omaa "
+"käytetään taas?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Palautetaanko edellinen %(file)s?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr ""
+"enigma2 lukee %(files)s, kun GUI käynnistyy. Käynnistetäänkö GUI "
+"uudelleen nyt?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Asetussivu tarvitsee OpenWebifin, jota ei ole asennettu tai joka ei "
+"ole käynnissä tässä vastaanottimessa."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Uusi %(file)s eroaa paljon nyt käyttämästäsi (%(missing)d / %(total)d "
+"verkkoa puuttuu). Se voi olla virhe projektin listassa. Asennetaanko "
+"silti? Voit aina palata takaisin kohdasta '%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Kanavat: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "Myös kaapeli- tai antennitiedot: ne kertovat suunnilleen, missä asut."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Ladataanko viimeisin haku (%(when)s: %(count)d transponderia, "
+"%(positions)s) vastaanottimena %(name)s?\n"
+"\n"
+"Se tulee julkiseksi pull requestissa kohteeseen %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "ei"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "tuntematon"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Virittimille ei ole määritetty satelliitteja."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Viritystesti: mikä asema?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Viritetään %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Kaikki kunnossa (%(count)d tarkistusta)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Boksi: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Image: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Virittimet: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr ""
+"Otetaanko käyttöön Channel Lists Updaten verkkosivulla tehdyt "
+"muutokset?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Odotetaan puhelinta ... (%(time)s jäljellä)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Ei tallennettu: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Asetuksia on sillä välin muutettu puhelinsivulla. Tallennetaanko "
+"tämän näytön arvot silti?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Asetuksia on sillä välin muutettu puhelinsivulla. VIHREÄ kysyy ennen "
+"kuin ne korvataan."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr ""
+"Poistetaanko projektin %(file)s, jotta vastaanottimen omaa käytetään "
+"taas?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Tämä image ei osaa hakea; boksin lamedb5:n lähetys ja "
+"satellites.xml:n päivitys toimivat silti."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Ei ajastettua hakua"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Odotetaan GitHubia ... (%(time)s jäljellä)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Pyydetään koodia GitHubilta ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "virittimiä ei löytynyt"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "ei transpondereita satellites.xml-tiedostossa kohteelle %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Päivityksen jälkeinen itsetesti löysi ongelman."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request forkistani"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (vain repositorion ylläpitäjä)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Seuraava ajastettu haku: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Kirjautuminen GitHubilla: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Viritystesti (KELTAINEN) virittää enintään %(count)d lähetintä "
+"yhdestä sijainnista, vain vapaalla virittimellä."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Virhe: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Kirjautunut: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Kirjautuminen peruttu."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "moottori"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "viritintä ei voitu lukea: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "EPÄONNISTUI: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Itsetesti epäonnistui: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Viritin %(tuner)s: %(old)s jaettiin useaan alueeseen. Mitä niistä "
+"käytät?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Älä valitse; käytä %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Pitää satellites.xml:n, cables.xml:n ja terrestrial.xml:n ajan tasalla"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Pitää satellites.xml:n, cables.xml:n ja terrestrial.xml:n ajan "
+"tasalla; voit myös jakaa sen, mitä tämä vastaanotin löytää"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Ota kiinni ohitettu aika"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Aina"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "vain %(minutes)d min sisällä"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Oma asetus (katso asetustiedosto)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Tervetuloa! Pitääkö tämän lisäosan pitää vastaanottimesi listat ajan "
+"tasalla?\n"
+"\n"
+"Kyse on satelliittien ja taajuuksien listasta, jota kanavahaku "
+"käyttää (satellites.xml).\n"
+"• Kerran viikossa, kun vastaanotin on valmiustilassa. TV pysyy pois "
+"päältä.\n"
+"• Kanavasi ja suosikkisi pysyvät ennallaan.\n"
+"• Voit aina palata listaan, joka tuli laitteesi mukana."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Asetuksia ei voitu lukea. Lisäosa käyttää nyt oletusasetuksiaan.\n"
+"\n"
+"Vanha tiedosto säilytettiin: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Kyllä, pidä ajan tasalla"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Ei nyt"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"GitHub-kirjautuminen ei ole vielä käytettävissä. Käytä sen sijaan "
+"käyttöoikeustunnusta: fine-grained-tunnus vain omaan forkiisi (katso "
+"käyttöopas)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Tarkistetaan %(position)s: %(done)d/%(total)d transponderia, "
+"vastaanotettu %(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Täysi haku %(position)s: tähän mennessä löytyi %(services)d kanavaa."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Enintään %(minutes)d min jäljellä."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Tämän näytön sulkeminen pysäyttää haun."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr ""
+"Nämä tekstit ovat konekäännös; parannukset ovat tervetulleita "
+"GitHubissa."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Käyttöoikeustunnus asetettu"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Ei vielä yhdistetty GitHubiin: kirjaudu GitHubilla tai liitä "
+"käyttöoikeustunnus."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Kirjaudu GitHubilla koodilla/QR:llä"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Vain julkisille repositorioille: GitHub antaa kirjautumiselle "
+"kirjoitusoikeuden julkisiin repositorioihisi."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Tai liitä käyttöoikeustunnus"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Perinteinen tunnus: scope public_repo (repo yksityiselle "
+"repositoriolle), sekä workflow forkin automaattiseen päivitykseen. "
+"Tai fine-grained-tunnus vain forkillesi: Contents ja Pull requests "
+"luku ja kirjoitus."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Osallistumiset lähetetään pull requestina forkistasi."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Täytetään automaattisesti linkityksen jälkeen; tarvitaan vain, jos "
+"forkkisi on toisella tilillä."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Yhteisön repositorion haara, joka vastaanottaa pull requestisi; jätä "
+"ennalleen."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Haara, johon kirjoitetaan suoraan; vain repositorion ylläpitäjille."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Yhdistetty käyttäjänä %(login)s kirjautumalla"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Yhdistetty käyttäjänä %(login)s käyttöoikeustunnuksella"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Yhdistetty kirjautumalla"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• ja lähettää tuloksen projektiin ehdotuksena omalla nimelläsi.\n"
+"Julkista: GitHub-nimesi, vastaanottimen nimi ja maa, lautasten koot, "
+"vastaanotetut lähettimet ja niiden signaali.\n"
+"Ei koskaan: mitä katsot, tallenteet, suosikit, IP-osoitteesi."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Julkista myös: GitHub-tilisi numero ja virittimen nimi."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr ""
+"Julkista on myös se, mitä palveluntarjoajat lähettävät näistä "
+"lähettimistä."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Kokeilee myös taajuuksia, jotka palveluntarjoajat ilmoittavat ja "
+"joita ei vielä ole luettelossa."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"kokeilee myös taajuuksia, jotka palveluntarjoajat ilmoittavat ja "
+"joita ei vielä ole luettelossa"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Kehittäjille: muuta vain, jos tiedät mitä teet"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Lähetä myös kanavat"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Päivitä forkini automaattisesti"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Päällä: lisäosa pitää forkisi itse ajan tasalla (yhdistämisen "
+"pyytämällä \"workflow\"-oikeudella). Pois: kun forkisi on jäljessä, "
+"lisäosa pyytää sinua kerran painamaan Sync fork github.comissa."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"\"Päivitä forkkini automaattisesti\" on päällä. Sitä varten GitHubin on "
+"annettava tälle vastaanottimelle oikeus \"workflow\": yhdistetäänkö "
+"uudelleen nyt?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"kirjaudu uudelleen GitHubilla (tai anna tunnukselle oikeus "
+"\"workflow\"), jotta laajennus voi päivittää forkisi"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Ei lähetetty: forkisi on jäljessä. Projekti muutti jotain "
+"automaattisissa tarkistuksissaan. Kopiosi (fork) GitHubissa on siksi "
+"päivitettävä kerran. Vastaanotin ei saa tehdä sitä nyt itse."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Teen sen itse"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Tästä lähtien automaattisesti"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Myöhemmin"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Avaa forkisi GitHubissa (skannaa koodi):\n"
+"%(url)s\n"
+"Paina siellä \"Sync fork\".\n"
+"Paina sitten OK: Yritä uudelleen."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Yritä uudelleen"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Käyttöoikeustunnuksesi ei saa päivittää forkiasi: siltä puuttuu "
+"oikeus \"workflow\" (perinteinen tunnus: valitse workflow; "
+"fine-grained-tunnus: Workflows, luku ja kirjoitus). Tee "
+"github.comissa tunnus, jolla se on, ja lähetä se puhelimella."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "forkisi GitHubissa on jäljessä; paina siellä \"Sync fork\""
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Avaa forkisi GitHubissa"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Uusi käyttöoikeustunnus (oikeudella \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Paina siellä \"Sync fork\". Vastaanotin lähettää skannauksen uudelleen "
+"seuraavassa ajastetussa skannauksessa tai heti televisiossa "
+"painikkeella Lähetä nyt. Jos haluat tämän tapahtuvan automaattisesti: "
+"kytke Lisäasetukset-kohdasta \"Päivitä forkini automaattisesti\" päälle "
+"ja yhdistä uudelleen."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Kaapeli ja antenni (valinnainen)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Oletuksena pois. Palveluntarjoaja ja alue kertovat suunnilleen, missä "
+"asut, ja tulevat julkisiksi; paikkakuntaa ei lähetetä."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"tyhjä = kanavien yleisin palveluntarjoaja; enintään aluetaso, ei "
+"paikkakuntaa"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Lähetä myös ladattujen transponderien kanavat (nimet ja tunnisteet); "
+"ei mitään itse laitteesta."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"Tällä hakutavalla kaapelista tai antennista ei lähetetä mitään: täysi "
+"haku etsii vain satelliitteja."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Ymmärrän tämän ja haluan jakaa tiedot"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Maa"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Lautanen %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Moottorilautanen %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Valitse"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "yli 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "En tiedä"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Pakollinen: tämän lautasen koko (\"En tiedä\" käy myös). Se lähetetään "
+"hakujen mukana, jotta vastaanottimien signaaliarvoja voidaan verrata."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr ""
+"Valitse jokaisen lautasen koko: hakuja ei lähetetä ennen kuin se on "
+"valittu."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Lautaset"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Lautanen %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "%(count)d lautasta"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Millä lautasella kukin satelliitti on"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Jokaisen lautasen koko. Pakollinen; \"En tiedä\" käy myös."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Samalla numerolla olevat satelliitit ovat samalla lautasella. Muuta, "
+"jos vastaanotin arvasi väärin."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(valitse maa)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr ""
+"Valitse vastaanottimen maa: skannaukset lähetetään vasta, kun se on "
+"valittu."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Palauta edellinen satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Käytä taas vastaanottimen omaa listaa"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Päivitä myös %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Palauta edellinen %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Käytä taas vastaanottimen omaa %(file)s-tiedostoa"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Palauta oma %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Palautetaanko oma %(file)s (ensimmäistä päivitystä edeltävä)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"Oma %(file)s on palautettu; sitä käytetään käyttöliittymän "
+"uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Yhdistetty GitHub-kirjautumisella. Paina OK yhdistääksesi uudelleen "
+"tai poistaaksesi tämän vastaanottimen yhteyden."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Yhdistetty käyttöoikeustunnuksella. Paina OK yhdistääksesi uudelleen "
+"tai poistaaksesi tämän vastaanottimen yhteyden."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Ei vielä yhdistetty: paina OK yhdistääksesi vastaanottimen "
+"GitHub-tiliisi."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Kytke päälle: näet ensin tarkalleen, mitä tapahtuu ja mikä tulee "
+"julkiseksi, sitten yhdistät GitHub-tilisi (kerran)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "Pois kytkeminen lopettaa haut ja lähetykset; yhteys säilyy."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Tunnusta ei koskaan näytetä, vain pisteitä. Kirjoita se "
+"numeronäppäimillä tai USB-näppäimistöllä; helpompaa: Tunnus "
+"puhelimella."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Viikonpäivä, jona tämä tapahtuu."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr ""
+"Alkaa suunnilleen tähän aikaan, vain kun vastaanotin on "
+"valmiustilassa."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Ilmoita ongelmista"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"keskeneräinen: kaikkia sijainteja ei haettu; viimeisin täydellinen "
+"haku säilyy"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d lähetintä lukittuu vain pienellä marginaalilla tarvitun "
+"signaalin yli. Lautasen tarkempi suuntaus (tai isompi lautanen) "
+"auttaa ensin niitä:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "ja %(count)d muuta"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Tämän boksin oletus: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Kaikki satelliitit"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Omat sijaintini"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Näkyvä kaari %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Maat tiedostossa %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Ehdotus: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Kaikki maat"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Valitut maat"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Raja-alue"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr "Lähellä rajaa? Valitse \"Valitut maat\" ja rastita myös %(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "maata ei löytynyt"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Kaapelin hakulistat"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Lyhyt (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Laaja (kaikki hakulistat)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Toistaiseksi kaikki listat"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Joka %(day)s noin klo %(time)s, valmiustilassa:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Joka päivä noin klo %(time)s, valmiustilassa:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Vain kun käynnistät sen itse:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "vastaanotin tarkistaa tunnetut lähettimet (noin %(minutes)d min)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "vastaanotin hakee satelliitit kokonaan (enintään 45 min)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "vastaanotin ottaa kanavalistansa (ei hakua)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Jaa kaapelin transponderit ja kanavat"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Jaa antennin transponderit ja kanavat"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Kaapelioperaattori"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Antennialue tai -operaattori"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Jokaisen päivityksen jälkeen laajennus suorittaa itsetestinsä. Jos se "
+"löytää virheen, vastaanotin näyttää raportin kerran QR-koodin kanssa, "
+"jotta voit itse avata issuen GitHubissa. Mitään ei lähetetä "
+"automaattisesti."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Pitää satelliittilistan (ja kaapeli- tai antennilistan, jos sinulla "
+"on sellainen viritin) ajan tasalla. Tiliä ei tarvita."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Auta tekemään listasta parempi kaikille: vastaanotin lähettää "
+"vastaanottamansa lähettimet projektiin. Ilmainen GitHub-tili "
+"tarvitaan."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Tarkista, että kaikki toimii, tai tee raportti ilmoitusta varten."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Asetuksia, joita tarvitset tuskin koskaan."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"Valmiustilassa vastaanotin tarkistaa, onko uutta listaa. Sitten vain "
+"laitteen ohjelmisto käynnistyy uudelleen; TV pysyy pois päältä. "
+"Valitse Ei automaattisesti, jos teet kaiken itse."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Jos vastaanotin oli suunniteltuna aikana pois päältä tai varattu, "
+"päivitys tai haku tehdään myöhemmin. Valitse, kuinka kauan ajan "
+"jälkeen se vielä sallitaan."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Palaa projektin edelliseen listaan tai laitteesi mukana tulleeseen "
+"listaan."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Vastaanotin hakee itse suunnilleen valittuun aikaan, vain "
+"valmiustilassa. Ei automaattisesti: vain kun painat Hae nyt."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Valmiustilassa tehdyn päivityksen jälkeen televisio näyttää kerran, "
+"kymmenen sekunnin ajan vastaanottimen käynnistyksen jälkeen, mikä "
+"muuttui omilla satelliiteillasi ja alueillasi. Jos mikään ei "
+"muuttunut, ilmoitusta ei näy."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Mistä tiedosto tulee repositoriossa; jätä ennalleen."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Näyttää QR-koodin; täytä asetukset puhelimella."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Julkinen. 2–32 merkkiä: pienet kirjaimet, numerot ja -. Ei huoneen "
+"tai henkilön nimeä."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Julkinen. Missä vastaanotin on."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "Pois: haku jää vastaanottimeen, kunnes painat Lähetä nyt."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Yhteisön repositorio (omistaja/repo); jätä ennalleen."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Milloin vastaanotin hakee ja mitkä satelliitit."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Nopea: noin %(minutes)d minuuttia, kanavalistasi ei muutu. "
+"Perusteellinen: enintään 45 minuuttia, kanavalista palautetaan sen "
+"jälkeen. Ei hakua: lähettää laitteen kanavalistan."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Mitkä satelliitit haetaan."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Hakee myös sijainnit, joihin yltää vain moottori; lautanen kääntyy."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "ei valintaa = kaikki"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Sama aika ja samat tarkistukset kuin satelliittilistalla."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Mitä satelliitteja ja maita listat sisältävät: pienemmillä listoilla "
+"vanhempi vastaanotin käynnistyy nopeammin."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Virittimeen asetetut sijainnit ovat aina listassa."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Virittimeen asetettu alue tai palveluntarjoaja on aina listassa."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Lyhyt riittää useimmille vastaanottimille; laaja lisää kaikki brute "
+"force -hakulistat."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Asentaa kerran täydet listat uuden virittimen, alueen tai "
+"palveluntarjoajan asettamiseksi; seuraava päivitys käyttää taas "
+"valintaasi."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "vastaanottimen oma satellites.xml"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "tallennus alkoi"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "vastaanotin käynnistettiin"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "näkymä suljettiin"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "se ei valmistunut ajoissa"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Epäonnistui (tiedot itsetestissä)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "VAROITUS"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "VIRHE"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "INFO"
+
+#: layout.py:1396
+msgid "box"
+msgstr "laite"
+
+#: layout.py:1396
+msgid "image"
+msgstr "image"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "laajennus"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "virittimet"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "aikataulu"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "repositorio"
+
+#: layout.py:1398
+msgid "account"
+msgstr "tili"
+
+#: layout.py:1398
+msgid "space"
+msgstr "tallennustila"
+
+#: layout.py:1398
+msgid "state"
+msgstr "tila"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "signaali"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "syöte"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "kello"
+
+#: layout.py:1399
+msgid "security"
+msgstr "turvallisuus"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "kaapeli/maanpäällinen"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Päivitä listat"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Jaa hakuja"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Testaa ja ilmoita ongelmasta"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Lisäasetukset"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Milloin ja mitä"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Haettavat satelliitit"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Jaa kaapeli ja antenni"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Jaa hakuja – vaihe 1/2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Käyttöoikeustunnus"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Lautasen koko"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Satelliitit lautasittain"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Mitkä listat"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Pois"
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Päällä · ei yhdistetty"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Päällä"
+
+#: layout.py:401
+msgid "not linked"
+msgstr "ei yhdistetty"
+
+#: layout.py:402
+msgid "linked"
+msgstr "yhdistetty"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "virittimille ei ole määritetty satelliitteja"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "täysi haku, kanavalista palautetaan jälkeenpäin"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Avaa"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Tallenna"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Päivitä nyt"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Lähetä nyt"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Testaa yhteys"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Hae nyt"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Hyväksy, jatka"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Itsetesti"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Viritystesti"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Raportti"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "yhteisön satellites.xml"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "oma satellites.xml kansiossa /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: oma tiedosto hakemistossa /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Viimeisin haku: ei koskaan"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Viimeisin lähetys: ei koskaan"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Viimeisin haku: %(when)s, epäonnistui"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Viimeisin lähetys: %(when)s, epäonnistui"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "lähetetty"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Viimeisin lähetys: %(when)s, %(count)d transponderia, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Automaattista päivitystä ei ole ajastettu"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Seuraava automaattinen päivitys: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "tallennus on käynnissä"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "vastaanottimen flash-muistissa ei ole tilaa"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "vastaanottimen flash-muisti on vain luku -tilassa"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"repositoriota ei löydy tai se on yksityinen (ilman "
+"käyttöoikeustunnusta voi lukea vain julkista repositoriota)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "käyttöoikeustunnusta ei hyväksytty (401): tarkista se asetuksista"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"vastaanottimen kello on väärässä: aseta aika (aikapalvelin) imagen "
+"asetuksista"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"GitHubin raja tälle internetyhteydelle tuli täyteen; yritetään "
+"myöhemmin uudelleen"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHubissa on ongelma (palvelinvirhe); yritetään myöhemmin uudelleen"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "palvelimeen ei saada yhteyttä: tarkista verkkoyhteys"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "päivitys tai lataus on jo käynnissä; yritä myöhemmin uudelleen"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "ei asennettu: eroaa paljon käytössä olevasta tiedostosta"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "ei asennettu: eroaa paljon käytössä olevasta satellites.xml:stä"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "ladattu jo tänään (enintään kerran päivässä vastaanotinta kohden)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "ei ladattavia satelliittitranspondereita; suorita ensin haku"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "jakamisen asetukset eivät ole täydelliset"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "ei vapaata viritintä"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "toinen tehtävä on käynnissä; yritä myöhemmin uudelleen"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml on jo ajan tasalla"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr ""
+"Edellinen satellites.xml on palautettu; se on käytössä "
+"käyttöliittymän uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr ""
+"Vastaanottimen oma satellites.xml on taas käytössä GUI:n "
+"uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "Projektin lista voi olla nyt virheellinen; odota seuraavaa versiota."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr "Tarkista yhteys GitHubiin (Jaa hakuja > GitHub) tai yhdistä uudelleen."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Tarkista vastaanottimen verkkoyhteys."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Vapauta tilaa vastaanottimesta."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Lisäosan päivitykset eivät tule ohjelmistopäivityksen mukana: asenna "
+"lisäosa uudelleen projektin syötteestä."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Päivitä satellites.xml tai käytä taas vastaanottimen omaa tiedostoa."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Tästä imagesta puuttuu osa, jota haku tarvitsee; satellites.xml:n "
+"päivitys toimii silti."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr ""
+"Käynnistä käyttöliittymä uudelleen tai odota uudelleenkäynnistystä "
+"valmiustilassa."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Tarkista vastaanottimen viritinasetukset."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Ei automaattisesti"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Viikoittain"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Päivittäin"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Nopea: tunnetut lähettimet"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Perusteellinen: täysi haku"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Ei hakua: laitteen kanavalista"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Päällä · viikoittain"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Päällä · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "kaikki %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d / %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Automaattinen haku"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Haun tyyppi"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Vastaanottimen nimi"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "yhteisön satellites.xml, %(count)d satelliittia (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: viimeisin päivitys epäonnistui (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: uusi tiedosto seuraavan GUI:n uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: vastaanottimen oma tiedosto"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: yhteisön tiedosto, %(count)d transponderia (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Viimeisin haku: %(when)s, %(count)d transponderia"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Viimeisin lähetys: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Nopea haku: %(count)d %(what)s-taajuus ohitettiin, virittimen asetus "
+"on %(type)s"
+msgstr[1] ""
+"Nopea haku: %(count)d %(what)s-taajuutta ohitettiin, virittimen "
+"asetus on %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Nopea haku: %(count)d DVB-T2-taajuus ohitettiin, virittimessä ei ole "
+"DVB-T2:ta"
+msgstr[1] ""
+"Nopea haku: %(count)d DVB-T2-taajuutta ohitettiin, virittimessä ei "
+"ole DVB-T2:ta"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Ei vielä päivitetty; seuraava tarkistus: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "ajastin alkaa %(time)s, haun tarvitseman ajan sisällä"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr ""
+"repositoriota tai tiedostoa ei löydy, tai tunnus ei voi lukea sitä "
+"(404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "keskeytetty: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Asennettu: %(satellites)d satelliittia, %(transponders)d transponderia"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr ""
+"%(file)s asennettu: %(networks)d verkkoa, %(transponders)d "
+"transponderia"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s on jo ajan tasalla"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"Edellinen %(file)s on palautettu; sitä käytetään GUI:n "
+"uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr ""
+"Vastaanottimen oma %(file)s on taas käytössä GUI:n "
+"uudelleenkäynnistyksen jälkeen"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Ladattu: pull request avattu"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Ladattu: pull request päivitetty"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Ladattu: avaa pull request kerran GitHubissa"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Ladattu: %(count)d transponderia"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Haku valmis: %(found)d/%(total)d transponderia vastaanotettu, "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Täysi haku valmis: %(found)d transponderia, %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Valmis."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Epäonnistui: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Satelliitit"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Päällä · päivittäin"
+
+#: layout.py:408
+msgid "quick"
+msgstr "nopea"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "perusteellinen"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "ei hakua"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Automaattinen päivitys"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Näytä uutuudet päivityksen jälkeen"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Lähetä heti haun jälkeen"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Hae myös moottorin takaa"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Ylävirran repositorio"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Lähetystila"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Lähde (haara:polku)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "päällä"
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Käytössä nyt: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: viimeisin päivitys epäonnistui (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Viimeisin lähetys: %(when)s, ei lähetetty: forkisi on jäljessä"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Viimeisin haku: %(when)s, valmis"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "ei muutoksia"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request avattu"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request päivitetty"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "avaa pull request GitHubissa"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Jakaminen on pois: mitään ei haeta eikä lähetetä."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Jakaminen on pois: mitään ei haeta."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d varoitus"
+msgstr[1] "%(count)d varoitusta"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d virhe"
+msgstr[1] "%(count)d virhettä"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "nopea haku ei ole käytettävissä tässä imagessa"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "täysi haku ei ole käytettävissä tässä imagessa"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "GUI:n uudelleenkäynnistys ei ole käytettävissä tässä imagessa"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Ei muutoksia: repositoriossa on jo nämä %(count)d transponderia"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Muut"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Huomio: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Päivä"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Aika"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Forkin omistaja"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request haaraan"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Haara"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr ""
+"Seuraavan uudelleenkäynnistyksen jälkeen: %(file)s "
+"(uudelleenkäynnistys %(when)s tai sinä)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Seuraavan uudelleenkäynnistyksen jälkeen: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "VIRHE: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Uutta (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "taajuus"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "symbolinopeus"
+
+#: changes.py:104
+msgid "system"
+msgstr "järjestelmä"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "modulaatio"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "kaistanleveys"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "konstellaatio"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "koodisuhde"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "suojaväli"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "lähetystila"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "hierarkia"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "inversio"
+
+#: changes.py:105
+msgid "lines"
+msgstr "rivit"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Uusi: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Poistettu: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Muutettu: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "ei muutoksia"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: %(added)d transponderi lisätty, %(removed)d poistettu"
+msgstr[1] "%(file)s: %(added)d transponderia lisätty, %(removed)d poistettu"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Muutokset omilla satelliiteillasi ja alueillasi:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Poistettu tiedostosta %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Nimetty uudelleen (oli %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"korvaa vastaanottimen oman satellites.xml:n (%(satellites)d "
+"satelliittia, %(transponders)d transponderia)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Satelliittiluettelon uusin versio: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "Tämän version muutoksista ei tiedetä mitään."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s korvaa vastaanottimen oman tiedoston (%(networks)d verkkoa, "
+"%(transponders)d transponderia)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "%(count)d lisätty"
+msgstr[1] "%(count)d lisätty"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "%(count)d poistettu"
+msgstr[1] "%(count)d poistettu"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "%(count)d muutettu"
+msgstr[1] "%(count)d muutettu"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "satelliitit: uusia %(new)d, poistettu %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"transponderit: uusia %(new)d, poistettu %(removed)d, muutettu "
+"%(changed)d, satelliitteja: %(satellites)d"
+msgstr[1] ""
+"transponderit: uusia %(new)d, poistettu %(removed)d, muutettu "
+"%(changed)d, satelliitteja: %(satellites)d"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: luettelo noudattaa nyt maavalintaasi"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Ilman OpenWebif-salasanaa kuka tahansa verkossasi voi ohjata tätä "
+"vastaanotinta täysin, myös tätä sivua; television kysymys estää "
+"virheet, ei hyökkäyksiä."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "Tätä nimeä ei tunneta täällä: avaa sivu vastaanottimen IP-osoitteella."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr ""
+"Mitään ei ole vielä tallennettu: paina Tallenna säilyttääksesi nämä "
+"asetukset."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Testattu tallennetulla tilillä ja tietovarastolla; niiden muutokset "
+"otetaan käyttöön vasta Tallenna-painalluksen ja television "
+"Kyllä-vastauksen jälkeen."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr ""
+"asetuksia on muutettu sillä välin; tämä sivu näyttää ne sellaisina "
+"kuin ne ovat nyt"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"tallennettu käyttöoikeustunnus poistettiin, koska ylävirran "
+"repositorio vaihtui; anna tunnus uutta varten"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "käyttöoikeustunnus puuttuu vielä"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "anna käyttöoikeustunnus uudelleen"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Ehdotus, all tai maakoodit kuten nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Käyttäjätunnuksesi (forkin omistaja)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "ikkunan on oltava 0–%(max)d minuuttia"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"Tältä sivulta %(signin)s vaatii OpenWebifin tunnistautumisen; aloita "
+"se sen sijaan televisiossa."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Kirjaudu GitHubilla"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "maan on oltava %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "tuntematon aikataulu"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "tuntematon hakutyyppi"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "tuntematon päivä"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "ajan on oltava HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "tuntematon satellites.xml-aikataulu"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "satellites.xml-lähteen on oltava haara:polku"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(tyhjä)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Tätä sivua ei ole salattu: käytä sitä vain omassa verkossasi."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Kopioi alla oleva raportti uuteen vikailmoitukseen tai avaa ilmoitus "
+"valmiiksi täytetyllä raportilla (GitHub-tili tarvitaan)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Avaa GitHub-issue tällä raportilla"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Kopioi raportti"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr "Raportti on liian pitkä linkkiin: kopioi se ensin ja liitä se issueen."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Vahvistettu televisiossa ja otettu käyttöön."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Hylätty televisiossa; mitään ei muutettu."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Ei vahvistettu ajoissa; mitään ei muutettu."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Peruttu; mitään ei muutettu."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Odota minuutti ennen kuin suoritat sen uudelleen."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Odottaa vahvistusta televisiossa: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Tallennettu. Odottaa vahvistusta televisiossa: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "arvot eivät saa sisältää rivinvaihtoja tai ohjausmerkkejä"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: sallittu on %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "tuntematon lautasen numero"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "käyttöoikeustunnuksen on oltava yksi rivi ilman välilyöntejä"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "kirjauduttu käyttäjänä %(login)s; tunnus on tallennettu"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Päivä (viikoittain)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Tunnus tallennetaan vastaanottimeen; kuka tahansa, jolla on "
+"root-oikeudet vastaanottimeen, voi lukea sen. Anna sille "
+"mahdollisimman vähän oikeuksia ja peru se GitHubissa, kun lopetat."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Suorittaa lisäosan itsetestin ja tekee raportin GitHub-vikailmoitusta "
+"varten (ei tunnusta, IP-osoitteita, isäntänimiä eikä sarjanumeroita)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Itsetesti ja raportti"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Unohda tunnus"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Kopioitu."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr ""
+"Tila: muutokset otetaan käyttöön heti (OpenWebifin tunnistautuminen "
+"on päällä)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr ""
+"Tila: muutokset otetaan käyttöön heti (QR-koodinäyttö on auki "
+"televisiossa)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Tila: vahvista televisiossa. Tilin, tietovaraston ja "
+"satellites.xml-lähteen muutokset sekä kaikki, mikä saa vastaanottimen "
+"hakemaan tai lähettämään enemmän, otetaan käyttöön vasta "
+"Kyllä-vastauksen jälkeen televisiossa; muut muutokset heti."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Kytke OpenWebifin tunnistautuminen päälle, niin nämä muutokset "
+"otetaan käyttöön ilman vahvistusta televisiossa."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Odottaa Kyllä-vastausta televisiossa (%(minutes)d min jäljellä)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Katso televisiota ja valitse Kyllä."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr ""
+"Vastaanotin on valmiustilassa: kysymys näkyy, kun televisio kytketään "
+"päälle."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Tämä sivu päivittyy itsestään."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Asetukset"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Tämä lomake on vanhentunut tai tulee toiselta sivulta. Lataa sivu "
+"uudelleen ja yritä uudestaan."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Ei testattu: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Tallennettu."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "tuntematon lautasen koko"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "käytä auto, all tai maakoodeja kuten nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Mikä tunnus?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Avaa tämä sivu ja anna alla oleva koodi:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Itsetesti ei ole käytettävissä täällä."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Kirjautuminen GitHubilla ei ole käytettävissä."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Tämä linkki ei enää toimi; avaa QR-koodinäkymä TV:ssä uudelleen "
+"muuttaaksesi lisää."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "uusi tunnus"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "poistetaan"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "tuntematon satelliittivalinta"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Odotetaan GitHubia (%(minutes)d min jäljellä) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Tätä linkkiä on jo käytetty."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Ei poistettu: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "ma"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "ti"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "ke"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "to"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "pe"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "la"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "su"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "maanantai"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "tiistai"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "keskiviikko"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "torstai"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "perjantai"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "lauantai"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "sunnuntai"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; seuraava mahdollisuus: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s ei ole käytettävissä tässä imagessa (puuttuu: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: pois"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "päivittäin klo %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "viikoittain %(day)s klo %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "vain %(minutes)d minuutin sisällä ajankohdasta"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "väliin jäänyt ajankohta otetaan kiinni heti kun mahdollista"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "epäonnistui"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "aikakatkaisu"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "nopea haku"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "täysi haku"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "käyttöliittymän uudelleenkäynnistys"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"ei lukitusta kohteessa %(position)s (kokeiltu: %(tried)s); haku "
+"valmiustilassa voi silti onnistua"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "yläkaista"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "alakaista"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"viritin %(tuner)s (suora TV) on lukittunut taajuudelle %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"ei vapaata viritintä kohteelle %(position)s; suoraa TV:tä ei "
+"keskeytetä, yritä uudelleen valmiustilassa tai toisella kanavalla"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"viritin %(tuner)s on lukittunut taajuudelle %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"kaapeli on suoran TV:n käytössä (%(live)s); yritä uudelleen "
+"valmiustilassa"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Viritin %(tuner)s: alueen tai palveluntarjoajan %(old)s nimi on nyt "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Viritin %(tuner)s: %(old)s ei ole tässä luettelossa; nyt käytetään "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", %(networks)d palveluntarjoajaa, %(transponders)d transponderia"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", %(networks)d aluetta, %(transponders)d transponderia"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", %(networks)d listaa, %(transponders)d transponderia"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s ladattu ja tarkistettu SHA256SUMS-tiedostoa vasten: "
+"%(networks)d palveluntarjoajaa, %(transponders)d transponderia"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s ladattu ja tarkistettu SHA256SUMS-tiedostoa vasten: "
+"%(networks)d aluetta, %(transponders)d transponderia"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s ladattu ja tarkistettu SHA256SUMS-tiedostoa vasten: "
+"%(networks)d listaa, %(transponders)d transponderia"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Viritin %(tuner)s: %(old)s ei ole luettelossa. Valitse alue tai "
+"palveluntarjoaja uudelleen virittimen asetuksissa."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Viritin %(tuner)s: aluetta ei ole vielä valittu. Ehdotus: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 lukee %(path)s (tämän projektin tiedosto), luotu "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 lukee %(path)s (imagen tiedosto), luotu %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "paikka tuntematon"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "paikka 0 (juuri-image)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "paikka %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", %(positions)d sijaintia, %(transponders)d transponderia"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "viimeisin haku"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "viimeisin lähetys"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "viimeisin satellites.xml-päivitys"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "viimeisin cables.xml-päivitys"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "viimeisin terrestrial.xml-päivitys"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "viimeisin atsc.xml-päivitys"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s EPÄONNISTUI - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "ei mitään"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "versio %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg jättää syötteiden varmenteen tarkistuksen wgetille, "
+"eikä tämä wget ehkä tee sitä (GNU Wget tekee)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"haku on päällä, mutta yhdellekään virittimelle ei ole asetettu "
+"satelliittia, joten jokainen haku pysähtyy heti: määritä virittimet "
+"kohdassa Valikko > Asetukset > Kanavahaku > Virittimen asetukset, tai "
+"valitse lähteeksi ”Ei hakua: laitteen kanavalista”"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml ladattu, %(size)d kt"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"lataus läpäisee tarkistukset: %(satellites)d satelliittia, "
+"%(transponders)d transponderia"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "satellites.xml-päivitys"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "seuraavassa ikkunassa (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "heti kun vastaanotin sallii"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebifillä ei ole salasanaa, vaikka käyttöoikeustunnus on "
+"asetettu: kuka tahansa verkossasi voi ohjata tätä vastaanotinta, "
+"muuttaa sen asetuksia ja vastata sen kysymyksiin televisiossa; ota "
+"todennus käyttöön OpenWebifissä (Asetukset, Ota HTTP-todennus "
+"käyttöön) ja aseta root-salasana (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "malli tuntematon (ei %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "image tuntematon"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (tarvitaan %(minimum)s tai uudempi)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "%(ours)s tai %(image)s ei ole olemassa"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: %(free)d Mt vapaana"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"%(path)s puuttuu: laajennuksen päivitykset eivät tule imagen "
+"ohjelmistopäivityksen mukana"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s:ssa ei ole src-riviä"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"”%(setting)s” on päällä, mutta yhdellekään virittimelle ei ole "
+"asetettu satelliittia, joten jokainen haku pysähtyy heti: määritä "
+"virittimet kohdassa Valikko > Asetukset > Kanavahaku > Virittimen "
+"asetukset"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (ilman tunnusta voi lukea vain julkista repositoriota)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "lataus poikkeaa paljon laitteen tiedostosta: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "yhteystesti"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "haku"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"uusi satellites.xml on asennettu mutta ei vielä käytössä: "
+"käyttöliittymä käynnistyy uudelleen valmiustilassa %(when)s, tai "
+"käynnistä se itse uudelleen"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif kysyy salasanaa"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "hakujen jakaminen on pois päältä: tiliä ei tarvita"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "%(ours)s tai %(image)s ei ole luettavissa"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: ei koskaan"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"vähän marginaalia viimeisimmässä haussa (dB yli tarvittavan SNR:n): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr "%(file)s: lataus poikkeaa paljon laitteen tiedostosta: %(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "lataus hylättäisiin: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " ja %(count)d lisää"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Suurin osa tästä liitännäisestä on vielä englanniksi: kielesi "
+"kielipakettia ei ole asennettu.\n"
+"\n"
+"Asennetaanko se nyt? Vastaanotin tarvitsee siihen internetyhteyden."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Asenna kielipaketti"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Liitännäinen on enimmäkseen englanniksi, kunnes asennat kielesi "
+"kielipaketin."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Asennetaan kielipakettia..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Kielipaketti on asennettu. Liitännäinen on nyt omalla kielelläsi."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Kielipakettia ei voitu asentaa. Tarkista vastaanottimen "
+"internetyhteys ja yritä myöhemmin uudelleen: \"%(line)s\"."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Jaetaanko kaapeli- tai antennitiedot?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Nämä tulevat julkisiksi GitHubissa: tilisi, maasi ja "
+"kaapelioperaattorisi tai lähetysalueesi. Niistä muut voivat päätellä "
+"suunnilleen, missä asut. Ne jäävät historiaan, vaikka lopettaisit "
+"myöhemmin."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"forkkaa ensin %(upstream)s github.comissa (Fork-painike), anna "
+"tunnukselle pääsy siihen forkkiin (fine-grained-tunnus: Contents ja "
+"Pull requests luku ja kirjoitus, vain siihen repositorioon) ja yritä "
+"uudelleen"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "kaksikirjaiminen ISO 3166-1 -maakoodi, esimerkiksi NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"perinteinen tunnus: scope workflow; fine-grained-tunnus: Workflows "
+"luku ja kirjoitus; Kirjaudu GitHubilla: kirjaudu uudelleen "
+"käyttöönoton jälkeen"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"käyttötunnus ei kelpaa (siinä on välilyönti, rivinvaihto tai muu "
+"merkki, jota tunnuksessa ei koskaan ole): anna se uudelleen"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 kirjainta, numeroa, välilyöntiä ja . & + ' ( ) -, alkaen "
+"kirjaimella tai numerolla"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"GitHubin client_id:tä ei ole asetettu: device flow -toiminnon "
+"OAuth-sovellusta ei ole vielä rekisteröity (aseta github_client_id "
+"asetuksissa, katso README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "upstream-repositorio (omistaja/repo) tarvitaan"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr ""
+"omistaja ja repositorio eivät saa sisältää kauttaviivoja tai "
+"välilyöntejä"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "tilan on oltava pr tai direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"vastaanottimen nimen on oltava 2–32 pientä kirjainta, numeroa tai "
+"'-', alkaen kirjaimella tai numerolla"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "vastaanottimen maata ei ole valittu: valitse se (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "lautasen on oltava koko kuten 80cm tai 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr "yhden lautasen kokoa ei ole valittu: valitse se kohdassa Jaa hakuja"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "käyttöoikeustunnus puuttuu"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"palvelin ei hyväksynyt käyttöoikeustunnusta (401)%(more)s. Tarkista "
+"tunnus asetuksista."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"pääsy estetty (403)%(more)s: tunnus tarvitsee kirjoitusoikeuden "
+"kohteeseen %(repo)s (fine-grained-tunnus, jossa Contents (ja Pull "
+"requests) luku ja kirjoitus)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"ei löydy (404)%(more)s: tarkista omistaja ja repositorio sekä se, "
+"että tunnus näkee kohteen %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"ristiriita (409)%(more)s: tiedosto tai haara muuttui latauksen "
+"aikana, yritä uudelleen."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "palvelin hylkäsi pyynnön (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "ei yhteyttä kohteeseen %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "haara puuttuu"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "haaran nimi ei kelpaa"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr ""
+"käyttöoikeustunnus puuttuu (anna tunnus tai tallenna se tiedostoon "
+"%(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "tunnuksen käyttäjänimeä ei voitu lukea; aseta fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "fine-grained-tunnus"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "tunnus"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"tunnuksella ei ole workflow-oikeutta: forkin automaattinen päivitys "
+"ei ole mahdollista; kun forkkisi on jäljessä, laajennus pyytää sinua "
+"kerran painamaan Sync fork github.comissa"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub hylkäsi kirjautumisen: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub ei aloittanut kirjautumista (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "odottamaton vastaus GitHubilta (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "asetukset ovat puutteelliset: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: ei tiedetä, saako se muuttaa workflow-tiedostoja (GitHub ei "
+"kerro sitä); Päivitä forkkini automaattisesti on pois: kun forkkisi "
+"on jäljessä, laajennus pyytää sinua kerran painamaan Sync fork "
+"github.comissa"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"tunnuksella on workflow-oikeus: laajennus voi päivittää forkkisi itse "
+"(Päivitä forkkini automaattisesti on pois, joten se ei tee sitä)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Päivitä forkkini automaattisesti on päällä, mutta tunnuksella ei ole "
+"workflow-oikeutta: GitHub kieltäytyy päivittämästä forkkiasi, kun "
+"workflow-tiedostot ovat muuttuneet upstreamissa. Anna tunnukselle "
+"tämä oikeus (%(hint)s) tai kytke asetus pois ja paina pyydettäessä "
+"Sync fork github.comissa"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow ei ole käytössä GitHub OAuth -sovelluksessa (valitse "
+"\"Enable Device Flow\" sen asetuksista)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr ""
+"GitHub ei aloittanut kirjautumista (HTTP %(status)s) - tarkista "
+"github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "kirjautuminen peruttu"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "koodi on vanhentunut; aloita kirjautuminen uudelleen"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "kirjautuminen hylättiin GitHubissa"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow ei ole käytössä GitHub OAuth -sovelluksessa"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "tunnus hyväksytty (käyttäjä %(user)s, merkitään osallistujaksi)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s löytyi (oletushaara %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s löytyi (oletushaara tuntematon)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: ei tiedetä, saako se muuttaa workflow-tiedostoja (GitHub ei "
+"kerro sitä); Päivitä forkkini automaattisesti on päällä: laajennus "
+"yrittää ja pyytää Sync fork github.comissa, jos GitHub kieltäytyy"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "tunnuksella on workflow-oikeus: laajennus voi päivittää forkkisi itse"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"lataukset menevät forkin haaraan %(branch)s, pull requestilla "
+"kohteeseen %(repo)s %(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "forkkia %(fork)s ei vielä ole; ensimmäinen lataus luo sen"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"fine-grained-tunnus: GitHub ei anna sen avata pull requestia "
+"upstream-repositoriossa; ensimmäisen latauksen jälkeen tulos antaa "
+"linkin, jolla sen voi avata kerran GitHubissa, myöhemmät lataukset "
+"päivittävät sitä"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "kirjoitusoikeus"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "kirjoitusoikeutta ei voitu tarkistaa; ensimmäinen lataus näyttää sen"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "haara %(branch)s on olemassa"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr ""
+"haaraa %(branch)s ei vielä ole; ensimmäinen lataus luo sen haarasta "
+"%(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (tunnuksen käyttäjä tarvitaan osallistujaksi)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "tunnus kuuluu kohteen %(repo)s omistajalle: käytä tilaa direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "ei forkkia %(fork)s (tai tunnuksella ei ole siihen pääsyä): %(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "forkki %(fork)s löytyi"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"tunnus voi lukea kohdetta %(repo)s mutta ei kirjoittaa siihen (tila "
+"direct on ylläpitäjälle; käytä tilaa pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s on olemassa, mutta se ei ole kohteen %(repo)s forkki"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "haara %(branch)s on olemassa forkissa"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "haaraa %(branch)s ei vielä ole forkissa"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "oletushaara"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"tunnus ei voi kirjoittaa forkkiin %(fork)s (se tarvitsee siellä "
+"Contents luku ja kirjoitus)"

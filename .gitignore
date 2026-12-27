@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+/out/
+/published-code/
+/approval/
+/_site/
+/sqljs/
+/open/
+/sources-cache/
+*.zip
+*.mo
+/raw-cache/
+/.coverage
+/.coverage.*
+/coverage.json
+/coverage-html/

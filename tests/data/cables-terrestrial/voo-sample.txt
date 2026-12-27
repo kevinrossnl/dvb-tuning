@@ -1,0 +1,95 @@
+
+
+
+                                     6
+
+                                                                            FRANÇAIS
+6   Entrez ou validez les paramètres suivants:
+      Antenne:                Câble
+
+      Type de recherche:      Numérique
+
+      Sélection opérateur,
+      fournisseur de          Autres
+      services:
+
+      Mode de recherche:      Rapide
+
+      Réseau:                 Réseau:                  Manuel
+                                                       Votre ID réseau
+                              ID réseau:
+                                                       (voir étape 1)
+
+                              Fréquence (KHz):         330000
+                              Modulation (QAM):        64
+                              Taux de symbole KS/s:    6875
+
+
+
+7   Appuyez sur la touche Enregistrer ou Suivant selon votre téléviseur.
+
+
+
+8   Sélectionnez Recherche pour lancer la recherche.
+
+
+
+9   Quand la recherche des chaînes est finie, sélectionnez Fermer
+    et appuyez sur la touche OK de votre télécommande.
+
+
+10 Passez à l’Etape 3:
+    Insérez la carte TV numérique à l’arrière de votre TV (en page 17).
+
+
+
+
+                                        7
+
+ÉTAPE 2A > RECHERCHEZ LES CHAÎNES NUMÉRIQUES
+
+
+
+ !      Retrouvez les explications en vidéo ici
+
+
+
+
+1    Appuyez sur la touche Home ou Menu de votre télécommande.
+
+
+
+2    Accédez au menu Réglages puis
+     choisissez Réglage numérique ou
+     Réglagle de Chaînes.
+
+
+
+
+3    Choisissez Recherche auto des chaînes numériques ou Mémo
+     numérique Auto et confirmez à l’aide de la télécommande.
+
+
+
+
+4    Choisissez Câble ou Câble (DVB-C) puis appuyez sur la touche OK de
+     la télécommande.
+
+
+                          Sur certains téléviseurs, si vous ne pouvez pas choisir
+                          Câble, il faut changer le pays. Nous vous conseillons de
+                          choisir par défaut Suisse ou Autriche.
+
+5    Choisissez Opérateur Autres et appuyez sur la touche OK de la
+     télécommande.
+
+
+
+                                         8
+
+                                                                          FRANÇAIS
+6   Entrez les valeurs suivantes:
+      Type:                Rapide
+
+      Fréquence:           Manuelle
+

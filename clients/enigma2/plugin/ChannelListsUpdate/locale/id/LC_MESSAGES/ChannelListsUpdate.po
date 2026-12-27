@@ -1,0 +1,3664 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Sumbangkan pindaian – langkah 2 dari 2: tautkan ke GitHub"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Pindai kode dengan ponsel atau buka %(url)s\n"
+"2. Masuk ke GitHub (atau buat akun gratis) dan masukkan kode di atas.\n"
+"3. Tekan Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Mengapa? Pindaian Anda masuk ke proyek sebagai usulan atas nama Anda. "
+"Untuk itu receiver harus bisa membuat salinan (fork) dan usulan untuk "
+"Anda."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Catatan: GitHub memberi tautan ini akses tulis ke semua repositori "
+"publik Anda. Anda selalu dapat mencabutnya: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Perhatian: GitHub memberi tautan ini akses tulis ke semua repositori "
+"publik Anda, juga ke berkas workflow-nya (agar fork tetap mutakhir). "
+"Anda bisa mencabutnya kapan saja: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"satellites.xml baru sangat berbeda dari yang Anda gunakan sekarang "
+"(%(new)d transponder, bukan %(old)d). Ini mungkin kesalahan dalam "
+"daftar proyek. Tetap pasang? Anda selalu bisa kembali dengan "
+"'%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Tugas terjadwal sedang berjalan; coba lagi nanti."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Rekaman sedang berlangsung; coba lagi setelah selesai."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Tutup"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Atur dari ponsel"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Pindai kode dengan ponsel (di jaringan yang sama dengan receiver) "
+"atau buka alamat ini:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Isi pengaturan di sana lalu tekan Simpan. Tautan berfungsi selama "
+"layar ini terbuka, paling lama 10 menit."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Tautan berlaku untuk satu ponsel dan satu kali simpan."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Mengunduh satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Kembalikan satellites.xml sebelumnya?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr ""
+"enigma2 membaca satellites.xml saat GUI dimulai. Mulai ulang GUI "
+"sekarang?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Hapus token akses dari receiver ini? Unggahan berhenti sampai Anda "
+"memasukkan yang baru. Cabut juga di GitHub jika mungkin bocor."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Token telah dihapus."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Menguji koneksi ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Mengunggah ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Jalankan pemindaian penuh satelit terpilih sekarang? Saluran yang "
+"sedang diputar dihentikan. Daftar saluran dicadangkan dulu dan "
+"dipulihkan setelah pemindaian; ini bisa memakan banyak menit."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Periksa transponder satelit terpilih sekarang? Saluran yang sedang "
+"diputar dihentikan selama pemeriksaan; daftar saluran tidak berubah."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Tautkan ke GitHub"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Token di TV"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Token lewat ponsel"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"%(file)s baru sangat berbeda dari yang Anda gunakan sekarang (%(new)d "
+"transponder, bukan %(old)d). Ini mungkin kesalahan dalam daftar "
+"proyek. Tetap pasang? Anda selalu bisa kembali dengan '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"satellites.xml baru sangat berbeda dari yang Anda gunakan sekarang "
+"(%(missing)d dari %(total)d posisi hilang). Ini mungkin kesalahan "
+"dalam daftar proyek. Tetap pasang? Anda selalu bisa kembali dengan "
+"'%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Unggah daftar saluran receiver (%(count)d transponder pada "
+"%(positions)s) sebagai receiver %(name)s?\n"
+"\n"
+"Daftar itu menjadi publik dalam pull request ke %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Yang baru"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "ya"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Menjalankan uji mandiri ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Versi plugin: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Detail"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Laporkan masalah"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Pindai kode dengan ponsel Anda. Halaman menampilkan laporan dengan "
+"tombol untuk membuka issue GitHub dengannya (perlu akun GitHub) dan "
+"tombol untuk menyalinnya. Laporan tidak berisi token, alamat IP, atau "
+"nomor seri."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Pindai kode untuk membuka issue baru di GitHub dengan ringkasan "
+"singkat (perlu akun GitHub). Tempelkan laporan lengkap dari halaman "
+"ponsel plugin (Uji dan laporkan masalah) ke issue. Laporan tidak "
+"berisi token, alamat IP, nama host, atau nomor seri."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Tidak dimulai: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif meminta nama pengguna dan kata sandi receiver."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Pengaturan disimpan dari ponsel (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Tidak tertaut: sumbangan tetap mati."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Tautkan lagi"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Hapus tautan receiver ini"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Pulihkan"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Ya"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Tidak"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Kembali"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Simpan perubahan?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Pengaturan disimpan dari ponsel (diambil alih)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr "Hapus satellites.xml proyek agar yang bawaan receiver dipakai lagi?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Kembalikan %(file)s sebelumnya?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 membaca %(files)s saat GUI dimulai. Mulai ulang GUI sekarang?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Halaman pengaturan memerlukan OpenWebif, yang tidak terpasang atau "
+"tidak berjalan di receiver ini."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"%(file)s baru sangat berbeda dari yang Anda gunakan sekarang "
+"(%(missing)d dari %(total)d jaringan hilang). Ini mungkin kesalahan "
+"dalam daftar proyek. Tetap pasang? Anda selalu bisa kembali dengan "
+"'%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Saluran: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr ""
+"Juga data kabel atau terestrial: ini menunjukkan kira-kira di mana "
+"Anda tinggal."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Unggah pindaian terakhir (%(when)s: %(count)d transponder pada "
+"%(positions)s) sebagai receiver %(name)s?\n"
+"\n"
+"Pindaian itu menjadi publik dalam pull request ke %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "tidak"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "tidak diketahui"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Tidak ada satelit yang diatur untuk tuner."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Uji tala: posisi mana?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Menala %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Semua baik (%(count)d pemeriksaan)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Receiver: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Image: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Tuner: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr ""
+"Terapkan perubahan yang dibuat di halaman web Channel Lists Update "
+"ini?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Menunggu ponsel ... (sisa %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Tidak disimpan: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Pengaturan telah diubah di halaman ponsel sementara itu. Tetap simpan "
+"nilai di layar ini?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Pengaturan telah diubah di halaman ponsel sementara itu. HIJAU "
+"bertanya dulu sebelum menimpanya."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "Hapus %(file)s proyek agar yang bawaan receiver dipakai lagi?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Image ini tidak bisa memindai; mengunggah lamedb5 dan memperbarui "
+"satellites.xml tetap berfungsi."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Tidak ada pemindaian terjadwal"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Menunggu GitHub ... (sisa %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Meminta kode dari GitHub ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "tidak ada tuner yang ditemukan"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "tidak ada transponder di satellites.xml untuk %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Uji mandiri setelah pembaruan menemukan masalah."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request dari fork saya"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (hanya pengelola repositori)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Pemindaian terjadwal berikutnya: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Masuk dengan GitHub: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Uji tala (KUNING) menala hingga %(count)d transponder dari satu "
+"posisi, hanya pada tuner yang bebas."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Galat: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Masuk sebagai: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Masuk dibatalkan."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "motor"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "sebuah tuner tidak dapat dibaca: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "GAGAL: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Uji mandiri gagal: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Tuner %(tuner)s: %(old)s dibagi menjadi beberapa wilayah. Mana yang "
+"Anda gunakan?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Jangan pilih; gunakan %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Menjaga satellites.xml, cables.xml, dan terrestrial.xml tetap mutakhir"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Menjaga satellites.xml, cables.xml, dan terrestrial.xml tetap "
+"mutakhir; opsional menyumbangkan apa yang ditemukan receiver ini"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Kejar waktu yang terlewat"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Selalu"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "hanya dalam %(minutes)d mnt"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Pengaturan sendiri (lihat berkas pengaturan)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Selamat datang! Haruskah plugin ini menjaga daftar receiver Anda "
+"tetap mutakhir?\n"
+"\n"
+"Ini adalah daftar satelit dan frekuensi yang dipakai pencarian "
+"saluran (satellites.xml).\n"
+"• Seminggu sekali, saat receiver dalam mode siaga. TV tetap mati.\n"
+"• Saluran dan favorit Anda tetap seperti semula.\n"
+"• Anda selalu bisa kembali ke daftar bawaan perangkat Anda."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Pengaturan tidak dapat dibaca. Plugin sekarang memakai pengaturan "
+"bawaannya.\n"
+"\n"
+"Berkas lama disimpan: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Ya, jaga tetap mutakhir"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Tidak, jangan sekarang"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Masuk dengan GitHub belum tersedia. Gunakan token akses sebagai "
+"gantinya: token fine-grained hanya untuk fork Anda (lihat panduan "
+"pengguna)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Memeriksa %(position)s: %(done)d dari %(total)d transponder, "
+"%(found)d diterima."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr ""
+"Pindai lengkap %(position)s: sejauh ini %(services)d saluran "
+"ditemukan."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Paling lama %(minutes)d menit lagi."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Menutup layar ini menghentikan pemindaian."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "Teks ini adalah terjemahan mesin; perbaikan dipersilakan di GitHub."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Token akses diatur"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Belum terhubung ke GitHub: masuk dengan GitHub, atau tempel token "
+"akses."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Masuk dengan GitHub lewat kode/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Hanya untuk repositori publik: GitHub memberi proses masuk akses "
+"tulis ke repositori publik Anda."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Atau tempel token akses"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Token klasik: scope public_repo (repo untuk repositori privat), plus "
+"workflow untuk memperbarui fork Anda otomatis. Atau token "
+"fine-grained khusus fork Anda: Contents dan Pull requests baca dan "
+"tulis."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Kontribusi dikirim sebagai pull request dari fork Anda."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Terisi otomatis setelah menautkan; hanya perlu jika fork Anda ada di "
+"akun lain."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Branch repositori komunitas yang menerima pull request Anda; biarkan "
+"apa adanya."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Branch yang ditulis secara langsung; hanya untuk pengelola repositori."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Terhubung sebagai %(login)s lewat proses masuk"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Terhubung sebagai %(login)s lewat token akses"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Terhubung lewat proses masuk"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• dan mengirim hasilnya ke proyek sebagai usulan atas nama Anda.\n"
+"Publik: nama GitHub Anda, nama dan negara receiver, ukuran parabola, "
+"transponder yang diterima dan sinyalnya.\n"
+"Tidak pernah: apa yang Anda tonton, rekaman, favorit, alamat IP Anda."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Juga publik: nomor akun GitHub Anda dan nama tuner."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "Juga publik: apa yang disiarkan penyedia tentang transponder ini."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Juga mencoba frekuensi yang diumumkan penyedia dan belum ada di "
+"daftar."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr "juga mencoba frekuensi yang diumumkan penyedia dan belum ada di daftar"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Untuk pengembang: ubah hanya jika Anda tahu apa yang Anda lakukan"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Kirim juga salurannya"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Perbarui fork saya otomatis"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Aktif: plugin sendiri menjaga fork Anda tetap mutakhir (dengan izin "
+"\"workflow\" yang diminta saat menautkan). Mati: saat fork tertinggal, "
+"plugin meminta Anda sekali menekan Sync fork di github.com."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"\"Perbarui fork saya otomatis\" aktif. Untuk itu GitHub harus memberi "
+"penerima ini izin \"workflow\": tautkan lagi sekarang?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"masuk lagi dengan GitHub (atau beri token Anda izin \"workflow\"), agar "
+"plugin boleh memperbarui fork Anda"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Tidak terkirim: fork Anda tertinggal. Proyek mengubah sesuatu pada "
+"pemeriksaan otomatisnya. Karena itu salinan Anda (fork) di GitHub "
+"harus diperbarui sekali. Penerima tidak boleh melakukannya sendiri "
+"sekarang."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Saya lakukan sendiri"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Otomatis mulai sekarang"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Nanti"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Buka fork Anda di GitHub (pindai kodenya):\n"
+"%(url)s\n"
+"Tekan \"Sync fork\" di sana.\n"
+"Lalu tekan OK: Coba lagi."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Coba lagi"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Token akses Anda tidak boleh memperbarui fork Anda: izin \"workflow\" "
+"tidak ada (token klasik: centang workflow; token fine-grained: "
+"Workflows, baca dan tulis). Buat token dengan izin itu di github.com "
+"dan kirim lewat ponsel."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "fork Anda di GitHub tertinggal; tekan \"Sync fork\" di sana"
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Buka fork Anda di GitHub"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Token akses baru (dengan izin \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Tekan \"Sync fork\" di sana. Penerima mengirim pemindaian lagi pada "
+"pemindaian terjadwal berikutnya, atau langsung dengan Kirim sekarang "
+"di TV. Agar ini otomatis: aktifkan \"Perbarui fork saya otomatis\" di "
+"Lanjutan lalu tautkan lagi."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Kabel dan terestrial (opsional)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Mati secara bawaan. Penyedia dan wilayah menunjukkan kira-kira di "
+"mana Anda tinggal dan menjadi publik; tidak ada kota yang dikirim."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"kosong = penyedia saluran yang paling sering; paling rinci tingkat "
+"wilayah, tanpa kota"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Kirim juga saluran (nama dan ID) dari transponder yang diunggah; "
+"tidak ada data receiver itu sendiri."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"Dengan jenis pindaian ini tidak ada data kabel atau antena yang "
+"dikirim: pindaian penuh hanya memindai satelit."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Saya mengerti dan ingin membagikannya"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Negara"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Parabola %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Parabola bermotor %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Pilih"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "lebih dari 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Tidak tahu"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Wajib: ukuran parabola ini (\"Tidak tahu\" juga boleh). Ukuran dikirim "
+"bersama pindaian, agar nilai sinyal antar receiver dapat dibandingkan."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr "Pilih ukuran setiap parabola: pindaian baru diunggah setelah dipilih."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Parabola"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Parabola %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "%(count)d parabola"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Satelit mana di parabola mana"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Ukuran setiap parabola. Wajib; \"Tidak tahu\" juga boleh."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Satelit dengan nomor yang sama ada di parabola yang sama. Ubah jika "
+"receiver salah menebak."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(pilih negara)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr ""
+"Pilih negara receiver: hasil pindaian baru diunggah setelah negara "
+"dipilih."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Pulihkan satellites.xml sebelumnya"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Gunakan lagi daftar bawaan receiver"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Perbarui juga %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Pulihkan %(file)s sebelumnya"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Gunakan lagi %(file)s bawaan receiver"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Kembalikan %(file)s milik Anda"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Kembalikan %(file)s milik Anda (yang sebelum pembaruan pertama)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"%(file)s milik Anda sudah kembali; digunakan setelah antarmuka "
+"dimulai ulang"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Tertaut lewat masuk dengan GitHub. Tekan OK untuk menautkan lagi atau "
+"menghapus tautan receiver ini."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Tertaut dengan token akses. Tekan OK untuk menautkan lagi atau "
+"menghapus tautan receiver ini."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Belum tertaut: tekan OK untuk menautkan receiver ini ke akun GitHub "
+"Anda."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Aktifkan: Anda melihat dulu persis apa yang terjadi dan apa yang "
+"menjadi publik, lalu menautkan akun GitHub Anda (sekali)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr ""
+"Mematikan menghentikan pemindaian dan pengiriman; tautan Anda tetap "
+"tersimpan."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Token tidak pernah ditampilkan, hanya titik. Ketik dengan tombol "
+"angka atau keyboard USB; lebih mudah: Token lewat ponsel."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Hari dalam seminggu saat ini dilakukan."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "Dimulai sekitar waktu ini, hanya saat receiver dalam siaga."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Laporkan masalah"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"tidak lengkap: tidak semua posisi dipindai; pindaian lengkap terakhir "
+"disimpan"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d transponder terkunci dengan margin kecil di atas sinyal "
+"yang dibutuhkan. Mengarahkan parabola lebih tepat (atau parabola "
+"lebih besar) membantu ini lebih dulu:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "dan %(count)d lagi"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Bawaan untuk boks ini: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Semua satelit"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Posisi saya"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Busur terlihat %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Negara di %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Usulan: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Semua negara"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Negara pilihan"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Daerah perbatasan"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr ""
+"Dekat perbatasan? Pilih \"Negara pilihan\" dan centang juga "
+"%(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "tidak ada negara ditemukan"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Daftar pencarian kabel"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Pendek (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Lengkap (semua daftar pencarian)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Semua daftar untuk sementara"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Setiap %(day)s sekitar pukul %(time)s, dalam siaga:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Setiap hari sekitar pukul %(time)s, dalam siaga:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Hanya saat Anda memulainya sendiri:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "receiver memeriksa transponder yang dikenal (sekitar %(minutes)d mnt)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "receiver memindai satelit sepenuhnya (hingga 45 mnt)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "receiver mengambil daftar salurannya (tanpa pindaian)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Bagikan transponder dan saluran kabel"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Bagikan transponder dan saluran terestrial"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Penyedia kabel"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Wilayah atau penyedia terestrial"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Setelah setiap pembaruan, plugin menjalankan uji mandirinya. Jika "
+"menemukan kegagalan, receiver menampilkan laporan sekali dengan kode "
+"QR, agar Anda dapat membuka issue di GitHub sendiri. Tidak ada yang "
+"dikirim secara otomatis."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Menjaga daftar satelit (dan daftar kabel atau antena jika Anda punya "
+"tuner itu) tetap mutakhir. Tidak perlu akun."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Bantu membuat daftar lebih baik untuk semua: receiver mengirim "
+"transponder yang diterimanya ke proyek. Perlu akun GitHub gratis."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Periksa apakah semuanya berfungsi, atau buat laporan untuk sebuah isu."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Pengaturan yang hampir tidak pernah Anda perlukan."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"Dalam siaga receiver mencari daftar baru. Lalu hanya perangkat lunak "
+"perangkat yang dimulai ulang; TV tetap mati. Pilih Tidak otomatis "
+"untuk melakukan semuanya sendiri."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Jika receiver mati atau sibuk pada waktu yang dijadwalkan, pembaruan "
+"atau pindaian dikejar nanti. Pilih berapa lama setelah waktu itu "
+"masih boleh."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Kembali ke daftar proyek sebelumnya, atau ke daftar bawaan perangkat "
+"Anda."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Receiver memindai sendiri sekitar waktu yang dipilih, hanya dalam "
+"siaga. Tidak otomatis: hanya saat Anda menekan Pindai sekarang."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Setelah pembaruan dalam siaga, TV menampilkan sekali, selama sepuluh "
+"detik setelah receiver dinyalakan, apa yang berubah untuk satelit dan "
+"wilayah Anda. Jika tidak ada yang berubah untuk Anda, tidak ada "
+"catatan."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Dari mana berkas berasal di repositori; biarkan apa adanya."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Menampilkan kode QR; isi pengaturan di ponsel Anda."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Publik. 2 sampai 32 karakter: huruf kecil, angka, dan -. Tanpa nama "
+"ruangan atau orang."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Publik. Tempat receiver berada."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "Mati: pindaian tetap di receiver sampai Anda menekan Kirim sekarang."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Repositori komunitas (pemilik/repo); biarkan apa adanya."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Kapan receiver memindai dan satelit mana."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Cepat: sekitar %(minutes)d menit, daftar saluran tidak berubah. "
+"Menyeluruh: hingga 45 menit, daftar saluran dipulihkan sesudahnya. "
+"Tanpa pindaian: mengirim daftar saluran perangkat."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Satelit mana yang dipindai."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Juga memindai posisi yang hanya dicapai positioner; parabola berputar."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "tidak dipilih = semua"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Waktu dan pemeriksaan yang sama dengan daftar satelit."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Satelit dan negara apa yang dimuat daftar: daftar yang lebih kecil "
+"membuat receiver lama menyala lebih cepat."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Posisi yang diatur di tuner selalu ada di daftar."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Wilayah atau penyedia yang diatur di tuner selalu ada di daftar."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Pendek cukup untuk kebanyakan receiver; lengkap menambahkan semua "
+"daftar pencarian brute-force."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Memasang daftar lengkap sekali, untuk mengatur tuner, wilayah atau "
+"penyedia baru; pembaruan berikutnya kembali memakai pilihan Anda."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "satellites.xml bawaan receiver"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "rekaman dimulai"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "receiver dinyalakan"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "layar ditutup"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "tidak selesai tepat waktu"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Gagal (detail di uji mandiri)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "PERINGATAN"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "GAGAL"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "INFO"
+
+#: layout.py:1396
+msgid "box"
+msgstr "receiver"
+
+#: layout.py:1396
+msgid "image"
+msgstr "image"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "plugin"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "tuner"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "jadwal"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "repositori"
+
+#: layout.py:1398
+msgid "account"
+msgstr "akun"
+
+#: layout.py:1398
+msgid "space"
+msgstr "ruang"
+
+#: layout.py:1398
+msgid "state"
+msgstr "status"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "sinyal"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "feed"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "jam"
+
+#: layout.py:1399
+msgid "security"
+msgstr "keamanan"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "kabel/terestrial"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Perbarui daftar"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Sumbangkan pindaian"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Uji dan laporkan masalah"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Lanjutan"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Kapan dan apa"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Satelit yang dipindai"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Bagikan kabel dan antena"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Sumbangkan pindaian – langkah 1 dari 2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Token akses"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Ukuran parabola"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Satelit per parabola"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Daftar mana"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Mati"
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Aktif · tidak tertaut"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Aktif"
+
+#: layout.py:401
+msgid "not linked"
+msgstr "tidak tertaut"
+
+#: layout.py:402
+msgid "linked"
+msgstr "tertaut"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "tidak ada satelit yang diatur untuk tuner"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "pindai penuh, daftar saluran dipulihkan setelahnya"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Buka"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Batal"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Simpan"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Perbarui sekarang"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Kirim sekarang"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Uji koneksi"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Pindai sekarang"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Setuju, lanjut"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Uji mandiri"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Uji tala"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Laporan"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "satellites.xml komunitas"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "satellites.xml sendiri di /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: berkas sendiri di /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Pindaian terakhir: belum pernah"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Unggahan terakhir: belum pernah"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Pindaian terakhir: %(when)s, gagal"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Unggahan terakhir: %(when)s, gagal"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "diunggah"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Unggahan terakhir: %(when)s, %(count)d transponder, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Tidak ada pembaruan otomatis terjadwal"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Pembaruan otomatis berikutnya: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "sedang merekam"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "tidak ada ruang tersisa di flash receiver"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "flash receiver hanya-baca"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"repositori tidak ditemukan atau privat (tanpa token hanya repositori "
+"publik yang dapat dibaca)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "token akses tidak diterima (401): periksa di pengaturan"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr "jam receiver salah: atur waktu (server waktu) di pengaturan image"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"batas GitHub untuk koneksi internet ini telah tercapai; akan dicoba "
+"lagi nanti"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub sedang bermasalah (kesalahan server); akan dicoba lagi nanti"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "server tidak dapat dijangkau: periksa koneksi jaringan"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "pembaruan atau unggahan sedang berjalan; coba lagi nanti"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "tidak dipasang: sangat berbeda dari berkas yang digunakan"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "tidak dipasang: sangat berbeda dari satellites.xml yang dipakai"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "sudah diunggah hari ini (paling banyak sekali sehari per receiver)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "tidak ada transponder satelit untuk diunggah; lakukan pindaian dulu"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "pengaturan untuk menyumbang belum lengkap"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "tidak ada tuner yang bebas"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "tugas lain sedang berjalan; coba lagi nanti"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml sudah terbaru"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr "satellites.xml sebelumnya kembali; dipakai setelah GUI dimulai ulang"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "satellites.xml bawaan receiver dipakai lagi setelah GUI dimulai ulang"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "Daftar proyek mungkin salah untuk saat ini; tunggu versi berikutnya."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Periksa tautan dengan GitHub (Sumbangkan pindaian > GitHub) atau "
+"tautkan lagi."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Periksa koneksi jaringan receiver."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Kosongkan sedikit ruang di receiver."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Pembaruan plugin tidak datang bersama pembaruan perangkat lunak: "
+"pasang lagi plugin dari feed proyek."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Perbarui satellites.xml, atau gunakan lagi berkas bawaan receiver."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Image ini tidak punya bagian yang dibutuhkan pindaian; pembaruan "
+"satellites.xml tetap berjalan."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr "Mulai ulang GUI, atau tunggu mulai ulang dalam mode siaga."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Periksa pengaturan tuner receiver."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Tidak otomatis"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Mingguan"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Harian"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Cepat: transponder yang dikenal"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Menyeluruh: pindaian penuh"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Tanpa pindaian: daftar saluran perangkat"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Aktif · mingguan"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Aktif · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "semua %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d dari %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Pindaian otomatis"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Jenis pindai"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Nama receiver"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "satellites.xml komunitas, %(count)d satelit (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: pembaruan terakhir gagal (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: berkas baru setelah mulai ulang GUI berikutnya"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: berkas bawaan receiver"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: berkas komunitas, %(count)d transponder (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Pindaian terakhir: %(when)s, %(count)d transponder"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Unggahan terakhir: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Pemindaian cepat: %(count)d frekuensi %(what)s dilewati, tuner "
+"disetel ke %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Pemindaian cepat: %(count)d frekuensi DVB-T2 dilewati, tuner tidak "
+"memiliki DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Belum diperbarui; pemeriksaan berikutnya: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "timer dimulai pada %(time)s, dalam waktu yang dibutuhkan pemindaian"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr ""
+"repositori atau berkas tidak ditemukan, atau token tidak dapat "
+"membacanya (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "dibatalkan: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Dipasang: %(satellites)d satelit, %(transponders)d transponder"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr ""
+"%(file)s terpasang: %(networks)d jaringan, %(transponders)d "
+"transponder"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s sudah yang terbaru"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "%(file)s sebelumnya sudah kembali; digunakan setelah GUI dimulai ulang"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "%(file)s bawaan receiver dipakai lagi setelah GUI dimulai ulang"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Diunggah: pull request dibuka"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Diunggah: pull request diperbarui"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Diunggah: buka pull request sekali di GitHub"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Diunggah: %(count)d transponder"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Pindaian selesai: %(found)d dari %(total)d transponder diterima pada "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Pindaian penuh selesai: %(found)d transponder pada %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Selesai."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Gagal: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Satelit"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Aktif · harian"
+
+#: layout.py:408
+msgid "quick"
+msgstr "cepat"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "menyeluruh"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "tanpa pindaian"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Pembaruan otomatis"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Tampilkan yang baru setelah pembaruan"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Kirim segera setelah pindaian"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Pindai juga di balik positioner"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Repositori upstream"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Mode unggah"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Sumber (branch:path)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "nyala"
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Dipakai sekarang: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: pembaruan terakhir gagal (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Unggahan terakhir: %(when)s, tidak terkirim: fork Anda tertinggal"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Pindaian terakhir: %(when)s, selesai"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "tidak ada perubahan"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request dibuka"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request diperbarui"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "buka pull request di GitHub"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Sumbangan mati: tidak ada yang dipindai atau diunggah."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Sumbangan mati: tidak ada yang dipindai."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d peringatan"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d kegagalan"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "pemindaian cepat tidak tersedia di image ini"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "pemindaian penuh tidak tersedia di image ini"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "memulai ulang GUI tidak tersedia di image ini"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr ""
+"Tidak ada yang berubah: repositori sudah memiliki %(count)d "
+"transponder ini"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Lainnya"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Catatan: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Hari"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Waktu"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Pemilik fork"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request ke branch"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Branch"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr ""
+"Setelah GUI dimulai ulang berikutnya: %(file)s (mulai ulang %(when)s "
+"atau oleh Anda)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Setelah GUI dimulai ulang berikutnya: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "GALAT: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Baru (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "frekuensi"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "laju simbol"
+
+#: changes.py:104
+msgid "system"
+msgstr "sistem"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "modulasi"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "lebar pita"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "konstelasi"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "laju kode"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "interval pelindung"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "mode transmisi"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "hierarki"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "inversi"
+
+#: changes.py:105
+msgid "lines"
+msgstr "baris"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Baru: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Dihapus: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Diubah: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "tidak ada perubahan"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: %(added)d transponder ditambahkan, %(removed)d dihapus"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Perubahan untuk satelit dan wilayah Anda:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Dihapus dari %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Diganti nama (sebelumnya %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"menggantikan satellites.xml bawaan receiver (%(satellites)d satelit, "
+"%(transponders)d transponder)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Versi terbaru daftar satelit: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "Tidak ada yang diketahui tentang perubahan versi ini."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s menggantikan berkas bawaan receiver (%(networks)d jaringan, "
+"%(transponders)d transponder)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "%(count)d ditambah"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "%(count)d dihapus"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "%(count)d diubah"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "satelit: %(new)d baru, %(removed)d dihapus"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"transponder: %(new)d baru, %(removed)d dihapus, %(changed)d diubah "
+"pada %(satellites)d satelit"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: daftar kini mengikuti pilihan negara Anda"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Tanpa kata sandi OpenWebif siapa pun di jaringan Anda dapat "
+"mengendalikan receiver ini sepenuhnya, juga halaman ini; pertanyaan "
+"di TV mencegah kesalahan, bukan serangan."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr ""
+"Nama ini tidak dikenal di sini: buka halaman dengan alamat IP "
+"penerima."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr "Belum ada yang disimpan: tekan Simpan untuk menyimpan pengaturan ini."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Diuji dengan akun dan repositori yang tersimpan; perubahannya baru "
+"dipakai setelah Simpan dan Ya di TV."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr ""
+"pengaturan sudah diubah sementara itu; halaman ini menampilkan "
+"keadaannya sekarang"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"token akses tersimpan dihapus karena repositori upstream berubah; "
+"masukkan token untuk yang baru"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "token akses masih belum ada"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "masukkan token akses lagi"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Usulan, all, atau kode negara seperti nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Nama pengguna Anda (pemilik fork)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "jendela harus 0 sampai %(max)d menit"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"Dari halaman ini, %(signin)s memerlukan autentikasi OpenWebif; mulai "
+"dari TV saja."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Masuk dengan GitHub"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "negara harus %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "jadwal tidak dikenal"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "jenis pemindaian tidak dikenal"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "hari tidak dikenal"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "waktu harus JJ:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "jadwal satellites.xml tidak dikenal"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "sumber satellites.xml harus cabang:jalur"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(kosong)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Halaman ini tidak terenkripsi: pakai hanya di jaringan Anda sendiri."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Salin laporan di bawah ke issue baru, atau buka issue dengan laporan "
+"sudah terisi (perlu akun GitHub)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Buka issue GitHub dengan laporan ini"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Salin laporan"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr "Laporan terlalu panjang untuk tautan: salin dulu lalu tempel ke issue."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Dikonfirmasi di TV dan diterapkan."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Ditolak di TV; tidak ada yang diubah."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Tidak dikonfirmasi tepat waktu; tidak ada yang diubah."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Ditarik; tidak ada yang diubah."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Tunggu satu menit sebelum menjalankannya lagi."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Menunggu konfirmasi di TV: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Tersimpan. Menunggu konfirmasi di TV: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "nilai tidak boleh berisi baris baru atau karakter kontrol"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: yang diizinkan %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "nomor parabola tidak dikenal"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "token akses harus satu baris tanpa spasi"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "masuk sebagai %(login)s; token disimpan"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Hari (mingguan)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Token disimpan di receiver; siapa pun dengan akses root ke receiver "
+"dapat membacanya. Beri hak sesedikit mungkin dan cabut di GitHub saat "
+"Anda berhenti."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Menjalankan uji mandiri plugin dan membuat laporan untuk issue GitHub "
+"(tanpa token, alamat IP, nama host, atau nomor seri)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Uji mandiri dan laporan"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Lupakan token"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Disalin."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr "Mode: perubahan langsung diterapkan (autentikasi OpenWebif aktif)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr "Mode: perubahan langsung diterapkan (layar kode QR terbuka di TV)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Mode: konfirmasi di TV. Perubahan akun, repositori, sumber "
+"satellites.xml, dan semua yang membuat penerima memindai atau "
+"mengirim lebih banyak baru diterapkan setelah Ya di TV; perubahan "
+"lain langsung."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Aktifkan autentikasi OpenWebif untuk menerapkan perubahan ini tanpa "
+"konfirmasi di TV."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Menunggu Ya di TV (sisa %(minutes)d menit)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Lihat TV dan pilih Ya."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr "Penerima dalam mode siaga: pertanyaan muncul saat TV dinyalakan."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Halaman ini memuat ulang sendiri."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Formulir ini kedaluwarsa atau berasal dari halaman lain. Muat ulang "
+"halaman dan coba lagi."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Tidak diuji: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Tersimpan."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "ukuran parabola tidak dikenal"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "gunakan auto, all atau kode negara seperti nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Token yang mana?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Buka halaman ini dan masukkan kode di bawah:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Uji mandiri tidak tersedia di sini."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Masuk dengan GitHub tidak tersedia."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Tautan ini tidak berfungsi lagi; buka lagi layar kode QR di TV untuk "
+"mengubah lebih banyak."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "token baru"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "akan dihapus"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "pilihan satelit tidak dikenal"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Menunggu GitHub (sisa %(minutes)d menit) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Tautan ini sudah dipakai."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Tidak dihapus: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "Sen"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "Sel"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "Rab"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "Kam"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "Jum"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "Sab"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "Min"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "Senin"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "Selasa"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "Rabu"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "Kamis"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "Jumat"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "Sabtu"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "Minggu"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; kesempatan berikutnya: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s tidak tersedia di image ini (kurang: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: mati"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "setiap hari pukul %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "setiap minggu pada %(day)s pukul %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "hanya dalam %(minutes)d menit setelah waktunya"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "waktu yang terlewat dikejar secepat mungkin"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "gagal"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "waktu habis"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "pemindaian cepat"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "pemindaian penuh"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "memulai ulang GUI"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"tidak terkunci pada %(position)s (dicoba: %(tried)s); pemindaian "
+"dalam mode siaga mungkin masih berhasil"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "band tinggi"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "band rendah"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"tuner %(tuner)s (TV langsung) terkunci pada %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"tidak ada tuner bebas untuk %(position)s; TV langsung tidak diputus, "
+"coba lagi dalam mode siaga atau di saluran lain"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"tuner %(tuner)s terkunci pada %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"kabel sedang dipakai TV langsung (%(live)s); coba lagi dalam mode "
+"siaga"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Tuner %(tuner)s: wilayah atau penyedia %(old)s sekarang bernama "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Tuner %(tuner)s: %(old)s tidak ada dalam daftar ini; sekarang %(new)s "
+"digunakan."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", penyedia: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", wilayah: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", daftar: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s diunduh dan diperiksa dengan SHA256SUMS: penyedia: "
+"%(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s diunduh dan diperiksa dengan SHA256SUMS: wilayah: "
+"%(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s diunduh dan diperiksa dengan SHA256SUMS: daftar: "
+"%(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Tuner %(tuner)s: %(old)s tidak ada dalam daftar. Pilih lagi wilayah "
+"atau penyedia di konfigurasi tuner."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Tuner %(tuner)s: belum ada wilayah yang dipilih. Saran: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 membaca %(path)s (berkas proyek ini), dibuat "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 membaca %(path)s (berkas image), dibuat %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "slot tidak diketahui"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "slot 0 (image utama)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "slot %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", posisi: %(positions)d, transponder: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "pemindaian terakhir"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "unggahan terakhir"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "pembaruan satellites.xml terakhir"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "pembaruan cables.xml terakhir"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "pembaruan terrestrial.xml terakhir"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "pembaruan atsc.xml terakhir"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s GAGAL - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "tidak ada"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "versi %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg menyerahkan pemeriksaan sertifikat feed kepada wget, "
+"dan wget ini mungkin tidak melakukannya (GNU Wget melakukannya)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"pemindaian aktif, tetapi tidak ada tuner yang diatur dengan satelit, "
+"sehingga setiap pemindaian langsung berhenti: atur tuner di Menu > "
+"Pengaturan > Pencarian saluran > Konfigurasi tuner, atau pilih sumber "
+"\"Tanpa pindaian: daftar saluran perangkat\""
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml diunduh, %(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"unduhan lolos pemeriksaan: satelit: %(satellites)d, transponder: "
+"%(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "pembaruan satellites.xml"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "di jendela berikutnya (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "segera setelah receiver mengizinkan"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif tidak punya kata sandi padahal token akses telah diatur: "
+"siapa pun di jaringan Anda dapat mengendalikan receiver ini, mengubah "
+"pengaturannya, dan menjawab pertanyaannya di TV; aktifkan autentikasi "
+"di OpenWebif (Pengaturan, Aktifkan Autentikasi HTTP) dan atur kata "
+"sandi root (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "model tidak diketahui (tidak ada %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "image tidak diketahui"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (perlu %(minimum)s atau lebih baru)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "%(ours)s maupun %(image)s tidak ada"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: %(free)d MB kosong"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"%(path)s tidak ada: pembaruan plugin tidak ikut pembaruan perangkat "
+"lunak image"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s tidak punya baris src"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"\"%(setting)s\" aktif, tetapi tidak ada tuner yang diatur dengan "
+"satelit, sehingga setiap pemindaian langsung berhenti: atur tuner di "
+"Menu > Pengaturan > Pencarian saluran > Konfigurasi tuner"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (tanpa token hanya repositori publik yang bisa dibaca)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "unduhan sangat berbeda dari berkas di receiver: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "tes koneksi"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "pemindaian"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"satellites.xml baru sudah dipasang tetapi belum aktif: GUI dimulai "
+"ulang saat siaga %(when)s, atau mulai ulang sendiri"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif meminta kata sandi"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "kontribusi pemindaian mati: tidak perlu akun"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "%(ours)s maupun %(image)s tidak dapat dibaca"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: belum pernah"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"margin kecil pada pemindaian terakhir (dB di atas SNR yang "
+"diperlukan): %(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr "%(file)s: unduhan sangat berbeda dari berkas di receiver: %(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "unduhan akan ditolak: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " dan %(count)d lagi"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Sebagian besar plugin ini masih berbahasa Inggris: paket bahasa untuk "
+"bahasa Anda belum terpasang.\n"
+"\n"
+"Pasang sekarang? Receiver memerlukan koneksi internet untuk ini."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Pasang paket bahasa"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Plugin ini sebagian besar berbahasa Inggris sampai Anda memasang "
+"paket bahasa untuk bahasa Anda."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Memasang paket bahasa..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Paket bahasa sudah terpasang. Plugin sekarang dalam bahasa Anda."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Paket bahasa tidak dapat dipasang. Periksa koneksi internet receiver "
+"dan coba lagi nanti dengan \"%(line)s\"."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Bagikan data kabel atau terestrial?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Ini menjadi publik di GitHub: akun Anda, negara Anda, dan penyedia "
+"kabel atau wilayah pancaran Anda. Dari situ orang lain dapat "
+"mengetahui kira-kira di mana Anda tinggal. Data tetap ada di riwayat, "
+"juga jika Anda berhenti nanti."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"fork dulu %(upstream)s di github.com (tombol Fork), beri token akses "
+"ke fork itu (token fine-grained: Contents dan Pull requests baca dan "
+"tulis, hanya di repositori itu) lalu coba lagi"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "kode negara ISO 3166-1 dua huruf, misalnya NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"token klasik: scope workflow; token fine-grained: Workflows baca dan "
+"tulis; Masuk dengan GitHub: masuk lagi setelah mengaktifkannya"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"token akses tidak valid (berisi spasi, baris baru, atau karakter lain "
+"yang tidak pernah ada di token): masukkan lagi"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr "1-40 huruf, angka, spasi dan . & + ' ( ) -, diawali huruf atau angka"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"client_id GitHub belum diatur: aplikasi OAuth untuk device flow belum "
+"terdaftar (atur github_client_id di pengaturan, lihat README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "repositori upstream (pemilik/repo) diperlukan"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "pemilik dan repositori tidak boleh berisi garis miring atau spasi"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "mode harus pr atau direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"nama receiver harus 2 sampai 32 huruf kecil, angka atau '-', diawali "
+"huruf atau angka"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "negara receiver belum dipilih: pilih (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "parabola harus berupa ukuran seperti 80cm atau 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr "ukuran sebuah parabola belum dipilih: pilih di Sumbangkan pindaian"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "token akses tidak ada"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"server tidak menerima token akses (401)%(more)s. Periksa token di "
+"pengaturan."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"akses ditolak (403)%(more)s: token perlu akses tulis ke %(repo)s "
+"(token fine-grained dengan Contents (dan Pull requests) baca dan "
+"tulis)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"tidak ditemukan (404)%(more)s: periksa pemilik dan repositori, serta "
+"apakah token dapat melihat %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"konflik (409)%(more)s: file atau cabang berubah selama unggahan, coba "
+"lagi."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "server menolak permintaan (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "tidak dapat menjangkau %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "cabang tidak ada"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "nama cabang tidak valid"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "token akses tidak ada (masukkan token atau taruh di %(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "tidak dapat membaca nama pengguna token; atur fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "token fine-grained"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "token"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"token tidak punya izin workflow: memperbarui fork Anda otomatis tidak "
+"mungkin; saat fork Anda tertinggal, plugin meminta Anda sekali "
+"menekan Sync fork di github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub menolak proses masuk: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub tidak memulai proses masuk (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "jawaban tak terduga dari GitHub (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "pengaturan belum lengkap: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: tidak diketahui apakah boleh mengubah file workflow (GitHub "
+"tidak melaporkannya); Perbarui fork saya otomatis mati: saat fork "
+"Anda tertinggal, plugin meminta Anda sekali menekan Sync fork di "
+"github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"token punya izin workflow: plugin dapat memperbarui fork Anda sendiri "
+"(Perbarui fork saya otomatis mati, jadi tidak dilakukan)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Perbarui fork saya otomatis hidup, tetapi token tidak punya izin "
+"workflow: GitHub menolak memperbarui fork Anda setelah file workflow "
+"berubah di upstream. Beri token izin itu (%(hint)s), atau matikan "
+"pengaturan dan tekan Sync fork di github.com saat diminta"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow tidak aktif untuk aplikasi GitHub OAuth (centang \"Enable "
+"Device Flow\" di pengaturannya)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr ""
+"GitHub tidak memulai proses masuk (HTTP %(status)s) - periksa "
+"github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "proses masuk dibatalkan"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "kode kedaluwarsa; mulai proses masuk lagi"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "proses masuk ditolak di GitHub"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow tidak aktif untuk aplikasi GitHub OAuth"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "token diterima (pengguna %(user)s, dicatat sebagai kontributor)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s ditemukan (cabang bawaan %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s ditemukan (cabang bawaan tidak diketahui)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: tidak diketahui apakah boleh mengubah file workflow (GitHub "
+"tidak melaporkannya); Perbarui fork saya otomatis hidup: plugin "
+"mencoba, dan meminta Sync fork di github.com bila GitHub menolak"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "token punya izin workflow: plugin dapat memperbarui fork Anda sendiri"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"unggahan masuk ke %(branch)s di fork, dengan pull request ke %(repo)s "
+"%(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "belum ada fork %(fork)s; unggahan pertama membuatnya"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"token fine-grained: GitHub tidak mengizinkannya membuka pull request "
+"di repositori upstream; setelah unggahan pertama hasilnya memberi "
+"tautan untuk membukanya sekali di GitHub, unggahan berikutnya "
+"memperbaruinya"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "akses tulis"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr ""
+"akses tulis tidak dapat diperiksa; unggahan pertama akan "
+"menunjukkannya"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "cabang %(branch)s ada"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr "cabang %(branch)s belum ada; unggahan pertama membuatnya dari %(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (pengguna token diperlukan sebagai kontributor)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "token milik pemilik %(repo)s: gunakan mode direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr ""
+"tidak ada fork %(fork)s (atau token tidak punya akses ke sana): "
+"%(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "fork %(fork)s ditemukan"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"token dapat membaca %(repo)s tetapi tidak dapat menulis ke sana (mode "
+"direct untuk pengelola; gunakan mode pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s ada tetapi bukan fork dari %(repo)s"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "cabang %(branch)s ada di fork"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "cabang %(branch)s belum ada di fork"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "cabang bawaan"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"token tidak dapat menulis ke fork %(fork)s (perlu Contents baca dan "
+"tulis di sana)"

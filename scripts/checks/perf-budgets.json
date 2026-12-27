@@ -1,0 +1,30 @@
+{
+ "about": "Budgets of scripts/checks/perf_budget.py (docs/maintainers/performance.md). cli: per list the check every receiver runs before it installs a download (validate_satellites, validate_network) on the fixed basis; time_s about 25 times what it takes on a 2026 desktop (CI runners are slower and run tests in parallel: only a gross change, such as a quadratic loop, fails), tracemalloc_peak_kb 1.5 times the peak of 2026-12-19 (deterministic; the regression limit catches smaller steps). regression_limit: the largest rise of the opcodes and of tracemalloc_peak_kb against tests/data/perf-baseline.json. The file sizes of the published lists are checked by dvbgen/published.py (LIST_LIMITS, LIST_BUDGET). results: files and bytes per folder of the results branch on the day measured, and limit, the factor above which scripts/results/monitor.py reports a folder (an issue, never a failed run).",
+ "cli": {
+  "satellites": {"time_s": 1.0, "tracemalloc_peak_kb": 8192},
+  "cables": {"time_s": 2.0, "tracemalloc_peak_kb": 14336},
+  "terrestrial": {"time_s": 3.0, "tracemalloc_peak_kb": 22528}
+ },
+ "regression_limit": 0.2,
+ "results": {
+  "measured": "2026-12-24",
+  "limit": 1.5,
+  "folders": {
+   "formats/dvbv5": {"files": 1521, "bytes": 6135720},
+   "formats/dvbviewer": {"files": 3, "bytes": 29537},
+   "formats/enigma2": {"files": 306, "bytes": 5078507},
+   "formats/kaffeine": {"files": 3, "bytes": 75838},
+   "formats/neutrino": {"files": 94, "bytes": 5550055},
+   "formats/satlink": {"files": 5, "bytes": 100000},
+   "formats/satlook": {"files": 8, "bytes": 140000},
+   "formats/vdr": {"files": 1521, "bytes": 2626280},
+   "metadata": {"files": 18, "bytes": 2900000},
+   "provenance": {"files": 244, "bytes": 6918630},
+   "reports": {"files": 264, "bytes": 3288969},
+   "services": {"files": 212, "bytes": 4201149},
+   "sources": {"files": 77, "bytes": 6640584},
+   "state": {"files": 5, "bytes": 1881909},
+   "top level": {"files": 6, "bytes": 154131}
+  }
+ }
+}

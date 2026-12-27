@@ -1,0 +1,28 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-operators-ignore-v1",
+	"title": "Exceptions to the weekly proposals: curated/satellites/operators-ignore.json",
+	"description": "scripts/satellites/operators_update.py reads it.",
+	"x-files": ["curated/satellites/operators-ignore.json"],
+	"type": "object",
+	"required": ["about", "keep", "objects"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"keep": {"type": "array", "description": "Satellites that stay although CelesTrak does not have them as active.", "items": {"$ref": "#/$defs/exception"}},
+		"objects": {"type": "array", "description": "CelesTrak objects that are never proposed.", "items": {"$ref": "#/$defs/exception"}}
+	},
+	"additionalProperties": false,
+	"$defs": {
+		"exception": {
+			"type": "object",
+			"description": "An exception.",
+			"required": ["name", "reason", "note"],
+			"properties": {
+				"name": {"type": "string", "minLength": 1, "description": "The name as in operators.json or at CelesTrak."},
+				"reason": {"type": "string", "minLength": 1, "description": "Why, in a few words."},
+				"note": {"type": "string", "minLength": 1, "description": "The day of the check and what it showed."}
+			},
+			"additionalProperties": false
+		}
+	}
+}

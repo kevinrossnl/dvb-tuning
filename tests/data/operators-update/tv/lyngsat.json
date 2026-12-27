@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-satellite-feed", "version": 1, "source": "lyngsat", "generated": "2026-12-13",
+ "observations": [
+  {"position": 405, "satellite": "40.3E Ka-band test", "frequency": 19700000, "polarization": "H", "symbol_rate": 27500000, "fec": "3/4", "system": "DVB-S2", "modulation": "8PSK"}
+ ]}

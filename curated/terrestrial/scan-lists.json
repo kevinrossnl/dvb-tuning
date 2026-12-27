@@ -1,0 +1,10 @@
+{
+	"about": "Lists to search every television channel, made by calculation: [first, last] channel numbers of the plan of the country, or frequencies (kHz, [first, last, step]). \"country\": the list \"<Country>: all possible channels\", for a country without a channel plan (a country that has one gets its list from the plan); \"name\": a list for any country, with the name the boxes know. dvbgen/sources/scan_lists.py makes the lines; docs/how-it-works/scan-lists.md explains them.",
+	"format": 1,
+	"lists": [
+		{"name": "Europe, Middle East, Africa: DVB-T/T2", "channels": [[5, 12], [21, 69]], "note": "every channel of band III and of the UHF band"},
+		{"name": "Europe: DVB-T/T2 (Ch 21-48, 474-690 MHz)", "channels": [[21, 48]], "note": "the UHF band for television in Europe since the 700 MHz band went to mobile broadband"},
+		{"name": "Scandinavia (Europe DVB-T/T2)", "frequencies": [[178000, 213000, 7000], [474000, 690000, 8000]], "note": "the grid of band III of Scandinavia and the UHF band"},
+		{"country": "IL", "frequencies": [[474000, 690000, 8000]], "system": "DVB-T2", "note": "the UHF band up to 694 MHz; only DVB-T2 since January 2025, on channel 28 or 32"}
+	]
+}

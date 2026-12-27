@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino satellites.xml (/var/tuxbox/config/satellites.xml), made from the enigma2 lists of this run
+	File created on Friday, 18th of December 2026 12:00:00 [UTC]
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<satellites>
+	<sat name="30.0W Hispasat 30W-5/30W-6" flags="1" position="-300">
+		<transponder frequency="10731000" symbol_rate="30000000" polarization="0" fec_inner="3" system="0" modulation="1" />
+	</sat>
+	<sat name="19.2E Astra 1N/1P" flags="1" position="192">
+		<transponder frequency="10729000" symbol_rate="23500000" polarization="1" fec_inner="3" system="1" modulation="2" />
+		<transponder frequency="10743000" symbol_rate="22000000" polarization="0" fec_inner="0" system="0" modulation="0" />
+		<transponder frequency="11330000" symbol_rate="9140000" polarization="0" fec_inner="3" system="1" modulation="2" pls_mode="1" pls_code="174526" />
+		<transponder frequency="11360000" symbol_rate="7200000" polarization="1" fec_inner="9" system="1" modulation="0" />
+		<transponder frequency="11390000" symbol_rate="7200000" polarization="1" fec_inner="9" system="1" modulation="4" pls_mode="1" pls_code="262140" />
+		<transponder frequency="12536000" symbol_rate="35300000" polarization="0" fec_inner="2" system="1" modulation="5" is_id="1" pls_mode="1" pls_code="131070" />
+		<transponder frequency="12600000" symbol_rate="27500000" polarization="2" fec_inner="10" system="1" modulation="2" is_id="3" />
+		<transponder frequency="12692000" symbol_rate="22000000" polarization="3" fec_inner="4" system="0" modulation="1" />
+		<transponder frequency="12722000" symbol_rate="22000000" polarization="0" fec_inner="4" system="0" modulation="1" />
+	</sat>
+</satellites>

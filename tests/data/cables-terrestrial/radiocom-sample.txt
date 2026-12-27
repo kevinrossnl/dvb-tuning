@@ -1,0 +1,28 @@
+                      Informații privind rețeaua MUX1 RADIOCOM
+Nr.      Județ       AMPLASAMENT            Alocare Putere   Canal   Data punere în
+Crt.                                                Tx (kW)            funcțiune
+
+1.     Alba      Vadu Moților              24      0,02       30      01.01.2020
+2.     Alba      Cicău                     19      0,2        21      01.02.2020
+38.   Bistrița
+      Năsăud      Șanț                 33   0,1    40   01.11.2019
+39.   Bistrița    Silivașu de Câmpie
+      Năsăud                           26   0,5    24   01.04.2020
+40.   Bistrița    Bistrița Heniu
+      Năsăud                           33   1,3    40   01.08.2020
+41.   Bistrița
+      Năsăud      Năsăud               33   0,1    40   16.12.2020
+47.   Brașov      Brașov Tâmpa         17   1,3    35   01.01.2020
+48.   București   CNCR                  3   2,5    30   01.01.2020
+67.   Caraș       Oravița              8    0,2    44   01.12.2020
+      Severin
+69.   Caraș
+      Severin     Mehadia           8    0,1    44   01.12.2020
+97.   Covasna     Baraolt           17   0,1    20   01.12.2020
+98.   Covasna     Târgu Secuiesc    17   0,1    35
+118.   Harghita    Praid                   26   0,1    24   16.12.2020
+175. Satu Mare     Satu Mare           36   0,5    21   01.12.2020
+186.             Câmpulung
+     Suceava     Moldovenesc        32   0,1    38   01.11.2019
+192. Suceava     Suceava            32   2,5    38   01.08.2020
+215. Tulcia      Tulcea             15   1,3    38   01.04.2020

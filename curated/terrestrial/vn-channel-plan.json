@@ -1,0 +1,19 @@
+{
+	"about": "Vietnam: the channels per zone in the channel plan of digital television for 470 to 694 MHz of 2026 (a plan, no measurement), taken from the PDF (dvbgen/official/parsers/terrestrial_vn_mst.py). Circular 27/2026/TT-BKHCN, article 3.2: channels 21 to 32 are for the whole country, the others for the zone; every zone has both. official: the zone of article 2; places: its provinces, some of them only for a part. scan_list: the channels of before may be used until the end of 2028. A newer edition changes the feed without this file (docs/sources/cables-terrestrial-overseas.md, \"VN\").",
+	"format": 1,
+	"country": "VN",
+	"system": null,
+	"checked": "2026-12-24",
+	"sources": {
+		"channels": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/27-bkhcn.pdf",
+		"page of the Official Gazette": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2026-tt-bkhcn-469693.htm"
+	},
+	"scan_list": [21, 48],
+	"areas": [
+		{"name": "Tay Bac (Lao Cai)", "official": "Tây Bắc", "places": ["Lào Cai", "Cao Bằng", "Điện Biên", "Lai Châu", "Tuyên Quang", "Sơn La", "Lạng Sơn", "địa bàn miền núi phía Bắc tỉnh Thái Nguyên", "địa bàn miền núi phía Tây và phía Nam tỉnh Phú Thọ"], "channels": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]},
+		{"name": "Bac Bo (Hanoi)", "official": "Bắc Bộ", "places": ["Hà Nội", "Hải Phòng", "Thái Nguyên", "Phú Thọ", "Quảng Ninh", "Hưng Yên", "Ninh Bình", "Bắc Ninh"], "channels": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 35, 36, 37]},
+		{"name": "Bac Trung Bo (Hue)", "official": "Bắc Trung Bộ", "places": ["Huế", "Thanh Hóa", "Nghệ An", "Hà Tĩnh", "Quảng Trị"], "channels": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]},
+		{"name": "Nam Trung Bo and Tay Nguyen (Da Nang)", "official": "Nam Trung Bộ và Tây Nguyên", "places": ["Đà Nẵng", "Quảng Ngãi", "Gia Lai", "Đắk Lắk", "Khánh Hòa", "Lâm Đồng"], "channels": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 36, 37]},
+		{"name": "Nam Bo (Ho Chi Minh City)", "official": "Nam Bộ", "places": ["Thành phố Hồ Chí Minh", "Cần Thơ", "Đồng Nai", "Tây Ninh", "Đồng Tháp", "Vĩnh Long", "An Giang", "Cà Mau"], "channels": [21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]}
+	]
+}

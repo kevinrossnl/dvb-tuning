@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update Lite\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plugin.py:33
+msgid "Update satellites.xml, cables.xml and terrestrial.xml"
+msgstr "satellites.xml, cables.xml en terrestrial.xml bijwerken"
+
+#: plugin.py:35
+msgid "Satellites"
+msgstr "Satellieten"
+
+#: plugin.py:35
+msgid "Cable"
+msgstr "Kabel"
+
+#: plugin.py:35
+msgid "Terrestrial"
+msgstr "Antenne"
+
+#: plugin.py:78
+msgid "Weekly update: not available on this image"
+msgstr "Wekelijkse update: niet beschikbaar op dit image"
+
+#: plugin.py:75
+msgid "Weekly update: on (select to switch it off)"
+msgstr "Wekelijkse update: aan (kies om uit te zetten)"
+
+#: plugin.py:77
+msgid "Weekly update: off (select to switch it on)"
+msgstr "Wekelijkse update: uit (kies om aan te zetten)"
+
+#: plugin.py:137 plugin.py:181 plugin.py:186
+msgid "All"
+msgstr "Alle"
+
+#: plugin.py:162
+#, python-format
+msgid "Satellites: %s"
+msgstr "Satellieten: %s"
+
+#: plugin.py:162
+#, python-format
+msgid "Cable: %s"
+msgstr "Kabel: %s"
+
+#: plugin.py:162
+#, python-format
+msgid "Terrestrial: %s"
+msgstr "Antenne: %s"
+
+#: plugin.py:186 plugin.py:223
+msgid "Choose countries"
+msgstr "Landen kiezen"
+
+#: plugin.py:260
+msgid "Saved. Update the lists now with this choice?"
+msgstr "Opgeslagen. De lijsten nu met deze keuze bijwerken?"
+
+#: plugin.py:83
+msgid "Update the lists now (for the tuners of this receiver)"
+msgstr "Nu bijwerken (voor de tuners van deze ontvanger)"
+
+#: plugin.py:85 plugin.py:105
+msgid "Restore the lists"
+msgstr "De lijsten terugzetten"
+
+#: plugin.py:86
+msgid "Status: what is installed, backups, weekly update"
+msgstr "Status: geïnstalleerd, back-ups, wekelijkse update"
+
+#: plugin.py:164
+msgid "Search lists for cable: short or extended"
+msgstr "Zoeklijsten voor kabel: kort of uitgebreid"
+
+#: plugin.py:165
+msgid "All lists for now"
+msgstr "Nu even alle lijsten"
+
+#: plugin.py:176
+msgid "Search lists for cable"
+msgstr "Zoeklijsten voor kabel"
+
+#: plugin.py:231
+msgid "Choose at least one country."
+msgstr "Kies minstens één land."
+
+#: plugin.py:273
+msgid ""
+"The weekly update is not available on this image: it has no crontab. "
+"Update the lists by hand now and then, for example after an image "
+"update."
+msgstr ""
+"De wekelijkse update is op dit image niet beschikbaar: het heeft geen "
+"crontab. Werk de lijsten af en toe met de hand bij, bijvoorbeeld na "
+"een image-update."
+
+#: plugin.py:296
+msgid "Updating the lists"
+msgstr "De lijsten worden bijgewerkt"
+
+#: plugin.py:297
+msgid "Status"
+msgstr "Status"
+
+#: plugin.py:298
+msgid "Restoring the original lists"
+msgstr "Oorspronkelijke lijsten terugzetten"
+
+#: plugin.py:299
+msgid "Restoring the previous version"
+msgstr "De vorige versie wordt teruggezet"
+
+#: plugin.py:300
+msgid "Switching the weekly update on"
+msgstr "Wekelijkse update aanzetten"
+
+#: plugin.py:301
+msgid "Switching the weekly update off"
+msgstr "Wekelijkse update uitzetten"
+
+#: plugin.py:311
+#, python-format
+msgid "The script %s is missing: install the plugin again."
+msgstr "Het script %s ontbreekt: installeer de plugin opnieuw."
+
+#: plugin.py:338
+msgid "Finished with an error, see above. Exit closes this window."
+msgstr "Klaar, maar met een fout: zie hierboven. Exit sluit dit venster."
+
+#: plugin.py:339
+msgid "Finished. Exit closes this window."
+msgstr "Klaar. Exit sluit dit venster."
+
+#: plugin.py:350
+msgid ""
+"The lists were changed. enigma2 reads them only when it starts: "
+"restart the GUI now?"
+msgstr ""
+"De lijsten zijn gewijzigd. enigma2 leest ze pas bij het starten: de "
+"GUI nu herstarten?"
+
+#: plugin.py:84
+#, python-format
+msgid "Which lists: %s"
+msgstr "Welke lijsten: %s"
+
+#: plugin.py:141
+msgid "My positions"
+msgstr "Mijn posities"
+
+#: plugin.py:142 plugin.py:185
+#, python-format
+msgid "Proposal (%s)"
+msgstr "Voorstel (%s)"
+
+#: plugin.py:181
+msgid "Default of this box"
+msgstr "Standaard van deze box"
+
+#: plugin.py:222
+msgid "Done"
+msgstr "Klaar"
+
+#: plugin.py:257
+#, python-format
+msgid "Not saved: %s"
+msgstr "Niet opgeslagen: %s"
+
+#: plugin.py:278
+msgid "The lists are updated once a week. Switch the weekly update off?"
+msgstr ""
+"De lijsten worden eens per week bijgewerkt. De wekelijkse update "
+"uitzetten?"
+
+#: plugin.py:281
+msgid ""
+"Update the lists once a week, at a moment of its own between 01:00 "
+"and 06:00 at night?"
+msgstr ""
+"De lijsten eens per week bijwerken, op een eigen moment tussen 01:00 "
+"en 06:00 's nachts?"
+
+#: plugin.py:106
+msgid "The previous version (before the last update)"
+msgstr "De vorige versie (van vóór de laatste update)"
+
+#: plugin.py:107
+msgid "The lists of before the first update (the image's)"
+msgstr "De lijsten van vóór de eerste update (die van het image)"
+
+#: plugin.py:141 plugin.py:182
+#, python-format
+msgid "My positions (%s)"
+msgstr "Mijn posities (%s)"
+
+#: plugin.py:177
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Kort (CableBruteforce Kurz)"
+
+#: plugin.py:177
+msgid "Extended (all search lists)"
+msgstr "Uitgebreid (alle zoeklijsten)"
+
+#: plugin.py:188
+#, python-format
+msgid "Border area: also %s"
+msgstr "Grensgebied: ook %s"

@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "be-rtbf", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: RTBF", "terms": "© RTBF; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "BE-rtbf", "name": "RTBF", "centre_frequency": 642000000, "bandwidth": 0, "system": 1}
+ ]}

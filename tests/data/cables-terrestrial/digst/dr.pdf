@@ -1,0 +1,100 @@
+Bilag 1 til frekvenstilladelse H101936
+Revision: 27/05/2020
+
+KOEBENHAVN VEST 626 MHz (kanal 40)
+
+Sendeposition
+
+   ENS referencenavn for sendepositionen    KOEBENHAVN VEST
+   Område                                   KOEBENHAVN 40
+   Længdegrad (WGS 84)                      012E14 19
+   Breddegrad (WGS 84)                      55N43 02
+   Antennehøjde                             311             meter
+
+Transmissionssystem
+
+   Centerfrekvens                           626              MHz
+   Kanal                                    40
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             50,12           kW
+   0º til horisonten
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             50,12           kW
+   hovedsløjfen
+   Polarisation                             H
+   Antenne type                             Rundstrålende
+Bilag 1 til frekvenstilladelse H101936
+Revision: 27/05/2020
+
+LAESOE 578 MHz (kanal 34)
+
+Sendeposition
+
+   ENS referencenavn for sendepositionen    LAESOE
+   Område                                   Læsø MFN 34
+   Længdegrad (WGS 84)                      011E03 10
+   Breddegrad (WGS 84)                      57N16 07
+   Antennehøjde                             155                    meter
+
+Transmissionssystem
+
+   Centerfrekvens                           578              MHz
+   Kanal                                    34
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             0,20            kW
+   0º til horisonten
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             0,20            kW
+   hovedsløjfen
+   Polarisation                             V
+   Antenne type                             Rundstrålende
+Bilag 1 til frekvenstilladelse H101936
+Revision: 27/05/2020
+
+ROE 626 MHz (kanal 40)
+
+Sendeposition
+
+   ENS referencenavn for sendepositionen    ROE
+   Område                                   ROE 40
+   Længdegrad (WGS 84)                      014E53 17
+   Breddegrad (WGS 84)                      55N09 38
+   Antennehøjde                             309                    meter
+
+Transmissionssystem
+
+   Centerfrekvens                           626              MHz
+   Kanal                                    40
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             4,47            kW
+   0º til horisonten
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             25,12           kW
+   hovedsløjfen
+   Polarisation                             H
+   Antenne type                             Rundstrålende
+Bilag 1 til frekvenstilladelse H101936
+Revision: 27/05/2020
+
+THISTED 554 MHz (kanal 31)
+
+Sendeposition
+
+   ENS referencenavn for sendepositionen    THISTED
+   Område                                   THISTED 31
+   Længdegrad (WGS 84)                      008E41 01
+   Breddegrad (WGS 84)                      56N58 35
+   Antennehøjde                             147                     meter
+
+Transmissionssystem
+
+   Centerfrekvens                           554               MHz
+   Kanal                                    31
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             25,12            kW
+   0º til horisonten
+   Maksimal udstrålet sendeeffekt (ERP) i
+                                             25,12            kW
+   hovedsløjfen
+   Polarisation                             V
+   Antenne type                             Retningsbestemt

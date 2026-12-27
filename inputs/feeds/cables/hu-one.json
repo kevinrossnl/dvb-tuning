@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "hu-one", "generated": "2026-12-27", "weight_hint": 1.5, "schema_version": 3, "source_fetched": "2026-12-26T21:32:06Z", "delivery": "cable", "attribution": "Source: One Magyarország", "terms": "© One Magyarország; only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "HU-one", "name": "One (start frequency)", "frequency": 346000, "symbol_rate": 6900000, "modulation": 3}
+ ]}

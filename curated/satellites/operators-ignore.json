@@ -1,0 +1,77 @@
+{
+	"about": "Exceptions to the weekly proposals for curated/satellites/operators.json (scripts/satellites/operators_update.py), so the same proposal does not come back every week. keep: listed satellites that are missing from CelesTrak's active objects (or not in place there) but in service according to other sources; they are never marked uncertain or removed for that. objects: CelesTrak objects that are never proposed as new although TV is known at their position: no TV that enigma2 receivers can tune (Ka-band broadband, L/S-band mobile; the TV at that position is another satellite's), out of service while CelesTrak still lists them as active, another satellite's name, lease ended. An object without TV known at its position needs no entry: it is only listed in the pull request (\"No TV known at this position\") and proposed by itself once a source shows TV there. Every entry: name (as in operators.json or as CelesTrak writes it, compared normalised), reason (why, in a few words) and note (the date of the check, then what it showed). The Viasat and Inmarsat objects can no longer be proposed since that operator was left out of operators.json (2026-12-13); they stay here as a safety net in case it comes back.",
+	"keep": [
+		{
+			"name": "Intelsat 901",
+			"reason": "in service at 27.5W according to other sources, not in CelesTrak's active objects",
+			"note": "2026-12-13: not in CelesTrak's active objects, still in service at 27.5W according to other sources"
+		}
+	],
+	"objects": [
+		{
+			"name": "EXPRESS-AT1",
+			"reason": "out of service, left out of the RSCC list",
+			"note": "2026-12-13: out of service (left out of the RSCC list at the check of 2026-12-13)"
+		},
+		{
+			"name": "VIASAT-3 F1",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "VIASAT-3 F2",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "EUTELSAT KONNECT",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "EUTELSAT KONNECT VHTS",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "EUTELSAT KA-SAT 9A",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "ECHOSTAR 17",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "ECHOSTAR 19",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "ECHOSTAR 21",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "INMARSAT 5-F2",
+			"reason": "mobile (L/S-band), no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "INMARSAT 5-F3",
+			"reason": "mobile (L/S-band), no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "INMARSAT 5-F4",
+			"reason": "mobile (L/S-band), no TV",
+			"note": "2026-12-13: no TV transponders in any source"
+		},
+		{
+			"name": "AL YAH 3",
+			"reason": "Ka-band broadband, no TV",
+			"note": "2026-12-13: all Ka-band broadband satellite at 20W (no TV transponders in any source); not in the Yahsat list"
+		}
+	]
+}

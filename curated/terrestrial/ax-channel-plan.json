@@ -1,0 +1,10 @@
+{
+	"about": "Åland: the channels of the two terrestrial multiplexes of Smedsböle (page of the broadcaster Ålands Radio och TV, 2026), entered by hand (dvbgen/official/parsers/terrestrial_ax_artv.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"One list for the whole country\").",
+	"format": 1,
+	"country": "AX",
+	"name": "Smedsböle",
+	"system": "DVB-T2",
+	"checked": "2026-12-23",
+	"sources": {"channels": "https://alandsradio.ax/om-bolaget/frekvenser"},
+	"channels": [25, 28]
+}

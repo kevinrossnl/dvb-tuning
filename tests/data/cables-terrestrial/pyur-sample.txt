@@ -1,0 +1,42 @@
+    TV-Programme | Transportstrombelegung/Frequenzliste
+     Stand: 01.06.2026
+
+
+
+                                 Programmplatz*                                                                        Programmplatz*
+        QAM TS-Daten                                                 Sendername        CA**     QAM TS-Daten                                          Sendername             CA**
+                                 HD    aTV       PΫUR                                                                  HD    aTV   PΫUR
+                                 82     82        82    tagesschau24 HD                                                279   234   334    Nick Jr.                             X
+          ÖR HD (Mux 1)                                                                         PΫUR-TV (GE 07)
+                                 54     54        54    ONE HD                                                         267   267   367    History HD                           X
+       Kanal: S21 (306 MHz)      84     84        84    ARD alpha HD                           Kanal: S29 (370 MHz)    268   211   311    Crime + Investigation HD             X
+       Kanal: S21 (306 MHz)      84     84        84    ARD alpha HD                           Kanal: S29 (370 MHz)    268   211   311    Crime + Investigation HD             X
+        TSID: 61441 (0xF001)     49     49        49    SR HD                                   TSID: 8300 (0x206C)    250   200   300    13th Street HD                       X
+       ONID: 61697 (0xF101)                                                                    ONID: 156 (0x9C)        251   201   301    Sky Sci-Fi HD                        X
+      Const.: 256 QAM                                                                         Const.: 256 QAM          262   262   362    National Geographic HD               X
+      Symb.: 6.900 Msym/s                                                                     Symb.: 6.900 Msym/s
+          Kanal: S41 (466 MHz)                 35        35        35     QVC STYLE HD                                       Kanal: D514 (514 MHz)
+           TSID: 49160 (0xC008)               120       120       120     Bloomberg                                           TSID: 53253 (0xD005)
+          ONID: 61697 (0xF101)                                                                                               ONID: 61697 (0xF101)
+         Const.: 256 QAM                                                                                                    Const.: 256 QAM
+         Symb.: 6.900 Msym/s                                                                                                Symb.: 6.900 Msym/s
+          Kanal: K23 (490 MHz)                452       552       632     France 5 HD                                 X      Kanal: D538 (538 MHz)    -     -     -     Sky Sport 2 HD                        X
+           TSID: 53251 (0xD003)               476       576       641     RIK Sat                                     X       TSID: 2 (0x2)           -     -     -     Sky Sport Austria 3 HD                X
+          ONID: 61697 (0xF101)                490       590       705     Al Arabiya HD                               X      ONID: 133 (0x85)         -     -     -     Crime + Investigation                 X
+         Const.: 256 QAM                      492       592       649     Sharjah TV HD                               X     Const.: 256 QAM           -     -     -     Romance TV HD                         X
+         Symb.: 6.900 Msym/s                                                                                                Symb.: 6.900 Msym/s
+       Kanal: K33 (570 MHz)          -     -       -    NatGeo HD                               X       Kanal:                 -     -    1208 Oscar am Freitag HD
+        TSID: 6 (0x6)                -     -       -    Sky Cinema Premiere HD                  X        TSID:                 -     -    1209 Jena TV HD
+       ONID: 133 (0x85)              -     -       -    Sky Sport Austria 8 HD                  X       ONID:                  -     -    1210 RBW HD
+      Const.: 256 QAM                -     -       -    Sky Sport Bundesliga 1 HD               X      Const.:                 -     -    1211 RAN1 HD
+      Symb.: 6.900 Msym/s                                                                              Symb.:
+       Kanal: S21 (306 MHz)            633   733   943    Bremen Vier                                    Kanal: S37 (434 MHz)     744   927   1054 JAM FM
+        TSID: 61441 (0xF001)           671   787   981    Bremen NEXT                                     TSID: 49154 (0xC002)
+       ONID: 61697 (0xF101)            640   740   950    SR 1 Europawelle                               ONID: 61697 (0xF101)
+      Const.: 256 QAM                  641   741   951    SR Kultur                                     Const.: 256 QAM
+      Symb.: 6.900 Msym/s                                                                               Symb.: 6.900 Msym/s
+     ONID:     61697 (0xF101)
+     Const.:   256 QAM                 621   721   931    MDR KLASSIK
+     Symb.:    6.900 Msym/s            660   760   970    Dlf Kultur
+                                       661   761   971    Dlf
+                                       674   774   984    DRadio DokDeb

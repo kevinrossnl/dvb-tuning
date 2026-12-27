@@ -1,0 +1,95 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-operators-v1",
+	"title": "Cable providers and terrestrial operators per country: curated/cables/operators.json, curated/terrestrial/operators.json",
+	"description": "Who runs the cable networks and the terrestrial multiplexes, with their official pages. scripts/cables-terrestrial/operators.py decides; the fields are explained in docs/sources/operators.md.",
+	"x-files": ["curated/cables/operators.json", "curated/terrestrial/operators.json"],
+	"type": "object",
+	"required": ["about", "countries"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"countries": {
+			"type": "object",
+			"description": "The countries, ISO 3166-1 alpha-2, in alphabetical order.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "array",
+				"description": "The entries of a country.",
+				"items": {
+					"type": "object",
+					"description": "A provider or operator.",
+					"required": ["name", "key", "pages"],
+					"properties": {
+						"name": {"type": "string", "minLength": 1, "description": "The name the provider or operator uses itself.", "pattern": "\\S"},
+						"key": {
+							"type": "string",
+							"minLength": 1,
+							"description": "The network key the generator makes of the country and the name.",
+							"pattern": "^[A-Z]{2}-[a-z0-9]{1,40}$"
+						},
+						"role": {"enum": ["multiplex operator", "platform", "regulator"], "description": "Terrestrial only: what it does."},
+						"other_keys": {
+							"type": "array",
+							"description": "Cable only: other network keys in cables.xml that are the same provider.",
+							"items": {"type": "string", "minLength": 1, "description": "A network key.", "pattern": "^[A-Z]{2}-[a-z0-9]{1,40}$"},
+							"minItems": 1,
+							"uniqueItems": true
+						},
+						"pages": {
+							"type": "array",
+							"description": "Its official pages.",
+							"items": {
+								"type": "object",
+								"description": "An official page.",
+								"required": ["url", "content", "terms", "access", "reachable_from_actions", "checked"],
+								"properties": {
+									"url": {"type": "string", "pattern": "^https://[^\\s<>\\\"]+$", "description": "The address."},
+									"content": {
+										"type": "string",
+										"minLength": 1,
+										"description": "What the page gives: frequencies, network ID, symbol rate, channel list, format, date.",
+										"pattern": "\\S"
+									},
+									"terms": {
+										"type": "string",
+										"minLength": 1,
+										"description": "The licence or the terms of the page. \"not stated\": the page states none; \"not checked\": nobody has looked yet.",
+										"pattern": "\\S"
+									},
+									"access": {
+										"enum": ["ok", "js-only", "robots.txt", "bot protection", "timeout", "geo filter"],
+										"description": "How the page answered the maintainers. \"js-only\": the data is loaded by a script; \"robots.txt\": automated requests are not allowed; \"geo filter\": only addresses of some countries get an answer."
+									},
+									"reachable_from_actions": {
+										"enum": ["yes", "no", "unknown"],
+										"description": "Whether GitHub Actions can read the page: \"yes\" is tested, \"no\" is refused or not allowed, \"unknown\" is not tested."
+									},
+									"checked": {
+										"type": ["string", "null"],
+										"pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+										"description": "The day the page last answered a script; null (\"not yet\") when none has tested it."
+									},
+									"note": {"type": "string", "minLength": 1, "description": "What else there is to know about the page."}
+								},
+								"additionalProperties": false
+							},
+							"minItems": 1
+						},
+						"note": {"type": "string", "minLength": 1, "description": "What else there is to know: a former name, the area."}
+					},
+					"additionalProperties": false
+				},
+				"minItems": 1
+			},
+			"minProperties": 1
+		},
+		"not_listed": {
+			"type": "object",
+			"description": "What was looked up and has no entry: a network key (cable) or a country (terrestrial).",
+			"propertyNames": {"pattern": "^[A-Z]{2}(-[a-z0-9]{1,40})?$"},
+			"additionalProperties": {"type": "string", "minLength": 1, "description": "The reason.", "pattern": "\\S"},
+			"minProperties": 1
+		}
+	},
+	"additionalProperties": false
+}

@@ -1,0 +1,5 @@
+{"responseMessage": {"status": "Success", "description": "Station Found"}, "stationDetail": {
+"1": {"station_id": "1", "station_number": "1.00", "station_name": "ก", "station_name_eng": "Bangkok", "type": "M", "station_mux1": "26", "station_mux2": "36", "station_mux3": "40", "station_mux4": "44", "station_mux5": "32"},
+"2": {"station_id": "2", "station_number": "1.02", "station_name": "ข", "station_name_eng": "Made Up Relay", "type": "A", "station_mux1": "26", "station_mux2": "36", "station_mux3": "41", "station_mux4": "", "station_mux5": null},
+"3": {"station_id": "3", "station_number": "2.00", "station_name": "ค", "station_name_eng": "Made Up Hill", "type": "M", "station_mux1": "27", "station_mux2": "28", "station_mux3": "30", "station_mux4": "33", "station_mux5": "52"},
+"4": {"station_id": "4", "station_number": "3.01", "station_name": "ง", "station_name_eng": "", "type": "A", "station_mux1": "21", "station_mux2": "-", "station_mux3": null, "station_mux4": "0", "station_mux5": "48"}}}

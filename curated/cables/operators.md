@@ -1,0 +1,512 @@
+# Cable providers and their official pages
+
+Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`: edit the JSON, never this page.
+
+**Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
+
+35 countries, 88 providers.
+
+| Country | Providers | Last checked |
+|---|---|---|
+| [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑23 |
+| [Belgium](#belgium) | Telenet; VOO | 2026‑12‑26 |
+| [Bosnia and Herzegovina](#bosnia-and-herzegovina) | Supernova | 2026‑12‑14 |
+| [Brazil](#brazil) | Claro | 2026‑12‑14 |
+| [Bulgaria](#bulgaria) | Vivacom | 2026‑12‑23 |
+| [Croatia](#croatia) | A1 | 2026‑12‑14 |
+| [Czechia](#czechia) | Vodafone | 2026‑12‑14 |
+| [Denmark](#denmark) | AURA; Glenten; Jordrup Antenneforening; YouSee | 2026‑12‑23 |
+| [Estonia](#estonia) | Elisa; STV | 2026‑12‑23 |
+| [Finland](#finland) | DNA; Elisa; Kaisanet; Lounea; Telia; MPY | 2026‑12‑24 |
+| [France](#france) | SFR | 2026‑12‑14 |
+| [Germany](#germany) | Antennengemeinschaft Dittersdorf; Dachau CityCom; KEVAG Telekom; KKS Mittweida; komro; MDCC Magdeburg; NetAachen; NetCologne; neu.sw; Oschatzer Wohnstätten; PŸUR; R-KOM; RFT kabel; Stadtwerke Barmstedt; Stadtwerke Engen; SYNVIA; Vodafone; wilhelm.tel | 2026‑12‑26 |
+| [Hungary](#hungary) | One; Tarr | 2026‑12‑26 |
+| [Ireland](#ireland) | Virgin Media | 2026‑12‑14 |
+| [Liechtenstein](#liechtenstein) | Dorfnetz | 2026‑12‑17 |
+| [Lithuania](#lithuania) | Balticum TV, city; Balticum TV, outside the city | 2026‑12‑23 |
+| [Malta](#malta) | Melita | 2026‑12‑23 |
+| [Moldova](#moldova) | IDC | 2026‑12‑24 |
+| [Monaco](#monaco) | Monaco Telecom | 2026‑12‑23 |
+| [Netherlands](#netherlands) | DELTA; Kabelnoord; SKV; Ziggo | 2026‑12‑23 |
+| [North Macedonia](#north-macedonia) | Telekabel | 2026‑12‑17 |
+| [Norway](#norway) | Telia | 2026‑12‑14 |
+| [Poland](#poland) | Toya; ZW Media | 2026‑12‑23 |
+| [Portugal](#portugal) | DIGI; NOS | 2026‑12‑14 |
+| [Romania](#romania) | DIGI | 2026‑12‑26 |
+| [Russia](#russia) | Metro-Set | 2026‑12‑17 |
+| [Slovakia](#slovakia) | Slovanet | 2026‑12‑14 |
+| [Slovenia](#slovenia) | Telemach | 2026‑12‑26 |
+| [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑14 |
+| [Sweden](#sweden) | Köpings Kabel-TV | 2026‑12‑23 |
+| [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑23 |
+| [Ukraine](#ukraine) | Briz; Maxnet | 2026‑12‑23 |
+| [United Kingdom](#united-kingdom) | Virgin Media | 2026‑12‑14 |
+| [Vietnam](#vietnam) | SCTV | 2026‑12‑14 |
+| [Åland Islands](#åland-islands) | Alcom | 2026‑12‑23 |
+
+## Austria
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| AiNet | [www.ainet.at](https://www.ainet.at/download) | ok | unknown | 2026‑12‑14 |
+| Cable-Net Imst | [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/) | script page | unknown | not yet |
+| HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑14 |
+| kabelplus | [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf) | ok | unknown | 2026‑12‑23 |
+| KarrerNet | [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf) | ok | unknown | 2026‑12‑14 |
+| Kaufmann Kabel-TV | [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf) | ok | unknown | 2026‑12‑14 |
+| KufNet | [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/) | ok | unknown | 2026‑12‑23 |
+| LIWEST | [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung) | ok | unknown | 2026‑12‑23 |
+| Magenta | [www.magenta.at](https://www.magenta.at/content/dam/magenta_at/pdfs/consumer/faq/Kurzanleitung_Magenta_CI-Modul.pdf) | ok | unknown | 2026‑12‑14 |
+| NOPP | [www.nopp.at](https://www.nopp.at/assets/kabel/dokumente/programmliste-dvbc-11-2019.pdf) | ok | unknown | 2026‑12‑14 |
+| RKM Mölltal | [www.rkm.at](https://www.rkm.at/fernsehen-radio) | ok | unknown | 2026‑12‑23 |
+| Salzburg AG | [www.salzburg-ag.at](https://www.salzburg-ag.at/internet-tv-telefon/fuer-privat/tv/senderliste.html) | ok | unknown | 2026‑12‑23 |
+| Stadtwerke Judenburg | [stadtwerke.co.at](https://stadtwerke.co.at/tv-internet/) | ok | unknown | 2026‑12‑14 |
+
+- **AiNet**: [www.ainet.at](https://www.ainet.at/download): download centre with the cable TV frequency list (PDF). Terms: not checked. Key: `AT-ainet`, also `AT-ainettelekommunikationsnetzwerk`.
+- **Cable-Net Imst**: Stadtwerke Imst. [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/): downloads with the cable TV programme list (PDF). Terms: not checked. Note: a script answers with a cookie page only; read by hand. Key: `AT-cablenetimst`, also `AT-cni`.
+- **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: not checked. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
+- **kabelplus**: Kabelsignal AG became kabelplus. [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf): digital programme list with frequency per channel; 256-QAM, symbol rate 6900, network ID 222 (PDF, dated). Terms: no licence stated (© kabelplus GmbH); only facts are taken. Key: `AT-kabelplus`, also `AT-kabelsignal`.
+- **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated). Terms: not checked. Key: `AT-karrernet`.
+- **Kaufmann Kabel-TV**: KTV Krems. [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf): programme list (PDF; images, frequencies not readable as text). Terms: not checked. Key: `AT-kaufmannkabeltv`, also `AT-ktvkrems`.
+- **KufNet**: [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/): start frequency 402 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: no licence stated (© Stadtwerke Kufstein); only facts are taken. Key: `AT-kufnet`.
+- **LIWEST**: [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung): scan settings: home channel 530 MHz, network ID 222, no symbol rate or modulation. Terms: not checked. Key: `AT-liwest`.
+- **Magenta**: UPC Austria became Magenta in 2019; UPC had taken over Telesystem Tirol and the Vorarlberg cable network of Cablecom before. [www.magenta.at](https://www.magenta.at/content/dam/magenta_at/pdfs/consumer/faq/Kurzanleitung_Magenta_CI-Modul.pdf): CI module quick guide: start frequency and network ID per region, symbol rate 6900, 256-QAM (PDF). Terms: not checked. Key: `AT-magenta`, also `AT-cablecomvorarlberg`, `AT-telesystemtirol`, `AT-upckabelwien`, `AT-viennamagenta`.
+- **NOPP**: [www.nopp.at](https://www.nopp.at/assets/kabel/dokumente/programmliste-dvbc-11-2019.pdf): DVB-C programme list with frequency per channel (PDF, 11/2019). Terms: not checked. Key: `AT-nopp`, also `AT-tvnopp`.
+- **RKM Mölltal**: Regional Kabel-TV Mölltal, Carinthia. [www.rkm.at](https://www.rkm.at/fernsehen-radio): television page with the PDF of the programmes: channel, frequency (MHz), symbol rate 6900, 256-QAM (dated). Terms: no licence stated (© RKM Regional Kabel-TV Mölltal); only facts are taken. Note: the PDF's address has the date of the edition; the feed at-rkm takes the link from the page. Key: `AT-rkmmolltal`.
+- **Salzburg AG**: [www.salzburg-ag.at](https://www.salzburg-ag.at/internet-tv-telefon/fuer-privat/tv/senderliste.html): channel list with frequency per channel; network frequency 474 MHz, symbol rate 6900, network ID 1, 256-QAM. Terms: no licence stated (© Salzburg AG); only facts are taken. Key: `AT-salzburgag`.
+- **Stadtwerke Judenburg**: [stadtwerke.co.at](https://stadtwerke.co.at/tv-internet/): cable TV of Stadtwerke Judenburg with AiNet; links to AiNet's frequency lists. Terms: not checked. Key: `AT-stadtwerkejudenburg`.
+
+## Belgium
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Telenet | [www2.telenet.be](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf) | ok | unknown | 2026‑12‑14 |
+| Telenet | [www2.telenet.be](https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/) | ok | unknown | 2026‑12‑26 |
+| VOO | [assistance.voo.be](https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf) | ok | unknown | 2026‑12‑14 |
+
+- **Telenet**: the Numericable (later Coditel) and Integan networks went to Telenet. [www2.telenet.be](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf): channel search guide: 322 MHz, network ID 22 (Flanders) or 12 (Brussels), symbol rate 6875, 256-QAM (PDF). Terms: not checked. [www2.telenet.be](https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/): compact signal: start frequency 290 MHz, 256-QAM, symbol rate 6875 and a network ID per region. Terms: the terms of the site forbid storing, reproducing, changing and publishing its information without written consent (read 2026‑12‑26); only facts are taken. Key: `BE-telenet`, also `BE-indiintegan`, `BE-numericable`, `BE-vlaanderentelenet`.
+- **VOO**: [assistance.voo.be](https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf): CI+ user guide: 330 MHz, 64-QAM, symbol rate 6875; network ID per postcode (table in the guide) (PDF). Terms: not checked. Key: `BE-voo`, also `BE-voovod`.
+
+## Bosnia and Herzegovina
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Supernova | [www.supernovabih.ba](https://www.supernovabih.ba/wp-content/uploads/2023/11/Uputstvo-za-digitalnu-televiziju.pdf) | ok | unknown | 2026‑12‑14 |
+
+- **Supernova**: [www.supernovabih.ba](https://www.supernovabih.ba/wp-content/uploads/2023/11/Uputstvo-za-digitalnu-televiziju.pdf): digital TV guide: 20 frequencies (559-786 MHz), symbol rate 6900, 256-QAM, no network ID (PDF, 2023). Terms: not checked. Key: `BA-supernova`.
+
+## Brazil
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Claro | [www.claro.com.br](https://www.claro.com.br/claro-tv-mais/assinar/) | ok | unknown | 2026‑12‑14 |
+
+- **Claro**: NET merged into Claro. [www.claro.com.br](https://www.claro.com.br/claro-tv-mais/assinar/): Claro TV+ packages with the channel lists; no frequencies. Terms: not checked. Key: `BR-claro`, also `BR-netbrasil`, `BR-netdigital`.
+
+## Bulgaria
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Vivacom | [www.vivacom.bg](https://www.vivacom.bg/bg/files/21039-instrukcija-za-preskanirane.pdf) | ok | unknown | 2026‑12‑23 |
+
+- **Vivacom**: [www.vivacom.bg](https://www.vivacom.bg/bg/files/21039-instrukcija-za-preskanirane.pdf): rescan instructions: 183 MHz, symbol rate 6875, 256-QAM, network ID 0/auto (PDF, undated). Terms: no licence stated (© Vivacom); only facts are taken. Key: `BG-vivacom`.
+
+## Croatia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| A1 | [www.a1.hr](https://www.a1.hr/privatni/televizija/popis-programa) | ok | unknown | 2026‑12‑14 |
+
+- **A1**: [www.a1.hr](https://www.a1.hr/privatni/televizija/popis-programa): channel list and TV guide; no frequencies. Terms: not checked. Key: `HR-a1`.
+
+## Czechia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Vodafone | [www.vodafone.cz](https://www.vodafone.cz/televize/programy/) | ok | unknown | 2026‑12‑14 |
+
+- **Vodafone**: the former UPC Czech cable network. [www.vodafone.cz](https://www.vodafone.cz/televize/programy/): TV channel overview; no frequencies. Terms: not checked. Key: `CZ-vodafone`.
+
+## Denmark
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| AURA | [www.aura.dk](https://www.aura.dk/viden/tv-streaming/kabel-tv/) | ok | unknown | 2026‑12‑23 |
+| Glenten | [glenten.dk](https://glenten.dk/om-glenten/guides/kanalsoegning-paa-tv-trin-for-trin-til-samsung-lg-m-fl/) | ok | unknown | 2026‑12‑23 |
+| Jordrup Antenneforening | [jordrup.dk](https://jordrup.dk/jordrup-antenneforening/) | ok | unknown | 2026‑12‑23 |
+| YouSee | [yousee.dk](https://yousee.dk/hjaelp/artikler/opdater-dine-tv-kanaler-med-en-kanalsogning) | ok | unknown | 2026‑12‑14 |
+
+- **AURA**: [www.aura.dk](https://www.aura.dk/viden/tv-streaming/kabel-tv/): start frequency 234 MHz, symbol rate 6875, 256-QAM, network ID 100. Terms: no licence stated (© AURA); only facts are taken. Key: `DK-aura`.
+- **Glenten**: [glenten.dk](https://glenten.dk/om-glenten/guides/kanalsoegning-paa-tv-trin-for-trin-til-samsung-lg-m-fl/): start frequency 434 MHz, symbol rate 6875, 256-QAM, network ID 1. Terms: no licence stated (© Glenten); only facts are taken. Key: `DK-glenten`.
+- **Jordrup Antenneforening**: [jordrup.dk](https://jordrup.dk/jordrup-antenneforening/): start frequency 346 MHz, symbol rate 6900, 256-QAM, network ID 100. Terms: no licence stated (© Jordrup Antenneforening); only facts are taken. Key: `DK-jordrupantenneforening`.
+- **YouSee**: [yousee.dk](https://yousee.dk/hjaelp/artikler/opdater-dine-tv-kanaler-med-en-kanalsogning): channel search: start frequency 450 MHz (EWII customers 143 MHz), network ID 100 (fixed packages) or 111 (Grundpakke, Bland Selv); 64-QAM and symbol rate 6875 in the text of the screenshot (HTML). Terms: not checked. Key: `DK-yousee`.
+
+## Estonia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Elisa | [www.elisa.ee](https://www.elisa.ee/et/abi/abikeskus/televisioon/vanemad-tv-teenused/klassik/klassik-kaabliga-teenuse-lisainfo) | ok | unknown | 2026‑12‑23 |
+| Elisa | [www.elisa.ee](https://www.elisa.ee/et/kanalid-ja-paketid) | ok | unknown | 2026‑12‑14 |
+| STV | [stv.ee](https://stv.ee/kanalite-nimekiri/) | ok | unknown | 2026‑12‑14 |
+
+- **Elisa**: [www.elisa.ee](https://www.elisa.ee/et/abi/abikeskus/televisioon/vanemad-tv-teenused/klassik/klassik-kaabliga-teenuse-lisainfo): every multiplex of the cable service Klassik with its frequency (MHz), 256-QAM, symbol rate 6875 (HTML). Terms: no licence stated (© Elisa Eesti AS); only facts are taken. [www.elisa.ee](https://www.elisa.ee/et/kanalid-ja-paketid): channels and packages; no frequencies. Terms: not checked. Key: `EE-elisa`.
+- **STV**: [stv.ee](https://stv.ee/kanalite-nimekiri/): channel list per package; no frequencies. Terms: not checked. Key: `EE-stv`.
+
+## Finland
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| DNA | [www.dna.fi](https://www.dna.fi/tuki/viihde/kaapeli-tv) | by hand (bot protection) | unknown | not yet |
+| Elisa | [elisa.fi](https://elisa.fi/asiakaspalvelu/tv-palvelut/verkkomaaritykset/) | ok | unknown | 2026‑12‑23 |
+| Elisa | [elisa.fi](https://elisa.fi/asiakaspalvelu/aihe/kaapeli-tv/ohje/kanavapaikat/) | ok | unknown | 2026‑12‑14 |
+| Kaisanet | [www.kaisanet.fi](https://www.kaisanet.fi/tv-viihde/kaapeli-tv/) | ok | unknown | 2026‑12‑23 |
+| Lounea | [lounea.fi](https://lounea.fi/fi/tuki-ja-ohjeet/palveluiden-kayttoohjeet-vikatilanteet/lounean-kaapeli-tvn-tekniset-tiedot-ja-alueelliset-sisallot/) | ok | yes | 2026‑12‑17 |
+| Telia | [www.telia.fi](https://www.telia.fi/asiakastuki/tv-ja-viihde/kanavapaikat) | ok | yes | 2026‑12‑17 |
+| MPY | [mpy.fi](https://mpy.fi/wp-content/uploads/2022/09/mpy_ktv_kanavaniput_taajuudet_uusin.pdf) | by hand (bot protection) | no | 2026‑12‑24 |
+
+- **DNA**: Welho is part of DNA. [www.dna.fi](https://www.dna.fi/tuki/viihde/kaapeli-tv): cable TV channel list with channel numbers; no frequencies (HTML). Terms: not checked. Note: a script gets 403 or a maintenance page (robots.txt too); read by hand. Key: `FI-dna`, also `FI-dnawelho`.
+- **Elisa**: [elisa.fi](https://elisa.fi/asiakaspalvelu/tv-palvelut/verkkomaaritykset/): every multiplex with its frequency (MHz), 256-QAM, symbol rate 6900 (HTML). Terms: no licence stated (© Elisa Oyj); only facts are taken. [elisa.fi](https://elisa.fi/asiakaspalvelu/aihe/kaapeli-tv/ohje/kanavapaikat/): cable TV channel positions (LCN only, no frequencies). Terms: not checked. Key: `FI-elisa`, also `FI-elisapks`.
+- **Kaisanet**: Kaisa (KaisaTV) is Kaisanet's TV brand. [www.kaisanet.fi](https://www.kaisanet.fi/tv-viihde/kaapeli-tv/): cable TV page with the PDF of multiplexes and frequencies (MHz) per channel (dated), no symbol rate. Terms: non-commercial and personal use only (terms of the site); only facts are taken. Key: `FI-kaisanet`, also `FI-kaisa`.
+- **Lounea**: cable TV in south-western Finland and other towns. [lounea.fi](https://lounea.fi/fi/tuki-ja-ohjeet/palveluiden-kayttoohjeet-vikatilanteet/lounean-kaapeli-tvn-tekniset-tiedot-ja-alueelliset-sisallot/): support page with the PDF "Kanavaniput &amp; taajuudet Kaapeli-TV": per area (a list of towns) every multiplex with frequency (MHz), symbol rate (6875 kBd) and QAM (HTML, the PDF linked). Terms: no licence stated (© Lounea Oy); only facts are taken. Note: the PDF's address has the year and month of the edition; the feed fi-lounea takes the link from the page. Key: `FI-lounea`.
+- **Telia**: [www.telia.fi](https://www.telia.fi/asiakastuki/tv-ja-viihde/kanavapaikat): cable TV channel positions and frequencies per multiplex: frequency, modulation, symbol rate (e.g. 266 MHz, 256 QAM, SR 6900), 266-434 MHz (HTML). Terms: not checked. Key: `FI-telia`.
+- **MPY**: Mikkeli. [mpy.fi](https://mpy.fi/wp-content/uploads/2022/09/mpy_ktv_kanavaniput_taajuudet_uusin.pdf): every multiplex with frequency (MHz), 256-QAM, symbol rate 6875, network ID 191 (PDF, 11/2025). Terms: no terms for the content found; only facts are taken. Key: `FI-mpy`.
+
+## France
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| SFR | [www.sfr.fr](https://www.sfr.fr/tv-sfr/toutes-les-chaines) | ok | unknown | 2026‑12‑14 |
+
+- **SFR**: Noos merged into Numericable, which merged with SFR. [www.sfr.fr](https://www.sfr.fr/tv-sfr/toutes-les-chaines): list of all SFR TV channels; no frequencies. Terms: not checked. Key: `FR-sfr`, also `FR-noosnumericable`, `FR-numericablereffreqxxx000`, `FR-numericablereffreqxxx000alternative`, `FR-numericablereffreqxxx125`, `FR-numericablereffreqxxx250`, `FR-numericablereffreqxxx375`.
+
+## Germany
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Antennengemeinschaft Dittersdorf | [www.antennengemeinschaft-dittersdorf.de](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm) | ok | unknown | 2026‑12‑23 |
+| Dachau CityCom | [www.dachau-citycom.de](https://www.dachau-citycom.de/service-hilfe/downloadcenter) | ok | unknown | 2026‑12‑23 |
+| KEVAG Telekom | [www.kevag-telekom.de](https://www.kevag-telekom.de/fileadmin/user_upload/Website_Inhalt/Downloads/PK/KTK_ON/Programmtabelle_Brey.pdf) | ok | unknown | 2026‑12‑14 |
+| KKS Mittweida | [www.kks-mittweida.de](https://www.kks-mittweida.de/fernsehen) | ok | unknown | 2026‑12‑14 |
+| komro | [www.komro.net](https://www.komro.net/sites/default/files/downloads/komro_senderliste_rosenheim.pdf) | ok | unknown | 2026‑12‑23 |
+| MDCC Magdeburg | [www.mdcc.de](https://www.mdcc.de/privatkunden/service/hilfe/downloadcenter) | ok | unknown | 2026‑12‑23 |
+| NetAachen | [www.netaachen.de](https://www.netaachen.de/cms/api/fileadmin/user_upload/netaachen/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf) | ok | unknown | 2026‑12‑14 |
+| NetCologne | [www.netcologne.de](https://www.netcologne.de/cms/api/fileadmin/user_upload/privatkunden/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf) | ok | unknown | 2026‑12‑23 |
+| neu.sw | [www.fitflat.de](https://www.fitflat.de/tv/kabelfernsehen/programmangebot?view=senderliste) | ok | unknown | 2026‑12‑14 |
+| Oschatzer Wohnstätten | [www.oschatz-wohnen.de](https://www.oschatz-wohnen.de/service/kabelfernsehen) | ok | unknown | 2026‑12‑26 |
+| PŸUR | [www.pyur.com](https://www.pyur.com/privat/fernsehen/senderliste) | ok | unknown | 2026‑12‑23 |
+| R-KOM | [www.r-kom.de](https://www.r-kom.de/downloads) | ok | unknown | 2026‑12‑26 |
+| RFT kabel | [www.rftkabel.de](https://www.rftkabel.de/files/content/Downloads%20NEU/Senderliste/Senderliste-BRB.pdf) | ok | unknown | 2026‑12‑23 |
+| Stadtwerke Barmstedt | [www.stadtwerke-barmstedt.de](https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf) | ok | unknown | 2026‑12‑26 |
+| Stadtwerke Engen | [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/) | ok | unknown | 2026‑12‑23 |
+| SYNVIA | [synvia.de](https://synvia.de/kabel-tv/) | ok | unknown | 2026‑12‑14 |
+| SYNVIA | [synvia.de](https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf) | ok | unknown | 2026‑12‑14 |
+| Vodafone | [www.vodafone.de](https://www.vodafone.de/hilfe/frequenzumbelegung.html) | ok | unknown | 2026‑12‑14 |
+| Vodafone | [www.vodafone.de](https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf) | ok | unknown | 2026‑12‑14 |
+| wilhelm.tel | [www.wilhelm-tel.de](https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf) | ok | unknown | 2026‑12‑23 |
+
+- **Antennengemeinschaft Dittersdorf**: community antenna network in Amtsberg, Saxony. [www.antennengemeinschaft-dittersdorf.de](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm): links the channel table: channel, MHz, symbol rate 6875, 64- or 256-QAM (PDF, dated). Terms: not stated. Key: `DE-antennengemeinschaftdittersdorf`.
+- **Dachau CityCom**: subsidiary of Stadtwerke Dachau. [www.dachau-citycom.de](https://www.dachau-citycom.de/service-hilfe/downloadcenter): links the channel list with the frequency per programme; symbol rate 6900, 256-QAM, network ID 11111 (PDF, dated). Terms: no copying for commercial purposes (imprint); only facts are taken. Key: `DE-dachaucitycom`.
+- **KEVAG Telekom**: [www.kevag-telekom.de](https://www.kevag-telekom.de/fileadmin/user_upload/Website_Inhalt/Downloads/PK/KTK_ON/Programmtabelle_Brey.pdf): programme table with frequency per channel for one network area (Brey) (PDF); no table for Koblenz/Neuwied or the Westerwald found. Terms: not checked. Key: `DE-kevagtelekom`, also `DE-kevagtelekomgmbhneuwiedkoblenz`, `DE-kevagtelekomgmbhwesterwaldkreis`.
+- **KKS Mittweida**: KKS Kabel-Kommunikations-Service GmbH, Mittweida. [www.kks-mittweida.de](https://www.kks-mittweida.de/fernsehen): frequency list for a manual scan (channel, MHz), 64-QAM SD and 256-QAM HD, symbol rate 6900 (dated). Terms: not checked. Key: `DE-kksmittweida`, also `DE-kksmoecklmittweida`.
+- **komro**: [www.komro.net](https://www.komro.net/sites/default/files/downloads/komro_senderliste_rosenheim.pdf): channel list for Rosenheim, Penzberg and Engelsberg with SD/HD frequency in MHz, symbol rate 6900, 256-QAM (PDF). Terms: no use in other publications without consent (imprint); only facts are taken. Key: `DE-komro`, also `DE-komrorosenheim`.
+- **MDCC Magdeburg**: the network is changing to another channel raster, with a list for each. [www.mdcc.de](https://www.mdcc.de/privatkunden/service/hilfe/downloadcenter): links the channel list with the frequency per programme; symbol rate 6900, 256-QAM (PDF, dated). Terms: no terms of use stated (© MDCC GmbH); only facts are taken. Key: `DE-mdccmagdeburg`.
+- **NetAachen**: a NetCologne company. [www.netaachen.de](https://www.netaachen.de/cms/api/fileadmin/user_upload/netaachen/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf): digital channel list with channel/frequency per programme (PDF, dated). Terms: not checked. Key: `DE-netaachen`.
+- **NetCologne**: [www.netcologne.de](https://www.netcologne.de/cms/api/fileadmin/user_upload/privatkunden/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf): digital channel list with channel/frequency per programme, no modulation and no symbol rate (PDF, dated). Terms: no licence stated (© NetCologne GmbH); only facts are taken. Key: `DE-netcologne`.
+- **neu.sw**: Neubrandenburger Stadtwerke; the cable products are sold as fitflat by neu-medianet. [www.fitflat.de](https://www.fitflat.de/tv/kabelfernsehen/programmangebot?view=senderliste): channel list by frequency (MHz) of the Neubrandenburg cable network (fitflat, neu-medianet). Terms: not checked. Key: `DE-neusw`, also `DE-neuswmedianet`.
+- **Oschatzer Wohnstätten**: Oschatz. [www.oschatz-wohnen.de](https://www.oschatz-wohnen.de/service/kabelfernsehen): links the folder with the programmes: MHz, symbol rate 6900, 64- or 256-QAM (PDF, dated). Terms: © Oschatzer Wohnstätten GmbH; only facts are taken. Key: `DE-oschatzerwohnstatten`.
+- **PŸUR**: Tele Columbus became PŸUR in 2017; primacom was bought by Tele Columbus in 2015. [www.pyur.com](https://www.pyur.com/privat/fernsehen/senderliste): channel lists and frequency lists per network (Backbone, Berlin, ...): channel, MHz, TSID, ONID, 256-QAM, symbol rate 6900 (PDF downloads, dated). Terms: no licence stated (© Tele Columbus AG); only facts are taken. Key: `DE-pyur`, also `DE-primacom`, `DE-telecolumbusberlin`, `DE-telecolumbusplauen`.
+- **R-KOM**: Regensburg, Straubing, Deggendorf and Plattling. [www.r-kom.de](https://www.r-kom.de/downloads): links the channel plan of each area: channel, MHz, 256-QAM, symbol rate 6900 (three PDFs, dated). Terms: © R-KOM; only facts are taken. Key: `DE-rkom`, also `DE-rkomdeggendorf`, `DE-rkomregensburg`, `DE-rkomstraubing`.
+- **RFT kabel**: [www.rftkabel.de](https://www.rftkabel.de/files/content/Downloads%20NEU/Senderliste/Senderliste-BRB.pdf): channel list for Brandenburg an der Havel, Potsdam and other towns: frequency, symbol rate 6900, 256-QAM (PDF, dated). Terms: no licence stated (© RFT Kabel Brandenburg GmbH); only facts are taken. Key: `DE-rftkabel`, also `DE-rftkabelbrandenburg`.
+- **Stadtwerke Barmstedt**: [www.stadtwerke-barmstedt.de](https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf): channel list: channel, MHz, symbol rate 6900 and 256-QAM per programme (PDF, dated). Terms: © Stadtwerke Barmstedt; only facts are taken. Key: `DE-stadtwerkebarmstedt`.
+- **Stadtwerke Engen**: Engen (Hegau). [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/): links the technical programme list: MHz, symbol rate 6900, 64- or 256-QAM, channel (PDF, dated). Terms: no copying for commercial purposes (imprint); only facts are taken. Key: `DE-stadtwerkeengen`.
+- **SYNVIA**: Hanau. [synvia.de](https://synvia.de/kabel-tv/): cable TV offer; says the channels are received with the DVB-C tuner of the TV; no frequencies (HTML). Terms: not checked. [synvia.de](https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf): programme table for Hanau with the frequency (MHz) per channel, e.g. Das Erste 322, ZDF 314, RTL 282; no symbol rate or modulation (PDF, dated 2020‑01‑31). Terms: not checked. Note: not linked from the current site; the table names the fibre connection, so the TV signal is the RF overlay of the fibre network. Key: `DE-synvia`, also `DE-hanausynvia`.
+- **Vodafone**: one nationwide frequency plan since 2022-2023; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone. [www.vodafone.de](https://www.vodafone.de/hilfe/frequenzumbelegung.html): frequency re-allocation and scan help; no start frequency, network ID or symbol rate. Terms: not checked. [www.vodafone.de](https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf): channel list in the order of the automatic sorting (PDF, 06/2025). Terms: not checked. Key: `DE-vodafone`, also `DE-hessenunitymedia`, `DE-iesy`, `DE-kabelbw`, `DE-kabelhannover`, `DE-kabelvodafonedresden`, `DE-nrwvodafone`, `DE-regensburgvodafone`, `DE-unitymedia`, `DE-vodafonekd`, `DE-vodafonemuenchen`, `DE-vodafoneold`.
+- **wilhelm.tel**: WTNET is wilhelm.tel's former domain and short name. [www.wilhelm-tel.de](https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf): digital TV channel list with frequency and LCN, symbol rate 6900 (PDF, dated). Terms: no licence stated (© wilhelm.tel GmbH); only facts are taken. Key: `DE-wilhelmtel`, also `DE-wtnet`.
+
+## Hungary
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| One | [multimedia.one.hu](https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-Digitalis-KabelTV-hasznalati-utmutato-148X200mm-Online.pdf) | ok | unknown | 2026‑12‑14 |
+| One | [multimedia.one.hu](https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-VF-MEDIACARD-hasznalati-utmutato-65x100-Online.pdf) | ok | unknown | 2026‑12‑23 |
+| Tarr | [www.tarr.hu](https://www.tarr.hu/lakossagi/ujrahangolas) | ok | unknown | 2026‑12‑26 |
+
+- **One**: formerly Vodafone Hungary (and UPC); DIGI Hungary merged into One Hungary (4iG group). [multimedia.one.hu](https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-Digitalis-KabelTV-hasznalati-utmutato-148X200mm-Online.pdf): digital cable TV manual: a network ID per town (in a separate list); no frequencies or symbol rate (PDF). Terms: not checked. [multimedia.one.hu](https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-VF-MEDIACARD-hasznalati-utmutato-65x100-Online.pdf): Mediacard manual: start frequency 346 MHz, symbol rate 6900, 64-QAM and a network ID per town (PDF, undated). Terms: personal, non-business use only; its content may not be passed on (terms of the site); only facts are taken. Key: `HU-one`, also `HU-digikabel`.
+- **Tarr**: [www.tarr.hu](https://www.tarr.hu/lakossagi/ujrahangolas): retuning: start frequency 370 MHz, 6875 kS/s, 256-QAM ("256QA" on the page) and network ID 102, one set for the whole network; no other frequencies. Terms: © TARR Kft., all rights reserved; nothing about copying or automatic reading; robots.txt allows it. Key: `HU-tarr`.
+
+## Ireland
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Virgin Media | [www.virginmedia.ie](https://www.virginmedia.ie/television/channels/) | ok | unknown | 2026‑12‑14 |
+
+- **Virgin Media**: [www.virginmedia.ie](https://www.virginmedia.ie/television/channels/): TV channel list; no frequencies. Terms: not checked. Key: `IE-virginmedia`, also `IE-virginmediabruteforce`.
+
+## Liechtenstein
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Dorfnetz | [dorfnetz.li](https://dorfnetz.li/downloads/) | ok | yes | 2026‑12‑17 |
+| Dorfnetz | [dorfnetz.li](https://dorfnetz.li/wp-content/uploads/2026/10/38-Senderlisten-m.-Frequenz-2024-12-09-2.pdf) | ok | yes | 2026‑12‑17 |
+
+- **Dorfnetz**: the cable network of TV-COM AG. [dorfnetz.li](https://dorfnetz.li/downloads/): downloads: TV channel lists, one of them with frequencies (HTML). Terms: not checked. [dorfnetz.li](https://dorfnetz.li/wp-content/uploads/2026/10/38-Senderlisten-m.-Frequenz-2024-12-09-2.pdf): TV channel list with LCN and channel with frequency (MHz) per programme, e.g. Das Erste HD S30 (378), ORF1 HD S39 (450); no symbol rate (PDF, dated 2024‑12‑09). Terms: not checked. Note: the file name changes with each new list; find it on the downloads page. Key: `LI-dorfnetz`, also `LI-kabeldorfnetz`.
+
+## Lithuania
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Balticum TV, city | [www.balticum.lt](https://www.balticum.lt/file/manual/Failai/skaitmenines-tv-derinimas-mieste.pdf) | ok | unknown | 2026‑12‑23 |
+| Balticum TV, outside the city | [www.balticum.lt](https://www.balticum.lt/file/manual/Failai/skaitmenines-tc-derinimas-uzmiestyje.pdf) | ok | unknown | 2026‑12‑23 |
+
+- **Balticum TV, city**: [www.balticum.lt](https://www.balticum.lt/file/manual/Failai/skaitmenines-tv-derinimas-mieste.pdf): start frequency 378 MHz, symbol rate 6875, 256-QAM (document of 2025‑09‑25). Terms: no licence stated (© Balticum TV); only facts are taken. Key: `LT-balticumtvcity`.
+- **Balticum TV, outside the city**: [www.balticum.lt](https://www.balticum.lt/file/manual/Failai/skaitmenines-tc-derinimas-uzmiestyje.pdf): start frequency 234 MHz, symbol rate 6875, 64-QAM (document of 2025‑09‑25). Terms: no licence stated (© Balticum TV); only facts are taken. Key: `LT-balticumtvoutsidethecity`.
+
+## Malta
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Melita | [www.melita.com](https://www.melita.com/help/television/cam-card/cam-card-general-information/) | ok | unknown | 2026‑12‑23 |
+
+- **Melita**: [www.melita.com](https://www.melita.com/help/television/cam-card/cam-card-general-information/): CAM card help: 554 to 562 MHz, 64-QAM; the symbol rate there is 6857, no usual value. Terms: not checked. Key: `MT-melita`.
+
+## Moldova
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| IDC | [idc.md](https://idc.md/support/tv/instructions) | no answer | no | 2026‑12‑24 |
+
+- **IDC**: Interdnestrcom; the site breaks off the connection of a program. [idc.md](https://idc.md/support/tv/instructions): every multiplex with frequency, 64-QAM, symbol rate 6900 (the PDF "steps for migrating" linked there, of January 2015). Terms: no terms for the content found (© IDC, all rights reserved); only facts are taken. Key: `MD-idc`.
+
+## Monaco
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Monaco Telecom | [monaco-telecom.mc](https://monaco-telecom.mc/en/support-mt/television-support/the-universal-television-service-support/) | ok | unknown | 2026‑12‑23 |
+
+- **Monaco Telecom**: [monaco-telecom.mc](https://monaco-telecom.mc/en/support-mt/television-support/the-universal-television-service-support/): universal TV service: 345.125 MHz, network ID 44100, symbol rate 6875, 64-QAM (one section says 256-QAM). Terms: no licence stated (© Monaco Telecom); only facts are taken. Key: `MC-monacotelecom`.
+
+## Netherlands
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| DELTA | [www.delta.nl](https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/) | by hand (bot protection) | no | not yet |
+| Kabelnoord | [www.kabelnoord.nl](https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio) | ok | unknown | 2026‑12‑23 |
+| SKV | [www.skv.nl](https://www.skv.nl/digitale-tv-instellen/) | ok | unknown | 2026‑12‑14 |
+| Ziggo | [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging) | by hand (robots.txt) | no | 2026‑12‑21 |
+| Ziggo | [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv) | ok | unknown | 2026‑12‑14 |
+
+- **DELTA**: DELTA Fiber Nederland; Caiway (CAIW, which had taken over REKAM in Gouda) went on as DELTA, and Cogas sold its share of the Cogas cable network to DELTA Fiber. [www.delta.nl](https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/): CI+ module installation: 402 MHz, network ID per region of Zeeland (1000, 2000, 3000); no symbol rate; the former Caiway networks are not covered. Terms: not checked. Note: a script gets a 403 maintenance page (robots.txt answers 403 too); read by hand. Key: `NL-delta`, also `NL-caiway2000hendrikidoambachtenalbrandswaa`, `NL-caiway2222krimpenadijssel`, `NL-caiway224922572273366765367244`, `NL-caiway4458hilvarenbeek`, `NL-caiway4683middengouda`, `NL-caiway5636loenen`, `NL-caiway62276228maassluis`, `NL-caiway7224ijsselstein`, `NL-caiway7524stkabeltelevisiebrabantgelderl`, `NL-caiway8387test`, `NL-cogas`, `NL-deltadoorlopendkanaalraster`, `NL-rekamcaiwgouda`.
+- **Kabelnoord**: [www.kabelnoord.nl](https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio): scan settings: 306 MHz, symbol rate 6875, network ID 9100, 256-QAM; links to the channel lists. Terms: no copying of any part of the site without consent (disclaimer). Key: `NL-kabelnoord`.
+- **SKV**: the cable network of Veendam. [www.skv.nl](https://www.skv.nl/digitale-tv-instellen/): scan settings: 234 MHz, network ID 9641, 64-QAM, symbol rate 6875. Terms: not checked. Key: `NL-skv`.
+- **Ziggo**: [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging): the settings when the TV asks for them: start frequency 474 MHz, network ID per kind of customer (5555, 4444, 6666, 3333), QAM256, symbol rate 6900. Terms: not stated (© VodafoneZiggo); only facts are taken. Note: robots.txt of ziggo.nl disallows everything outside /content/dam/ for automated requests; the maintainers deliver the feed nl-ziggo. [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv): digital TV help pages. Terms: not checked. Key: `NL-ziggo`, also `NL-ziggodoorlopendkanaalraster`.
+
+## North Macedonia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Telekabel | [telekabel.com.mk](https://telekabel.com.mk/frekvencii-po-gradovi/) | ok | yes | 2026‑12‑17 |
+| Telekabel | [telekabel.com.mk](https://telekabel.com.mk/premium-kanali/) | ok | yes | 2026‑12‑17 |
+
+- **Telekabel**: the notice groups Prilep with Bitola and Negotino with Kavadarci. [telekabel.com.mk](https://telekabel.com.mk/frekvencii-po-gradovi/): index of the frequency pages per town (frekvencii-&lt;town&gt;): the digital multiplex frequencies (MHz) with their channels, and the analogue channels; Prilep and Negotino have no page of their own (HTML). Terms: not checked. [telekabel.com.mk](https://telekabel.com.mk/premium-kanali/): notice with the frequencies of the Arena Sport and Arena Premium multiplexes per town, Prilep and Negotino included (e.g. Bitola 498 MHz), symbol rate 6900, 256-QAM (HTML, 2025). Terms: not checked. Key: `MK-telekabel`, also `MK-telekabelbitola`, `MK-telekabeldelcevo`, `MK-telekabelgevgelija`, `MK-telekabelkavadarci`, `MK-telekabelkocani`, `MK-telekabelnegotino`, `MK-telekabelohrid`, `MK-telekabelprilep`, `MK-telekabelprobistip`, `MK-telekabelradovis`, `MK-telekabelskopje`, `MK-telekabelstip`, `MK-telekabelstrumica`, `MK-telekabelsvetinikole`, `MK-telekabelveles`.
+
+## Norway
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Telia | [www.telia.no](https://www.telia.no/tv/innholdsoversikt/) | ok | unknown | 2026‑12‑14 |
+
+- **Telia**: Get became Telia in Norway. [www.telia.no](https://www.telia.no/tv/innholdsoversikt/): content overview (channels and streaming services); no frequencies. Terms: not checked. Key: `NO-telia`, also `NO-osloget`.
+
+## Poland
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Toya | [toya.net.pl](https://toya.net.pl/dokumenty/pobierz/instrukcja-modulu-cam-toya-ci) | ok | unknown | 2026‑12‑23 |
+| ZW Media | [zwmedia.pl](https://zwmedia.pl/dokumenty/) | ok | unknown | 2026‑12‑23 |
+
+- **Toya**: [toya.net.pl](https://toya.net.pl/dokumenty/pobierz/instrukcja-modulu-cam-toya-ci): start frequency 362 MHz, symbol rate 6875, 64-QAM, network ID 1 (document of 2017‑10‑18). Terms: no licence stated (© Toya); only facts are taken. Key: `PL-toya`.
+- **ZW Media**: Zduńska Wola. [zwmedia.pl](https://zwmedia.pl/dokumenty/): documents, with the technical requirements of digital television: every frequency, symbol rate 6900, 256-QAM, network ID 1 (DOCX of 2026‑01‑11). Terms: no licence stated (© ZW Media); the site asks to name ZW Media, Zduńska Wola; only facts are taken. Note: the name of the file changes with the edition; the feed pl-zwmedia takes the link from the page. Key: `PL-zwmedia`.
+
+## Portugal
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| DIGI | [www.digi.pt](https://www.digi.pt/downloads/sintonia-digital) | ok | unknown | 2026‑12‑14 |
+| NOS | [www.nos.pt](https://www.nos.pt/menu/tv/canais-streaming/canas-e-guia-tv) | ok | unknown | 2026‑12‑14 |
+
+- **DIGI**: Digi bought NOWO in 2024. [www.digi.pt](https://www.digi.pt/downloads/sintonia-digital): digital tuning guide: network ID 3501, 322/394 MHz, 256-QAM, symbol rate 6900 (PDF). Terms: not checked. Key: `PT-digi`, also `PT-nowo`.
+- **NOS**: [www.nos.pt](https://www.nos.pt/menu/tv/canais-streaming/canas-e-guia-tv): channel list and TV guide; no frequencies. Terms: not checked. Key: `PT-nos`, also `PT-noslisbon`.
+
+## Romania
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| DIGI | [www.digi.ro](https://www.digi.ro/grila) | ok | unknown | 2026‑12‑26 |
+
+- **DIGI**: [www.digi.ro](https://www.digi.ro/grila): channel grid, with TV scan guides per TV brand (PDF): start frequency 306 MHz, symbol rate 6900. Terms: not checked. Key: `RO-digi`, also `RO-devadigitv`, `RO-digibucharest`, `RO-digitv`, `RO-timisoaradigitv`.
+
+## Russia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Metro-Set | [metro-set.ru](https://metro-set.ru/data/cabinet/Nastroika_kanalov_dlya_razlichnih_modelei_televizorov.pdf) | ok | unknown | 2026‑12‑17 |
+
+- **Metro-Set**: [metro-set.ru](https://metro-set.ru/data/cabinet/Nastroika_kanalov_dlya_razlichnih_modelei_televizorov.pdf): channel setup guide: 338 MHz, symbol rate 6875, 128-QAM (PDF). Terms: not checked. Note: robots.txt allows /data/ (the address with www redirects to this one); a public PDF, but no public page of the site links to it (probably only the customer portal), so it is not used. Key: `RU-metroset`.
+
+## Slovakia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Slovanet | [www.slovanet.net](https://www.slovanet.net/wp-content/uploads/2024/09/slovanet_navod-preladenie-ktv-dvbc_2024-09.pdf) | ok | unknown | 2026‑12‑14 |
+
+- **Slovanet**: [www.slovanet.net](https://www.slovanet.net/wp-content/uploads/2024/09/slovanet_navod-preladenie-ktv-dvbc_2024-09.pdf): DVB-C retune guide: network ID 5; frequencies per locality on slovanet.sk/ktv (PDF, 2024-09). Terms: not checked. Key: `SK-slovanet`.
+
+## Slovenia
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Telemach | [telemach.si](https://telemach.si/wp-content/uploads/2020/08/D3cam-navodila.pdf) | ok | unknown | 2026‑12‑26 |
+
+- **Telemach**: [telemach.si](https://telemach.si/wp-content/uploads/2020/08/D3cam-navodila.pdf): guide of the D3 module: start frequency 434 MHz, 64-QAM, symbol rate 6875, network ID 501 (PDF, 2020). Terms: © Telemach; only facts are taken. Key: `SI-telemach`.
+
+## Spain
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Euskaltel | [www.euskaltel.com](https://www.euskaltel.com/tv/canales) | ok | unknown | 2026‑12‑14 |
+| Vodafone | [www.vodafone.es](https://www.vodafone.es/c/television/) | ok | unknown | 2026‑12‑14 |
+
+- **Euskaltel**: [www.euskaltel.com](https://www.euskaltel.com/tv/canales): TV channel list; no frequencies. Terms: not checked. Key: `ES-euskaltel`.
+- **Vodafone**: Vodafone Spain took over ONO in 2014. [www.vodafone.es](https://www.vodafone.es/c/television/): Vodafone TV page with the channel packages; no frequencies. Terms: not checked. Key: `ES-vodafone`, also `ES-ono`.
+
+## Sweden
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Köpings Kabel-TV | [koping.net](https://koping.net/tv/) | ok | unknown | 2026‑12‑23 |
+
+- **Köpings Kabel-TV**: [koping.net](https://koping.net/tv/): start frequency 314 MHz, symbol rate 6875, 64-QAM, network ID 41001. Terms: no licence stated (© Köpings Kabel-TV); only facts are taken. Key: `SE-kopingskabeltv`.
+
+## Switzerland
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| breitband.ch | [www.breitband.ch](https://www.breitband.ch/sendersuchlauf) | ok | unknown | 2026‑12‑23 |
+| GGA Pratteln | [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/sendersuchlauf/) | ok | unknown | 2026‑12‑23 |
+| GGA Pratteln | [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/tv-anschluss-einrichten/) | ok | unknown | 2026‑12‑14 |
+| GGA Pratteln | [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/) | ok | unknown | 2026‑12‑14 |
+| interGGA | [intergga.ch](https://intergga.ch/hilfe-support/downloads) | ok | unknown | 2026‑12‑14 |
+| Leucom | [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/) | ok | unknown | 2026‑12‑23 |
+| Quickline | [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten) | ok | unknown | 2026‑12‑23 |
+| Rega Sense | [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels) | ok | unknown | 2026‑12‑14 |
+
+- **breitband.ch**: [www.breitband.ch](https://www.breitband.ch/sendersuchlauf): start frequency 266 MHz, symbol rate 6900, 256-QAM, network ID 186. Terms: no licence stated (© ImproWare AG (breitband.ch)); only facts are taken. Key: `CH-breitband`.
+- **GGA Pratteln**: [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/sendersuchlauf/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 266 MHz. Terms: no passing on of data without consent (imprint). [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/tv-anschluss-einrichten/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 306 MHz, end frequency 842 MHz (HTML). Terms: not checked. Note: the channel search page gives 266-650 MHz, this page 306-842 MHz. [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/): channel list with frequency (MHz) per channel. Terms: not checked. Key: `CH-ggapratteln`.
+- **interGGA**: a Quickline partner. [intergga.ch](https://intergga.ch/hilfe-support/downloads): downloads with the digital TV channel list (PDF, dated); the frequency list is on the Quickline page (feed ch-quickline). Terms: not checked. Key: `CH-intergga`.
+- **Leucom**: [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/): scan settings for the Stafag area and for Eschlikon: start frequency, network ID, symbol rate, 64-QAM. Terms: no copying of files without written consent (imprint); only facts are taken. Key: `CH-leucom`, also `CH-leucomeschlikon`, `CH-leucomstafag`.
+- **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
+- **Rega Sense**: sold as senseLAN. [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels): channel list with frequency per channel; scan: 290 MHz, network ID 1, symbol rate 6900, 256-QAM. Terms: not checked. Key: `CH-regasense`.
+
+## Ukraine
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Briz | [briz.ua](https://briz.ua/en/help/avtonastroika-tv-kanalov) | ok | unknown | 2026‑12‑14 |
+| Maxnet | [maxnet.ua](https://maxnet.ua/en/b2c/tsifrovoye-tv/) | ok | unknown | 2026‑12‑23 |
+
+- **Briz**: Odesa. [briz.ua](https://briz.ua/en/help/avtonastroika-tv-kanalov): automatic channel setup: 346 MHz, symbol rate 6875. Terms: not checked. Key: `UA-briz`.
+- **Maxnet**: Kharkiv. [maxnet.ua](https://maxnet.ua/en/b2c/tsifrovoye-tv/): DVB-C settings: start 514 MHz, symbol rate 6875, 256-QAM, six frequencies for manual tuning (HTML). Terms: no licence stated (© LLC MAXNET); only facts are taken. Key: `UA-maxnet`.
+
+## United Kingdom
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Virgin Media | [www.virginmedia.com](https://www.virginmedia.com/the-edit/tv/virgin-tv-channel-guide) | ok | unknown | 2026‑12‑14 |
+
+- **Virgin Media**: NTL, Telewest and the former Cable &amp; Wireless networks became Virgin Media. [www.virginmedia.com](https://www.virginmedia.com/the-edit/tv/virgin-tv-channel-guide): TV channel guide (channel numbers per package); no frequencies. Terms: not checked. Key: `GB-virginmedia`, also `GB-virginmediaallsystems`, `GB-virginmediaexcw`, `GB-virginmediapure`, `GB-virginmediatelewest`.
+
+## Vietnam
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| SCTV | [www.sctv.com.vn](https://www.sctv.com.vn/bang-kenh) | ok | unknown | 2026‑12‑14 |
+
+- **SCTV**: [www.sctv.com.vn](https://www.sctv.com.vn/bang-kenh): channel list; no frequencies. Terms: not checked. Key: `VN-sctv`, also `VN-buonmathuotdvbcsctv`.
+
+## Åland Islands
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Alcom | [www.alcom.ax](https://www.alcom.ax/foretag/tv/kanalplatser-kabel-tv) | ok | unknown | 2026‑12‑23 |
+
+- **Alcom**: writes its name as Ålcom. [www.alcom.ax](https://www.alcom.ax/foretag/tv/kanalplatser-kabel-tv): every multiplex with frequency (MHz) and TSID, 256-QAM, symbol rate 6900 (HTML). Terms: no licence stated (© Ålcom); only facts are taken. Key: `AX-alcom`.
+
+## Looked up, without an entry
+
+| Key | Why |
+|---|---|
+| `AT-ggapratteln` | GGA Pratteln is a Swiss network (Pratteln, BL; its official pages are under its CH entry); the list is filed under Austria in cables.xml, so it cannot be an entry of CH |
+| `AT-innline` | provider not found; no official page |
+| `AT-innsbruck` | city name only: the provider cannot be told from the name |
+| `AT-kabelbraunau` | Kabel Braunau did not answer over https (connection refused); no official page to list |
+| `AT-kabelvienna` | name only: the provider cannot be told from the name (Magenta runs the main Vienna network, but that is not proven for this list) |
+| `AT-pircher` | provider not confirmed: pircher.at is an electricity supplier without a cable TV page |
+| `AT-vienna` | city name only: the provider cannot be told from the name |
+| `CH-bernupccablecom` | UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable |
+| `CH-cablecom` | UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable |
+| `CH-oberwallisewcom` | provider not found (no website under the name); possibly a Quickline partner in the Upper Valais, not proven |
+| `CH-sionesr` | the Sion network belongs to the netplus group, but no official page with frequencies or a channel list for it was found |
+| `CH-video2000` | provider's website does not answer over https (certificate error); no official page found |
+| `CH-zuerichupccablecom` | UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable |
+| `CZ-moravianet` | provider not found; no official page |
+| `DE-aggrossschoenauev` | a local antenna association; no website or official page found |
+| `DE-antennengemeinschaftmarbach` | not proven: ERZNET (Erzgebirge, Saxony) serves an 'AG Marbach' (Leubsdorf OT Marbach) and publishes its channel table (from 122 MHz, 6875 kS/s, 256-QAM), but the list in cables.xml (130-466 MHz, 6900 kS/s) is not shown to be that network, and several places are called Marbach |
+| `DE-antennentechnikweserems` | provider not found; no official page |
+| `DE-berlin` | city name only: several providers run cable networks in Berlin |
+| `DE-boschhamburg` | provider not found; no official page |
+| `DE-brandenburghavel` | city name only: the provider cannot be told from the name (RFT kabel serves the town, but that is not proven for this list) |
+| `DE-ewtbreitbandnetz` | provider not found; no official page |
+| `DE-faks` | provider not found; its likely domain is for sale |
+| `DE-jskdresden` | provider not found; no official page |
+| `DE-kabelberlin` | name only: several providers run cable networks in Berlin |
+| `DE-kabelcomrheinhessen` | provider not found; no official page |
+| `DE-kabelnetzguben` | provider not found; no official page |
+| `DE-kmsmuenchen` | provider not found; the frequencies match the Vodafone raster in Munich, but that is no proof |
+| `DE-lehrbaumkabeltv` | no longer active: the domain is reserved without content |
+| `DE-marienfeldmmduisburg` | the former domain now leads to a housing company's multimedia page without frequencies or channel list |
+| `DE-martenstvhamburg` | provider not found; no official page |
+| `DE-muenchen` | city name only: the provider cannot be told from the name |
+| `DE-neftv` | provider not found; its likely domain is for sale |
+| `DE-netzwerksuche` | no provider: a generic 'network search' list |
+| `DE-rksberlin` | provider not found; no official page |
+| `DE-wtcberlin` | provider not found; no official page |
+| `DE-wwzzug` | WWZ is a Swiss provider (Zug); the list is filed under Germany in cables.xml, so it cannot be an entry of CH (wwz.ch sends its channel search help to blizz.ch, whose help pages load by script; no frequencies read) |
+| `DK-aarhusantenneforening` | no official page found (the likely domains belong to other organisations) |
+| `DK-copenhagenafdk` | provider not identified: afdk.dk belongs to another organisation |
+| `DK-odense` | city name only: the provider cannot be told from the name |
+| `DK-stofa` | Stofa is now Norlys; no Norlys page with cable frequencies or a cable channel list found (its cable TV pages give no scan settings) |
+| `FI-elmonet` | provider not found; no official page |
+| `FI-htv` | provider not identified with certainty (possibly the former Helsinki cable company, now DNA); no official page |
+| `FI-jkl` | abbreviation only (Jyväskylä?): the provider cannot be told from the name |
+| `FI-joensuutikka` | provider not found; no official page |
+| `FI-ttv` | abbreviation only: the provider cannot be told from the name |
+| `FI-turku` | city name only: the provider cannot be told from the name |
+| `FI-vaasaoncable` | provider not identified with certainty (an old Vaasa cable brand); no official page |
+| `IE-cablesurfdungarvan` | no longer active: the domain does not resolve |
+| `IL-hot` | hot.net.il answers a script only with a redirect to its home page (robots.txt too); a channel list without frequencies is reported at /heb/tv/channels/hotchannels/, but it could not be read |
+| `LU-ettelbruckace` | no official page: the likely domain is parked |
+| `NL-kabeltex` | Kabeltex (Texel) stopped its TV, internet and telephone services on 1 December 2026; its customers moved to KPN, which offers no DVB-C |
+| `NL-kpnitnstelfortenevoverigeiptvprovidersvi` | KPN's TV signal on the coax output of fibre connections; no official KPN page with frequencies found |
+| `NO-oslocanaldigital` | the cable business of Canal Digital changed hands; the current provider of this list is not proven |
+| `PL-ttv` | provider not identified: ttv.pl is a TV channel, not a cable network |
+| `SE-comhem` | Com Hem is now Tele2; no Tele2 page with cable frequencies or a full channel list found |
+| `SE-gothnet` | no official page with frequencies or a channel list found |
+| `SK-upc` | UPC Slovakia (bought by O2 Slovakia); upc.sk gives no frequencies or channel list to a script |
+
+## What the columns mean
+
+- **Access**: how the page answered a program. script page: a script loads its data; by hand: robots.txt, a bot protection or a filter by country stops a program, so a maintainer reads it.
+- **GitHub Actions**: Whether GitHub Actions can read the page: "yes" is tested, "no" is refused or not allowed, "unknown" is not tested.
+- **Checked**: The day the page last answered a script; null ("not yet") when none has tested it.
+- **Terms**: The licence or the terms of the page. "not stated": the page states none; "not checked": nobody has looked yet.
+- **Key**: The network key the generator makes of the country and the name.

@@ -1,0 +1,16 @@
+Frequenzliste Quickline TV/Radio: Evolon Region Aarberg
+
+Sender-
+          Service-                         Sender-             Frequenz                          Netz:
+Platz                Sender Name                     TS-ID              Modulation Verschlüsselt
+          ID (SID)                         Typ                 [kHz]                             Network-ID (NID) Netz-Name
+mit LCN
+        1       2021 SRF 1 HD              HDTV          621     314000 QAM256      nein          NID=563, Evolon Region Aarberg
+        2       2023 SRF zwei HD           HDTV          621     314000 QAM256      nein
+        3       2030 SRF info HD           HDTV          601     306000 QAM256      nein
+        5       2112 TeleBärn HD           HDTV          603     330000 QAM256      nein
+        7       2117 LOLY HD               HDTV          602     322000 QAM256      nein
+      11        2186 3+ Adrenalin HD       HDTV          607     378000 QAM256      nein
+      19        2467 3+ Family HD          HDTV          605     362000 QAM256      nein
+      21        2211 Das Erste HD          HDTV          622     346000 QAM256      nein
+      517       3873 Pink plus             TV            668     594000 QAM64       ja

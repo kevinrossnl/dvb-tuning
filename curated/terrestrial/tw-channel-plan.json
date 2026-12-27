@@ -1,0 +1,10 @@
+{
+	"about": "Taiwan: the channels of terrestrial television in the radio frequency supply plan of the Ministry of Digital Affairs (February 2025), for the whole country, entered by hand (dvbgen/official/parsers/terrestrial_tw_moda.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"One list for the whole country\").",
+	"format": 1,
+	"country": "TW",
+	"name": "Taiwan",
+	"system": null,
+	"checked": "2026-12-23",
+	"sources": {"channels": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Mrbx00R7mtGIJje"},
+	"channels": [24, 26, 28, 30, 32, 34]
+}

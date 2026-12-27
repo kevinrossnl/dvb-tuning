@@ -1,0 +1,3719 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : "
+"n%100==3 || n%100==4 ? 2 : 3);\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Prispevaj iskanja – korak 2 od 2: poveži z GitHubom"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Skenirajte kodo s telefonom ali odprite %(url)s\n"
+"2. Prijavite se v GitHub (ali brezplačno ustvarite račun) in vnesite "
+"kodo zgoraj.\n"
+"3. Pritisnite Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Zakaj? Vaša iskanja pridejo v projekt kot predlog pod vašim imenom. "
+"Zato mora sprejemnik namesto vas narediti kopijo (fork) in predlog."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Opomba: GitHub tej povezavi daje pravico pisanja v vse vaše javne "
+"repozitorije. Vedno jo lahko prekličete: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Pozor: GitHub tej povezavi da pravico pisanja v vse vaše javne "
+"repozitorije, tudi v njihove datoteke workflow (da je fork "
+"posodobljen). Kadar koli jo lahko prekličete: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Novi satellites.xml se zelo razlikuje od tistega, ki ga uporabljate "
+"zdaj (%(new)d namesto %(old)d transponderjev). To je lahko napaka na "
+"seznamu projekta. Vseeno namestim? Vedno se lahko vrnete z "
+"'%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Načrtovano opravilo poteka; poskusite pozneje."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Snemanje poteka; poskusite, ko se konča."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Zapri"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Nastavitev s telefonom"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Skenirajte kodo s telefonom (v istem omrežju kot sprejemnik) ali "
+"odprite ta naslov:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Tam izpolnite nastavitve in pritisnite Shrani. Povezava deluje, "
+"dokler je ta zaslon odprt, največ 10 minut."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Povezava velja za en telefon in eno shranjevanje."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Prenašanje satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Vrniti prejšnji satellites.xml?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 prebere satellites.xml ob zagonu GUI. Znova zaženem GUI zdaj?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Odstraniti dostopni žeton s tega sprejemnika? Pošiljanje se ustavi, "
+"dokler ne vnesete novega. Prekličite ga tudi na GitHubu, če je morda "
+"ušel."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Žeton je odstranjen."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Preizkušanje povezave ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Pošiljanje ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Zagnati popolno iskanje izbranih satelitov zdaj? Trenutni program se "
+"ustavi. Seznam kanalov se najprej shrani in po iskanju obnovi; to "
+"lahko traja veliko minut."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Preveriti transponderje izbranih satelitov zdaj? Trenutni program se "
+"med preverjanjem ustavi; seznam kanalov se ne spremeni."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Poveži z GitHubom"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Žeton na TV"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Žeton prek telefona"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Novi %(file)s se zelo razlikuje od tistega, ki ga uporabljate zdaj "
+"(%(new)d namesto %(old)d transponderjev). To je lahko napaka na "
+"seznamu projekta. Vseeno namestim? Vedno se lahko vrnete z "
+"'%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Novi satellites.xml se zelo razlikuje od tistega, ki ga uporabljate "
+"zdaj (manjka %(missing)d od %(total)d položajev). To je lahko napaka "
+"na seznamu projekta. Vseeno namestim? Vedno se lahko vrnete z "
+"'%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Naložim seznam kanalov sprejemnika (%(count)d transponderjev na "
+"%(positions)s) kot sprejemnik %(name)s?\n"
+"\n"
+"Postal bo javen v zahtevi za združitev (pull request) v %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Novosti"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "da"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Samopreizkus poteka ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Različica vtičnika: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Prijavi težavo"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Kodo skenirajte s telefonom. Stran prikaže poročilo z gumbom, s "
+"katerim z njim odprete zadevo na GitHubu (potreben je račun GitHub), "
+"in gumbom za kopiranje. Poročilo ne vsebuje žetona, naslovov IP ali "
+"serijskih številk."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Skenirajte kodo, da na GitHubu odprete novo prijavo s kratkim "
+"povzetkom (potreben je račun GitHub). V prijavo prilepite celotno "
+"poročilo s telefonske strani vtičnika (Preizkus in prijava težave). "
+"Ne vsebuje žetona, naslovov IP, imen gostiteljev ali serijskih "
+"številk."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Ni zagnano: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif zahteva uporabniško ime in geslo sprejemnika."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Nastavitve shranjene s telefona (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Ni povezano: prispevanje ostane izklopljeno."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Poveži znova"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Odstrani povezavo tega sprejemnika"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Obnovi"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Da"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Ne"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Nazaj"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Shranim spremembe?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Nastavitve shranjene s telefona (prevzete)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr ""
+"Odstranim satellites.xml projekta, da bo spet v uporabi datoteka "
+"sprejemnika?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Vrnem prejšnji %(file)s?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 prebere %(files)s ob zagonu GUI. Znova zaženem GUI zdaj?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Stran z nastavitvami potrebuje OpenWebif, ki na tem sprejemniku ni "
+"nameščen ali ne teče."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Novi %(file)s se zelo razlikuje od tistega, ki ga uporabljate zdaj "
+"(manjka %(missing)d od %(total)d omrežij). To je lahko napaka na "
+"seznamu projekta. Vseeno namestim? Vedno se lahko vrnete z "
+"'%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Kanali: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "Tudi podatki kabelske ali prizemne TV: približno kažejo, kje živite."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Naložim zadnje iskanje (%(when)s: %(count)d transponderjev na "
+"%(positions)s) kot sprejemnik %(name)s?\n"
+"\n"
+"Postalo bo javno v zahtevi za združitev (pull request) v %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "ne"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "neznano"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Za sprejemne module ni nastavljenih satelitov."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Preizkus uglaševanja: kateri položaj?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Uglaševanje %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Vse v redu (%(count)d preverjanj)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Sprejemnik: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Slika: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Uglaševalniki: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr "Ali uporabim te spremembe s spletne strani Channel Lists Update?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Čakanje na telefon ... (še %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Ni shranjeno: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Nastavitve so bile medtem spremenjene na strani za telefon. Vseeno "
+"shranim vrednosti s tega zaslona?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Nastavitve so bile medtem spremenjene na strani telefona. ZELENA "
+"vpraša, preden jih prepiše."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr ""
+"Odstranim %(file)s projekta, da bo spet v uporabi datoteka "
+"sprejemnika?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Ta slika ne zna iskati; pošiljanje lamedb5 in posodabljanje "
+"satellites.xml kljub temu delujeta."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Ni načrtovanega iskanja"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Čakanje na GitHub ... (še %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Zahtevanje kode od GitHuba ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "ni najdenih uglaševalnikov"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "v satellites.xml ni transponderjev za %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Samotest po posodobitvi je našel težavo."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request iz mojega forka"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (samo vzdrževalec repozitorija)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Naslednje načrtovano iskanje: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Prijava z GitHubom: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Preizkus uglaševanja (RUMENA) nastavi do %(count)d transponderjev "
+"enega položaja, samo na prostem sprejemniku."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Napaka: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Prijavljeni: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Prijava preklicana."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "motor"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "uglaševalnika ni bilo mogoče prebrati: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "NI USPELO: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Samopreizkus ni uspel: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Sprejemnik %(tuner)s: %(old)s je razdeljena na več regij. Katero "
+"uporabljate?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Ne izberi; uporabi %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Ohranja satellites.xml, cables.xml in terrestrial.xml posodobljene"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Ohranja satellites.xml, cables.xml in terrestrial.xml posodobljene; "
+"po želji prispeva, kar najde ta sprejemnik"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Nadoknadi zamujeni čas"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Vedno"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "samo v %(minutes)d min"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Lastna nastavitev (glejte datoteko nastavitev)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Dobrodošli! Naj ta vtičnik skrbi, da so seznami vašega sprejemnika "
+"posodobljeni?\n"
+"\n"
+"Gre za seznam satelitov in frekvenc, ki ga uporablja iskanje kanalov "
+"(satellites.xml).\n"
+"• Enkrat na teden, ko je sprejemnik v pripravljenosti. TV ostane "
+"ugasnjen.\n"
+"• Vaši kanali in priljubljeni ostanejo, kot so.\n"
+"• Vedno se lahko vrnete na seznam, ki je prišel z vašo napravo."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Nastavitev ni bilo mogoče prebrati. Vtičnik zdaj uporablja privzete "
+"nastavitve.\n"
+"\n"
+"Stara datoteka je shranjena: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Da, posodabljaj"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Ne, ne zdaj"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Prijava z GitHubom še ni na voljo. Namesto tega uporabite dostopni "
+"žeton: fine-grained žeton samo za vaš fork (glejte navodila za "
+"uporabo)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Preverjanje %(position)s: %(done)d od %(total)d transponderjev, "
+"sprejetih %(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Popolno iskanje %(position)s: doslej najdenih kanalov: %(services)d."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Preostane največ %(minutes)d min."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Zaprtje tega zaslona ustavi iskanje."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "Ta besedila so strojni prevod; izboljšave so dobrodošle na GitHubu."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Dostopni žeton nastavljen"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Še ni povezano z GitHubom: prijavite se z GitHubom ali prilepite "
+"žeton za dostop."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Prijava z GitHubom s kodo/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Samo za javne repozitorije: GitHub prijavi da pravico pisanja v vaše "
+"javne repozitorije."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Ali prilepite žeton za dostop"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Klasični žeton: scope public_repo (repo za zasebni repozitorij), plus "
+"workflow za samodejno posodabljanje vašega forka. Ali fine-grained "
+"žeton samo za vaš fork: Contents in Pull requests branje in pisanje."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Prispevki gredo kot pull request iz vašega forka."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Izpolni se samodejno po povezavi; potrebno le, če je vaš fork pod "
+"drugim računom."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Veja skupnostnega repozitorija, ki prejema vaše pull requeste; "
+"pustite tako."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Veja, v katero se piše neposredno; samo za skrbnike repozitorija."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Povezano kot %(login)s prek prijave"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Povezano kot %(login)s prek žetona za dostop"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Povezano prek prijave"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• in pošlje rezultat projektu kot predlog pod vašim imenom.\n"
+"Javno: vaše ime na GitHubu, ime in država sprejemnika, velikosti "
+"anten, sprejeti transponderji in njihov signal.\n"
+"Nikoli: kaj gledate, posnetki, priljubljeni, vaš naslov IP."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Javno tudi: številka vašega računa GitHub in ime uglaševalnika."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "Javno je tudi, kar ponudniki oddajajo o teh transponderjih."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Preizkusi tudi frekvence, ki jih ponudniki objavljajo in jih še ni na "
+"seznamu."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"preizkusi tudi frekvence, ki jih ponudniki objavljajo in jih še ni na "
+"seznamu"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Za razvijalce: spreminjajte samo, če veste, kaj počnete"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Pošlji tudi kanale"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Samodejno posodabljaj moj fork"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Vkl.: vtičnik sam posodablja vaš fork (s pravico \"workflow\", ki jo "
+"zahteva povezovanje). Izkl.: ko fork zaostaja, vas vtičnik enkrat "
+"prosi, da na github.com pritisnete Sync fork."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"\"Samodejno posodobi moj fork\" je vklopljeno. Za to mora GitHub temu "
+"sprejemniku dati dovoljenje \"workflow\": znova povežem zdaj?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"znova se prijavite z GitHubom (ali dajte žetonu dovoljenje "
+"\"workflow\"), da bo vtičnik smel posodabljati vaš fork"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Ni poslano: tvoj fork zaostaja. Projekt je nekaj spremenil v svojih "
+"samodejnih preverjanjih. Zato je treba tvojo kopijo (fork) na GitHubu "
+"enkrat posodobiti. Sprejemnik tega zdaj ne sme storiti sam."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Naredim sam"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Odslej samodejno"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Pozneje"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Odpri svoj fork na GitHubu (skeniraj kodo):\n"
+"%(url)s\n"
+"Tam pritisni \"Sync fork\".\n"
+"Nato pritisni OK: Poskusi znova."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Poskusi znova"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Tvoj dostopni žeton ne sme posodobiti tvojega forka: manjka mu "
+"dovoljenje \"workflow\" (klasični žeton: označi workflow; fine-grained "
+"žeton: Workflows, branje in pisanje). Na github.com ustvari žeton z "
+"njim in ga pošlji prek telefona."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "tvoj fork na GitHubu zaostaja; tam pritisni \"Sync fork\""
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Odpri svoj fork na GitHubu"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Nov dostopni žeton (z dovoljenjem \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Tam pritisni \"Sync fork\". Sprejemnik pošlje pregled znova ob "
+"naslednjem načrtovanem pregledu ali takoj z Pošlji zdaj na "
+"televizorju. Če želiš, da gre to odslej samodejno: pod Napredno "
+"vklopi \"Samodejno posodabljaj moj fork\" in znova poveži."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Kabel in prizemna (izbirno)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Privzeto izklopljeno. Ponudnik in regija približno kažeta, kje "
+"živite, in postaneta javna; kraj se ne pošlje."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"prazno = najpogostejši ponudnik kanalov; največ raven regije, brez "
+"kraja"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Pošlji tudi kanale (imena in ID-je) naloženih transponderjev; nič o "
+"samem sprejemniku."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"S to vrsto iskanja se iz kabla ali antene ne pošlje nič: popolno "
+"iskanje išče samo satelite."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "To razumem in želim deliti"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Država"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Antena %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Motorizirana antena %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Izberite"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "več kot 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Ne vem"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Obvezno: velikost te antene (\"Ne vem\" je tudi v redu). Pošlje se z "
+"iskanji, da je mogoče primerjati vrednosti signala sprejemnikov."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr ""
+"Izberite velikost vsake antene: iskanja se naložijo šele, ko je "
+"izbrana."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Antene"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Antena %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "Anten: %(count)d"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Na kateri anteni je kateri satelit"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Velikost vsake antene. Obvezno; \"Ne vem\" je tudi v redu."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Sateliti z isto številko so na isti anteni. Spremenite, če je "
+"sprejemnik napačno uganil."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(izberite državo)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr "Izberite državo sprejemnika: pregledi se naložijo šele, ko je izbrana."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Obnovi prejšnji satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Znova uporabi seznam sprejemnika"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Posodobi tudi %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Obnovi prejšnji %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Znova uporabi %(file)s sprejemnika"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Vrni svoj %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Želite vrniti svoj %(file)s (tistega izpred prve posodobitve)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr "Vaš lastni %(file)s je nazaj; uporablja se po ponovnem zagonu vmesnika"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Povezano s prijavo prek GitHuba. Pritisnite OK za ponovno povezavo "
+"ali odstranitev povezave tega sprejemnika."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Povezano z dostopnim žetonom. Pritisnite OK za ponovno povezavo ali "
+"odstranitev povezave tega sprejemnika."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Še ni povezano: pritisnite OK, da sprejemnik povežete s svojim "
+"računom GitHub."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Vklopi: najprej natančno vidite, kaj se zgodi in kaj postane javno, "
+"nato povežete svoj račun GitHub (enkrat)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "Izklop ustavi iskanje in pošiljanje; povezava ostane shranjena."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Žeton se nikoli ne prikaže, samo pike. Vnesite ga s številskimi "
+"tipkami ali tipkovnico USB; lažje: Žeton prek telefona."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Dan v tednu, ko se to zgodi."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "Začne se okoli tega časa, samo ko je sprejemnik v pripravljenosti."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Prijavi težave"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"nepopolno: niso bili pregledani vsi položaji; zadnje popolno iskanje "
+"ostane"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d transponderjev se ujame le z majhno rezervo nad potrebnim "
+"signalom. Natančnejše usmerjanje antene (ali večja antena) najprej "
+"pomaga njim:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "in še %(count)d"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Privzeto za ta sprejemnik: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Vsi sateliti"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Moji položaji"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Vidni lok %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Države v %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Predlog: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Vse države"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Izbrane države"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Obmejno območje"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr "Blizu meje? Izberite \"Izbrane države\" in označite tudi %(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "država ni najdena"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Iskalni seznami za kabel"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Kratek (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Razširjen (vsi iskalni seznami)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Zaenkrat vsi seznami"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Vsako %(day)s okoli %(time)s, v pripravljenosti:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Vsak dan okoli %(time)s, v pripravljenosti:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Samo ko ga zaženete sami:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "sprejemnik preveri znane transponderje (približno %(minutes)d min)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "sprejemnik v celoti preišče satelite (do 45 min)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "sprejemnik vzame svoj seznam kanalov (brez iskanja)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Deli kabelske transponderje in kanale"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Deli prizemne transponderje in kanale"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Kabelski ponudnik"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Prizemna regija ali ponudnik"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Po vsaki posodobitvi vtičnik zažene samotest. Če najde napako, "
+"sprejemnik enkrat prikaže poročilo s kodo QR, da lahko sami odprete "
+"issue na GitHubu. Nič se ne pošlje samodejno."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Skrbi, da je seznam satelitov (in kabelski ali antenski seznam, če "
+"imate tak sprejemnik) posodobljen. Račun ni potreben."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Pomagajte izboljšati seznam za vse: sprejemnik projektu pošilja "
+"transponderje, ki jih sprejema. Potreben je brezplačen račun GitHub."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Preverite, ali vse deluje, ali pripravite poročilo za prijavo."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Nastavitve, ki jih skoraj nikoli ne potrebujete."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"V pripravljenosti sprejemnik išče nov seznam. Nato se znova zažene "
+"samo programska oprema naprave; TV ostane ugasnjen. Izberite Ne "
+"samodejno, če želite vse narediti sami."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Če je bil sprejemnik ob načrtovanem času izklopljen ali zaseden, se "
+"posodobitev ali iskanje nadoknadi pozneje. Izberite, kako dolgo po "
+"tem času je to še dovoljeno."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Vrnite se na prejšnji seznam projekta ali na seznam, ki je prišel z "
+"napravo."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Sprejemnik sam išče okoli izbranega časa, samo v pripravljenosti. Ne "
+"samodejno: samo ko pritisnete Išči zdaj."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Po posodobitvi v pripravljenosti televizor enkrat, za deset sekund, "
+"po vklopu sprejemnika pokaže, kaj se je spremenilo za vaše satelite "
+"in regije. Če se za vas ni nič spremenilo, obvestila ni."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Od kod prihaja datoteka v repozitoriju; pustite tako."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Prikaže kodo QR; nastavitve izpolnite na telefonu."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Javno. 2 do 32 znakov: male črke, številke in -. Brez imena prostora "
+"ali osebe."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Javno. Kje stoji sprejemnik."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr ""
+"Izkl.: iskanje ostane na sprejemniku, dokler ne pritisnete Pošlji "
+"zdaj."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Repozitorij skupnosti (lastnik/repo); pustite tako."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Kdaj sprejemnik išče in katere satelite."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Hitro: približno %(minutes)d minut, seznam kanalov se ne spremeni. "
+"Temeljito: do 45 minut, seznam kanalov se nato obnovi. Brez iskanja: "
+"pošlje seznam kanalov naprave."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Kateri sateliti se preiščejo."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Išče tudi položaje, ki jih doseže samo pozicioner; antena se vrti."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "nič izbrano = vsi"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Isti čas in ista preverjanja kot seznam satelitov."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Katere satelite in države vsebujejo seznami: manjši seznami omogočijo "
+"starejšemu sprejemniku hitrejši zagon."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Položaji, nastavljeni v sprejemniku, so vedno na seznamu."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Regija ali ponudnik, nastavljen v sprejemniku, je vedno na seznamu."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Kratek zadošča večini sprejemnikov; razširjen doda vse iskalne "
+"sezname s surovo silo."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Enkrat namesti celotne sezname, da nastavite nov sprejemnik, regijo "
+"ali ponudnika; naslednja posodobitev spet uporabi vašo izbiro."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "satellites.xml sprejemnika"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "začelo se je snemanje"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "sprejemnik je bil vklopljen"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "zaslon je bil zaprt"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "ni končalo pravočasno"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Ni uspelo (podrobnosti v samopreizkusu)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "OPOZORILO"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "NAPAKA"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "INFO"
+
+#: layout.py:1396
+msgid "box"
+msgstr "sprejemnik"
+
+#: layout.py:1396
+msgid "image"
+msgstr "slika"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "vtičnik"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "uglaševalniki"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "urnik"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "repozitorij"
+
+#: layout.py:1398
+msgid "account"
+msgstr "račun"
+
+#: layout.py:1398
+msgid "space"
+msgstr "prostor"
+
+#: layout.py:1398
+msgid "state"
+msgstr "stanje"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "signal"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "vir"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "ura"
+
+#: layout.py:1399
+msgid "security"
+msgstr "varnost"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "kabel/prizemno"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Posodobi sezname"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Prispevaj iskanja"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Preizkus in prijava težave"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Napredno"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Kdaj in kaj"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Sateliti za iskanje"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Deli kabel in anteno"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Prispevaj iskanja – korak 1 od 2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Dostopni žeton"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Velikost antene"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Sateliti po antenah"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Kateri seznami"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Izkl."
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Vkl. · ni povezano"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Vkl."
+
+#: layout.py:401
+msgid "not linked"
+msgstr "ni povezano"
+
+#: layout.py:402
+msgid "linked"
+msgstr "povezano"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "za sprejemne module ni nastavljenih satelitov"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "popolno iskanje, seznam kanalov nato obnovljen"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Odpri"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Shrani"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Posodobi zdaj"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Pošlji zdaj"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Preizkusi povezavo"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Išči zdaj"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Strinjam se, naprej"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Samopreizkus"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Preizkus uglaševanja"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Poročilo"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "satellites.xml skupnosti"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "lasten satellites.xml v /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: lastna datoteka v /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Zadnje iskanje: nikoli"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Zadnje pošiljanje: nikoli"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Zadnje iskanje: %(when)s, ni uspelo"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Zadnje pošiljanje: %(when)s, ni uspelo"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "poslano"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Zadnje pošiljanje: %(when)s, transponderji: %(count)d, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Samodejna posodobitev ni načrtovana"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Naslednja samodejna posodobitev: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "snemanje poteka"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "v pomnilniku flash sprejemnika ni več prostora"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "pomnilnik flash sprejemnika je samo za branje"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"repozitorija ni mogoče najti ali je zaseben (brez žetona je mogoče "
+"brati le javni repozitorij)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "dostopni žeton ni bil sprejet (401): preverite ga v nastavitvah"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"ura sprejemnika ni pravilna: nastavite čas (časovni strežnik) v "
+"nastavitvah slike"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"dosežena je omejitev GitHuba za to internetno povezavo; poskusil bo "
+"znova pozneje"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub ima težavo (napaka strežnika); poskusil bo znova pozneje"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "strežnik ni dosegljiv: preverite omrežno povezavo"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "posodobitev ali nalaganje že teče; poskusite pozneje"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "ni nameščeno: zelo se razlikuje od datoteke v uporabi"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "ni nameščeno: zelo se razlikuje od uporabljenega satellites.xml"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "danes že naloženo (največ enkrat na dan na sprejemnik)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "ni satelitskih transponderjev za nalaganje; najprej zaženite iskanje"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "nastavitve za prispevanje niso popolne"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "ni prostega sprejemnika"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "izvaja se drugo opravilo; poskusite pozneje"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml je že posodobljen"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr ""
+"Prejšnji satellites.xml je spet tu; uporabljen bo po ponovnem zagonu "
+"vmesnika"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "satellites.xml sprejemnika bo po ponovnem zagonu GUI spet v uporabi"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr ""
+"Seznam projekta je morda trenutno napačen; počakajte na naslednjo "
+"različico."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Preverite povezavo z GitHubom (Prispevaj iskanja > GitHub) ali "
+"povežite znova."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Preverite omrežno povezavo sprejemnika."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Sprostite nekaj prostora na sprejemniku."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Posodobitve vtičnika ne pridejo s posodobitvijo programske opreme: "
+"vtičnik znova namestite iz vira projekta."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Posodobite satellites.xml ali znova uporabite datoteko sprejemnika."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Tej sliki manjka del, ki ga iskanje potrebuje; posodabljanje "
+"satellites.xml še vedno deluje."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr ""
+"Znova zaženite vmesnik ali počakajte na ponovni zagon v "
+"pripravljenosti."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Preverite nastavitve uglaševalnikov sprejemnika."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Ne samodejno"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Tedensko"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Dnevno"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Hitro: znani transponderji"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Temeljito: popolno iskanje"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Brez iskanja: seznam kanalov naprave"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Vkl. · tedensko"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Vkl. · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "vseh %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d od %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Samodejno iskanje"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Vrsta iskanja"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Ime sprejemnika"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "satellites.xml skupnosti, %(count)d satelitov (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: zadnja posodobitev ni uspela (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: nova datoteka po naslednjem ponovnem zagonu GUI"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: datoteka sprejemnika"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: skupnostna datoteka, %(count)d transponderjev (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Zadnje iskanje: %(when)s, transponderji: %(count)d"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Zadnje pošiljanje: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Hitro iskanje: preskočena %(count)d frekvenca %(what)s, sprejemnik je "
+"nastavljen na %(type)s"
+msgstr[1] ""
+"Hitro iskanje: preskočeni %(count)d frekvenci %(what)s, sprejemnik je "
+"nastavljen na %(type)s"
+msgstr[2] ""
+"Hitro iskanje: preskočene %(count)d frekvence %(what)s, sprejemnik je "
+"nastavljen na %(type)s"
+msgstr[3] ""
+"Hitro iskanje: preskočenih %(count)d frekvenc %(what)s, sprejemnik je "
+"nastavljen na %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Hitro iskanje: preskočena %(count)d frekvenca DVB-T2, sprejemnik nima "
+"DVB-T2"
+msgstr[1] ""
+"Hitro iskanje: preskočeni %(count)d frekvenci DVB-T2, sprejemnik nima "
+"DVB-T2"
+msgstr[2] ""
+"Hitro iskanje: preskočene %(count)d frekvence DVB-T2, sprejemnik nima "
+"DVB-T2"
+msgstr[3] ""
+"Hitro iskanje: preskočenih %(count)d frekvenc DVB-T2, sprejemnik nima "
+"DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Še ni posodobljeno; naslednje preverjanje: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "časovnik se začne ob %(time)s, v času, ki ga iskanje potrebuje"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr ""
+"repozitorija ali datoteke ni mogoče najti ali pa ju žeton ne more "
+"brati (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "prekinjeno: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Nameščeno: %(satellites)d satelitov, %(transponders)d transponderjev"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr ""
+"%(file)s nameščen: %(networks)d omrežij, %(transponders)d "
+"transponderjev"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s je že posodobljen"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "Prejšnji %(file)s je spet tu; uporabi se po ponovnem zagonu GUI"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "%(file)s sprejemnika bo po ponovnem zagonu GUI spet v uporabi"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Naloženo: pull request odprt"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Naloženo: pull request posodobljen"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Naloženo: enkrat odprite pull request na GitHubu"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Naloženo: %(count)d transponderjev"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Iskanje končano: sprejetih %(found)d od %(total)d transponderjev na "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Celotno iskanje končano: %(found)d transponderjev na %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Končano."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Ni uspelo: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Sateliti"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Vkl. · dnevno"
+
+#: layout.py:408
+msgid "quick"
+msgstr "hitro"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "temeljito"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "brez iskanja"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Samodejna posodobitev"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Po posodobitvi pokaži novosti"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Pošlji takoj po iskanju"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Išči tudi za pozicionerjem"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Izvorni repozitorij"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Način pošiljanja"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Vir (veja:pot)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "vkl."
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Zdaj v uporabi: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: zadnja posodobitev ni uspela (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Zadnje pošiljanje: %(when)s, ni poslano: tvoj fork zaostaja"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Zadnje iskanje: %(when)s, končano"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "nič spremenjeno"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request odprt"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request posodobljen"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "odprite pull request na GitHubu"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Prispevanje je izklopljeno: nič se ne išče in ne pošilja."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Prispevanje je izklopljeno: nič se ne išče."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d opozorilo"
+msgstr[1] "%(count)d opozorili"
+msgstr[2] "%(count)d opozorila"
+msgstr[3] "%(count)d opozoril"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d napaka"
+msgstr[1] "%(count)d napaki"
+msgstr[2] "%(count)d napake"
+msgstr[3] "%(count)d napak"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "hitro iskanje v tej sliki ni na voljo"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "polno iskanje v tej sliki ni na voljo"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "ponovni zagon GUI v tej sliki ni na voljo"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Nič se ni spremenilo: repozitorij že ima teh %(count)d transponderjev"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Drugo"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Opomba: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Dan"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Čas"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Lastnik forka"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request v vejo"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Veja"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr ""
+"Po naslednjem ponovnem zagonu vmesnika: %(file)s (ponovni zagon "
+"%(when)s ali vi)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Po naslednjem ponovnem zagonu vmesnika: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "NAPAKA: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Novosti (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "frekvenca"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "simbolna hitrost"
+
+#: changes.py:104
+msgid "system"
+msgstr "sistem"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "modulacija"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "pasovna širina"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "konstelacija"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "kodno razmerje"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "zaščitni interval"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "način prenosa"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "hierarhija"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "inverzija"
+
+#: changes.py:105
+msgid "lines"
+msgstr "vrstice"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Nov: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Odstranjen: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Spremenjen: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "ni sprememb"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: dodani transponderji: %(added)d, odstranjeni: %(removed)d"
+msgstr[1] "%(file)s: dodani transponderji: %(added)d, odstranjeni: %(removed)d"
+msgstr[2] "%(file)s: dodani transponderji: %(added)d, odstranjeni: %(removed)d"
+msgstr[3] "%(file)s: dodani transponderji: %(added)d, odstranjeni: %(removed)d"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Spremembe za vaše satelite in regije:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Odstranjeno iz %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Preimenovano (prej %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"nadomesti satellites.xml sprejemnika (sateliti: %(satellites)d, "
+"transponderji: %(transponders)d)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Najnovejša različica seznama satelitov: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "O spremembah te različice ni nič znanega."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s nadomesti datoteko sprejemnika (omrežja: %(networks)d, "
+"transponderji: %(transponders)d)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "dodano: %(count)d"
+msgstr[1] "dodano: %(count)d"
+msgstr[2] "dodano: %(count)d"
+msgstr[3] "dodano: %(count)d"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "odstranjeno: %(count)d"
+msgstr[1] "odstranjeno: %(count)d"
+msgstr[2] "odstranjeno: %(count)d"
+msgstr[3] "odstranjeno: %(count)d"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "spremenjeno: %(count)d"
+msgstr[1] "spremenjeno: %(count)d"
+msgstr[2] "spremenjeno: %(count)d"
+msgstr[3] "spremenjeno: %(count)d"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "sateliti: novi %(new)d, odstranjeni %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"transponderji: novi %(new)d, odstranjeni %(removed)d, spremenjeni "
+"%(changed)d, sateliti: %(satellites)d"
+msgstr[1] ""
+"transponderji: novi %(new)d, odstranjeni %(removed)d, spremenjeni "
+"%(changed)d, sateliti: %(satellites)d"
+msgstr[2] ""
+"transponderji: novi %(new)d, odstranjeni %(removed)d, spremenjeni "
+"%(changed)d, sateliti: %(satellites)d"
+msgstr[3] ""
+"transponderji: novi %(new)d, odstranjeni %(removed)d, spremenjeni "
+"%(changed)d, sateliti: %(satellites)d"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: seznam zdaj sledi vaši izbiri držav"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Brez gesla za OpenWebif lahko kdorkoli v vašem omrežju popolnoma "
+"upravlja ta sprejemnik, tudi to stran; vprašanje na televizorju "
+"preprečuje pomote, ne napadov."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "To ime tukaj ni znano: odprite stran z naslovom IP sprejemnika."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr "Nič še ni shranjeno: pritisnite Shrani, da ohranite te nastavitve."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Preizkušeno s shranjenim računom in repozitorijem; njune spremembe "
+"veljajo šele po Shrani in Da na televizorju."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr ""
+"nastavitve so bile medtem spremenjene; ta stran jih kaže takšne, kot "
+"so zdaj"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"shranjeni dostopni žeton je bil odstranjen, ker se je spremenil "
+"upstream repozitorij; vnesite žeton za novega"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "dostopni žeton še vedno manjka"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "znova vnesite žeton za dostop"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Predlog, all ali kode držav, kot je nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Vaše uporabniško ime (lastnik forka)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "okno mora biti od 0 do %(max)d minut"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"S te strani %(signin)s zahteva overjanje OpenWebif; začnite jo raje "
+"na televizorju."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Prijava z GitHubom"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "država mora biti %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "neznan urnik"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "neznana vrsta iskanja"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "neznan dan"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "čas mora biti HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "neznan urnik za satellites.xml"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "vir satellites.xml mora biti veja:pot"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(prazno)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Ta stran ni šifrirana: uporabljajte jo le v svojem omrežju."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Kopirajte spodnje poročilo v novo prijavo ali odprite prijavo z že "
+"izpolnjenim poročilom (potreben je račun GitHub)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Odpri zadevo na GitHubu s tem poročilom"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Kopiraj poročilo"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr ""
+"Poročilo je predolgo za povezavo: najprej ga kopirajte in prilepite v "
+"zadevo."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Potrjeno na televizorju in uporabljeno."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Zavrnjeno na televizorju; nič ni bilo spremenjeno."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Ni bilo pravočasno potrjeno; nič ni bilo spremenjeno."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Umaknjeno; nič ni bilo spremenjeno."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Pred ponovnim zagonom počakajte minuto."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Čaka na potrditev na televizorju: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Shranjeno. Čaka na potrditev na televizorju: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "vrednosti ne smejo vsebovati prelomov vrstic ali krmilnih znakov"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: dovoljeno %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "neznana številka antene"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "žeton za dostop mora biti ena vrstica brez presledkov"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "prijavljeni kot %(login)s; žeton je shranjen"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Dan (tedensko)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Žeton je shranjen na sprejemniku; vsak z dostopom root do sprejemnika "
+"ga lahko prebere. Dajte mu čim manj pravic in ga prekličite na "
+"GitHubu, ko nehate."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Zažene samopreizkus vtičnika in ustvari poročilo za prijavo na "
+"GitHubu (brez žetona, naslovov IP, imen gostiteljev in serijskih "
+"številk)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Samopreizkus in poročilo"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Pozabi žeton"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Kopirano."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr ""
+"Način: spremembe se uporabijo takoj (overjanje OpenWebif je "
+"vklopljeno)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr ""
+"Način: spremembe se uporabijo takoj (zaslon s kodo QR je odprt na "
+"televizorju)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Način: potrditev na televizorju. Spremembe računa, repozitorija, vira "
+"satellites.xml in vse, zaradi česar sprejemnik več išče ali pošilja, "
+"se uporabijo šele po Da na televizorju; druge spremembe takoj."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Vklopite overjanje OpenWebif, da se te spremembe uporabijo brez "
+"potrditve na televizorju."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Čaka na Da na televizorju (še %(minutes)d min)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Poglejte televizor in izberite Da."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr ""
+"Sprejemnik je v stanju pripravljenosti: vprašanje se prikaže, ko se "
+"televizor vklopi."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Ta stran se osveži sama."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Nastavitve"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Ta obrazec je potekel ali prihaja z druge strani. Znova naložite "
+"stran in poskusite znova."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Ni preizkušeno: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Shranjeno."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "neznana velikost antene"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "uporabite auto, all ali kode držav, kot je nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Kateri žeton?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Odprite to stran in vnesite spodnjo kodo:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Samopreizkus tukaj ni na voljo."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Prijava z GitHubom ni na voljo."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Ta povezava ne deluje več; za nadaljnje spremembe znova odprite "
+"zaslon s kodo QR na TV."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "nov žeton"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "bo odstranjen"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "neznana izbira satelitov"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Čakanje na GitHub (še %(minutes)d min) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Ta povezava je že bila uporabljena."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Ni odstranjeno: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "pon"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "tor"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "sre"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "čet"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "pet"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "sob"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "ned"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "ponedeljek"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "torek"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "sreda"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "četrtek"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "petek"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "sobota"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "nedelja"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; naslednja priložnost: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s ni na voljo v tej sliki (manjka: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: izklopljeno"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "vsak dan ob %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "vsak teden v %(day)s ob %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "samo v %(minutes)d minutah po času"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "zamujen čas se nadoknadi takoj, ko je mogoče"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "ni uspelo"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "časovna omejitev"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "hitro iskanje"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "polno iskanje"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "ponovni zagon vmesnika"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"ni zaklepa na %(position)s (poskušeno: %(tried)s); iskanje v stanju "
+"pripravljenosti lahko vseeno uspe"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "visoki pas"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "nizki pas"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"sprejemnik %(tuner)s (TV v živo) je zaklenjen na %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"ni prostega sprejemnika za %(position)s; TV v živo se ne prekine, "
+"poskusite znova v stanju pripravljenosti ali na drugem kanalu"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"sprejemnik %(tuner)s je zaklenjen na %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"kabel uporablja TV v živo (%(live)s); poskusite znova v stanju "
+"pripravljenosti"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Sprejemnik %(tuner)s: regija ali ponudnik %(old)s se zdaj imenuje "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Sprejemnik %(tuner)s: %(old)s ni na tem seznamu; zdaj se uporablja "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", ponudniki: %(networks)d, transponderji: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", regije: %(networks)d, transponderji: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", seznami: %(networks)d, transponderji: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s prenesen in preverjen s SHA256SUMS: ponudniki: %(networks)d, "
+"transponderji: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s prenesen in preverjen s SHA256SUMS: regije: %(networks)d, "
+"transponderji: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s prenesen in preverjen s SHA256SUMS: seznami: %(networks)d, "
+"transponderji: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Sprejemnik %(tuner)s: %(old)s ni na seznamu. Regijo ali ponudnika "
+"znova izberite v nastavitvah sprejemnika."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Sprejemnik %(tuner)s: regija še ni izbrana. Predlog: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 bere %(path)s (datoteka tega projekta), ustvarjena "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 bere %(path)s (datoteka slike), ustvarjena "
+"%(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "reža neznana"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "reža 0 (korenska slika)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "reža %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", položaji: %(positions)d, transponderji: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "zadnje iskanje"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "zadnje pošiljanje"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "zadnja posodobitev satellites.xml"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "zadnja posodobitev cables.xml"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "zadnja posodobitev terrestrial.xml"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "zadnja posodobitev atsc.xml"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s NI USPELO - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "nobeden"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "različica %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg prepusti preverjanje potrdila virov programu wget, ta "
+"wget pa ga morda ne izvede (GNU Wget ga izvede)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"iskanje je vklopljeno, vendar noben sprejemnik nima nastavljenega "
+"satelita, zato se vsako iskanje takoj ustavi: nastavite sprejemnike v "
+"Meni > Nastavitve > Iskanje kanalov > Konfiguracija sprejemnika ali "
+"izberite vir »Brez iskanja: seznam kanalov naprave«"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml prenesen, %(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"prenos opravi preverjanja: sateliti: %(satellites)d, transponderji: "
+"%(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "posodobitev satellites.xml"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "v naslednjem oknu (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "takoj ko sprejemnik dovoli"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif nima gesla, čeprav je nastavljen dostopni žeton: kdorkoli v "
+"vašem omrežju lahko upravlja ta sprejemnik, spreminja njegove "
+"nastavitve in odgovarja na njegova vprašanja na televizorju; vklopite "
+"preverjanje pristnosti v OpenWebif (Nastavitve, Omogoči HTTP "
+"preverjanje pristnosti) in nastavite geslo za root (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "model neznan (ni %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "slika neznana"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (potrebna je %(minimum)s ali novejša)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "ne obstaja ne %(ours)s ne %(image)s"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: prosto %(free)d MB"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"%(path)s manjka: posodobitve vtičnika ne pridejo s posodobitvijo "
+"programske opreme slike"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s nima vrstice src"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"»%(setting)s« je vklopljeno, vendar noben sprejemnik nima "
+"nastavljenega satelita, zato se vsako iskanje takoj ustavi: nastavite "
+"sprejemnike v Meni > Nastavitve > Iskanje kanalov > Konfiguracija "
+"sprejemnika"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (brez žetona je mogoče brati le javni repozitorij)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "prenos se močno razlikuje od datoteke na sprejemniku: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "preizkus povezave"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "iskanje"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"nov satellites.xml je nameščen, a še ni aktiven: vmesnik se znova "
+"zažene v pripravljenosti %(when)s, ali ga znova zaženite sami"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif zahteva geslo"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "prispevanje iskanj je izklopljeno: račun ni potreben"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "ni mogoče prebrati ne %(ours)s ne %(image)s"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: nikoli"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"majhna rezerva pri zadnjem iskanju (dB nad potrebnim SNR): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr ""
+"%(file)s: prenos se močno razlikuje od datoteke na sprejemniku: "
+"%(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "prenos bi bil zavrnjen: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " in še %(count)d"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Večina tega vtičnika je še v angleščini: jezikovni paket za vaš jezik "
+"ni nameščen.\n"
+"\n"
+"Ga želite namestiti zdaj? Sprejemnik za to potrebuje internetno "
+"povezavo."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Namesti jezikovni paket"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Vtičnik je večinoma v angleščini, dokler ne namestite jezikovnega "
+"paketa za svoj jezik."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Nameščanje jezikovnega paketa..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Jezikovni paket je nameščen. Vtičnik je zdaj v vašem jeziku."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Jezikovnega paketa ni bilo mogoče namestiti. Preverite internetno "
+"povezavo sprejemnika in poskusite pozneje z »%(line)s«."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Deliti podatke kabelske ali prizemne TV?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Na GitHubu postane javno: vaš račun, vaša država in vaš kabelski "
+"ponudnik ali območje oddajanja. Iz tega lahko drugi približno "
+"ugotovijo, kje živite. Ostane v zgodovini, tudi če pozneje prenehate."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"najprej naredite fork %(upstream)s na github.com (gumb Fork), dajte "
+"žetonu dostop do tega forka (fine-grained žeton: Contents in Pull "
+"requests branje in pisanje, samo za ta repozitorij) in poskusite znova"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "dvočrkovna koda države po ISO 3166-1, na primer NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"klasični žeton: scope workflow; fine-grained žeton: Workflows branje "
+"in pisanje; Prijava z GitHubom: po vklopu se znova prijavite"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"žeton za dostop ni veljaven (vsebuje presledek, prelom vrstice ali "
+"drug znak, ki ga žeton nikoli nima): vnesite ga znova"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 črk, števk, presledkov in . & + ' ( ) -, z začetno črko ali "
+"števko"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"GitHub client_id ni nastavljen: aplikacija OAuth za device flow še ni "
+"registrirana (nastavite github_client_id v nastavitvah, glejte README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "potreben je repozitorij upstream (lastnik/repo)"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "lastnik in repozitorij ne smeta vsebovati poševnic ali presledkov"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "način mora biti pr ali direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"ime sprejemnika mora imeti 2 do 32 malih črk, števk ali '-' in se "
+"začeti s črko ali števko"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "država sprejemnika ni izbrana: izberite jo (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "antena mora imeti velikost, kot je 80cm ali 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr "velikost ene antene ni izbrana: izberite jo v Prispevaj iskanja"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "manjka žeton za dostop"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"strežnik ni sprejel žetona za dostop (401)%(more)s. Preverite žeton v "
+"nastavitvah."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"dostop zavrnjen (403)%(more)s: žeton potrebuje pravico pisanja v "
+"%(repo)s (fine-grained žeton s Contents (in Pull requests) branje in "
+"pisanje)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"ni najdeno (404)%(more)s: preverite lastnika in repozitorij ter ali "
+"žeton vidi %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"spor (409)%(more)s: datoteka ali veja se je med pošiljanjem "
+"spremenila, poskusite znova."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "strežnik je zavrnil zahtevo (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "ni mogoče doseči %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "manjka veja"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "ime veje ni veljavno"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "manjka žeton za dostop (vnesite žeton ali ga shranite v %(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr ""
+"uporabniškega imena žetona ni bilo mogoče prebrati; nastavite "
+"fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "fine-grained žeton"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "žeton"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"žeton nima dovoljenja workflow: samodejno posodabljanje forka ni "
+"mogoče; ko vaš fork zaostaja, vas vtičnik enkrat prosi, da pritisnete "
+"Sync fork na github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub je zavrnil prijavo: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub ni začel prijave (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "nepričakovan odgovor GitHuba (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "nastavitve niso popolne: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: ni znano, ali sme spreminjati datoteke workflow (GitHub "
+"tega ne sporoča); Samodejno posodabljaj moj fork je izklopljeno: ko "
+"vaš fork zaostaja, vas vtičnik enkrat prosi, da pritisnete Sync fork "
+"na github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"žeton ima dovoljenje workflow: vtičnik lahko sam posodobi vaš fork "
+"(Samodejno posodabljaj moj fork je izklopljeno, zato tega ne stori)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Samodejno posodabljaj moj fork je vklopljeno, vendar žeton nima "
+"dovoljenja workflow: GitHub zavrne posodobitev vašega forka po "
+"spremembah datotek workflow v upstreamu. Dajte žetonu to dovoljenje "
+"(%(hint)s) ali izklopite nastavitev in na poziv pritisnite Sync fork "
+"na github.com"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow za aplikacijo GitHub OAuth ni vklopljen (označite \"Enable "
+"Device Flow\" v njenih nastavitvah)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr "GitHub ni začel prijave (HTTP %(status)s) - preverite github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "prijava preklicana"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "koda je potekla; znova začnite prijavo"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "prijava je bila na GitHubu zavrnjena"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow za aplikacijo GitHub OAuth ni vklopljen"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "žeton sprejet (uporabnik %(user)s, naveden kot sodelavec)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s najden (privzeta veja %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s najden (privzeta veja neznana)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: ni znano, ali sme spreminjati datoteke workflow (GitHub "
+"tega ne sporoča); Samodejno posodabljaj moj fork je vklopljeno: "
+"vtičnik poskusi in prosi za Sync fork na github.com, če GitHub zavrne"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "žeton ima dovoljenje workflow: vtičnik lahko sam posodobi vaš fork"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"pošiljanja gredo v %(branch)s forka, s pull requestom v %(repo)s "
+"%(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "fork %(fork)s še ne obstaja; prvo pošiljanje ga ustvari"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"fine-grained žeton: GitHub mu ne dovoli odpreti pull requesta v "
+"repozitoriju upstream; po prvem pošiljanju rezultat da povezavo, da "
+"ga enkrat odprete na GitHubu, poznejša pošiljanja ga posodobijo"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "pravica pisanja"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "pravice pisanja ni bilo mogoče preveriti; pokazalo bo prvo pošiljanje"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "veja %(branch)s obstaja"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr "veja %(branch)s še ne obstaja; prvo pošiljanje jo ustvari iz %(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (uporabnik žetona je potreben kot sodelavec)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "žeton pripada lastniku %(repo)s: uporabite način direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "ni forka %(fork)s (ali žeton nima dostopa do njega): %(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "fork %(fork)s najden"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"žeton lahko bere %(repo)s, ne more pa pisati vanj (način direct je za "
+"vzdrževalca; uporabite način pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s obstaja, vendar ni fork od %(repo)s"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "veja %(branch)s obstaja v forku"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "veja %(branch)s v forku še ne obstaja"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "privzeta veja"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"žeton ne more pisati v fork %(fork)s (tam potrebuje Contents branje "
+"in pisanje)"

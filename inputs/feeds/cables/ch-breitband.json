@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "ch-breitband", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: ImproWare AG (breitband.ch)", "terms": "no licence stated (© ImproWare AG (breitband.ch)); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "CH-breitband", "name": "breitband.ch (start frequency)", "frequency": 266000, "symbol_rate": 6900000, "modulation": 5, "nid": 186}
+ ]}

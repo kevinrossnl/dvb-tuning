@@ -1,0 +1,28 @@
+      Fréquences assignées pour la diffusion en hertzien terrestre des services télévisuels
+                                            Mars 2026
+  Fréquences assignées pour la diffusion des deux multiplex (DVB-T) de la Télévision Numérique
+  Terrestre
+                                           Multiplex n°1                     Multiplex n°2
+             Desserte                    Fréquence/Canal                   Fréquence/Canal
+Abteh                                      618 MHz/39                        682 MHz/47
+Ain Chair                                  554 MHz/35                        578 MHz/34
+                        Multiplex n°1              Multiplex n°2
+           Desserte    Fréquence/Canal           Fréquence/Canal
+Casablanca               690 MHz/48                570 MHz/33
+                         Multiplex n°1              Multiplex n°2
+             Desserte   Fréquence/Canal           Fréquence/Canal
+Moulay Bouazza            610 MHz/31                634 MHz/41
+            Desserte   Fréquence/Canal           Fréquence/Canal
+Nkoub                    570 MHz /33               618 MHz /39
+Oukaimeden               530 MHz/28                610 MHz/36
+Rabat                    546 MHz/30                490 MHz/23
+Taliwine 2               522 MHz /27               690 MHz /48
+            Desserte    Fréquence/Canal           Fréquence/Canal
+Tanger Ville              602 MHz/37                626 MHz/40
+Thar Es-Souk              530 MHz/28                490 MHz/23
+Youssoufia                690 MHz/48                474 MHz/21
+  Fréquences assignées pour la diffusion du multiplex (DVB-T2) de la Télévision Numérique Terrestre
+                                                                  Multiplex n°3 (DVB-T2)
+                      Desserte                                       Fréquence/Canal
+Casablanca                                                             538 MHz/29
+Rabat                                                                  474 MHz/21

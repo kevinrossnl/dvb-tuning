@@ -1,0 +1,12 @@
+Frequentiewijziging
+Veelgestelde vragen
+ Bij het zenders scannen vraagt mijn televisie om nieuwe instellingen. Wat moet ik doen?
+Als je toestel om nieuwe instellingen vraagt, gebruik dan onderstaande gegevens:
+Frequentie: 474 MHz
+NetwerkID:
+5555 voor particuliere klanten met een smartcard
+4444 voor particuliere klanten zonder smartcard
+6666 voor zakelijke klanten met een smartcard
+3333 voor zakelijke klanten zonder smartcard
+Modulatie: QAM256 (vernieuwd)
+Symboolsnelheid: 6900 kSymbols/sec (6,900 MSymbols/sec)

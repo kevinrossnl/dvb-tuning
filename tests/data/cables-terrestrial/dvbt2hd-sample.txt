@@ -1,0 +1,28 @@
+DVB-T2 Standort- und Kanalübersicht
+Stand: 03.11.2026 - ohne Gewähr
+
+
+Kanal-/Multiplexbelegung
+ARD: regional unterschiedlich
+ARD/Dritte: regional unterschiedlich
+ZDF: ZDF HD, 3sat HD, neo HD, INFO HD, KIKA HD
+freenet TV 1: RTLHD, VOX HD, SUPER RTL HD, RTL II HD, n-tv HD, RTL NITRO HD, Tele 5 HD
+freenet TV 2: SAT.1 HD, ProSieben HD, kabel eins HD, SIXX HD, Pro7 MAXX HD, SAT.1 Gold HD, Sport1 HD
+freenet TV 3: DisneyChannel HD, Welt HD, DMAX HD, EUROSPORT 1 HD, nickelodeon HD, QVC HD, HSE24 HD, bibel.TV HD
+
+
+BW            SWR                 Stuttgart (Frauenkopf)             H        32             28     23      26        25        45
+BW            SWR                 Aalen                              H        32             28     23
+BY (AUT)      BR                  Untersberg                         H        31             30     34
+BY            HR                  Rhön (Bischhofsheim)               H                              26
+HB       RB                       Bremen                             H        29     30+46          35      42        48        22
+HE         HR    Kassel (Söhrewald)          V     46    29     35   28   25   48
+HH         NDR   Hamburg (Moorfleet)         H/V   23    41
+
+NW         WDR   Gelsenkirchen (Scholven)    V           25
+RP         SWR   Kaiserslautern (Dansenber   H     30    46     37   35   44   40
+SH   NDR   Helgoland                26
+                                    H    47   39   44
+SL   SR    Saarbrücken (Halberg)    V    32
+SL   SR    Saarbrücken              V              37   35   44   45
+SN   MDR   Leipzig                  V    24   35   22   43   28   26

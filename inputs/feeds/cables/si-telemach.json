@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "si-telemach", "generated": "2026-12-27", "weight_hint": 1.5, "schema_version": 3, "source_fetched": "2026-12-26T21:32:32Z", "delivery": "cable", "attribution": "Source: Telemach", "terms": "© Telemach; only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "SI-telemach", "name": "Telemach (start frequency)", "frequency": 434000, "symbol_rate": 6875000, "modulation": 3, "nid": 501}
+ ]}

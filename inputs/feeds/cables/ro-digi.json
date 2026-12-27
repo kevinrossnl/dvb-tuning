@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "ro-digi", "generated": "2026-12-27", "weight_hint": 1.5, "schema_version": 3, "source_fetched": "2026-12-26T22:20:54Z", "delivery": "cable", "attribution": "Source: Digi Romania", "terms": "© Digi Romania S.A.; only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "RO-digitv", "name": "DigiTV", "frequency": 306000, "symbol_rate": 6900000}
+ ]}

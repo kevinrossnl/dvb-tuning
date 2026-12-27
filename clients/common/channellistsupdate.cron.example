@@ -1,0 +1,7 @@
+# Channel Lists Update from cron (busybox crond): copy the line below into /etc/cron/crontabs/root
+# (crontab -e). Uploads the channel list of the box (the transponders of the last manual scan) once a week.
+# Choose your own moment: a minute, an hour between 01:00 and 06:00 and a day of the week of your own (the example
+# runs on Wednesday at 02:37), so that not every box asks GitHub at the same minute.
+# channel-lists-update changes nothing when the transponders did not really change, and uploads at most once a day.
+# The plugin's own schedule (transponder check in standby) does not need cron; it gives every box its own moment.
+37 2 * * 3 /usr/bin/channel-lists-update --tool cron 2>&1 | logger -t channel-lists-update

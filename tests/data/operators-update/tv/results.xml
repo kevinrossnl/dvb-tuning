@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test TV data for tests/test_operators_update.py: TV near the listed and new objects. -->
+<satellites>
+	<sat name="19.2E Astra 1KR/1M/1N/1P" flags="1" position="192">
+		<transponder frequency="11494000" symbol_rate="22000000" polarization="0" fec_inner="2" system="0" modulation="1" />
+	</sat>
+	<sat name="32.0E C-band test" flags="1" position="321">
+		<transponder frequency="4000000" symbol_rate="27500000" polarization="1" fec_inner="3" system="0" modulation="1" />
+	</sat>
+	<sat name="60.6E test" flags="1" position="606">
+		<transponder frequency="11000000" symbol_rate="27500000" polarization="0" fec_inner="3" system="0" modulation="1" />
+	</sat>
+</satellites>

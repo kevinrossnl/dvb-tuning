@@ -1,0 +1,12 @@
+distro=NI
+imagename=NI \o/ Neutrino-Image
+imagedescription=VU+ Solo 4K [arm-vusolo4k] Saturday nightly
+imageversion=2026.12.152
+version=2202612202612190817
+describe=NI-2026.12.152-ga2250dc8
+builddate=Sat Dec 19 08:17:19 CET 2026
+box_model=vusolo4k
+creator=NI-Buildsystem, NI \o/
+homepage=www.neutrino-images.de
+imagedir=vuplus/solo4k
+ipk-abi=gcc16.2.0-glibc2.44

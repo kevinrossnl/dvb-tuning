@@ -1,0 +1,11 @@
+{
+	"about": "Corrections by hand of the table of old and new region names (dvbgen/region_map.py): the old name in the list of an image -> the network key of its region in this project's terrestrial.xml. Only for a name the table can not find itself: here towns whose name or channels point to the wrong region or to none.",
+	"format": 1,
+	"regions": {
+		"Russia, Elets: DVB-T/T2": "RU-lipetskayaoblastallsites",
+		"Russia, Kazan': DVB-T/T2": "RU-respublikatatarstanallsites",
+		"Russia, Moscow: DVB-T/T2": "RU-moskvamoskovskayaoblastallsites",
+		"Russia, Volgodonsk: DVB-T/T2": "RU-rostovskayaoblastallsites",
+		"Sunshine Coast (Australia DVB-T)": "AU-qldallsites"
+	}
+}

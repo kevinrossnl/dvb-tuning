@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "nl-ziggo", "generated": "2026-12-26", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-26T18:09:09Z", "delivery": "cable", "attribution": "Source: Ziggo", "terms": "no licence stated (© VodafoneZiggo); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "NL-ziggo", "name": "Ziggo", "frequency": 474000, "symbol_rate": 6900000, "modulation": 5}
+ ]}

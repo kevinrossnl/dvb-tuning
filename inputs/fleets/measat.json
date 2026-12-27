@@ -1,0 +1,6 @@
+{"format": "dvb-tuning-fleet-list", "version": 1, "operator": "Measat", "fetched": "2026-12-13",
+ "satellites": [
+  {"name": "Measat 3a", "position": 160.0},
+  {"name": "Measat 3b", "position": 91.5},
+  {"name": "Measat 3d", "position": 91.5}
+ ]}

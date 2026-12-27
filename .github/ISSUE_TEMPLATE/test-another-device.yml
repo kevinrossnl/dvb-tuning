@@ -1,0 +1,57 @@
+name: Test another device
+description: You have another satellite meter or receiver that saves and loads its list as user_db.bin, and you want to test it
+title: "Test another device: "
+labels: ["test report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Now only the satellite meter Satlink ST-6986 is supported. With your help we can try to add your model. There is no
+        promise that it works, or when. **Never load the file of the ST-6986 on another model.** Testing is at your own risk:
+        first make a backup, and keep it safe on your computer. How to find the numbers below:
+        [Other receivers and meters](https://github.com/kevinrossnl/dvb-tuning/blob/main/docs/users/satlink.md#other-receivers-and-meters).
+        **Do not attach your backup:** this issue is public, and your channels are in it.
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      description: As the device shows it, often under Version or Information.
+    validations:
+      required: true
+  - type: dropdown
+    id: restore
+    attributes:
+      label: Can the device load its own backup again?
+      options:
+        - "Yes, I tried it"
+        - "There is a menu for it, but I did not try it"
+        - "No"
+        - "I do not know"
+    validations:
+      required: true
+  - type: textarea
+    id: sizes
+    attributes:
+      label: Record sizes, or the first 64 bytes of the backup
+      description: The three numbers at byte 16, 24 and 32, for example 68, 40 and 200. Not the whole file.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: For example the satellites you can receive, or a link to the manual. No serial numbers or addresses.
+    validations:
+      required: false

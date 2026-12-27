@@ -1,0 +1,928 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "dvb-tuning-list-draft",
+ "title": "dvb-tuning-list, DRAFT in development",
+ "description": "json-draft/<kind>/<country or position>.json; see docs/data/tuning-list.md. A draft: anything can change without notice. Do not build on it yet, use the xml lists. The guard intervals of a DVB-T2 mode and the code rates of a DVB-S2 modulation are checked by dvbgen/tuning_list.py, not here. x-basis says what a field and its values rest on: a standard with its clause or table, enigma2, or a choice of this project.",
+ "type": "object",
+ "required": [
+  "format",
+  "version",
+  "status",
+  "licence",
+  "kind",
+  "lists"
+ ],
+ "properties": {
+  "format": {
+   "const": "dvb-tuning-list",
+   "x-basis": "own choice"
+  },
+  "version": {
+   "const": 0,
+   "x-basis": "own choice"
+  },
+  "status": {
+   "const": "draft",
+   "x-basis": "own choice"
+  },
+  "licence": {
+   "type": "string",
+   "x-basis": "own choice: licence of the data of this project"
+  },
+  "kind": {
+   "enum": [
+    "satellites",
+    "cables",
+    "terrestrial",
+    "atsc"
+   ],
+   "x-basis": "own choice: the four lists of enigma2"
+  },
+  "country": {
+   "type": "string",
+   "pattern": "^[a-z]{2}$",
+   "description": "ISO 3166-1 alpha-2 in small letters; xk: Kosovo, xx: no country",
+   "x-basis": "ISO 3166-1 alpha-2; small letters, xk and xx: own choice"
+  },
+  "position": {
+   "type": "string",
+   "pattern": "^[0-9]{1,3}\\.[0-9][ew]$",
+   "description": "orbital position in degrees: 19.2e",
+   "x-basis": "EN 300 468 6.2.13.2 (orbital_position, west_east_flag: tenths of a degree, east or west); the way of writing: own choice"
+  },
+  "lists": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "type",
+     "transponders"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^(sat|[a-z]{2}):[A-Za-z0-9.:-]+$",
+      "description": "never changes and is never used again for another list; keep the choice of a user by this",
+      "x-basis": "own choice"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "to show, can change",
+      "x-basis": "own choice"
+     },
+     "type": {
+      "enum": [
+       "satellite",
+       "provider",
+       "site",
+       "area",
+       "in-use",
+       "possible",
+       "search"
+      ],
+      "description": "in-use: every channel in use in the country; possible: every channel of its plan; search: for any place",
+      "x-basis": "own choice"
+     },
+     "enigma2_position": {
+      "type": "integer",
+      "description": "the position in satellites.xml (tenths of a degree, west negative, other bands one or two steps further)",
+      "x-basis": "enigma2 lib/dvb/db.cpp (position); the steps per band: own choice"
+     },
+     "channel_plan": {
+      "type": "string",
+      "description": "an id of channel-plans.json",
+      "x-basis": "own choice; the plans: ITU Stockholm 1961 and CEPT ECC Report 35 for Europe, national rules elsewhere"
+     },
+     "also_for": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "pattern": "^[a-z]{2}$"
+      },
+      "description": "other countries that this list is for",
+      "x-basis": "own choice"
+     },
+     "old_names": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "names this list had in the xml lists",
+      "x-basis": "own choice"
+     },
+     "enigma2_name": {
+      "type": "string",
+      "description": "the name in the xml list, when it is another one: enigma2 needs the words of the channel plan in it",
+      "x-basis": "enigma2"
+     },
+     "changed": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])(-(0[1-9]|[12][0-9]|3[01]))?$",
+      "description": "the day, or only the month, the content of the list last changed at a source; a calendar date of that source, no time and no time zone",
+      "x-basis": "own choice"
+     },
+     "transponders": {
+      "type": "array",
+      "minItems": 1,
+      "x-basis": "own choice"
+     }
+    }
+   },
+   "x-basis": "own choice"
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "kind": {
+      "const": "satellites"
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "position"
+    ]
+   },
+   "else": {
+    "required": [
+     "country"
+    ]
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "kind": {
+      "const": "satellites"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "lists": {
+      "items": {
+       "properties": {
+        "transponders": {
+         "items": {
+          "oneOf": [
+           {
+            "$ref": "#/$defs/dvb-s"
+           },
+           {
+            "$ref": "#/$defs/dvb-s2"
+           },
+           {
+            "$ref": "#/$defs/dvb-s2x"
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "kind": {
+      "const": "cables"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "lists": {
+      "items": {
+       "properties": {
+        "transponders": {
+         "items": {
+          "oneOf": [
+           {
+            "$ref": "#/$defs/dvb-c"
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "kind": {
+      "const": "terrestrial"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "lists": {
+      "items": {
+       "properties": {
+        "transponders": {
+         "items": {
+          "oneOf": [
+           {
+            "$ref": "#/$defs/dvb-t"
+           },
+           {
+            "$ref": "#/$defs/dvb-t2"
+           },
+           {
+            "$ref": "#/$defs/dvb-t-or-t2"
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "if": {
+    "properties": {
+     "kind": {
+      "const": "atsc"
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "lists": {
+      "items": {
+       "properties": {
+        "transponders": {
+         "items": {
+          "oneOf": [
+           {
+            "$ref": "#/$defs/atsc"
+           },
+           {
+            "$ref": "#/$defs/dvb-c-b"
+           }
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ ],
+ "$defs": {
+  "dvb-s": {
+   "type": "object",
+   "description": "EN 300 421",
+   "required": [
+    "system",
+    "frequency",
+    "polarization",
+    "symbol_rate"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-s",
+     "x-basis": "own choice; the systems: EN 300 421"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "polarization": {
+     "enum": [
+      "H",
+      "V",
+      "L",
+      "R"
+     ],
+     "x-basis": "EN 300 468 table 38"
+    },
+    "symbol_rate": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 999999900,
+     "description": "symbols per second",
+     "x-basis": "range: EN 300 468 6.2.13.1 and 6.2.13.2 (symbol_rate, 7 digits); unit: own choice"
+    },
+    "modulation": {
+     "const": "qpsk",
+     "x-basis": "EN 300 421 4.5"
+    },
+    "fec": {
+     "enum": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "5/6",
+      "7/8"
+     ],
+     "x-basis": "EN 300 421 table 2"
+    },
+    "roll_off": {
+     "const": "0.35",
+     "x-basis": "EN 300 421 4.5"
+    },
+    "stream": {
+     "not": {},
+     "x-basis": "EN 300 421: does not have it"
+    },
+    "pls": {
+     "not": {},
+     "x-basis": "EN 300 421: does not have it"
+    },
+    "pilot": {
+     "not": {},
+     "x-basis": "EN 300 421: does not have it"
+    },
+    "t2mi": {
+     "type": "object",
+     "description": "T2-MI in the transponder (TS 102 773)",
+     "required": [
+      "plp"
+     ],
+     "properties": {
+      "plp": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 255,
+       "x-basis": "TS 102 773 (plp_id, 8 bits)"
+      },
+      "pid": {
+       "type": "integer",
+       "minimum": 32,
+       "maximum": 8190,
+       "description": "not there: 4096, what receivers use by default",
+       "x-basis": "range: ISO/IEC 13818-1 (not checked yet); 4096 when it is not there: enigma2 lib/dvb/frontendparms.h (T2MI_Default_Pid)"
+      }
+     },
+     "x-basis": "TS 102 773 6.1"
+    }
+   }
+  },
+  "dvb-s2": {
+   "type": "object",
+   "description": "EN 302 307-1; only the 28 pairs of modulation and code rate of table 12",
+   "required": [
+    "system",
+    "frequency",
+    "polarization",
+    "symbol_rate"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-s2",
+     "x-basis": "own choice; the systems: EN 302 307-1"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "polarization": {
+     "enum": [
+      "H",
+      "V",
+      "L",
+      "R"
+     ],
+     "x-basis": "EN 300 468 table 38"
+    },
+    "symbol_rate": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 999999900,
+     "description": "symbols per second",
+     "x-basis": "range: EN 300 468 6.2.13.1 and 6.2.13.2 (symbol_rate, 7 digits); unit: own choice"
+    },
+    "modulation": {
+     "enum": [
+      "qpsk",
+      "8psk",
+      "16apsk",
+      "32apsk"
+     ],
+     "x-basis": "EN 302 307-1 table 12"
+    },
+    "fec": {
+     "enum": [
+      "1/4",
+      "1/3",
+      "2/5",
+      "1/2",
+      "3/5",
+      "2/3",
+      "3/4",
+      "4/5",
+      "5/6",
+      "8/9",
+      "9/10"
+     ],
+     "x-basis": "EN 302 307-1 table 12"
+    },
+    "roll_off": {
+     "enum": [
+      "0.35",
+      "0.25",
+      "0.20"
+     ],
+     "x-basis": "EN 302 307-1 5.6 and EN 300 468 table 39"
+    },
+    "pilot": {
+     "enum": [
+      "on",
+      "off"
+     ],
+     "x-basis": "EN 302 307-1 5.5.3"
+    },
+    "stream": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 255,
+     "description": "input stream identifier (ISI)",
+     "x-basis": "EN 300 468 6.2.13.3 (input_stream_identifier)"
+    },
+    "pls": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 262141,
+     "description": "index of the scrambling sequence (Gold code); not there: 0",
+     "x-basis": "EN 302 307-1 5.5.4"
+    },
+    "t2mi": {
+     "type": "object",
+     "description": "T2-MI in the transponder (TS 102 773)",
+     "required": [
+      "plp"
+     ],
+     "properties": {
+      "plp": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 255,
+       "x-basis": "TS 102 773 (plp_id, 8 bits)"
+      },
+      "pid": {
+       "type": "integer",
+       "minimum": 32,
+       "maximum": 8190,
+       "description": "not there: 4096, what receivers use by default",
+       "x-basis": "range: ISO/IEC 13818-1 (not checked yet); 4096 when it is not there: enigma2 lib/dvb/frontendparms.h (T2MI_Default_Pid)"
+      }
+     },
+     "x-basis": "TS 102 773 6.1"
+    }
+   }
+  },
+  "dvb-s2x": {
+   "type": "object",
+   "description": "EN 302 307-2",
+   "required": [
+    "system",
+    "frequency",
+    "polarization",
+    "symbol_rate"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-s2x",
+     "x-basis": "own choice; the systems: EN 302 307-2"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "polarization": {
+     "enum": [
+      "H",
+      "V",
+      "L",
+      "R"
+     ],
+     "x-basis": "EN 300 468 table 38"
+    },
+    "symbol_rate": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 999999900,
+     "description": "symbols per second",
+     "x-basis": "range: EN 300 468 6.2.13.1 and 6.2.13.2 (symbol_rate, 7 digits); unit: own choice"
+    },
+    "modulation": {
+     "type": "string",
+     "pattern": "^(qpsk|8psk|(8|16|32|64|128|256)apsk)$",
+     "x-basis": "EN 302 307-2 table 17a"
+    },
+    "fec": {
+     "type": "string",
+     "pattern": "^[0-9]{1,3}/[0-9]{1,3}$",
+     "x-basis": "EN 302 307-2 table 17a"
+    },
+    "roll_off": {
+     "enum": [
+      "0.35",
+      "0.25",
+      "0.20",
+      "0.15",
+      "0.10",
+      "0.05"
+     ],
+     "x-basis": "EN 300 468 table 144"
+    },
+    "pilot": {
+     "enum": [
+      "on",
+      "off"
+     ],
+     "x-basis": "EN 302 307-1 5.5.3"
+    },
+    "stream": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 255,
+     "description": "input stream identifier (ISI)",
+     "x-basis": "EN 300 468 6.4.6.5.2 (input_stream_identifier)"
+    },
+    "pls": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 262141,
+     "description": "index of the scrambling sequence (Gold code); not there: 0",
+     "x-basis": "EN 302 307-1 5.5.4"
+    },
+    "t2mi": {
+     "type": "object",
+     "description": "T2-MI in the transponder (TS 102 773)",
+     "required": [
+      "plp"
+     ],
+     "properties": {
+      "plp": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 255,
+       "x-basis": "TS 102 773 (plp_id, 8 bits)"
+      },
+      "pid": {
+       "type": "integer",
+       "minimum": 32,
+       "maximum": 8190,
+       "description": "not there: 4096, what receivers use by default",
+       "x-basis": "range: ISO/IEC 13818-1 (not checked yet); 4096 when it is not there: enigma2 lib/dvb/frontendparms.h (T2MI_Default_Pid)"
+      }
+     },
+     "x-basis": "TS 102 773 6.1"
+    }
+   }
+  },
+  "dvb-c": {
+   "type": "object",
+   "description": "EN 300 429: it has no inner code rate",
+   "required": [
+    "system",
+    "frequency",
+    "symbol_rate"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-c",
+     "x-basis": "own choice; the systems: EN 300 429"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "symbol_rate": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 999999900,
+     "description": "symbols per second",
+     "x-basis": "range: EN 300 468 6.2.13.1 and 6.2.13.2 (symbol_rate, 7 digits); unit: own choice"
+    },
+    "modulation": {
+     "enum": [
+      "16qam",
+      "32qam",
+      "64qam",
+      "128qam",
+      "256qam"
+     ],
+     "x-basis": "EN 300 429 9 and EN 300 468 table 35"
+    },
+    "annex": {
+     "enum": [
+      "a",
+      "c"
+     ],
+     "description": "ITU-T J.83; not there: a",
+     "x-basis": "ITU-T J.83 table 1"
+    },
+    "fec": {
+     "not": {},
+     "x-basis": "EN 300 429 7: no inner code"
+    }
+   }
+  },
+  "dvb-t": {
+   "type": "object",
+   "description": "EN 300 744",
+   "required": [
+    "system",
+    "frequency"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-t",
+     "x-basis": "own choice; the systems: EN 300 744"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "bandwidth": {
+     "enum": [
+      5000000,
+      6000000,
+      7000000,
+      8000000
+     ],
+     "x-basis": "EN 300 744 4.1, annex E and G"
+    },
+    "modulation": {
+     "enum": [
+      "qpsk",
+      "16qam",
+      "64qam"
+     ],
+     "x-basis": "EN 300 744 4.3.5"
+    },
+    "fec": {
+     "enum": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "5/6",
+      "7/8"
+     ],
+     "description": "of the only stream, or of the high priority stream",
+     "x-basis": "EN 300 744 table 2"
+    },
+    "fec_lp": {
+     "enum": [
+      "1/2",
+      "2/3",
+      "3/4",
+      "5/6",
+      "7/8"
+     ],
+     "description": "of the low priority stream, only with hierarchy",
+     "x-basis": "EN 300 744 4.6.2.7 and table 2"
+    },
+    "fft": {
+     "enum": [
+      "2k",
+      "8k"
+     ],
+     "x-basis": "EN 300 744 4.4 (4k is only for DVB-H, annex F)"
+    },
+    "guard": {
+     "enum": [
+      "1/32",
+      "1/16",
+      "1/8",
+      "1/4"
+     ],
+     "x-basis": "EN 300 744 table 5"
+    },
+    "hierarchy": {
+     "enum": [
+      "none",
+      "1",
+      "2",
+      "4"
+     ],
+     "x-basis": "EN 300 744 table 12"
+    },
+    "plp": {
+     "not": {},
+     "x-basis": "EN 300 744: does not have it"
+    }
+   }
+  },
+  "dvb-t2": {
+   "type": "object",
+   "description": "TS 102 755",
+   "required": [
+    "system",
+    "frequency"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-t2",
+     "x-basis": "own choice; the systems: TS 102 755"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "bandwidth": {
+     "enum": [
+      1712000,
+      5000000,
+      6000000,
+      7000000,
+      8000000
+     ],
+     "x-basis": "TS 102 755 table 66 (10 MHz is for professional use only)"
+    },
+    "modulation": {
+     "enum": [
+      "qpsk",
+      "16qam",
+      "64qam",
+      "256qam"
+     ],
+     "x-basis": "TS 102 755 table 34"
+    },
+    "fec": {
+     "enum": [
+      "1/3",
+      "2/5",
+      "1/2",
+      "3/5",
+      "2/3",
+      "3/4",
+      "4/5",
+      "5/6"
+     ],
+     "description": "1/3 and 2/5: T2-Lite",
+     "x-basis": "TS 102 755 table 33"
+    },
+    "fft": {
+     "enum": [
+      "1k",
+      "2k",
+      "4k",
+      "8k",
+      "16k",
+      "32k"
+     ],
+     "x-basis": "TS 102 755 table 67"
+    },
+    "guard": {
+     "enum": [
+      "1/128",
+      "1/32",
+      "1/16",
+      "19/256",
+      "1/8",
+      "19/128",
+      "1/4"
+     ],
+     "x-basis": "TS 102 755 table 23 and 68"
+    },
+    "plp": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 255,
+     "x-basis": "EN 300 468 table 133 (plp_id)"
+    },
+    "hierarchy": {
+     "not": {},
+     "x-basis": "TS 102 755: does not have it"
+    },
+    "fec_lp": {
+     "not": {},
+     "x-basis": "TS 102 755: does not have it"
+    }
+   }
+  },
+  "dvb-t-or-t2": {
+   "type": "object",
+   "description": "terrestrial without a system: DVB-T or DVB-T2, not known which; try both",
+   "required": [
+    "frequency"
+   ],
+   "properties": {
+    "system": {
+     "not": {},
+     "x-basis": "own choice: not there when it is not known"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "bandwidth": {
+     "enum": [
+      1712000,
+      5000000,
+      6000000,
+      7000000,
+      8000000
+     ],
+     "x-basis": "EN 300 744 4.1 and TS 102 755 table 66"
+    },
+    "modulation": {
+     "enum": [
+      "qpsk",
+      "16qam",
+      "64qam",
+      "256qam"
+     ],
+     "x-basis": "EN 300 744 4.3.5 and TS 102 755 table 34"
+    }
+   }
+  },
+  "atsc": {
+   "type": "object",
+   "description": "ATSC A/53 part 2",
+   "required": [
+    "system",
+    "frequency"
+   ],
+   "properties": {
+    "system": {
+     "const": "atsc",
+     "x-basis": "own choice; the systems: ATSC A/53 part 2"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "modulation": {
+     "enum": [
+      "8vsb",
+      "16vsb"
+     ],
+     "x-basis": "ATSC A/53 part 2, 5 and 6"
+    }
+   }
+  },
+  "dvb-c-b": {
+   "type": "object",
+   "description": "cable in 6 MHz channels, ITU-T J.83 annex B (QAM) or D (VSB)",
+   "required": [
+    "system",
+    "frequency"
+   ],
+   "properties": {
+    "system": {
+     "const": "dvb-c-b",
+     "x-basis": "own choice; the systems: ITU-T J.83"
+    },
+    "frequency": {
+     "type": "integer",
+     "minimum": 1,
+     "maximum": 42949672950,
+     "description": "Hz: the centre of the channel, for a satellite the downlink frequency (above 32 bits)",
+     "x-basis": "unit: own choice; range: EN 300 468 6.2.13.4 (centre_frequency)"
+    },
+    "modulation": {
+     "enum": [
+      "64qam",
+      "256qam",
+      "8vsb",
+      "16vsb"
+     ],
+     "x-basis": "ITU-T J.83 table 1"
+    }
+   }
+  }
+ }
+}

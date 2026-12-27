@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "se-koping", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Köpings Kabel-TV", "terms": "no licence stated (© Köpings Kabel-TV); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "SE-kopingskabeltv", "name": "Köpings Kabel-TV (start frequency)", "frequency": 314000, "symbol_rate": 6875000, "modulation": 3, "nid": 41001}
+ ]}

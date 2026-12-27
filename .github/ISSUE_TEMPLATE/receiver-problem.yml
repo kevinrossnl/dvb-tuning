@@ -1,0 +1,55 @@
+name: Receiver problem
+description: Something does not work with the plugin "Channel Lists Update" on your box
+title: "Receiver problem: "
+labels: ["receiver"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The plugin fills in this form for you: on the box, Menu > Plugins > Channel Lists Update > Test and report a
+        problem > Report (BLUE), then scan the QR code and press "Open a GitHub issue with this report". On the command
+        line: `channel-lists-update --report`. The report contains no token, IP or MAC addresses, host names, serial
+        numbers or GitHub user names. Please check it before you submit: this issue is public.
+  - type: input
+    id: image
+    attributes:
+      label: Image
+      description: The image and its version, for example "openATV 8.0.1".
+    validations:
+      required: false
+  - type: input
+    id: box
+    attributes:
+      label: Box type
+      description: The model of the receiver, for example "Vu+ Solo4K".
+    validations:
+      required: false
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: Shown on the screen "Test and report a problem" and in the report.
+    validations:
+      required: false
+  - type: input
+    id: python
+    attributes:
+      label: Python
+      description: The Python version of the image (in the report).
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What went wrong
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: The self-test of the plugin. If the link shortened it, paste the full report from the phone page (Copy report).
+      render: text
+    validations:
+      required: false

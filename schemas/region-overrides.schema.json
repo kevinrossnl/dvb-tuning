@@ -1,0 +1,20 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-region-overrides-v1",
+	"title": "Corrections by hand of the table of old and new region names: curated/terrestrial/region-overrides.json",
+	"description": "scripts/results/region_ids.py reads it.",
+	"x-files": ["curated/terrestrial/region-overrides.json"],
+	"type": "object",
+	"required": ["about", "format", "regions"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"regions": {
+			"type": "object",
+			"description": "The old names, each with the network key of its region.",
+			"propertyNames": {"pattern": "\\S"},
+			"additionalProperties": {"type": "string", "minLength": 1, "description": "The network key of the region.", "pattern": "^[A-Z]{2}-[a-z0-9]+$"}
+		}
+	},
+	"additionalProperties": false
+}

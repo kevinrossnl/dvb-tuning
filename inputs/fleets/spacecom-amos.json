@@ -1,0 +1,6 @@
+{"format": "dvb-tuning-fleet-list", "version": 1, "operator": "Spacecom (Amos)", "fetched": "2026-12-13",
+ "satellites": [
+  {"name": "Amos 3", "position": 78.0},
+  {"name": "Amos 4", "position": 65.0},
+  {"name": "Amos 17", "position": 17.0}
+ ]}

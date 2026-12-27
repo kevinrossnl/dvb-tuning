@@ -1,0 +1,15 @@
+Senderliste
+Stand: 01.12.2026
+Brandenburg an der Havel, Bad Belzig, Borkwalde, Potsdam, Geltow, Teltow, Rathenow,
+Premnitz, Ludwigsfelde, Luckenwalde, Ketzin, Marquardt, Neuruppin, Kyritz, Neustadt/Dosse
+Frequenz                Service                             Art            Symbolrate       Modulation   Hinweis
+SK. 24 / 330 MHz        SAT.1                               TV             6900             QAM 256      Unverschlüsselt
+                        ProSieben                           TV             6900             QAM 256      Unverschlüsselt
+SK. 25 / 338 MHz        RTL Television                      TV             6900             QAM 256      Unverschlüsselt
+                        RTLup                               TV             6900             QAM 256      Unverschlüsselt
+SK. 29 / 370 MHz        WDR HD Köln                         TV             6900             QAM 256      Unverschlüsselt
+                        Bibel TV HD                         TV             6900             QAM 256      Unverschlüsselt
+K. 41 / 634 MHz   hr-fernsehen HD         TV             6900   QAM 256   Unverschlüsselt
+                  MDR S-Anhalt HD         TV             6900   QAM 256   Unverschlüsselt
+K. 42 / 642 MHz   ARD-Test-1              TV             6900   QAM 256   Unverschlüsselt
+                  ARD-Test-R              TV             6900   QAM 256   Unverschlüsselt

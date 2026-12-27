@@ -1,0 +1,3624 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Đóng góp kết quả quét – bước 2/2: liên kết với GitHub"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Quét mã bằng điện thoại hoặc mở %(url)s\n"
+"2. Đăng nhập GitHub (hoặc tạo tài khoản miễn phí) và nhập mã ở trên.\n"
+"3. Nhấn Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Tại sao? Kết quả quét của bạn vào dự án dưới dạng đề xuất mang tên "
+"bạn. Vì vậy đầu thu phải có thể thay bạn tạo bản sao (fork) và đề "
+"xuất."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Lưu ý: GitHub cấp cho liên kết này quyền ghi vào tất cả kho công khai "
+"của bạn. Bạn luôn có thể thu hồi: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Lưu ý: GitHub cấp cho liên kết này quyền ghi vào mọi kho công khai "
+"của bạn, kể cả các tệp workflow (để giữ fork luôn mới). Bạn có thể "
+"thu hồi bất cứ lúc nào: github.com > Settings > Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"satellites.xml mới khác nhiều so với tệp bạn đang dùng (%(new)d bộ "
+"phát đáp thay vì %(old)d). Có thể đây là lỗi trong danh sách của dự "
+"án. Vẫn cài đặt? Bạn luôn có thể quay lại bằng '%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Tác vụ hẹn giờ đang chạy; hãy thử lại sau."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Đang ghi hình; hãy thử lại khi xong."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Đóng"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Cài đặt từ điện thoại"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Quét mã bằng điện thoại (cùng mạng với đầu thu) hoặc mở địa chỉ này:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Điền cài đặt ở đó và nhấn Lưu. Liên kết hoạt động khi màn hình này "
+"còn mở, tối đa 10 phút."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Liên kết chỉ dùng cho một điện thoại và một lần lưu."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Đang tải satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Khôi phục satellites.xml trước đó?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 đọc satellites.xml khi GUI khởi động. Khởi động lại GUI ngay?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Xóa mã truy cập khỏi đầu thu này? Việc tải lên sẽ dừng cho đến khi "
+"bạn nhập mã mới. Hãy thu hồi mã trên GitHub nếu có thể đã bị lộ."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Đã xóa mã truy cập."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Đang kiểm tra kết nối ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Đang tải lên ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Quét toàn bộ các vệ tinh đã chọn ngay bây giờ? Kênh đang xem sẽ dừng. "
+"Danh sách kênh được sao lưu trước và khôi phục sau khi quét; việc này "
+"có thể mất nhiều phút."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Kiểm tra transponder của các vệ tinh đã chọn ngay bây giờ? Kênh đang "
+"xem sẽ dừng trong lúc kiểm tra; danh sách kênh không thay đổi."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Liên kết với GitHub"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Token trên TV"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Token qua điện thoại"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"%(file)s mới khác nhiều so với tệp bạn đang dùng (%(new)d bộ phát đáp "
+"thay vì %(old)d). Có thể đây là lỗi trong danh sách của dự án. Vẫn "
+"cài đặt? Bạn luôn có thể quay lại bằng '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"satellites.xml mới khác nhiều so với tệp bạn đang dùng (thiếu "
+"%(missing)d trên %(total)d vị trí). Có thể đây là lỗi trong danh sách "
+"của dự án. Vẫn cài đặt? Bạn luôn có thể quay lại bằng '%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Tải lên danh sách kênh của đầu thu (%(count)d bộ phát đáp trên "
+"%(positions)s) dưới tên đầu thu %(name)s?\n"
+"\n"
+"Danh sách sẽ công khai trong một pull request tới %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Mới"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "có"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Đang tự kiểm tra ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Phiên bản plugin: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Chi tiết"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Báo lỗi"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Quét mã bằng điện thoại. Trang hiển thị báo cáo với một nút để mở "
+"issue trên GitHub bằng báo cáo đó (cần tài khoản GitHub) và một nút "
+"để sao chép. Báo cáo không chứa mã truy cập, địa chỉ IP hay số sê-ri."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Quét mã để mở issue mới trên GitHub kèm tóm tắt ngắn (cần tài khoản "
+"GitHub). Dán toàn bộ báo cáo từ trang điện thoại của plugin (Kiểm tra "
+"và báo lỗi) vào issue. Báo cáo không chứa mã truy cập, địa chỉ IP, "
+"tên máy hay số sê-ri."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Chưa bắt đầu: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif yêu cầu tên người dùng và mật khẩu của đầu thu."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Đã lưu cài đặt từ điện thoại (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Chưa liên kết: đóng góp vẫn tắt."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Liên kết lại"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Gỡ liên kết của đầu thu này"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Khôi phục"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Có"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Không"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Quay lại"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Lưu các thay đổi?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Đã lưu cài đặt từ điện thoại (đã áp dụng)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr "Xóa satellites.xml của dự án để dùng lại tệp đi kèm đầu thu?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Đặt lại %(file)s trước đó?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 đọc %(files)s khi GUI khởi động. Khởi động lại GUI ngay?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Trang cài đặt cần OpenWebif, nhưng nó chưa được cài hoặc không chạy "
+"trên đầu thu này."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"%(file)s mới khác nhiều so với tệp bạn đang dùng (thiếu %(missing)d "
+"trên %(total)d mạng). Có thể đây là lỗi trong danh sách của dự án. "
+"Vẫn cài đặt? Bạn luôn có thể quay lại bằng '%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Kênh: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "Cả dữ liệu cáp hoặc mặt đất: chúng cho biết đại khái bạn sống ở đâu."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Tải lên lần quét gần nhất (%(when)s: %(count)d bộ phát đáp trên "
+"%(positions)s) dưới tên đầu thu %(name)s?\n"
+"\n"
+"Kết quả sẽ công khai trong một pull request tới %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "không"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "không rõ"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Chưa cấu hình vệ tinh cho các tuner."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Thử dò: vị trí nào?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Đang dò %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Mọi thứ ổn (%(count)d lần kiểm tra)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Đầu thu: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Image: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Bộ dò: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr ""
+"Áp dụng các thay đổi đã thực hiện trên trang web của Channel Lists "
+"Update?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Đang chờ điện thoại ... (còn %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Chưa lưu: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Trong lúc đó, cài đặt đã được thay đổi trên trang điện thoại. Vẫn lưu "
+"các giá trị của màn hình này?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Cài đặt đã được thay đổi trên trang điện thoại trong lúc này. XANH LÁ "
+"sẽ hỏi trước khi ghi đè."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "Xóa %(file)s của dự án để dùng lại tệp đi kèm đầu thu?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Image này không quét được; tải lên lamedb5 và cập nhật satellites.xml "
+"vẫn hoạt động."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Không có lần quét nào được hẹn"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Đang chờ GitHub ... (còn %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Đang xin mã từ GitHub ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "không tìm thấy tuner"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "không có bộ phát đáp nào trong satellites.xml cho %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Tự kiểm tra sau khi cập nhật đã tìm thấy sự cố."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request từ fork của tôi"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (chỉ người duy trì kho)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Lần quét hẹn giờ tiếp theo: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Đăng nhập bằng GitHub: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Thử dò (VÀNG) dò tối đa %(count)d bộ phát đáp của một vị trí, chỉ "
+"trên tuner rảnh."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Lỗi: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Đã đăng nhập: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Đã hủy đăng nhập."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "động cơ"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "không đọc được một tuner: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "THẤT BẠI: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Tự kiểm tra thất bại: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Bộ dò %(tuner)s: %(old)s đã được chia thành nhiều khu vực. Bạn dùng "
+"khu vực nào?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Không chọn; dùng %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Giữ satellites.xml, cables.xml và terrestrial.xml luôn mới"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Giữ satellites.xml, cables.xml và terrestrial.xml luôn mới; tùy chọn "
+"đóng góp những gì đầu thu này tìm thấy"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Bù thời điểm bị lỡ"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Luôn luôn"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "chỉ trong vòng %(minutes)d phút"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Cài đặt riêng (xem tệp cài đặt)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Chào mừng! Plugin này có nên giữ các danh sách của đầu thu luôn cập "
+"nhật không?\n"
+"\n"
+"Đây là danh sách vệ tinh và tần số mà tính năng dò kênh dùng "
+"(satellites.xml).\n"
+"• Mỗi tuần một lần, khi đầu thu ở chế độ chờ. TV vẫn tắt.\n"
+"• Kênh và mục yêu thích của bạn giữ nguyên.\n"
+"• Bạn luôn có thể quay lại danh sách đi kèm thiết bị."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Không thể đọc các thiết lập. Plugin hiện dùng thiết lập mặc định.\n"
+"\n"
+"Tệp cũ đã được giữ lại: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Có, giữ cập nhật"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Không, để sau"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Đăng nhập bằng GitHub chưa khả dụng. Hãy dùng mã truy cập: mã "
+"fine-grained chỉ cho fork của bạn (xem hướng dẫn sử dụng)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Đang kiểm tra %(position)s: %(done)d/%(total)d bộ phát đáp, đã nhận "
+"%(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Quét toàn bộ %(position)s: đến nay đã tìm thấy %(services)d kênh."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Còn tối đa %(minutes)d phút."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Đóng màn hình này sẽ dừng quét."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr ""
+"Các văn bản này là bản dịch máy; mọi cải tiến đều được hoan nghênh "
+"trên GitHub."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Đã đặt mã truy cập"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Chưa liên kết với GitHub: đăng nhập bằng GitHub, hoặc dán một token "
+"truy cập."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Đăng nhập bằng GitHub qua mã/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Chỉ cho kho công khai: GitHub cấp cho việc đăng nhập quyền ghi vào "
+"các kho công khai của bạn."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Hoặc dán một token truy cập"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Token cổ điển: scope public_repo (repo cho kho riêng tư), cùng "
+"workflow để tự động cập nhật fork của bạn. Hoặc token fine-grained "
+"chỉ cho fork của bạn: Contents và Pull requests đọc và ghi."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Đóng góp được gửi dưới dạng pull request từ fork của bạn."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Tự động điền sau khi liên kết; chỉ cần khi fork của bạn thuộc tài "
+"khoản khác."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr "Nhánh của kho cộng đồng nhận các pull request của bạn; giữ nguyên."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Nhánh được ghi trực tiếp; chỉ dành cho người duy trì kho."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Đã liên kết là %(login)s qua đăng nhập"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Đã liên kết là %(login)s qua token truy cập"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Đã liên kết qua đăng nhập"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• và gửi kết quả cho dự án dưới dạng đề xuất mang tên bạn.\n"
+"Công khai: tên GitHub của bạn, tên và quốc gia của đầu thu, kích "
+"thước chảo, các bộ phát đáp thu được và tín hiệu của chúng.\n"
+"Không bao giờ: bạn xem gì, bản ghi, mục yêu thích, địa chỉ IP của bạn."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Cũng công khai: số tài khoản GitHub của bạn và tên bộ dò."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "Cũng công khai: những gì nhà cung cấp phát về các bộ phát đáp này."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Cũng thử các tần số mà nhà cung cấp thông báo và chưa có trong danh "
+"sách."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"cũng thử các tần số mà nhà cung cấp thông báo và chưa có trong danh "
+"sách"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Dành cho nhà phát triển: chỉ đổi nếu bạn biết mình đang làm gì"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Gửi cả các kênh"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Tự động cập nhật fork của tôi"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Bật: plugin tự giữ fork của bạn luôn mới (với quyền \"workflow\" được "
+"yêu cầu khi liên kết). Tắt: khi fork bị chậm, plugin sẽ nhờ bạn một "
+"lần nhấn Sync fork trên github.com."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"\"Tự động cập nhật fork của tôi\" đang bật. Để làm vậy GitHub phải cấp "
+"cho đầu thu này quyền \"workflow\": liên kết lại ngay?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"đăng nhập lại bằng GitHub (hoặc cấp cho token quyền \"workflow\") để "
+"plugin được cập nhật fork của bạn"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Chưa gửi: fork của bạn bị chậm. Dự án đã thay đổi một điều trong các "
+"bước kiểm tra tự động. Vì vậy bản sao (fork) của bạn trên GitHub cần "
+"được cập nhật một lần. Đầu thu hiện không được tự làm việc đó."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Tôi tự làm"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Tự động từ nay"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Để sau"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Mở fork của bạn trên GitHub (quét mã):\n"
+"%(url)s\n"
+"Nhấn \"Sync fork\" ở đó.\n"
+"Rồi nhấn OK: Thử lại."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Thử lại"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Mã truy cập của bạn không được cập nhật fork: thiếu quyền \"workflow\" "
+"(mã cổ điển: đánh dấu workflow; mã fine-grained: Workflows, đọc và "
+"ghi). Hãy tạo mã có quyền đó trên github.com và gửi qua điện thoại."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "fork của bạn trên GitHub bị chậm; nhấn \"Sync fork\" ở đó"
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Mở fork của bạn trên GitHub"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Mã truy cập mới (có quyền \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Nhấn \"Sync fork\" ở đó. Đầu thu gửi lại bản quét ở lần quét theo lịch "
+"tiếp theo, hoặc ngay với Gửi ngay trên TV. Để việc này tự động: bật "
+"\"Tự động cập nhật fork của tôi\" trong Nâng cao rồi liên kết lại."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Cáp và mặt đất (tùy chọn)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Mặc định tắt. Nhà cung cấp và khu vực cho biết đại khái bạn sống ở "
+"đâu và sẽ công khai; không gửi tên thị trấn."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"trống = nhà cung cấp phổ biến nhất của các kênh; tối đa cấp khu vực, "
+"không có thị trấn"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Gửi cả các kênh (tên và ID) của các bộ phát đáp đã tải lên; không có "
+"gì về chính đầu thu."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"Với kiểu quét này không gửi gì từ cáp hay ăng-ten: quét đầy đủ chỉ "
+"tìm vệ tinh."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Tôi hiểu điều này và muốn chia sẻ"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Quốc gia"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Chảo %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Chảo có motor %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Chọn"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "trên 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Không biết"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Bắt buộc: kích thước của chảo này (\"Không biết\" cũng được). Thông tin "
+"này được gửi cùng kết quả quét để có thể so sánh giá trị tín hiệu "
+"giữa các đầu thu."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr ""
+"Chọn kích thước của mỗi chảo: kết quả quét chỉ được tải lên sau khi "
+"đã chọn."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Chảo"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Chảo %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "%(count)d chảo"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Mỗi vệ tinh nằm trên chảo nào"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Kích thước của mỗi chảo. Bắt buộc; \"Không biết\" cũng được."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Các vệ tinh cùng số nằm trên cùng một chảo. Hãy đổi nếu đầu thu đoán "
+"sai."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(chọn quốc gia)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr ""
+"Hãy chọn quốc gia của đầu thu: kết quả quét chỉ được tải lên sau khi "
+"đã chọn."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Khôi phục satellites.xml trước đó"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Dùng lại danh sách đi kèm đầu thu"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Cập nhật cả %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Khôi phục %(file)s trước đó"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Dùng lại %(file)s đi kèm đầu thu"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Đặt lại %(file)s của riêng bạn"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Đặt lại %(file)s của riêng bạn (bản trước lần cập nhật đầu tiên)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"%(file)s của riêng bạn đã trở lại; được dùng sau khi khởi động lại "
+"giao diện"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Đã liên kết qua đăng nhập GitHub. Nhấn OK để liên kết lại hoặc gỡ "
+"liên kết của đầu thu này."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Đã liên kết bằng token truy cập. Nhấn OK để liên kết lại hoặc gỡ liên "
+"kết của đầu thu này."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Chưa liên kết: nhấn OK để liên kết đầu thu này với tài khoản GitHub "
+"của bạn."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Bật: trước tiên bạn thấy chính xác điều gì xảy ra và cái gì được công "
+"khai, sau đó liên kết tài khoản GitHub (một lần)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "Tắt sẽ dừng quét và gửi; liên kết vẫn được lưu."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Token không bao giờ hiển thị, chỉ có dấu chấm. Nhập bằng phím số hoặc "
+"bàn phím USB; dễ hơn: Token qua điện thoại."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Ngày trong tuần mà việc này diễn ra."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "Bắt đầu vào khoảng giờ này, chỉ khi đầu thu ở chế độ chờ."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Báo cáo sự cố"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"chưa đầy đủ: không phải vị trí nào cũng được quét; lần quét đầy đủ "
+"gần nhất được giữ lại"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d bộ phát đáp bắt được với biên độ nhỏ so với tín hiệu cần "
+"thiết. Chỉnh hướng chảo chính xác hơn (hoặc chảo lớn hơn) sẽ giúp "
+"những bộ này trước:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "và %(count)d bộ khác"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Mặc định của hộp này: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Tất cả vệ tinh"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Vị trí của tôi"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Cung nhìn thấy %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Quốc gia trong %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Đề xuất: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Tất cả quốc gia"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Quốc gia đã chọn"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Vùng biên giới"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr "Gần biên giới? Chọn \"Quốc gia đã chọn\" và đánh dấu thêm %(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "không tìm thấy quốc gia"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Danh sách dò cáp"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Ngắn (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Mở rộng (mọi danh sách dò)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Tạm thời mọi danh sách"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Mỗi %(day)s khoảng %(time)s, ở chế độ chờ:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Mỗi ngày khoảng %(time)s, ở chế độ chờ:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Chỉ khi bạn tự bắt đầu:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "đầu thu kiểm tra các bộ phát đáp đã biết (khoảng %(minutes)d phút)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "đầu thu quét toàn bộ vệ tinh (tối đa 45 phút)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "đầu thu lấy danh sách kênh của nó (không quét)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Chia sẻ bộ phát đáp và kênh cáp"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Chia sẻ bộ phát đáp và kênh mặt đất"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Nhà cung cấp cáp"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Khu vực hoặc nhà cung cấp mặt đất"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Sau mỗi lần cập nhật, plugin chạy tự kiểm tra. Nếu phát hiện lỗi, đầu "
+"thu hiển thị báo cáo một lần kèm mã QR để bạn tự mở một issue trên "
+"GitHub. Không có gì được gửi tự động."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Giữ danh sách vệ tinh (và danh sách cáp hoặc ăng-ten nếu bạn có tuner "
+"đó) luôn cập nhật. Không cần tài khoản."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Giúp danh sách tốt hơn cho mọi người: đầu thu gửi các bộ phát đáp nó "
+"thu được cho dự án. Cần tài khoản GitHub miễn phí."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Kiểm tra mọi thứ có hoạt động không, hoặc tạo báo cáo cho một vấn đề."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Cài đặt mà bạn hầu như không bao giờ cần."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"Ở chế độ chờ đầu thu tìm danh sách mới. Sau đó chỉ phần mềm của thiết "
+"bị khởi động lại; TV vẫn tắt. Chọn Không tự động để tự làm mọi thứ."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Nếu đầu thu tắt hoặc bận vào thời điểm đã định, việc cập nhật hoặc "
+"quét sẽ được bù sau. Chọn sau thời điểm đó bao lâu thì vẫn được phép."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr "Quay lại danh sách trước đó của dự án, hoặc danh sách đi kèm thiết bị."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Đầu thu tự quét vào khoảng giờ đã chọn, chỉ ở chế độ chờ. Không tự "
+"động: chỉ khi bạn nhấn Quét ngay."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Sau khi cập nhật ở chế độ chờ, TV hiển thị một lần, trong mười giây "
+"sau khi bạn bật đầu thu, những gì đã thay đổi cho vệ tinh và khu vực "
+"của bạn. Nếu không có gì thay đổi với bạn thì không có thông báo."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Nguồn của tệp trong kho; để nguyên."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Hiển thị mã QR; điền cài đặt trên điện thoại."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Công khai. 2 đến 32 ký tự: chữ thường, chữ số và -. Không dùng tên "
+"phòng hay tên người."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Công khai. Nơi đặt đầu thu."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "Tắt: kết quả quét ở lại trên đầu thu cho đến khi bạn nhấn Gửi ngay."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Kho của cộng đồng (chủ sở hữu/repo); để nguyên."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Khi nào đầu thu quét và những vệ tinh nào."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Nhanh: khoảng %(minutes)d phút, danh sách kênh không đổi. Kỹ: tối đa "
+"45 phút, danh sách kênh được khôi phục sau đó. Không quét: gửi danh "
+"sách kênh của thiết bị."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Những vệ tinh nào được quét."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Quét cả các vị trí chỉ mô-tơ xoay chảo mới tới được; chảo sẽ xoay."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "không chọn = tất cả"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Cùng thời điểm và cùng kiểm tra như danh sách vệ tinh."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Danh sách chứa những vệ tinh và quốc gia nào: danh sách nhỏ hơn giúp "
+"đầu thu cũ khởi động nhanh hơn."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Các vị trí đặt trong một bộ dò luôn có trong danh sách."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Vùng hoặc nhà cung cấp đặt trong một bộ dò luôn có trong danh sách."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr "Ngắn là đủ cho hầu hết đầu thu; mở rộng thêm mọi danh sách dò vét cạn."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Cài đặt danh sách đầy đủ một lần để thiết lập bộ dò, vùng hoặc nhà "
+"cung cấp mới; lần cập nhật sau lại dùng lựa chọn của bạn."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "satellites.xml đi kèm đầu thu"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "một bản ghi đã bắt đầu"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "đầu thu đã được bật"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "màn hình đã đóng"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "không xong kịp lúc"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Thất bại (chi tiết trong tự kiểm tra)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "CẢNH BÁO"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "LỖI"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "THÔNG TIN"
+
+#: layout.py:1396
+msgid "box"
+msgstr "đầu thu"
+
+#: layout.py:1396
+msgid "image"
+msgstr "image"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "plugin"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "tuner"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "lịch"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "kho mã"
+
+#: layout.py:1398
+msgid "account"
+msgstr "tài khoản"
+
+#: layout.py:1398
+msgid "space"
+msgstr "dung lượng"
+
+#: layout.py:1398
+msgid "state"
+msgstr "trạng thái"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "tín hiệu"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "nguồn cấp"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "đồng hồ"
+
+#: layout.py:1399
+msgid "security"
+msgstr "bảo mật"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "cáp/mặt đất"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Cập nhật danh sách"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Đóng góp kết quả quét"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Kiểm tra và báo lỗi"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Khi nào và cái gì"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Vệ tinh cần quét"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Chia sẻ cáp và ăng-ten"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Đóng góp kết quả quét – bước 1/2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Mã truy cập"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Kích thước chảo"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Vệ tinh theo chảo"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Danh sách nào"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Tắt"
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Bật · chưa liên kết"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Bật"
+
+#: layout.py:401
+msgid "not linked"
+msgstr "chưa liên kết"
+
+#: layout.py:402
+msgid "linked"
+msgstr "đã liên kết"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "chưa cấu hình vệ tinh cho các tuner"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "quét toàn bộ, danh sách kênh được khôi phục sau đó"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Mở"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Hủy"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Lưu"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Cập nhật ngay"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Gửi ngay"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Kiểm tra kết nối"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Quét ngay"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Đồng ý, tiếp tục"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Tự kiểm tra"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Thử dò"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Báo cáo"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "satellites.xml của cộng đồng"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "satellites.xml riêng trong /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: tệp riêng trong /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Lần quét cuối: chưa bao giờ"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Lần tải lên cuối: chưa bao giờ"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Lần quét cuối: %(when)s, thất bại"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Lần tải lên cuối: %(when)s, thất bại"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "đã tải lên"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Lần tải lên cuối: %(when)s, %(count)d transponder, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Không có cập nhật tự động nào được hẹn"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Cập nhật tự động tiếp theo: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "đang ghi hình"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "bộ nhớ flash của đầu thu đã hết chỗ"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "bộ nhớ flash của đầu thu ở chế độ chỉ đọc"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"không tìm thấy kho hoặc kho là riêng tư (không có mã truy cập chỉ đọc "
+"được kho công khai)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "mã truy cập không được chấp nhận (401): hãy kiểm tra trong cài đặt"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"đồng hồ của đầu thu bị sai: hãy đặt giờ (máy chủ thời gian) trong cài "
+"đặt của image"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr "đã đạt giới hạn của GitHub cho kết nối internet này; sẽ thử lại sau"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub đang gặp sự cố (lỗi máy chủ); sẽ thử lại sau"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "không kết nối được máy chủ: hãy kiểm tra kết nối mạng"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "đang có một lần cập nhật hoặc tải lên; hãy thử lại sau"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "chưa cài: khác nhiều so với tệp đang dùng"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "chưa cài: khác nhiều so với satellites.xml đang dùng"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "hôm nay đã tải lên (tối đa một lần mỗi ngày cho mỗi đầu thu)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "không có bộ phát đáp vệ tinh để tải lên; hãy quét trước"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "cài đặt để đóng góp chưa đầy đủ"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "không có bộ dò rảnh"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "một tác vụ khác đang chạy; hãy thử lại sau"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml đã là bản mới nhất"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr ""
+"satellites.xml trước đó đã trở lại; được dùng sau khi khởi động lại "
+"giao diện"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "satellites.xml đi kèm đầu thu được dùng lại sau khi khởi động lại GUI"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "Danh sách của dự án có thể đang sai; hãy chờ phiên bản tiếp theo."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Kiểm tra liên kết với GitHub (Đóng góp kết quả quét > GitHub) hoặc "
+"liên kết lại."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Kiểm tra kết nối mạng của đầu thu."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Giải phóng chút dung lượng trên đầu thu."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Bản cập nhật plugin không đến cùng bản cập nhật phần mềm: hãy cài lại "
+"plugin từ nguồn cấp của dự án."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Cập nhật satellites.xml, hoặc dùng lại tệp đi kèm đầu thu."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Image này thiếu một phần mà việc quét cần; cập nhật satellites.xml "
+"vẫn hoạt động."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr "Khởi động lại giao diện, hoặc chờ khởi động lại ở chế độ chờ."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Kiểm tra cài đặt bộ dò của đầu thu."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Không tự động"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Hằng tuần"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Hằng ngày"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Nhanh: bộ phát đáp đã biết"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Kỹ: quét toàn bộ"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Không quét: danh sách kênh của thiết bị"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Bật · hằng tuần"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Bật · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "tất cả %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d / %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Quét tự động"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Kiểu quét"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Tên đầu thu"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "satellites.xml của cộng đồng, %(count)d vệ tinh (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: lần cập nhật gần nhất thất bại (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: tệp mới sau lần khởi động lại GUI tiếp theo"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: tệp đi kèm đầu thu"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: tệp cộng đồng, %(count)d bộ phát đáp (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Lần quét cuối: %(when)s, %(count)d transponder"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Lần tải lên cuối: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Quét nhanh: đã bỏ qua %(count)d tần số %(what)s, bộ dò đang đặt ở "
+"%(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] "Quét nhanh: đã bỏ qua %(count)d tần số DVB-T2, bộ dò không có DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Chưa cập nhật; lần kiểm tra tiếp theo: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "một hẹn giờ bắt đầu lúc %(time)s, trong thời gian quét cần"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr "không tìm thấy kho hoặc tệp, hoặc mã truy cập không đọc được (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "đã hủy: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Đã cài: %(satellites)d vệ tinh, %(transponders)d bộ phát đáp"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr "Đã cài %(file)s: %(networks)d mạng, %(transponders)d bộ phát đáp"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s đã là mới nhất"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "%(file)s trước đó đã trở lại; được dùng sau khi khởi động lại GUI"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "%(file)s đi kèm đầu thu được dùng lại sau khi khởi động lại GUI"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Đã tải lên: đã mở pull request"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Đã tải lên: đã cập nhật pull request"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Đã tải lên: hãy mở pull request một lần trên GitHub"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Đã tải lên: %(count)d bộ phát đáp"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr "Quét xong: nhận %(found)d trên %(total)d bộ phát đáp ở %(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Quét đầy đủ xong: %(found)d bộ phát đáp ở %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Xong."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Thất bại: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Vệ tinh"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Bật · hằng ngày"
+
+#: layout.py:408
+msgid "quick"
+msgstr "nhanh"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "kỹ"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "không quét"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Cập nhật tự động"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Hiện điểm mới sau khi cập nhật"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Gửi ngay sau khi quét"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Quét cả phía sau bộ xoay"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Kho upstream"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Chế độ tải lên"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Nguồn (branch:đường dẫn)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "bật"
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Đang dùng: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: lần cập nhật cuối thất bại (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Lần tải lên cuối: %(when)s, chưa gửi: fork của bạn bị chậm"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Lần quét cuối: %(when)s, xong"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "không có thay đổi"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "đã mở pull request"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "đã cập nhật pull request"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "mở pull request trên GitHub"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Đóng góp đang tắt: không quét hay tải lên gì."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Đóng góp đang tắt: không quét gì."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d cảnh báo"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d lỗi"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "quét nhanh không có trên image này"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "quét đầy đủ không có trên image này"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "khởi động lại GUI không có trên image này"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Không có gì thay đổi: kho đã có %(count)d bộ phát đáp này"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Khác"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Lưu ý: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Ngày"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Giờ"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Chủ sở hữu fork"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request vào branch"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Branch"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr ""
+"Sau lần khởi động lại giao diện tới: %(file)s (khởi động lại %(when)s "
+"hoặc do bạn)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Sau lần khởi động lại giao diện tới: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "LỖI: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Mới (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "tần số"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "tốc độ ký hiệu"
+
+#: changes.py:104
+msgid "system"
+msgstr "hệ thống"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "điều chế"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "băng thông"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "chòm sao"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "tỷ lệ mã"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "khoảng bảo vệ"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "chế độ truyền"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "phân cấp"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "đảo phổ"
+
+#: changes.py:105
+msgid "lines"
+msgstr "dòng"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Mới: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Đã xóa: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Đã sửa: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "không có thay đổi"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: thêm %(added)d bộ phát đáp, xóa %(removed)d"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Thay đổi cho vệ tinh và khu vực của bạn:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Đã xóa khỏi %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Đã đổi tên (trước là %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"thay thế satellites.xml đi kèm đầu thu (%(satellites)d vệ tinh, "
+"%(transponders)d bộ phát đáp)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Phiên bản mới nhất của danh sách vệ tinh: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "Không có thông tin về thay đổi của phiên bản này."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s thay thế tệp đi kèm đầu thu (%(networks)d mạng, "
+"%(transponders)d bộ phát đáp)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "%(count)d được thêm"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "%(count)d bị xóa"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "%(count)d được sửa"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "vệ tinh: %(new)d mới, %(removed)d đã xóa"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"bộ phát đáp: %(new)d mới, %(removed)d đã xóa, %(changed)d thay đổi "
+"trên %(satellites)d vệ tinh"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: danh sách nay theo các quốc gia bạn đã chọn"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Không có mật khẩu OpenWebif, bất kỳ ai trong mạng của bạn đều có thể "
+"điều khiển hoàn toàn đầu thu này, cả trang này; câu hỏi trên TV ngăn "
+"nhầm lẫn, không ngăn tấn công."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr ""
+"Tên này không được biết ở đây: hãy mở trang bằng địa chỉ IP của đầu "
+"thu."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr "Chưa có gì được lưu: nhấn Lưu để giữ các thiết lập này."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Đã kiểm tra với tài khoản và kho đã lưu; thay đổi của chúng chỉ dùng "
+"sau khi Lưu và chọn Có trên TV."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr ""
+"cài đặt đã được thay đổi trong lúc đó; trang này hiển thị cài đặt "
+"hiện tại"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"mã truy cập đã lưu bị xóa vì kho upstream đã thay đổi; hãy nhập mã "
+"truy cập cho kho mới"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "vẫn còn thiếu mã truy cập"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "hãy nhập lại token truy cập"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Đề xuất, all hoặc mã quốc gia như nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Tên người dùng của bạn (chủ fork)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "khung thời gian phải từ 0 đến %(max)d phút"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr "Từ trang này, %(signin)s cần xác thực OpenWebif; hãy bắt đầu trên TV."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Đăng nhập bằng GitHub"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "quốc gia phải là %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "lịch không xác định"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "kiểu quét không xác định"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "ngày không xác định"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "giờ phải có dạng HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "lịch satellites.xml không xác định"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "nguồn satellites.xml phải có dạng nhánh:đường-dẫn"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(trống)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Trang này không được mã hóa: chỉ dùng trong mạng của bạn."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Sao chép báo cáo bên dưới vào issue mới, hoặc mở issue với báo cáo đã "
+"điền sẵn (cần tài khoản GitHub)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Mở issue trên GitHub bằng báo cáo này"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Sao chép báo cáo"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr "Báo cáo quá dài cho liên kết: hãy sao chép trước rồi dán vào issue."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Đã xác nhận trên TV và áp dụng."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Đã từ chối trên TV; không có gì thay đổi."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Không được xác nhận kịp thời; không có gì thay đổi."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Đã rút lại; không có gì thay đổi."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Hãy đợi một phút trước khi chạy lại."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Đang chờ xác nhận trên TV: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Đã lưu. Đang chờ xác nhận trên TV: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "các giá trị không được chứa ngắt dòng hoặc ký tự điều khiển"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: cho phép %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "số chảo không xác định"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "token truy cập phải là một dòng không có khoảng trắng"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "đã đăng nhập là %(login)s; token đã được lưu"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Ngày (hằng tuần)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Mã truy cập được lưu trên đầu thu; ai có quyền root vào đầu thu đều "
+"đọc được. Hãy cấp ít quyền nhất có thể và thu hồi trên GitHub khi bạn "
+"ngừng dùng."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Chạy tự kiểm tra của plugin và tạo báo cáo cho issue GitHub (không có "
+"mã truy cập, địa chỉ IP, tên máy hay số sê-ri)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Tự kiểm tra và báo cáo"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Quên mã truy cập"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Đã sao chép."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr "Chế độ: thay đổi được áp dụng ngay (xác thực OpenWebif đang bật)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr "Chế độ: thay đổi được áp dụng ngay (màn hình mã QR đang mở trên TV)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Chế độ: xác nhận trên TV. Thay đổi tài khoản, kho mã, nguồn "
+"satellites.xml và mọi thứ khiến đầu thu quét hoặc gửi nhiều hơn chỉ "
+"được áp dụng sau khi chọn Có trên TV; các thay đổi khác áp dụng ngay."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Bật xác thực OpenWebif để áp dụng các thay đổi này mà không cần xác "
+"nhận trên TV."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Đang chờ Có trên TV (còn %(minutes)d phút)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Hãy nhìn lên TV và chọn Có."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr "Đầu thu đang ở chế độ chờ: câu hỏi sẽ hiện khi bật TV."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Trang này tự làm mới."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Biểu mẫu này đã hết hạn hoặc đến từ trang khác. Hãy tải lại trang và "
+"thử lại."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Chưa kiểm tra: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Đã lưu."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "kích thước chảo không xác định"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "dùng auto, all hoặc mã quốc gia như nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Token nào?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Mở trang này và nhập mã bên dưới:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Không có tự kiểm tra ở đây."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Không có đăng nhập bằng GitHub."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Liên kết này không còn hoạt động; mở lại màn hình mã QR trên TV để "
+"thay đổi thêm."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "mã thông báo mới"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "sẽ bị xóa"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "lựa chọn vệ tinh không rõ"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Đang chờ GitHub (còn %(minutes)d phút) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Liên kết này đã được dùng."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Chưa xóa: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "T2"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "T3"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "T4"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "T5"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "T6"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "T7"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "CN"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "Thứ Hai"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "Thứ Ba"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "Thứ Tư"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "Thứ Năm"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "Thứ Sáu"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "Thứ Bảy"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "Chủ Nhật"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; cơ hội tiếp theo: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s không có trên image này (thiếu: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: tắt"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "hằng ngày lúc %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "hằng tuần vào %(day)s lúc %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "chỉ trong vòng %(minutes)d phút sau thời điểm"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "lần bị lỡ sẽ được bù ngay khi có thể"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "thất bại"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "hết thời gian"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "quét nhanh"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "quét toàn bộ"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "khởi động lại giao diện"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"không khóa được trên %(position)s (đã thử: %(tried)s); quét ở chế độ "
+"chờ vẫn có thể thành công"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "băng cao"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "băng thấp"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"bộ thu %(tuner)s (TV trực tiếp) đã khóa trên %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"không có bộ thu trống cho %(position)s; TV trực tiếp không bị ngắt, "
+"hãy thử lại ở chế độ chờ hoặc trên kênh khác"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"bộ thu %(tuner)s đã khóa trên %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"cáp đang được TV trực tiếp sử dụng (%(live)s); hãy thử lại ở chế độ "
+"chờ"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Bộ dò %(tuner)s: khu vực hoặc nhà cung cấp %(old)s nay có tên là "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Bộ dò %(tuner)s: %(old)s không có trong danh sách này; hiện dùng "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", nhà cung cấp: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", khu vực: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", danh sách: %(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s đã tải và kiểm tra với SHA256SUMS: nhà cung cấp: "
+"%(networks)d, transponder: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s đã tải và kiểm tra với SHA256SUMS: khu vực: %(networks)d, "
+"transponder: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s đã tải và kiểm tra với SHA256SUMS: danh sách: %(networks)d, "
+"transponder: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Bộ dò %(tuner)s: %(old)s không có trong danh sách. Hãy chọn lại khu "
+"vực hoặc nhà cung cấp trong cấu hình bộ dò."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Bộ dò %(tuner)s: chưa chọn khu vực. Gợi ý: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 đọc %(path)s (tệp của dự án này), tạo %(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 đọc %(path)s (tệp của image), tạo %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "khe không rõ"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "khe 0 (image gốc)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "khe %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", vị trí: %(positions)d, transponder: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "lần quét gần nhất"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "lần tải lên gần nhất"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "lần cập nhật satellites.xml gần nhất"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "lần cập nhật cables.xml gần nhất"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "lần cập nhật terrestrial.xml gần nhất"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "lần cập nhật atsc.xml gần nhất"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s THẤT BẠI - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "không có"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "phiên bản %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg để wget kiểm tra chứng chỉ của các nguồn, và wget này "
+"có thể không làm việc đó (GNU Wget thì có)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"quét đang bật, nhưng không có bộ thu nào được đặt vệ tinh, nên mỗi "
+"lần quét dừng ngay: thiết lập bộ thu trong Menu > Cài đặt > Tìm kênh "
+"> Cấu hình bộ thu, hoặc chọn nguồn \"Không quét: danh sách kênh của "
+"thiết bị\""
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: đã tải satellites.xml, %(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"bản tải qua được các kiểm tra: vệ tinh: %(satellites)d, transponder: "
+"%(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "cập nhật satellites.xml"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "trong khung thời gian tiếp theo (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "ngay khi đầu thu cho phép"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif không có mật khẩu trong khi đã đặt mã truy cập: bất kỳ ai "
+"trong mạng của bạn đều có thể điều khiển đầu thu này, thay đổi cài "
+"đặt và trả lời các câu hỏi của nó trên TV; hãy bật xác thực trong "
+"OpenWebif (Cài đặt, Bật xác thực HTTP) và đặt mật khẩu root (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "không rõ model (không có %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "không rõ image"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (cần %(minimum)s hoặc mới hơn)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "không tồn tại %(ours)s lẫn %(image)s"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: còn trống %(free)d MB"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"thiếu %(path)s: bản cập nhật plugin không đi kèm bản cập nhật phần "
+"mềm của image"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s không có dòng src"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"\"%(setting)s\" đang bật, nhưng không có bộ thu nào được đặt vệ tinh, "
+"nên mỗi lần quét dừng ngay: thiết lập bộ thu trong Menu > Cài đặt > "
+"Tìm kênh > Cấu hình bộ thu"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (không có mã truy cập thì chỉ đọc được kho mã công khai)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "bản tải khác nhiều so với tệp trên đầu thu: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "kiểm tra kết nối"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "quét"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"satellites.xml mới đã được cài nhưng chưa hoạt động: giao diện khởi "
+"động lại khi chờ %(when)s, hoặc tự khởi động lại"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif yêu cầu mật khẩu"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "đóng góp kết quả quét đang tắt: không cần tài khoản"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "không đọc được %(ours)s lẫn %(image)s"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: chưa bao giờ"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"biên độ thấp ở lần quét gần nhất (dB trên SNR cần thiết): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr "%(file)s: bản tải khác nhiều so với tệp trên đầu thu: %(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "bản tải sẽ bị từ chối: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " và %(count)d mục khác"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Phần lớn plugin này vẫn là tiếng Anh: gói ngôn ngữ cho ngôn ngữ của "
+"bạn chưa được cài đặt.\n"
+"\n"
+"Cài đặt ngay bây giờ? Đầu thu cần có kết nối internet."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Cài đặt gói ngôn ngữ"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Plugin chủ yếu là tiếng Anh cho đến khi bạn cài đặt gói ngôn ngữ của "
+"mình."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Đang cài đặt gói ngôn ngữ..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Đã cài đặt gói ngôn ngữ. Plugin hiện đã ở ngôn ngữ của bạn."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Không thể cài đặt gói ngôn ngữ. Hãy kiểm tra kết nối internet của đầu "
+"thu và thử lại sau bằng \"%(line)s\"."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Chia sẻ dữ liệu cáp hoặc mặt đất?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Những thông tin này sẽ công khai trên GitHub: tài khoản, quốc gia và "
+"nhà cung cấp cáp hoặc khu vực phát sóng của bạn. Từ đó người khác có "
+"thể biết đại khái bạn sống ở đâu. Chúng vẫn còn trong lịch sử, kể cả "
+"khi bạn dừng sau này."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"trước tiên hãy fork %(upstream)s trên github.com (nút Fork), cấp cho "
+"token quyền truy cập fork đó (token fine-grained: Contents và Pull "
+"requests đọc và ghi, chỉ trên kho đó) rồi thử lại"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "mã quốc gia ISO 3166-1 hai chữ cái, ví dụ NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"token cổ điển: scope workflow; token fine-grained: Workflows đọc và "
+"ghi; Đăng nhập bằng GitHub: đăng nhập lại sau khi bật"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"mã truy cập không hợp lệ (có dấu cách, xuống dòng hoặc ký tự khác mà "
+"mã không bao giờ có): hãy nhập lại"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 chữ cái, chữ số, khoảng trắng và . & + ' ( ) -, bắt đầu bằng chữ "
+"cái hoặc chữ số"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"chưa đặt client_id GitHub: ứng dụng OAuth cho device flow chưa được "
+"đăng ký (đặt github_client_id trong cài đặt, xem README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "cần kho upstream (chủ sở hữu/repo)"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "chủ sở hữu và kho không được chứa dấu gạch chéo hoặc khoảng trắng"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "chế độ phải là pr hoặc direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"tên đầu thu phải có 2 đến 32 chữ thường, chữ số hoặc '-', bắt đầu "
+"bằng chữ cái hoặc chữ số"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "chưa chọn quốc gia của đầu thu: hãy chọn (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "chảo phải là kích thước như 80cm hoặc 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr ""
+"chưa chọn kích thước của một chảo: hãy chọn trong Đóng góp kết quả "
+"quét"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "thiếu token truy cập"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"máy chủ không chấp nhận token truy cập (401)%(more)s. Hãy kiểm tra "
+"token trong cài đặt."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"từ chối truy cập (403)%(more)s: token cần quyền ghi vào %(repo)s "
+"(token fine-grained có Contents (và Pull requests) đọc và ghi)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"không tìm thấy (404)%(more)s: hãy kiểm tra chủ sở hữu và kho, và "
+"token có thấy %(repo)s không."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"xung đột (409)%(more)s: tệp hoặc nhánh đã thay đổi trong lúc tải lên, "
+"hãy thử lại."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "máy chủ từ chối yêu cầu (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "không thể kết nối %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "thiếu nhánh"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "tên nhánh không hợp lệ"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "thiếu token truy cập (nhập token hoặc đặt nó vào %(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "không đọc được tên người dùng của token; hãy đặt fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "token fine-grained"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "token"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"token không có quyền workflow: không thể tự động cập nhật fork của "
+"bạn; khi fork của bạn bị chậm, plugin sẽ nhờ bạn một lần nhấn Sync "
+"fork trên github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub từ chối đăng nhập: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub không bắt đầu đăng nhập (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "phản hồi bất ngờ từ GitHub (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "cài đặt chưa đủ: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: không rõ có được thay đổi tệp workflow không (GitHub không "
+"báo); Tự động cập nhật fork của tôi đang tắt: khi fork của bạn bị "
+"chậm, plugin sẽ nhờ bạn một lần nhấn Sync fork trên github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"token có quyền workflow: plugin có thể tự cập nhật fork của bạn (Tự "
+"động cập nhật fork của tôi đang tắt, nên nó không làm)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Tự động cập nhật fork của tôi đang bật, nhưng token không có quyền "
+"workflow: GitHub từ chối cập nhật fork của bạn sau khi tệp workflow ở "
+"upstream thay đổi. Hãy cấp quyền đó cho token (%(hint)s), hoặc tắt "
+"cài đặt và nhấn Sync fork trên github.com khi được yêu cầu"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow chưa bật cho ứng dụng GitHub OAuth (đánh dấu \"Enable "
+"Device Flow\" trong cài đặt của nó)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr ""
+"GitHub không bắt đầu đăng nhập (HTTP %(status)s) - hãy kiểm tra "
+"github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "đã hủy đăng nhập"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "mã đã hết hạn; hãy bắt đầu đăng nhập lại"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "đăng nhập bị từ chối trên GitHub"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow chưa bật cho ứng dụng GitHub OAuth"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "token được chấp nhận (người dùng %(user)s, ghi là người đóng góp)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "đã tìm thấy upstream %(repo)s (nhánh mặc định %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "đã tìm thấy upstream %(repo)s (nhánh mặc định không rõ)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: không rõ có được thay đổi tệp workflow không (GitHub không "
+"báo); Tự động cập nhật fork của tôi đang bật: plugin sẽ thử, và nhờ "
+"Sync fork trên github.com nếu GitHub từ chối"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "token có quyền workflow: plugin có thể tự cập nhật fork của bạn"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"các lần tải lên vào %(branch)s của fork, với pull request tới "
+"%(repo)s %(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "chưa có fork %(fork)s; lần tải lên đầu tiên sẽ tạo nó"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"token fine-grained: GitHub không cho nó mở pull request trong kho "
+"upstream; sau lần tải lên đầu tiên, kết quả sẽ cho liên kết để mở nó "
+"một lần trên GitHub, các lần tải lên sau sẽ cập nhật nó"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "quyền ghi"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "không kiểm tra được quyền ghi; lần tải lên đầu tiên sẽ cho biết"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "nhánh %(branch)s tồn tại"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr ""
+"nhánh %(branch)s chưa tồn tại; lần tải lên đầu tiên sẽ tạo nó từ "
+"%(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (cần người dùng của token làm người đóng góp)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "token thuộc chủ sở hữu của %(repo)s: hãy dùng chế độ direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr ""
+"không có fork %(fork)s (hoặc token không có quyền truy cập): "
+"%(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "đã tìm thấy fork %(fork)s"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"token có thể đọc %(repo)s nhưng không ghi được (chế độ direct dành "
+"cho người duy trì; hãy dùng chế độ pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s tồn tại nhưng không phải fork của %(repo)s"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "nhánh %(branch)s tồn tại trong fork"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "nhánh %(branch)s chưa tồn tại trong fork"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "nhánh mặc định"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr "token không thể ghi vào fork %(fork)s (cần Contents đọc và ghi ở đó)"

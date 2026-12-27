@@ -1,0 +1,46 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-names-v1",
+	"title": "The names and flags of the lists: curated/<satellites|cables|terrestrial>/names.json",
+	"description": "One entry per position (satellites) or per network (cable, terrestrial). dvbgen/names.py decides.",
+	"x-files": ["curated/satellites/names.json", "curated/cables/names.json", "curated/terrestrial/names.json"],
+	"type": "object",
+	"required": ["about", "format"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"satellites": {
+			"type": "array",
+			"description": "Satellites only: the positions, in the order of satellites.xml.",
+			"items": {
+				"type": "object",
+				"description": "A position.",
+				"required": ["position", "name", "flags"],
+				"properties": {
+					"position": {"type": "integer", "description": "Tenths of a degree, east positive.", "minimum": -1802, "maximum": 1802},
+					"name": {"type": "string", "minLength": 1, "description": "The name in satellites.xml.", "pattern": "\\S"},
+					"flags": {"type": "integer", "description": "The flags of the entry in the file of enigma2.", "minimum": 0}
+				},
+				"additionalProperties": false
+			}
+		},
+		"networks": {
+			"type": "array",
+			"description": "Cable and terrestrial only: the providers or regions.",
+			"items": {
+				"type": "object",
+				"description": "A provider or region.",
+				"required": ["key", "name", "countrycode", "flags"],
+				"properties": {
+					"key": {"type": "string", "minLength": 1, "description": "Its network key.", "pattern": "^([A-Z]{2}-[a-z0-9]+|XX-.*)$"},
+					"name": {"type": "string", "minLength": 1, "description": "The name in cables.xml or terrestrial.xml.", "pattern": "\\S"},
+					"countrycode": {"type": "string", "pattern": "^([A-Z]{3})?$", "description": "The country, ISO 3166-1 alpha-3 as enigma2 reads it; empty for none."},
+					"flags": {"type": "integer", "description": "The flags of the entry in the file of enigma2.", "minimum": 0}
+				},
+				"additionalProperties": false
+			}
+		}
+	},
+	"additionalProperties": false,
+	"oneOf": [{"required": ["satellites"]}, {"required": ["networks"]}]
+}

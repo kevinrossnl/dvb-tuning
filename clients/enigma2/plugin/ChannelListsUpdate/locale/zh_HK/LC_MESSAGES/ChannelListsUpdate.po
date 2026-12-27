@@ -1,0 +1,3374 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: zh_HK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "貢獻掃描結果 – 第 2 步，共 2 步：關聯 GitHub"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. 用手機掃描二維碼，或打開 %(url)s\n"
+"2. 登錄 GitHub（或免費註冊賬號），輸入上方的代碼。\n"
+"3. 點擊 Authorize。"
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr "為什麼？你的掃描結果會以你的名義作為提議進入項目。為此接收機必須能代你創建一個副本（fork）和一個提議。"
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"注意：GitHub 給予此連結對您所有公開儲存庫的寫入權限。您隨時可以撤銷：github.com > Settings > "
+"Applications。"
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"注意：GitHub 會授予此關聯對你所有公開仓庫的寫權限，包括其中的 workflow 文件（用于保持 fork "
+"最新）。你隨時可以撤銷：github.com > Settings > Applications。"
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"新的 satellites.xml 與您現在使用的差別很大（%(new)d 個轉發器，原為 %(old)d "
+"個）。這可能是項目列表中的錯誤。仍然安裝嗎？您隨時可以用“%(restore)s”恢復。"
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "計劃任務正在運行；請稍後再試。"
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "正在錄影；請在錄影結束後再試。"
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "關閉"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "用手機設定"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"用手機掃描 QR 碼（與接收機在同一網絡）或打開此地址：\n"
+"\n"
+"%(url)s\n"
+"\n"
+"在那裡填寫設定並按“保存”。此畫面打開期間連結有效，最多 10 分鐘。"
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "此連結只適用於一部手機及一次儲存。"
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "正在下載 satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "恢復之前的 satellites.xml？"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 在 GUI 啟動時讀取 satellites.xml。現在重啟 GUI？"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr "從此接收機刪除訪問權杖？在輸入新權杖之前將停止上載。如可能已洩露，也請在 GitHub 上撤銷。"
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "權杖已刪除。"
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "正在測試連線 ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "正在上載 ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr "現在對所選衛星進行完整掃描？當前節目將停止。頻道列表會先備份，掃描完成後恢復；可能需要很多分鐘。"
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr "現在檢查所選衛星的轉發器？檢查期間當前節目將停止；頻道列表不會改變。"
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "關聯 GitHub"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "在電視上輸入令牌"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "通過手機輸入令牌"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"新的 %(file)s 與您現在使用的差別很大（%(new)d 個轉發器，原為 %(old)d "
+"個）。這可能是項目列表中的錯誤。仍然安裝嗎？您隨時可以用“%(restore)s”恢復。"
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"新的 satellites.xml 與您現在使用的差別很大（%(total)d 個位置中缺少 %(missing)d "
+"個）。這可能是項目列表中的錯誤。仍然安裝嗎？您隨時可以用“%(restore)s”恢復。"
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"將接收機的頻道列表（%(positions)s 上的 %(count)d 個轉發器）以接收機 %(name)s 的名義上傳？\n"
+"\n"
+"它將在發往 %(repo)s 的 pull request 中公開。"
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "新內容"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "是"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "正在自我檢查 ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "插件版本：%(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "詳細資料"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "報告問題"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"用手機掃描二維碼。頁面會顯示報告，並提供一個用该報告打開 GitHub issue 的按鈕（需要 GitHub "
+"賬戶）和一個複製按鈕。報告不含權杖、IP 地址或序號。"
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"掃描 QR 碼，在 GitHub 上新建帶簡短摘要的問題（需要 GitHub "
+"帳戶）。將外掛程式手機頁面（測試並報告問題）中的完整報告貼貼到問題中。報告不含權杖、IP 地址、主機名或序列號。"
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "未啟動：%(reason)s。"
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif 要求輸入接收機的用戶名稱和密碼。"
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "已從手機保存設定（%(time)s）。"
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "未關聯：貢獻保持關閉。"
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "重新關聯"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "移除此接收機的關聯"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "恢復"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "是"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "否"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "返回"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "儲存更改嗎？"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "已從手機儲存設定（已採用）。"
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr "刪除項目的 satellites.xml，以重新使用接收機自帶的檔案？"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "恢復之前的 %(file)s 嗎？"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 在 GUI 啟動時讀取 %(files)s。現在重新啟動 GUI 嗎？"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr "設定頁面需要 OpenWebif，但此接收機上未安裝或未運行。"
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"新的 %(file)s 與您現在使用的差別很大（%(total)d 個網絡中缺少 %(missing)d "
+"個）。這可能是項目列表中的錯誤。仍然安裝嗎？您隨時可以用“%(restore)s”恢復。"
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "頻道：%(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "亦包括有線或地面數據：它們大致顯示您住在哪裡。"
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"將最近一次掃描（%(when)s：%(positions)s 上的 %(count)d 個轉發器）以接收機 %(name)s 的名義上傳？\n"
+"\n"
+"它將在發往 %(repo)s 的 pull request 中公開。"
+
+#: plugin.py:4786
+msgid "no"
+msgstr "否"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "未知"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "尚未為調諧器配置衛星。"
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "調諧測試：哪個位置？"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "正在調諧 %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "一切正常（%(count)d 項檢查）"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "接收機：%(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "映像：%(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "調諧器：%(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr "套用在 Channel Lists Update 網頁上所做的這些更改嗎？"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "正在等待手機 ...（剩餘 %(time)s）"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "未保存：%(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr "在此期間，設定已在手機頁面上更改。仍要儲存此畫面上的值嗎？"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr "設定在此期間已在手機頁面上更改。綠色鍵會在覆蓋前先詢問。"
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "刪除項目的 %(file)s，以重新使用接收機自帶的檔案？"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr "此映像無法掃描；上載本機 lamedb5 和更新 satellites.xml 仍可使用。"
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "未計劃掃描"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "正在等待 GitHub ...（剩餘 %(time)s）"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "正在向 GitHub 請求代碼 ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "未找到調諧器"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "satellites.xml 中沒有 %(position)s 的轉發器"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "更新後的自我測試發現了問題。"
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "從我的 fork 發起 pull request"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct（僅限儲存庫維護者）"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "下次計劃掃描：%(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "使用 GitHub 登入：%(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr "調諧測試（黄鍵）最多調諧一個位置的 %(count)d 個轉發器，僅使用空閒調諧器。"
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "錯誤：%(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "已登入：%(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "已取消登入。"
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "摩打"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "無法讀取一個調諧器：%(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK："
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "失敗："
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "自我檢查失敗：%(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr "調諧器 %(tuner)s：%(old)s 已分成多個地區。您使用哪一個？"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "不選擇；使用 %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "保持 satellites.xml、cables.xml 和 terrestrial.xml 最新"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr "保持 satellites.xml、cables.xml 和 terrestrial.xml 最新；可選擇貢獻此接收機找到的內容"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "補做錯過的時間"
+
+#: layout.py:47
+msgid "Always"
+msgstr "始終"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "僅在 %(minutes)d 分鐘內"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "自定义設置（見設置文件）"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"歡迎！要讓此插件保持接收機的列表為最新嗎？\n"
+"\n"
+"這是頻道搜索使用的衛星和頻率列表（satellites.xml）。\n"
+"• 每週一次，在接收機待機時進行。電視保持關閉。\n"
+"• 你的頻道和收藏保持不變。\n"
+"• 你隨時可以恢復為設備自帶的列表。"
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"無法讀取設定。外掛程式現在使用預設設定。\n"
+"\n"
+"舊檔案已保留：%(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "是，保持最新"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "不，暫不"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr "使用 GitHub 登入尚未可用。請改用訪問權杖：僅限您的 fork 的 fine-grained 權杖（見用戶指南）。"
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr "正在檢查 %(position)s：%(total)d 個轉發器中的第 %(done)d 個，已接收 %(found)d 個。"
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "%(position)s 完整搜尋：目前已找到 %(services)d 個頻道。"
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "最多還需 %(minutes)d 分鐘。"
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "關閉此畫面會停止搜尋。"
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "這些文字為機器翻譯；歡迎在 GitHub 上改進。"
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "已設定訪問權杖"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr "尚未關聯 GitHub：請使用 GitHub 登入，或貼上訪問權杖。"
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "通過代碼/QR 使用 GitHub 登入"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr "僅適用於公開儲存庫：GitHub 會授予登入對您所有公開儲存庫的寫入權限。"
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "或貼上訪問權杖"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"經典權杖：scope public_repo（私有儲存庫用 repo），如需自動更新您的 fork 再加 workflow。或僅用於您 "
+"fork 的 fine-grained 權杖：Contents 和 Pull requests 讀寫。"
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "貢獻以來自你的 fork 的 pull request 提交。"
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr "連結後自動填寫；僅當你的 fork 在其他帳戶下時才需要。"
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr "接收你的 pull request 的社區倉庫分支；保持不變。"
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "直接寫入的分支；僅限倉庫維護者。"
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "已通過登入關聯為 %(login)s"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "已通過訪問權杖關聯為 %(login)s"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "已通過登入關聯"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• 并以你的名義將結果作為提議發送給項目。\n"
+"公開：你的 GitHub 名称、接收機的名称和國家、天線鍋尺寸、接收到的轉發器及其訊號。\n"
+"從不：你看什麼、錄像、收藏、你的 IP 地址。"
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "同樣公開：你的 GitHub 帳戶編號和調諧器名稱。"
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "同樣公開：營運商播出的關於這些轉發器的資訊。"
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr "亦會嘗試營運商公佈但尚未在列表中的頻率。"
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr "亦會嘗試營運商公佈但尚未在列表中的頻率"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "開發者專用：只有在你清楚自己在做什麼時才修改"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "同時傳送頻道"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "自動更新我的 fork"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"開：插件自動保持你的 fork 最新（使用關聯時申請的 \"workflow\" 權限）。關：fork 落後時，插件會請你在 "
+"github.com 上點一次 Sync fork。"
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr "「自動更新我的 fork」已開啟。為此 GitHub 必須給予此接收機 \"workflow\" 權限：現在重新連結嗎？"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr "請重新以 GitHub 登入（或給您的令牌 \"workflow\" 權限），以便插件可以更新您的 fork"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"未發送：你的 fork 已落後。項目修改了其自動檢查中的某些內容。因此你在 GitHub "
+"上的副本（fork）需要更新一次。接收機現在不能自行完成。"
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "我自己來"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "今後自動"
+
+#: layout.py:665
+msgid "Later"
+msgstr "稍後"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"在 GitHub 上打開你的 fork（掃描二維碼）：\n"
+"%(url)s\n"
+"在那裏點擊「Sync fork」。\n"
+"然後按 OK：重試。"
+
+#: layout.py:667
+msgid "Try again"
+msgstr "重試"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"你的訪問權杖不能更新你的 fork：缺少「workflow」權限（經典權杖：勾選 workflow；fine-grained "
+"權杖：Workflows，讀寫）。請在 github.com 建立帶此權限的權杖，並通過手機發送。"
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "你在 GitHub 上的 fork 已落後；請在那裏點擊「Sync fork」"
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "在 GitHub 上打開你的 fork"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "新的訪問權杖（帶「workflow」權限）"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"在那裏點擊「Sync "
+"fork」。接收機會在下一次預定掃描時重新發送掃描結果，或在電視上按「立即發送」馬上發送。若希望今後自動完成：在「高級」中開啟「自動更新我的"
+" fork」，然後重新連結。"
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "有線及地面（需選擇開啟）"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr "預設關閉。營辦商和地區大致顯示您住在哪裡，並會公開；不會傳送城鎮。"
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr "留空 = 頻道中最常見的營辦商；最多到地區級別，不含城鎮"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr "同時傳送已上載轉發器的頻道（名稱和 ID）；不包含接收機本身的任何數據。"
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr "此掃描類型不發送有線或地面的任何資料：完整掃描只搜尋衛星。"
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "我明白並願意分享"
+
+#: layout.py:728
+msgid "Country"
+msgstr "國家/地區"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "天線鍋 %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "電動天線鍋 %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "請選擇"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "大於 120 厘米"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "不知道"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr "必填：這個天線鍋的尺寸（選「不知道」也可以）。它隨掃描結果一起發送，以便比較各接收機的訊號值。"
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr "請選擇每個天線鍋的尺寸：選好之前不會上傳掃描結果。"
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "天線鍋"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "天線鍋 %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "%(count)d 個天線鍋"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "每顆衛星在哪個天線鍋上"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "每個天線鍋的尺寸。必填；選「不知道」也可以。"
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr "編號相同的衛星在同一個天線鍋上。如果接收機猜錯了，請修改。"
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "（選擇國家/地區）"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr "請選擇接收機所在的國家/地區：選擇後才會上載掃描結果。"
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "恢復之前的 satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "重新使用接收機自帶的列表"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "同時更新 %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "恢復之前的 %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "重新使用接收機自帶的 %(file)s"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "恢復您自己的 %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "恢復您自己的 %(file)s（首次更新之前的那個）？"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr "您自己的 %(file)s 已恢復；介面重新啟動後生效"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr "已通過 GitHub 登錄關聯。按 OK 可重新關聯或移除此接收機的關聯。"
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr "已通過訪問令牌關聯。按 OK 可重新關聯或移除此接收機的關聯。"
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr "尚未關聯：按 OK 將此接收機關聯到你的 GitHub 賬號。"
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr "開啟：你會先清楚看到會發生什麼、哪些內容會公開，然後關聯你的 GitHub 賬號（一次）。"
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "關閉後停止掃描和發送；關聯仍會保留。"
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr "令牌從不顯示，只顯示圓點。用數字鍵或 USB 鍵盤輸入；更方便：通過手機輸入令牌。"
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "在星期幾進行。"
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "大約在此時間開始，僅在接收機待機時。"
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "報告問題"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr "不完整：並非所有位置都已掃描；保留上一次完整掃描"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr "%(count)d 個轉發器僅以略高於所需訊號的餘量鎖定。更精確地調整天線鍋方向（或換更大的天線鍋）會先改善這些："
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "以及另外 %(count)d 個"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "本機預設：%(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "所有衛星"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "我的位置"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "可見弧段 %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "%(file)s 中的國家"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "建議：%(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "所有國家"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "所選國家"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "邊境地區"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr "靠近邊境？選擇「所選國家」並同時勾選 %(countries)s。"
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "找不到國家"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "有線搜尋列表"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "簡短（CableBruteforce Kurz）"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "擴展（所有搜尋列表）"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "暫時使用所有列表"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "每%(day)s %(time)s 左右，待機時："
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "每天 %(time)s 左右，待機時："
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "僅在你自己啟動時："
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "接收機檢查已知轉發器（約 %(minutes)d 分鐘）"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "接收機完整掃描衛星（最多 45 分鐘）"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "接收機取用自己的頻道列表（不掃描）"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "分享有線轉發器和頻道"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "分享地面轉發器和頻道"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "有線營辦商"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "地面地區或營辦商"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"每次更新後外掛程式都會執行自我測試。如發現故障，接收器會顯示一次附 QR 碼的報告，方便你自行在 GitHub 上開立 "
+"issue。不會自動傳送任何內容。"
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr "保持衛星列表（以及有相應調諧器時的有線或地面列表）為最新。無需賬號。"
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr "幫助所有人改進列表：接收機把收到的轉發器發送給項目。需要免費的 GitHub 賬號。"
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "檢查一切是否正常，或為問題生成報告。"
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "幾乎用不到的設置。"
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr "待機時接收機會檢查是否有新列表。之後只重啟設備软件；電視保持關閉。選擇“不自動”可完全手動操作。"
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr "如果在計劃時間接收機關機或忙碌，更新或掃描會稍後補做。選擇在該時間之後多久內仍允許補做。"
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr "恢復為項目的上一個列表，或設備自帶的列表。"
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr "接收機在所選時間左右自動掃描，僅在待機時。不自動：僅當您按「立即掃描」時。"
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr "在待機時更新後，開啟接收機時電視會顯示一次、持續十秒，說明您的衛星和地區有哪些變更。如果您的部分沒有變更，則不顯示。"
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "檔案在倉庫中的來源；保持不變。"
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "顯示二維碼；在手機上填寫設定。"
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr "公開。2 到 32 個字符：小寫字母、數字和 -。不要用房間名或人名。"
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "公開。接收機所在的位置。"
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "關：掃描結果保留在接收機上，直到你按“立即發送”。"
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "社區倉庫（擁有者/repo）；保持不變。"
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "接收機何時掃描以及掃描哪些衛星。"
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr "快速：約 %(minutes)d 分鐘，頻道列表不變。全面：最多 45 分鐘，之後恢復頻道列表。不掃描：發送設備的頻道列表。"
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "要掃描的衛星。"
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "也掃描只有定位器才能到達的位置；天線會轉動。"
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "不選 = 全部"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "與衛星列表相同的時間和檢查。"
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr "列表包含哪些衛星和國家：較小的列表能讓較舊的接收機更快啟動。"
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "調諧器中設定的位置一定在列表中。"
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "調諧器中設定的地區或營辦商一定在列表中。"
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr "簡短適合大多數接收機；擴展會加入所有暴力搜尋列表。"
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr "一次性安裝完整列表，以便設定新的調諧器、地區或營辦商；下次更新會再次使用您的選擇。"
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "接收機自帶的 satellites.xml"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "開始了錄製"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "接收機被開啟"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "螢幕被關閉"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "沒有按時完成"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "失敗（詳情見自我檢查）"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "警告"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "失敗"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "資訊"
+
+#: layout.py:1396
+msgid "box"
+msgstr "接收機"
+
+#: layout.py:1396
+msgid "image"
+msgstr "映像"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "插件"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "多重啟動"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "調諧器"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "計劃"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "倉庫"
+
+#: layout.py:1398
+msgid "account"
+msgstr "帳戶"
+
+#: layout.py:1398
+msgid "space"
+msgstr "空間"
+
+#: layout.py:1398
+msgid "state"
+msgstr "狀態"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "信號"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "軟件源"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "時鐘"
+
+#: layout.py:1399
+msgid "security"
+msgstr "安全"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "有線/地面"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "更新列表"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "貢獻掃描結果"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "測試並報告問題"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "高級"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "時間和內容"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "要掃描的衛星"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "共享有線和地面"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "貢獻掃描結果 – 第 1 步，共 2 步"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "訪問權杖"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "天線鍋尺寸"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "每個天線鍋的衛星"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "哪些列表"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "關"
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "開 · 未關聯"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "開"
+
+#: layout.py:401
+msgid "not linked"
+msgstr "未關聯"
+
+#: layout.py:402
+msgid "linked"
+msgstr "已關聯"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "尚未為調諧器配置衛星"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "完整掃描，之後恢復頻道列表"
+
+#: layout.py:905
+msgid "Open"
+msgstr "打開"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "取消"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "保存"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "立即更新"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "立即發送"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "測試連線"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "立即掃描"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "同意，繼續"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "自我檢查"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "調諧測試"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "報告"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "社區的 satellites.xml"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "/etc/enigma2 中自己的 satellites.xml"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s：/etc/enigma2 中的自有檔案"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "上次掃描：從未"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "上次上載：從未"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "上次掃描：%(when)s，失敗"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "上次上載：%(when)s，失敗"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "已上載"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "上次上載：%(when)s，%(count)d 個轉發器，%(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "未計劃自動更新"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "下次自動更新：%(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "正在錄影"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "接收機的快閃記憶體空間已滿"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "接收機的快閃記憶體為唯讀"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr "找不到儲存庫或為私人（沒有權杖只能讀取公開儲存庫）"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "訪問權杖未被接受 (401)：請在設定中檢查"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr "接收機的時鐘不正確：請在映像設定中設定時間（時間伺服器）"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr "已達到 GitHub 對此互聯網連線的限制；稍後將重試"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub 出現問題（伺服器錯誤）；稍後將重試"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "無法連接伺服器：請檢查網絡連線"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "已有更新或上傳正在進行；請稍後再試"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "未安裝：與正在使用的檔案差別很大"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "未安裝：與正在使用的 satellites.xml 差別很大"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "今天已上傳（每台接收機每天最多一次）"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "沒有可上傳的衛星轉發器；請先掃描"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "貢獻所需的設定不完整"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "沒有空閒的調諧器"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "另一個任務正在運行；請稍後再試"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml 已是最新"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr "之前的 satellites.xml 已恢復；重啟介面後使用"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "GUI 重新啟動後將重新使用接收機自帶的 satellites.xml"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "項目的列表目前可能有誤；請等待下一個版本。"
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr "請檢查與 GitHub 的關聯（貢獻掃描結果 > GitHub）或重新關聯。"
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "檢查接收機的網絡連接。"
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "在接收機上騰出一些空間。"
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr "插件更新不會隨軟件更新一起到來：請從項目的軟件源重新安裝插件。"
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "請更新 satellites.xml，或重新使用接收機自帶的檔案。"
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr "此映像缺少掃描所需的部分；更新 satellites.xml 仍可使用。"
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr "重啟介面，或等待待機時的重啟。"
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "檢查接收機的調諧器設定。"
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "不自動"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "每週"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "每天"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "快速：已知轉發器"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "全面：完整掃描"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "不掃描：設備的頻道列表"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "開 · 每週"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "開 · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "全部 %(count)d 個"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d / %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "自動掃描"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "掃描類型"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "接收機名稱"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "社區的 satellites.xml，%(count)d 顆衛星（%(when)s）"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s：上次更新失敗（%(when)s）"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s：下次 GUI 重新啟動後使用新檔案"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s：接收機自帶的檔案"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s：社群檔案，%(count)d 個轉發器（%(when)s）"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "上次掃描：%(when)s，%(count)d 個轉發器"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "上次上載：%(when)s，%(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] "快速掃描：已跳過 %(count)d 個 %(what)s 頻率，調諧器設定為 %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] "快速掃描：已跳過 %(count)d 個 DVB-T2 頻率，調諧器不支援 DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "尚未更新；下次檢查：%(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "一個定時器將在 %(time)s 開始，在掃描所需的時間之內"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr "找不到儲存庫或檔案，或權杖無法讀取 (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "已中止：%(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "已安裝：%(satellites)d 顆衛星，%(transponders)d 個轉發器"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr "%(file)s 已安裝：%(networks)d 個網絡，%(transponders)d 個轉發器"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s 已是最新"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "之前的 %(file)s 已恢復；GUI 重新啟動後使用"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "GUI 重新啟動後將重新使用接收機自帶的 %(file)s"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "已上傳：已打開 pull request"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "已上傳：已更新 pull request"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "已上傳：請在 GitHub 上打開一次 pull request"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "已上傳：%(count)d 個轉發器"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr "掃描完成：在 %(positions)s 上收到 %(total)d 個轉發器中的 %(found)d 個"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "完整掃描完成：%(positions)s 上 %(found)d 個轉發器"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "完成。"
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "失敗：%(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "衛星"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "開 · 每天"
+
+#: layout.py:408
+msgid "quick"
+msgstr "快速"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "全面"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "不掃描"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "自動更新"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "更新後顯示新內容"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "掃描後立即發送"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "定位器後的位置也掃描"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "上游儲存庫"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "上載模式"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "來源（分支:路徑）"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "開"
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "當前使用：%(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml：上次更新失敗（%(when)s）"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "上次上載：%(when)s，未發送：你的 fork 已落後"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "上次掃描：%(when)s，完成"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "無變化"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "已打開 pull request"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "已更新 pull request"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "在 GitHub 上打開 pull request"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "貢獻已關閉：不掃描也不上載。"
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "貢獻已關閉：不掃描。"
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d 個警告"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d 個失敗"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "此映像不支持快速掃描"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "此映像不支持完整搜索"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "此映像不支持重啟 GUI"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "沒有變化：倉庫已有這 %(count)d 個轉發器"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "其他"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "注意：%(warning)s。"
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "日"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "時間"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "fork 擁有者"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "pull request 目標分支"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "分支"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr "下次重啟介面後：%(file)s（重啟 %(when)s 或由您）"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "下次重啟介面後：%(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "錯誤："
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "新內容（%(date)s）"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "頻率"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "符號率"
+
+#: changes.py:104
+msgid "system"
+msgstr "系統"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "調制"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "頻寬"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "星座"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "編碼率"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "保護間隔"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "傳輸模式"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "分級"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "反轉"
+
+#: changes.py:105
+msgid "lines"
+msgstr "行數"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "新增：%(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "刪除：%(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "更改：%(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "沒有變更"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s：新增 %(added)d 個轉發器，刪除 %(removed)d 個"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "您的衛星和地區的變更："
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "已從 %(file)s 中刪除。"
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "已更名（原名 %(name)s）。"
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr "取代接收機自帶的 satellites.xml（%(satellites)d 顆衛星，%(transponders)d 個轉發器）"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "衛星列表最新版本：%(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "此版本的更改資訊未知。"
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr "%(file)s 取代接收機自帶的檔案（%(networks)d 個網絡，%(transponders)d 個轉發器）"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "新增 %(count)d"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "刪除 %(count)d"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "更改 %(count)d"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "衛星：新增 %(new)d，刪除 %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] "轉發器：新增 %(new)d，刪除 %(removed)d，變更 %(changed)d，涉及 %(satellites)d 顆衛星"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s：列表現已按照您選擇的國家"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr "沒有 OpenWebif 密碼時，您網絡中的任何人都可以完全控制此接收機，包括此頁面；電視上的提問只能防止誤操作，不能防止攻擊。"
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "此處不認識這個名稱：請用接收器的 IP 位址開啟頁面。"
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr "尚未儲存任何內容：按「儲存」以保留這些設定。"
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr "已使用儲存的帳戶和儲存庫測試；對它們的變更僅在「儲存」並在電視上選擇「是」後生效。"
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr "設定在此期間已更改；此頁面顯示目前的設定"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr "由於上游儲存庫已變更，已刪除儲存的訪問權杖；請為新儲存庫輸入權杖"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "仍缺少訪問權杖"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "請重新輸入訪問權杖"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "建議、all 或國家代碼，如 nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "你的用戶名稱（fork 所有者）"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "時間窗口必須為 0 到 %(max)d 分鐘"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr "在此頁面上，%(signin)s需要 OpenWebif 身份驗證；請改為在電視上開始。"
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "使用 GitHub 登入"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "國家必須是%(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "未知的計劃"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "未知的掃描類型"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "未知的日期"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "時間必須為 HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "未知的 satellites.xml 計劃"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "satellites.xml 來源必須為 分支:路徑"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "（空）"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "此頁面未加密：只在自己的網絡中使用。"
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr "將下方報告複製到新問題中，或打開已填好報告的問題（需要 GitHub 帳戶）。"
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "用此報告打開 GitHub issue"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "複製報告"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr "報告對連結來說太長：請先複製，再貼上到 issue 中。"
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "已在電視上確認並套用。"
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "已在電視上拒絕；未作任何更改。"
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "未及時確認；未作任何更改。"
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "已撤回；沒有任何更改。"
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "請等待一分鐘後再執行。"
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "等待在電視上確認：%(changes)s。"
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "已儲存。等待在電視上確認：%(changes)s。"
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "值不能包含換行符或控制字符"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s 必須是 %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "未知的天線鍋編號"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "訪問權杖必須是一行且不含空格"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "已登入為 %(login)s；權杖已保存"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "日（每週）"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr "權杖保存在接收機上；任何擁有接收機 root 權限的人都能讀取。請授予盡可能少的權限，停止使用時在 GitHub 上撤銷。"
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr "運行外掛程式自我檢查並為 GitHub 問題生成報告（不含權杖、IP 地址、主機名或序列號）。"
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "自我檢查和報告"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "忘記權杖"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "已複製。"
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr "模式：更改即時生效（OpenWebif 身份驗證已開啟）。"
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr "模式：更改即時生效（電視上已開啟二維碼畫面）。"
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"模式：在電視上確認。帳戶、儲存庫、satellites.xml "
+"來源的更改，以及一切使接收器掃描或傳送更多內容的更改，只會在電視上選擇是之後才生效；其他更改即時生效。"
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr "開啟 OpenWebif 身份驗證，即可毋須在電視上確認而直接套用這些更改。"
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "正在等待電視上選擇是（尚餘 %(minutes)d 分鐘）。"
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "請看電視並選擇「是」。"
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr "接收器處於待機狀態：電視開啟後會顯示該問題。"
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "此頁面會自動重新整理。"
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "設定"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr "此表格已過期或來自其他頁面。請重新載入頁面後再試。"
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "未測試：%(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "已保存。"
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "未知的天線鍋尺寸"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "請使用 auto、all 或國家代碼，如 nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "哪種權杖？"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "打開此頁面並輸入下方代碼："
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "此處無法使用自我檢查。"
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "無法使用 GitHub 登入。"
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr "此連結已失效；如需繼續修改，請在電視上重新打開QR 碼畫面。"
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "新權杖"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "將被刪除"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "未知的衛星選擇"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "正在等待 GitHub（剩餘 %(minutes)d 分鐘）..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "此連結已被使用。"
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "未刪除：%(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "週一"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "週二"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "週三"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "週四"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "週五"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "週六"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "週日"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "星期一"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "星期二"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "星期三"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "星期四"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "星期五"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "星期六"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "星期日"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s：%(when)s，%(limit)s；下次機會：%(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "此映像上無法使用%(what)s（缺少：%(missing)s）"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s：關閉"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "每天 %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "每週%(day)s %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "僅在該時間後 %(minutes)d 分鐘內"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "錯過的時間會尽快補上"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "失敗"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "逾時"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "快速掃描"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "完整掃描"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "重啟介面"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr "%(position)s 未鎖定（已嘗試：%(tried)s）；在待機狀態下掃描仍可能成功"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "高頻段"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "低頻段"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr "調諧器 %(tuner)s（直播電視）已鎖定 %(frequency)d %(polarisation)s（%(position)s）"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr "%(position)s 沒有空閒調諧器；不會中斷直播電視，請在待機狀態下或換個頻道再試"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr "調諧器 %(tuner)s 已鎖定 %(frequency)d %(polarisation)s（%(position)s）"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr "線纜正被直播電視使用（%(live)s）；請在待機狀態下再試"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr "調諧器 %(tuner)s：地區或供應商 %(old)s 現在名為 %(new)s。"
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr "調諧器 %(tuner)s：此清單中沒有 %(old)s；現在使用 %(new)s。"
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr "，供應商：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr "，地區：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr "，列表：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr "%(file)s 已下載並用 SHA256SUMS 校驗：供應商：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr "%(file)s 已下載並用 SHA256SUMS 校驗：地區：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr "%(file)s 已下載並用 SHA256SUMS 校驗：列表：%(networks)d，轉發器：%(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr "調諧器 %(tuner)s：清單中沒有 %(old)s。請在調諧器設定中重新選擇地區或供應商。"
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "調諧器 %(tuner)s：尚未選擇地區。建議：%(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 讀取 %(path)s（本項目的檔案），建立於 %(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 讀取 %(path)s（映像的檔案），建立於 %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "插槽未知"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "插槽 0（根映像）"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "插槽 %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr "，位置：%(positions)d，轉發器：%(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "上次掃描"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "上次上傳"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "上次 satellites.xml 更新"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "上次 cables.xml 更新"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "上次 terrestrial.xml 更新"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "上次 atsc.xml 更新"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s：%(when)s 成功 - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s：%(when)s 失敗 - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "無"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "版本 %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr "%(wget)s: opkg 將軟件源的證書檢查交給 wget，而此 wget 可能不檢查（GNU Wget 會檢查）"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"掃描已開啟，但沒有任何調諧器設定了衛星，因此每次掃描都會立即停止：請在 選單 > 設定 > 搜尋頻道 > 調諧器設定 "
+"中設定調諧器，或選擇來源「不掃描：設備的頻道列表」"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s：已下載 satellites.xml，%(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr "下載通過檢查：衛星：%(satellites)d，轉發器：%(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "satellites.xml 更新"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "在下一個時間視窗（%(chance)s）"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "一旦接收機允許"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"設定了存取權杖，但 OpenWebif 沒有密碼：你網絡中的任何人都可以控制這台接收機、更改其設定並在電視上回答其問題；請在 "
+"OpenWebif 中開啟驗證（設定，啟用 HTTP 驗證）並設定 root 密碼（passwd）"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "型號未知（沒有 %(path)s）"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "映像未知"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s（需要 %(minimum)s 或更新版本）"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "%(ours)s 和 %(image)s 都不存在"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s：可用 %(free)d MB"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr "缺少 %(path)s：插件更新不會隨映像的軟件更新一起提供"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s 沒有 src 行"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"「%(setting)s」已開啟，但沒有任何調諧器設定了衛星，因此每次掃描都會立即停止：請在 選單 > 設定 > 搜尋頻道 > 調諧器設定 "
+"中設定調諧器"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " （沒有權杖時只能讀取公開倉庫）"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "下載與接收機上的檔案差別很大：%(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "連接測試"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "掃描"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr "已安裝新的 satellites.xml 但尚未生效：介面會在待機時%(when)s重啟，或者自行重啟"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif 需要密碼"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "貢獻掃描已關閉：不需要帳戶"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "%(ours)s 和 %(image)s 都無法讀取"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s：從未"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr "上次掃描餘量很小（高於所需 SNR 的 dB）：%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr "%(file)s：下載與接收機上的檔案差別很大：%(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "下載將被拒絕：%(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " 及另外 %(count)d 個"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"此插件的大部分內容仍為英文：您的語言的語言套件尚未安裝。\n"
+"\n"
+"現在安裝嗎？接收機需要連接互聯網。"
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "安裝語言套件"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr "在您安裝語言套件之前，插件大部分內容為英文。"
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "正在安裝語言套件..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "語言套件已安裝。插件現在以您的語言顯示。"
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr "無法安裝語言套件。請檢查接收機的互聯網連線，稍後透過「%(line)s」重試。"
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "分享有線或地面數據？"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"以下內容會在 GitHub "
+"上公開：您的帳戶、您的國家以及您的有線營辦商或發射區域。他人可以由此大致得知您住在哪裡。即使您日後停止，它們也會保留在歷史記錄中。"
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"請先在 github.com 上 fork %(upstream)s（Fork 按鈕），授予權杖訪問該 fork "
+"的權限（fine-grained 權杖：僅對該儲存庫的 Contents 和 Pull requests 讀寫），然後重試"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "兩個字母的 ISO 3166-1 國家代碼，例如 NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr "經典權杖：scope workflow；fine-grained 權杖：Workflows 讀寫；使用 GitHub 登入：開啟後請重新登入"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr "存取權杖無效（含有空格、換行或權杖中從不出現的其他字元）：請重新輸入"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr "1-40 個字母、數字、空格和 . & + ' ( ) -，以字母或數字開頭"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"未設定 GitHub client_id：device flow 的 OAuth 應用尚未註冊（在設定中設定 "
+"github_client_id，見 README）"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "需要 upstream 儲存庫（所有者/repo）"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "所有者和儲存庫不能包含斜槓或空格"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "模式必須是 pr 或 direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr "接收器名稱必須是 2 到 32 個小寫字母、數字或 '-'，并以字母或數字開頭"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "未選擇接收器所在國家：請選擇（%(hint)s）"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "天線尺寸必須類似 80cm 或 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr "有一個天線鍋的尺寸尚未選擇：請在「貢獻掃描結果」中選擇"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "缺少訪問權杖"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr "伺服器未接受訪問權杖 (401)%(more)s。請在設定中檢查權杖。"
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"拒絕訪問 (403)%(more)s：權杖需要對 %(repo)s 的寫入權限（具有 Contents（和 Pull "
+"requests）讀寫權限的 fine-grained 權杖）。"
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr "未找到 (404)%(more)s：請檢查所有者和儲存庫，以及權杖能否看到 %(repo)s。"
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr "衝突 (409)%(more)s：上載期間檔案或分支已更改，請重試。"
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "伺服器拒絕了請求 (422)%(more)s。"
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "無法連接 %(host)s：%(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "缺少分支"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "分支名稱無效"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "缺少訪問權杖（請輸入權杖或將其放入 %(file)s）"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "無法讀取權杖的使用者名；請設定 fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "fine-grained 權杖"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "權杖"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"權杖沒有 workflow 權限：無法自動更新您的 fork；当您的 fork 落後時，外掛會請您在 github.com 上按一次 "
+"Sync fork"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub 拒絕了登入：%(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub 未開始登入 (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "GitHub 返回了意外的應答 (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "設定不完整：%(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s：不知道它能否修改 workflow 檔案（GitHub 不報告）；自動更新我的 fork 已關閉：当您的 fork "
+"落後時，外掛會請您在 github.com 上按一次 Sync fork"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr "權杖有 workflow 權限：外掛可以自行更新您的 fork（自動更新我的 fork 已關閉，因此不會這樣做）"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"自動更新我的 fork 已開啟，但權杖沒有 workflow 權限：upstream 的 workflow 檔案更改後，GitHub "
+"拒絕更新您的 fork。請為權杖授予該權限（%(hint)s），或關閉此設定并在提示時到 github.com 上按 Sync fork"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr "GitHub OAuth 應用未啟用 device flow（在其設定中勾選 \"Enable Device Flow\"）"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr "GitHub 未開始登入 (HTTP %(status)s) - 請檢查 github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "登入已取消"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "代碼已過期；請重新開始登入"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "登入在 GitHub 上被拒絕"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "GitHub OAuth 應用未啟用 device flow"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "權杖已接受（使用者 %(user)s，記為貢獻者）"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "已找到 upstream %(repo)s（預設分支 %(branch)s）"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "已找到 upstream %(repo)s（預設分支未知）"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s：不知道它能否修改 workflow 檔案（GitHub 不報告）；自動更新我的 fork 已開啟：外掛會尝試，若 "
+"GitHub 拒絕則請您在 github.com 上按 Sync fork"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "權杖有 workflow 權限：外掛可以自行更新您的 fork"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr "上載進入 fork 的 %(branch)s，并向 %(repo)s %(base)s 發起 pull request"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "尚無 fork %(fork)s；首次上載會建立它"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"fine-grained 權杖：GitHub 不允许它在 upstream 儲存庫中打開 pull "
+"request；首次上載後结果會給出連結，請在 GitHub 上打開一次，之後的上載會更新它"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "寫入權限"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "無法檢查寫入權限；首次上載時會知道"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "分支 %(branch)s 已存在"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr "分支 %(branch)s 尚不存在；首次上載會从 %(base)s 建立它"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s（需要權杖的使用者作為貢獻者）"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "權杖屬於 %(repo)s 的所有者：請使用 direct 模式"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "沒有 fork %(fork)s（或權杖無權訪問）：%(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "已找到 fork %(fork)s"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr "權杖可以讀取 %(repo)s 但不能寫入（direct 模式僅供維護者；請使用 pr 模式）"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s 存在，但不是 %(repo)s 的 fork"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "分支 %(branch)s 存在於 fork 中"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "分支 %(branch)s 尚不存在於 fork 中"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "預設分支"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr "權杖無法寫入 fork %(fork)s（需要對其有 Contents 讀寫權限）"

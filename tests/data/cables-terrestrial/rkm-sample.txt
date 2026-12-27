@@ -1,0 +1,13 @@
+HD Programme:
+
+                Sendername              Kategorie    Kanal   Frequenz     Symbolrate Modulation
+          3sat HD                      Allgemein     C 46    674,00 MHz     6900      QAM 256
+          oe24.TV HD                      Lokal      S 24    330,00 MHz     6900      QAM 256
+          ORF III HD                    Kulturell    S 24    330,00 MHz     6900      QAM 256
+
+                                                              Sky
+            Im Netz der RKM werden alle für Kabel verfügbaren Sky-Sender ausgestrahlt.
+
+Radioprogramme:
+
+ORF RADIO K                     C21     474,00 MHz     6900      QAM 256

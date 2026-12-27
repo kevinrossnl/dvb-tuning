@@ -1,0 +1,17 @@
+PROGRAMMLISTE TV-PROGRAMME DIGITAL 05 I 2025 sortiert nach Sendeplatz
+Grundeinstellung digitale Programme: Transponder: QAM 256, Symbolrate 6.900, ID 222
+ Programme                  HD   Sendeplatz   Frequenz   Schwerpunkt        Programme                     HD   Sendeplatz   Frequenz   Schwerpunkt
+ ORF eins*                  HD        1          298     Unterhaltung       TLC Austria                            70          402     Unterhaltung
+ ORF 2 BGLD/NÖ*             HD        2          298     Unterhaltung       phoenix                       HD       71          410     Unterhaltung
+ ATV*                       HD        3          298     Unterhaltung       DELUXE MUSIC                           73          410     Musik
+ PULS 4*                              4          298     Unterhaltung       ORF 2 Wien                    HD       74          410     Unterhaltung
+ Servus TV                  HD        5          298     Unterhaltung       WELT                                   75          410     Nachrichten
+ rbb                        HD       38          354     Unterhaltung       TV5MONDE (franz.)                     108          458     Unterhaltung
+ NITRO Austria                       39          354     Unterhaltung       RTP INTERNACIONAL (port.)             109          466     Unterhaltung
+ DMAX Austria                        40          354     Unterhaltung       TVP POLONIA (poln.)                   110          466     Unterhaltung
+ Streamster                 HD       42          362     Sport
+RADIO-PROGRAMME ANALOG/UKW                                                     RADIO-PROGRAMME DIGITAL
+Programme                Frequenz       Programme                 Frequenz     Programme                Frequenz   Programme                 Frequenz
+ Radio Steiermark          102,70        BR Klassik                 105,10     RTL Radio                   418     sunshine live                426
+ Radio Arabella            103,10        Hitradio Ö3                105,40     N-Joy                       418     Radio Energy                 426
+ KRONEHIT                  103,30        LoungeFM                   105,70     SWR 1                       418     BBC World Service            426

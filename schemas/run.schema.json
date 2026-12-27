@@ -1,0 +1,172 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-run-v1",
+	"title": "What a run was made from: metadata/run.json",
+	"description": "metadata/run.json of the results and history branches (dvbgen/run_info.py): the commit, the time, the lists and the version of every source.",
+	"x-published": [
+		"metadata/run.json"
+	],
+	"type": "object",
+	"required": [
+		"format",
+		"generated",
+		"commit",
+		"run",
+		"lists",
+		"sources"
+	],
+	"additionalProperties": false,
+	"properties": {
+		"format": {
+			"const": 1,
+			"description": "The version of this format. It only goes up when a field changes its meaning or goes away."
+		},
+		"generated": {
+			"type": "string",
+			"description": "The time of the run, in UTC. Every file of the run that names a time has this one.",
+			"pattern": "^\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2} UTC$"
+		},
+		"commit": {
+			"type": [
+				"string",
+				"null"
+			],
+			"pattern": "^[0-9a-f]{40}$",
+			"description": "The commit of main with the data of the run; null: not known."
+		},
+		"code": {
+			"type": [
+				"string",
+				"null"
+			],
+			"pattern": "^[0-9a-f]{40}$",
+			"description": "The commit of the generator: the same as commit, or an earlier one while newer code waits for its approval; null: not known."
+		},
+		"run": {
+			"type": [
+				"string",
+				"null"
+			],
+			"pattern": "^\\d+$",
+			"description": "The number of the workflow run; null: a run by hand on a computer."
+		},
+		"lists": {
+			"type": "object",
+			"description": "The published enigma2 lists. A list that was not made is not there.",
+			"additionalProperties": false,
+			"properties": {
+				"satellites": {
+					"$ref": "#/$defs/list"
+				},
+				"cables": {
+					"$ref": "#/$defs/list"
+				},
+				"terrestrial": {
+					"$ref": "#/$defs/list"
+				},
+				"atsc": {
+					"$ref": "#/$defs/list"
+				}
+			}
+		},
+		"sources": {
+			"type": "array",
+			"description": "The sources. One name can be there more than once, for other lists.",
+			"items": {
+				"type": "object",
+				"description": "A source. Without \"state\" it has a \"sha256\" or a \"commit\".",
+				"required": [
+					"name",
+					"lists"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"name": {
+						"type": "string",
+						"description": "The name of the source, as in SOURCES.md.",
+						"minLength": 1
+					},
+					"lists": {
+						"type": "array",
+						"description": "The lists it is for.",
+						"items": {
+							"enum": [
+								"satellites",
+								"cables",
+								"terrestrial",
+								"atsc"
+							]
+						},
+						"minItems": 1,
+						"uniqueItems": true
+					},
+					"read": {
+						"type": "string",
+						"description": "The day it was read, when that is known.",
+						"pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+					},
+					"sha256": {
+						"type": "string",
+						"description": "The checksum of what the run read; of a folder: of the list of its files with their checksums.",
+						"pattern": "^[0-9a-f]{64}$"
+					},
+					"commit": {
+						"type": "string",
+						"description": "The commit of the source, when its files come from a repository that says so.",
+						"pattern": "^[0-9a-f]{7,40}$"
+					},
+					"state": {
+						"const": "not delivered",
+						"description": "The source is known, but this run did not have it."
+					}
+				},
+				"oneOf": [
+					{
+						"required": [
+							"sha256"
+						]
+					},
+					{
+						"required": [
+							"commit"
+						]
+					},
+					{
+						"required": [
+							"state"
+						]
+					}
+				]
+			}
+		}
+	},
+	"$defs": {
+		"list": {
+			"type": "object",
+			"description": "A published list.",
+			"required": [
+				"entries",
+				"lines",
+				"sha256"
+			],
+			"additionalProperties": false,
+			"properties": {
+				"entries": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "The number of positions, providers, regions or lists."
+				},
+				"lines": {
+					"type": "integer",
+					"minimum": 0,
+					"description": "The number of transponders."
+				},
+				"sha256": {
+					"type": "string",
+					"description": "The checksum of the file in formats/enigma2/.",
+					"pattern": "^[0-9a-f]{64}$"
+				}
+			}
+		}
+	}
+}

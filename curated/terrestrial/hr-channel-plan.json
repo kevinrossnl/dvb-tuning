@@ -1,0 +1,23 @@
+{
+	"about": "Croatia: the channel of every multiplex per digital region, from two public documents and the channel overview of the network operator (dvbgen/official/parsers/terrestrial_hr_hakom.py). No list a program may read exists. The maintainers compare it every month with that overview: set \"checked\", then write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"HR\").",
+	"format": 1,
+	"country": "HR",
+	"checked": "2026-12-22",
+	"documents": [
+		"https://hakom.hr/UserDocsImages/dokumenti/2021/Plan_digitalne_televizije-2019-raspodjela_kanala.pdf",
+		"https://hrvatskitelekom.hr/webresources/evotv/digitalni_prijamnik/instalacija/Pokrivanje_zupanija_frekvencije%202021-02-25.pdf"
+	],
+	"regions": [
+		{"region": "D1", "name": "D1 Osijek", "counties": "Osijek-Baranja, Vukovar-Srijem, part of Brod-Posavina", "channels": {"M1": 36, "M2": 44}},
+		{"region": "D2", "name": "D2 Virovitica", "counties": "Virovitica-Podravina, Požega-Slavonia, parts of Bjelovar-Bilogora and Brod-Posavina", "channels": {"M1": 39, "M2": 43}},
+		{"region": "D3", "name": "D3 Varaždin", "counties": "Međimurje, Varaždin, Koprivnica-Križevci, part of Bjelovar-Bilogora", "channels": {"M1": 25, "M2": 34}},
+		{"region": "D4", "name": "D4 Zagreb", "counties": "City of Zagreb, Zagreb County, Sisak-Moslavina, parts of Krapina-Zagorje and Karlovac", "channels": {"M1": 25, "M2": 40}},
+		{"region": "D5", "name": "D5 Rijeka", "counties": "Primorje-Gorski Kotar, Istria, part of Lika-Senj", "channels": {"M1": 28, "M2": 23}},
+		{"region": "D6", "name": "D6 Lika", "counties": "parts of Karlovac and Lika-Senj", "channels": {"M1": 30, "M2": 46}},
+		{"region": "D7", "name": "D7 Zadar", "counties": "Zadar, Šibenik-Knin, part of Lika-Senj", "channels": {"M1": 21, "M2": 22}},
+		{"region": "D8", "name": "D8 Split", "counties": "Split-Dalmatia, part of Dubrovnik-Neretva", "channels": {"M1": 33, "M2": 23}},
+		{"region": "D9", "name": "D9 Dubrovnik", "counties": "part of Dubrovnik-Neretva", "channels": {"M1": 21, "M2": 22}},
+		{"region": "d44-45-46", "name": "Zagreb local", "counties": "City of Zagreb and surroundings (Velika Gorica, Karlovac, Jastrebarsko)", "channels": {"local": 22}},
+		{"region": "L-ZA", "name": "Sveta Nedelja local", "counties": "not stated; the only known transmitter is Sveta Nedelja", "channels": {"local": 43}, "source": "transmitter overview of the network operator OIV (https://portal.oiv.hr/reception/dtt.aspx), read by a maintainer on 2026-12-22"}
+	]
+}

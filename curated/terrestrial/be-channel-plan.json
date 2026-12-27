@@ -1,0 +1,10 @@
+{
+	"about": "Belgium: the channel of the only terrestrial multiplex left (RTBF), entered by hand (dvbgen/official/parsers/terrestrial_be_rtbf.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"One list for the whole country\").",
+	"format": 1,
+	"country": "BE",
+	"name": "RTBF",
+	"system": "DVB-T2",
+	"checked": "2026-12-23",
+	"sources": {"channel": "https://www.rtbf.be/tnt", "flanders": "https://www.vrt.be/nl/over-ons/nieuws-over-vrt/vrt-stopt-op-1-december-met-haar-dvb-t-signaal"},
+	"channels": [42]
+}

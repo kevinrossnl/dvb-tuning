@@ -1,0 +1,22 @@
+{
+	"about": "South Africa: the channels of multiplexes 1 and 2 per province in the frequency assignment plan for 470 to 694 MHz of 2020 (a plan, no measurement), entered by hand (dvbgen/official/parsers/terrestrial_za_icasa.py). official: the province code of the tables. final: the channels of the single-frequency networks, per multiplex. first_phase: the sites that start on another channel. channels: all of these. scan_list: the channels of the other multiplexes are not in the plan. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-overseas.md, \"ZA\").",
+	"format": 1,
+	"country": "ZA",
+	"system": "DVB-T2",
+	"checked": "2026-12-23",
+	"sources": {
+		"channels": "https://www.gov.za/sites/default/files/gcis_document/202005/43341gen284s.pdf"
+	},
+	"scan_list": [21, 48],
+	"areas": [
+		{"name": "Eastern Cape", "official": "EC", "channels": [23, 24, 35, 41, 44, 46], "final": {"1": [46], "2": [35]}, "first_phase": [{"multiplex": 1, "channel": 41, "sites": ["Mount Ayliff"]}, {"multiplex": 1, "channel": 24, "sites": ["Noupoort"]}, {"multiplex": 2, "channel": 44, "sites": ["Umtata", "King Williams Town", "Butterworth", "East London"]}, {"multiplex": 2, "channel": 23, "sites": ["Mount Ayliff"]}]},
+		{"name": "Free State", "official": "FS", "channels": [21, 25, 30, 47], "final": {"1": [21], "2": [25]}, "first_phase": [{"multiplex": 1, "channel": 30, "sites": ["Theunissen"]}, {"multiplex": 2, "channel": 47, "sites": ["Theunissen"]}]},
+		{"name": "Gauteng", "official": "GP", "channels": [36, 44], "final": {"1": [36], "2": [44]}, "first_phase": []},
+		{"name": "KwaZulu-Natal", "official": "KN", "channels": [30, 34, 40, 43, 44, 46, 47], "final": {"1": [30], "2": [40]}, "first_phase": [{"multiplex": 1, "channel": 44, "sites": ["Nongoma", "Pongola", "Louwsburg"]}, {"multiplex": 1, "channel": 46, "sites": ["Overport"]}, {"multiplex": 1, "channel": 43, "sites": ["Ubombo"]}, {"multiplex": 1, "channel": 34, "sites": ["Empangeni"]}, {"multiplex": 2, "channel": 47, "sites": ["Matatiele"]}]},
+		{"name": "Limpopo", "official": "L", "channels": [21, 26, 30, 31, 33, 35], "final": {"1": [21, 26, 35], "2": [30, 31, 33]}, "first_phase": []},
+		{"name": "Mpumalanga", "official": "MP", "channels": [27, 31, 35, 38, 42], "final": {"1": [35], "2": [31]}, "first_phase": [{"multiplex": 1, "channel": 38, "sites": ["Volksrust", "Davel"]}, {"multiplex": 2, "channel": 42, "sites": ["Volksrust"]}, {"multiplex": 2, "channel": 27, "sites": ["Davel"]}]},
+		{"name": "North West", "official": "NW", "channels": [34, 46], "final": {"1": [34], "2": [46]}, "first_phase": []},
+		{"name": "Northern Cape", "official": "NC", "channels": [21, 24, 25, 27, 31, 34, 35, 40], "final": {"1": [21, 24, 27, 34], "2": [25, 31]}, "first_phase": [{"multiplex": 1, "channel": 35, "sites": ["Upington", "Upington Town"]}, {"multiplex": 1, "channel": 40, "sites": ["De Aar"]}]},
+		{"name": "Western Cape", "official": "WC", "channels": [24, 29, 33, 38, 41, 45], "final": {"1": [33], "2": [29]}, "first_phase": [{"multiplex": 1, "channel": 38, "sites": ["Paarl", "Sea Point", "Simonstown", "Stellenbosch", "Table Mountain", "Tygerberg", "Aurora", "Cape Town", "Clifton", "Fishhoek", "Grabouw", "Hout Bay"]}, {"multiplex": 1, "channel": 45, "sites": ["Napier", "Riversdale", "Uniondale", "Villiersdorp", "Ceres", "Matjiesfontein"]}, {"multiplex": 1, "channel": 24, "sites": ["Knysna"]}, {"multiplex": 2, "channel": 38, "sites": ["Piketberg"]}, {"multiplex": 2, "channel": 41, "sites": ["Oudtshoorn", "Villiersdorp"]}]}
+	]
+}

@@ -1,0 +1,16 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "bg-vivacom", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Vivacom", "terms": "© Vivacom; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "BG-blagoevgrad", "name": "Blagoevgrad", "centre_frequency": 538000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-burgas", "name": "Burgas", "centre_frequency": 642000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-kardzhali", "name": "Kardzhali", "centre_frequency": 666000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-pleven", "name": "Pleven", "centre_frequency": 634000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-plovdiv", "name": "Plovdiv", "centre_frequency": 586000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-ruse", "name": "Ruse", "centre_frequency": 514000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-shumen", "name": "Shumen", "centre_frequency": 626000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-smolyan", "name": "Smolyan", "centre_frequency": 578000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-sofia", "name": "Sofia", "centre_frequency": 522000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-sofia", "name": "Sofia", "centre_frequency": 626000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-starazagora", "name": "Stara Zagora", "centre_frequency": 602000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-varna", "name": "Varna", "centre_frequency": 538000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "BG-vidin", "name": "Vidin", "centre_frequency": 562000000, "bandwidth": 0, "system": 0}
+ ]}

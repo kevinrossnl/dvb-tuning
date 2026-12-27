@@ -1,0 +1,170 @@
+name: cables-terrestrial-sources
+# Cable (DVB-C), terrestrial (DVB-T/T2) and ATSC feeds from official sources (dvbgen/official/, docs/sources/cables-terrestrial-official.md):
+# the frequency lists of regulators, multiplex operators and cable providers, each downloaded at most once a week (robots.txt and
+# its Crawl-delay respected, one request at a time, size limits; a refusal or bot check is reported and never worked
+# around), turned into one feed per source and checked against the previous feeds by the guard
+# (dvbgen/official/guard.py: a refused feed keeps the previous one). The feeds are kept in the cache branch
+# (cables-terrestrial/cables-terrestrial-feeds.zip); the results workflow reports them next to cables.xml and
+# terrestrial.xml, and they vote only with the repository variable CABLES_TERRESTRIAL_FEEDS_VOTE set to on. The
+# sources only the maintainers can read (registry maintainers=True, such as ČTÚ and Ofcom) are not asked here at all:
+# their feeds are in inputs/feeds/terrestrial/ and inputs/feeds/cables/ of this repository and the results workflow
+# reads them next to these.
+# Every source is asked at most once a week, whatever starts the run: the fetch step
+# reads the record of requests of the cache branch (cables-terrestrial/requests.json: per source its last request, failed
+# ones too, and the mark of its parser) and skips a source asked less than 6.5 days ago (half a day of margin, so a
+# weekly run that starts a little earlier than the week before does not skip a week); its last feed stays. A push
+# therefore only asks a source that is new (a changed parser waits for the week of its source); a run by hand also the
+# sources named in "only". When
+# the record can not be read, nobody is asked. RTR open data (AT, at-rtr) is never asked more than once in 7 days
+# (dvbgen/official/parsers/terrestrial_at_rtr.py MIN_INTERVAL), also not by name: a scheduled run
+# that is a few minutes short of 7 days skips it until the week after.
+#
+# Only on main: another branch would ask the sources without saving that in the record of requests.
+# Two jobs (as results.yml):
+#   build  contents: read, a checkout without stored credentials; the token reaches git only in the step that reads
+#          the cache branch. Downloads, parses and runs the guard; fails at its end when a feed was refused.
+#   save   contents: write; only scripts/common/save_cache.sh with the zip of the build job (git, nothing parsed).
+on:
+  schedule:
+    - cron: '23 4 * * 2'  # Tuesdays 04:23 UTC (the lists change rarely)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Take a feed even when the guard refuses it (a change that is meant); name the source in only, or it is not asked again this week"
+        type: boolean
+        default: false
+      only:
+        description: "Ask only these sources, also when they were asked this week (names with commas: fi-traficom,hu-nmhh); empty: every source whose week is over. at-rtr never more than once in 7 days"
+        type: string
+        default: ""
+  push:
+    branches: [main]
+    paths: ["dvbgen/official/**", "scripts/cables-terrestrial/sources.py", "scripts/results/list_dates.py", ".github/workflows/cables-terrestrial-sources.yml"]
+permissions: {}
+concurrency:
+  group: cables-terrestrial-sources
+  cancel-in-progress: false
+jobs:
+  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
+  # that can write or holds a credential follows PUBLISH_RUNNER instead, as build does for the key of th-nbtc.
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 70
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: The feeds of the previous run (cache branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          scripts/common/fetch_cache.sh sources-cache
+      - name: pdftotext (poppler-utils) for the PDF sources
+        run: |
+          command -v pdftotext >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q poppler-utils; }
+          pdftotext -v 2>&1 | head -n 1
+      - name: Download the official lists (each at most once a week, or named in only; robots.txt first, one request at a time)
+        timeout-minutes: 45  # above RUN_TIME and SOURCE_TIME of dvbgen/official/feeds.py together
+        # Only the sources whose last request (in the record of the cache branch, failed ones too) is a week ago, and
+        # the new ones; the others keep their last feed (docs/sources/cables-terrestrial-rules.md).
+        env:
+          ONLY: ${{ inputs.only }}  # given as one argument, never as shell text
+          NBTC_API_TOKEN: ${{ secrets.NBTC_API_TOKEN }}  # th-nbtc: only this step has it; without it that source waits
+        run: |
+          python3 -u scripts/cables-terrestrial/sources.py fetch raw \
+            --requests sources-cache/cables-terrestrial-requests.json \
+            --previous sources-cache/cables-terrestrial-feeds.zip ${ONLY:+"--only=$ONLY"}
+      - name: Feeds and guard (a refused feed keeps the previous one)
+        # Also when the download step was stopped: the sources it has are not asked again this week. raw/index.json is
+        # written after every source.
+        if: always() && hashFiles('raw/index.json') != ''
+        env:
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          set -eu
+          mkdir -p out
+          cp raw/index.json out/fetch-index.json
+          python3 -u scripts/cables-terrestrial/sources.py export raw out --previous sources-cache/cables-terrestrial-feeds.zip ${FORCE:+"$FORCE"}
+      - name: Summary (feeds and their state)
+        if: always()
+        run: |
+          [ -f out/index.json ] || exit 0
+          python3 scripts/cables-terrestrial/sources.py summary out/index.json >> "$GITHUB_STEP_SUMMARY"
+      - name: The record of requests for the save job (also when a step before failed)
+        # raw/requests.json: per source the time of its last request, failed ones too, and the mark of its parser then;
+        # derived data (times and results only). Missing when the record could not be read: the
+        # cache branch then keeps the old one.
+        if: always()
+        run: |
+          [ -f raw/requests.json ] || exit 0
+          mkdir -p out
+          cp raw/requests.json out/requests.json
+      - name: Since when the open lists have their content (dtv-scan-tables; at most once a week, never fails the run)
+        if: always()
+        timeout-minutes: 15
+        run: |
+          mkdir -p out
+          python3 -u scripts/results/list_dates.py sources-cache/list-dates.json out/list-dates.json \
+            || echo "::warning::the days of the open lists were not looked up; those of before stay"
+      - name: Hand the zip and the feeds to the save job (artifact, 30 days)
+        # Derived data only: the artifact is public. The downloaded files (raw/) are not uploaded; out/fetch-index.json
+        # names every one of them with its URL, size and SHA-256 (tests/workflows/test_artifacts_derived.py).
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: cables-terrestrial-feeds
+          path: out/
+          retention-days: 30
+          if-no-files-found: ignore
+      - name: Refused feeds fail the run; sources that could not be fetched are warnings
+        run: |
+          [ -s out/alerts.txt ] && sed 's/::/: :/g; s/^/::warning::/' out/alerts.txt
+          if [ -s out/refused.txt ]; then
+            sed 's/::/: :/g; s/^/::error::not taken: /' out/refused.txt
+            exit 1
+          fi
+          echo "nothing refused"
+
+  save:
+    # Writes the zip of the build job to the cache branch, also when a feed was refused (the zip then has the previous
+    # feed of that source). Nothing of third parties is read here.
+    needs: build
+    if: always() && needs.build.result != 'skipped' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false  # the token reaches git only in the push step (git_read_auth.sh)
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        continue-on-error: true  # the build job failed before it handed anything over
+        with:
+          name: cables-terrestrial-feeds
+          path: ${{ runner.temp }}/feeds
+      - name: Save the feeds in the cache branch
+        # The artifact holds out/ only, so upload-artifact drops that level: the zip is at the top of the artifact.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          git config --global --add safe.directory "$PWD"
+          day=$(date -u '+%Y-%m-%d')
+          # First the record of requests (every source at most once a week), then the feeds.
+          scripts/common/save_cache.sh "$RUNNER_TEMP/feeds/requests.json" cables-terrestrial/requests.json \
+            "$(python3 scripts/common/commit_subject.py cache 'cables terrestrial requests' "$day")"
+          scripts/common/save_cache.sh "$RUNNER_TEMP/feeds/cables-terrestrial-feeds.zip" cables-terrestrial/cables-terrestrial-feeds.zip \
+            "$(python3 scripts/common/commit_subject.py cache 'cables terrestrial feeds' "$day")"
+          scripts/common/save_cache.sh "$RUNNER_TEMP/feeds/list-dates.json" cables-terrestrial/list-dates.json \
+            "$(python3 scripts/common/commit_subject.py cache 'list dates' "$day")"

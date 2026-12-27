@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino cables.xml (/var/tuxbox/config/cables.xml), made from the enigma2 lists of this run
+	File created on Friday, 18th of December 2026 12:00:00 [UTC]
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<cables>
+	<cable name="CableBruteforce Kurz" flags="9">
+		<transponder frequency="113000" symbol_rate="6900000" fec_inner="9" modulation="6" system="0" />
+	</cable>
+	<cable name="Ziggo" flags="9">
+		<transponder frequency="156000" symbol_rate="6900000" fec_inner="9" modulation="5" system="0" />
+		<transponder frequency="164000" symbol_rate="6900000" fec_inner="0" modulation="3" system="0" />
+		<transponder frequency="172000" symbol_rate="6875000" fec_inner="3" modulation="4" system="0" />
+	</cable>
+	<cable name="Telenet" flags="9">
+		<transponder frequency="314000" symbol_rate="6875000" fec_inner="4" modulation="1" system="0" />
+	</cable>
+	<cable name="Annex C" flags="9">
+		<transponder frequency="333000" symbol_rate="5274000" fec_inner="9" modulation="5" system="0" />
+	</cable>
+</cables>

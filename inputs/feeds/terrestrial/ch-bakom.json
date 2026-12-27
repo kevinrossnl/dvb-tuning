@@ -1,0 +1,7 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "ch-bakom", "generated": "2026-12-26", "weight_hint": 2.0, "schema_version": 3, "source_fetched": "2026-12-26T19:47:27Z", "delivery": "terrestrial", "attribution": "Source: Bundesamt für Kommunikation (BAKOM)", "terms": "© Bundesamt für Kommunikation (disclaimer.admin.ch); only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "CH-altstattenhoherkasten", "name": "Altstätten (Hoher Kasten)", "centre_frequency": 578000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CH-genevemonnetiermornex", "name": "Genève (Monnetier-Mornex)", "centre_frequency": 554000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CH-genevemonnetiermornex", "name": "Genève (Monnetier-Mornex)", "centre_frequency": 578000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CH-ginginslabarillette", "name": "Gingins (La Barillette)", "centre_frequency": 578000000, "bandwidth": 0}
+ ]}

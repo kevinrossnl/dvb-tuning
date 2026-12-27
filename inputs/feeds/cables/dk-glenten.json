@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "dk-glenten", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Glenten", "terms": "no licence stated (© Glenten); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "DK-glenten", "name": "Glenten (start frequency)", "frequency": 434000, "symbol_rate": 6875000, "modulation": 5, "nid": 1}
+ ]}

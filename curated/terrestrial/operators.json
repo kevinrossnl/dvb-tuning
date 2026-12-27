@@ -1,0 +1,949 @@
+{
+	"about": "Terrestrial (DVB-T/T2) multiplex operators, platforms and regulators per country, with their official pages of frequencies or channels. Same fields as curated/cables/operators.json, plus role (multiplex operator, platform or regulator). key: the network key the generator makes from the country and the name (dvbgen/networks.py network_key(), the form TerrestrialRules groups by). terrestrial.xml is grouped by region (transmitter site), not by operator, so a region is recognised when its country has an entry here. Only DVB-T/T2 countries; no guesses. not_listed (optional): countries of terrestrial.xml that were looked up but have no entry, as ISO 3166-1 alpha-2 code -> the reason. curated/terrestrial/operators.md is generated from this file.",
+	"countries": {
+		"AT": [
+			{
+				"name": "RTR",
+				"key": "AT-rtr",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www2.rtr.at/en/m/Frequenzbuch",
+						"content": "Frequenzbuch: frequency pool for digital terrestrial broadcasting (downloads on the German page; format not confirmed)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "RTR/KommAustria; the multiplexes are run by ORS (simpliTV)"
+			}
+		],
+		"AU": [
+			{
+				"name": "ACMA",
+				"key": "AU-acma",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.acma.gov.au/list-transmitters-licence-broadcast",
+						"content": "every licensed TV transmitter: area served, callsign, MHz, channel, polarization, site, state, status (BroadcastTransmitterExcel.zip, sheet DTV; also Access, KMZ and PDF)",
+						"terms": "CC BY 2.5 AU (ACMA page), CC BY 3.0 AU (data.gov.au); \"Source: ACMA\"",
+						"access": "bot protection",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-21",
+						"note": "GitHub Actions: the connection is broken off for curl and a headless browser (HTTP/2 INTERNAL_ERROR, tested 2026-12-21); not worked around. The file is Broadcast Transmitter Excel (quarterly); the maintainers deliver the feed au-acma"
+					}
+				]
+			}
+		],
+		"AX": [
+			{
+				"name": "Ålands Radio och TV",
+				"key": "AX-alandsradioochtv",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://alandsradio.ax/om-bolaget/frekvenser",
+						"content": "the two multiplexes of Smedsböle with channel, frequency and programmes (HTML, 2026)",
+						"terms": "© Ålands Radio & TV Ab; no licence stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"BE": [
+			{
+				"name": "RTBF",
+				"key": "BE-rtbf",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.rtbf.be/tnt",
+						"content": "one multiplex, channel 42, DVB-T2 (HTML, as of 2023)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "VRT ended DVB-T in Flanders on 1 December 2018"
+			}
+		],
+		"BG": [
+			{
+				"name": "Vivacom",
+				"key": "BG-vivacom",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://vivacom.bg/download/terms/kak-da-priemame-cifrova-efirna-tv/1522",
+						"content": "guide for viewers: channel and frequency per single-frequency network, DVB-T (PDF, January 2021)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "one channel per zone; the city of Sofia has a second one"
+			}
+		],
+		"BY": [
+			{
+				"name": "Beltelecom",
+				"key": "BY-beltelecom",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://beltelecom.by/coverage-maps-table",
+						"content": "every transmitter with its channel, frequency and multiplex, per multiplex and region (HTML table, no date)",
+						"terms": "none found on the site",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a list of more than 15 rows repeats rows on its second page and leaves others out"
+			}
+		],
+		"CH": [
+			{
+				"name": "BAKOM",
+				"key": "CH-bakom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.bakom.admin.ch/de/standorte-von-sendeanlagen",
+						"content": "operating data of the transmitters of digital television: site, channel and power (the PDF \"Digitales Fernsehen\", edition of 27 October 2026)",
+						"terms": "© Bundesamt für Kommunikation (disclaimer.admin.ch); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				],
+				"note": "SRG ended DVB-T in 2019; the rest are local multiplexes"
+			}
+		],
+		"CO": [
+			{
+				"name": "ANE",
+				"key": "CO-ane",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_ane_0399_2026.htm",
+						"content": "television plan: the assigned or planned UHF channels per municipality, with the kind of network and the transmitter (the annex is a PDF, June 2026)",
+						"terms": "an official text, which may be reproduced (Law 23 of 1982, article 41); the notes and the layout of the collection are protected",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan"
+			}
+		],
+		"CY": [
+			{
+				"name": "CyBC",
+				"key": "CY-cybc",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://corporate.rik.cy/sixnotites/",
+						"content": "channels of every transmitter of the public broadcaster",
+						"terms": "for personal use; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				]
+			},
+			{
+				"name": "Hellas Sat",
+				"key": "CY-hellassat",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://dialogos.com.cy/tileoptikes-sychnotites-ti-allaxe-apo-simera/",
+						"content": "the channels of the DVB-T2 platform of the private broadcasters: 35 and 48, in the free area of Famagusta 23 and 26 (HTML, news article of 1 July 2026)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a news site, no page of the operator with the channels was found; the public broadcaster has a network of its own"
+			}
+		],
+		"CZ": [
+			{
+				"name": "CTU",
+				"key": "CZ-ctu",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://ctu.gov.cz/vyhledavaci-databaze/prehled-televiznich-vysilacu?op=Hledat",
+						"content": "every DVB-T/T2 transmitter: site, channel, polarization, multiplex, network and TS ID, coordinates (CSV/XLSX export linked on the page)",
+						"terms": "© ČTÚ; ČTÚ open data terms (share, use, cite, also commercially)",
+						"access": "bot protection",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-26",
+						"note": "GitHub Actions gets HTTP 403 for robots.txt and a browser check (zCAPTCHA) for the pages; not worked around. robots.txt allows the page and the export; the maintainers deliver the feed cz-ctu"
+					}
+				],
+				"note": "Český telekomunikační úřad"
+			}
+		],
+		"DE": [
+			{
+				"name": "DVB-T2 HD",
+				"key": "DE-dvbt2hd",
+				"role": "platform",
+				"pages": [
+					{
+						"url": "https://www.dvb-t2hd.de/files/2/DVB-T2_Standort-_und_Kanaluebersicht_2026.pdf",
+						"content": "site and channel overview: channel and polarization per multiplex (ARD, ZDF, freenet TV) for about 141 sites (PDF, 2026-11)",
+						"terms": "not stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www.dvb-t2hd.de/downloads",
+						"content": "downloads of the project site (national and regional lists)",
+						"terms": "not stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "project site of ARD, ZDF and freenet TV (Media Broadcast)"
+			}
+		],
+		"DK": [
+			{
+				"name": "Digitaliseringsstyrelsen",
+				"key": "DK-digitaliseringsstyrelsen",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://digst.dk/media/pn3norwv/bilag1_dr.pdf",
+						"content": "annex of the licence of the DR multiplex: a page per site with channel, centre frequency, ERP, polarization (PDF, revision 2020-05-27)",
+						"terms": "not stated (© Digitaliseringsstyrelsen); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23",
+						"note": "robots.txt allows it; feed dk-digst"
+					},
+					{
+						"url": "https://digst.dk/media/kvwd0ner/bilag1_boxer_20200616.pdf",
+						"content": "annex of the licence of the four commercial multiplexes (Boxer, now Norlys): a page per site and channel (PDF, revision 2020-06-01, 14 MB)",
+						"terms": "not stated (© Digitaliseringsstyrelsen); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23",
+						"note": "robots.txt allows it; feed dk-digst"
+					}
+				],
+				"note": "network operator Cibicom"
+			}
+		],
+		"EE": [
+			{
+				"name": "Levira",
+				"key": "EE-levira",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://levira.com/hubfs/Transmitter%20documents/saatejaamad.pdf",
+						"content": "Digilevi transmitter sites: channel, centre frequency, multiplex (MUX1-4, 6, 7; MUX7 DVB-T2), height, ERP, direction, polarization, remarks, coordinates (PDF, edition 2025-07-01; linked from digilevi.ee/saatejaamad)",
+						"terms": "not stated (© AS Levira); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-21",
+						"note": "levira.com/saatejaamad answers 301 to another host; the hubfs address on levira.com answers directly; GitHub Actions reads it (2026-12-21); feed ee-levira"
+					},
+					{
+						"url": "https://levira.com/hubfs/Transmitter%20documents/Levira%20DTT%20programs%2028.04.26.pdf",
+						"content": "DTT programmes per multiplex: LCN, service ID, PIDs, operator; no frequencies (PDF, 2026)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"ES": [
+			{
+				"name": "MTDFP",
+				"key": "ES-mtdfp",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://digital.gob.es/telecomunicaciones-infraestructuras-digitales/areas-interes/espectro-radioelectrico/servicio-radiodifusion-sonora-tv/estaciones-television-digital/estaciones-td-ambito-estatal",
+						"content": "national DTT stations: one ODS spreadsheet per national multiplex (regional and local lists on sub-pages)",
+						"terms": "Spanish public sector reuse conditions (Ley 37/2007, datos.gob.es/aviso-legal), source cited",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Ministerio para la Transformación Digital y de la Función Pública; network operator Cellnex"
+			}
+		],
+		"FI": [
+			{
+				"name": "Traficom",
+				"key": "FI-traficom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://opendata.traficom.fi/api/v13/TVAsematiedot",
+						"content": "open data API: every licensed TV transmitter with multiplex, UHF channel, frequency, ERP, polarization, coordinates, licence owner (OData JSON)",
+						"terms": "free use with attribution",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "multiplexes run by Digita"
+			}
+		],
+		"FR": [
+			{
+				"name": "Arcom",
+				"key": "FR-arcom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://arcom.fr/sites/default/files/2024-07/00-Plan-de-Frequences-Deploiement-du-18-juillet.pdf",
+						"content": "frequency plan of one deployment: site, current and future channel per multiplex (R1-R9), polarization, date (PDF, 2024-07; one file per deployment)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://echanges.dila.gouv.fr/OPENDATA/JORF/",
+						"content": "Official Journal of France, one archive per edition: the decisions of Arcom with the channel per site in the overseas territories (XML)",
+						"terms": "Licence Ouverte 2.0",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-24"
+					}
+				]
+			}
+		],
+		"GB": [
+			{
+				"name": "Ofcom",
+				"key": "GB-ofcom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.ofcom.org.uk/tv-radio-and-on-demand/coverage-and-transmitters/transmitter-frequency",
+						"content": "TV transmitter frequency data: every DTT site and multiplex, channel, offset, ERP, polarization, region (XLSX)",
+						"terms": "free re-use with attribution, \"Contains Ofcom data (c) Ofcom\"",
+						"access": "ok",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-14",
+						"note": "GitHub Actions gets HTTP 403 (bot protection); not worked around"
+					}
+				]
+			}
+		],
+		"GE": [
+			{
+				"name": "GNCC",
+				"key": "GE-gncc",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://comcom.ge/uploads/other/1/1171.pdf",
+						"content": "digital switchover technical document: 42 main sites with the UHF channel of the state multiplex (PDF, 2014; verify before use)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://comcom.ge/uploads/other/6/6219.pdf",
+						"content": "licence of MUX B: channel per transmitter site, 69 sites (PDF, 3 September 2020)",
+						"terms": "none stated in the document",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					},
+					{
+						"url": "https://comcom.ge/uploads/other/8/8075.pdf",
+						"content": "licence of MUX D: channel and zone per transmitter site, 69 sites (PDF, 8 July 2021)",
+						"terms": "none stated in the document",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					},
+					{
+						"url": "https://matsne.gov.ge/ka/document/view/6532667/0",
+						"content": "licence of MUX E from 17 June 2025: channel per transmitter site, 69 sites (annex 2, PDF)",
+						"terms": "none stated in the document",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "network operator Georgian Teleradiocenter; the licences are those of the commercial multiplexes"
+			}
+		],
+		"GH": [
+			{
+				"name": "NCA",
+				"key": "GH-nca",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://nca.org.gh/wp-content/uploads/2026/08/Authorised-TV-Station-Q2-2026.pdf",
+						"content": "authorised TV stations: free-to-air DTT channels with LCN, pay-DTT operators; no frequencies (PDF, Q2 2026, quarterly)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"GI": [
+			{
+				"name": "Gibraltar Freeview",
+				"key": "GI-freeview",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.chronicle.gi/gib-freeview-announces-channel-changes/",
+						"content": "Gibraltar Chronicle, 24 September 2020: the television channel goes from 56 to 30 on 29 September 2020",
+						"terms": "none stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a newspaper article; no newer source found"
+			}
+		],
+		"GR": [
+			{
+				"name": "Government Gazette (ΦΕΚ)",
+				"key": "GR-governmentgazette",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://search.et.gr/el/simple-search/?selectYear=2020&selectIssue=2&documentNumber=1752",
+						"content": "frequency map of digital terrestrial television: seven to nine channels per allotment area, annex A (PDF, 7 May 2020)",
+						"terms": "an official text of the state, no copyright (Law 2121/1993, article 2 paragraph 5)",
+						"access": "js-only",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan; the networks are those of ERT and Digea"
+			}
+		],
+		"HR": [
+			{
+				"name": "HAKOM",
+				"key": "HR-hakom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://hakom.hr/UserDocsImages/dokumenti/2021/Plan_digitalne_televizije-2019-raspodjela_kanala.pdf",
+						"content": "digital TV plan: UHF channels per national DVB-T2 network and region (PDF, undated)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "network operator OIV"
+			}
+		],
+		"ID": [
+			{
+				"name": "Komdigi",
+				"key": "ID-komdigi",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://peraturan.bpk.go.id/Details/255669/permenkominfo-no-6-tahun-2019",
+						"content": "frequency master plan of digital television: the channels per service area, 225 areas, annex II (PDF, 31 July 2019)",
+						"terms": "none stated",
+						"access": "bot protection",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-24"
+					}
+				],
+				"note": "a plan; the legal database of the audit office BPK has the document"
+			}
+		],
+		"IE": [
+			{
+				"name": "2RN",
+				"key": "IE-2rn",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://2rn.ie/wp-content/uploads/2022/07/2RN-DTT-Television-Transmission-Network-Sept-2019-Rev.1.2.pdf",
+						"content": "DTT transmission network: main and relay sites, MUX1/MUX2 channels, polarization, ERP (PDF, 2019 rev 1.2)",
+						"terms": "not stated (© 2RN); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-21",
+						"note": "the edition of September 2019 (after the 700 MHz clearance) is still the list linked on the Saorview page; its channels agree with the open lists (checked 2026-12-21); robots.txt Crawl-Delay 20; GitHub Actions reads it (2026-12-21); feed ie-2rn"
+					},
+					{
+						"url": "https://2rn.ie/saorview-digital-tv/",
+						"content": "Saorview page that links the transmitter list",
+						"terms": "not stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"IT": [
+			{
+				"name": "AGCOM",
+				"key": "IT-agcom",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.agcom.it/registro-degli-operatori-di-comunicazione-e-postali-0/catasto-nazionale-delle-frequenze",
+						"content": "national frequency register (catasto): search by area, channel, bouquet and site, XLS export",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www.agcom.it/sites/default/files/media/allegato/2024/guida_0.pdf",
+						"content": "guide to the public register (PDF, 2024)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"LS": [
+			{
+				"name": "LCA",
+				"key": "LS-lca",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://lca.org.ls/wp-content/uploads/2022/07/lesotho-television-final-LICENSE-DOCUMENT-2022-19-July-2022-Public.pdf",
+						"content": "licence of Lesotho Television: frequency and status (on air or not) of its 20 sites, pages 3 and 4 (PDF, 19 July 2022)",
+						"terms": "none stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "eleven of the twenty rows are on air"
+			}
+		],
+		"LU": [
+			{
+				"name": "ILR",
+				"key": "LU-ilr",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.ilr.lu/publications/liste-des-emetteurs-de-programmes-de-television/",
+						"content": "list of the TV transmitters: one DVB-T multiplex, Dudelange, channel 27 (522 MHz) (HTML and PDF, edition 2026-10-01)",
+						"terms": "reproduction for non-commercial purposes when the source is named (ilr.lu/mentions-legales)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"LV": [
+			{
+				"name": "LVRTC",
+				"key": "LV-lvrtc",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.lvrtc.lv/en/services/tv-broadcasting/free-broadcasting/program-broadcasting-areas/",
+						"content": "digital TV broadcasting stations and frequency channels: 21 stations, the channel of Network 1 to 6 per station (HTML table; DVB-T or T2 not stated)",
+						"terms": "not stated (© LVRTC); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-21",
+						"note": "robots.txt only disallows /wp-content/uploads/; the old address /en/services/program-broadcasting-areas/ answers 301 to this one; feed lv-lvrtc"
+					}
+				],
+				"note": "Latvijas Valsts radio un televīzijas centrs, the state network operator"
+			}
+		],
+		"MA": [
+			{
+				"name": "HACA",
+				"key": "MA-haca",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://haca.ma/sites/default/files/upload/Diffusion%20en%20chiffres%20TV.pdf",
+						"content": "broadcasting in figures: the two SNRT multiplexes and their services; no sites (PDF, undated)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www.haca.ma/fr/node/1434",
+						"content": "frequencies assigned to digital television: MUX 1 and 2 (DVB-T) per site, MUX 3 (DVB-T2) in Casablanca and Rabat (PDF linked on the page, March 2026)",
+						"terms": "electronic reproduction with the source and \"droits réservés\" named; no commercial use",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "multiplexes run by SNRT"
+			}
+		],
+		"MY": [
+			{
+				"name": "MYTV Broadcasting",
+				"key": "MY-mytvbroadcasting",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://mytvbroadcasting.my/faq-type/frequency/",
+						"content": "frequency FAQ: transmitters and their frequencies, links a list of frequencies (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"NA": [
+			{
+				"name": "CRAN",
+				"key": "NA-cran",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.cran.na/wp-content/uploads/2025/11/8771-Gen-N808-31-Oct-2025.pdf",
+						"content": "frequency channelling plan for digital terrestrial television: frequency and channel per site, VHF and UHF (PDF, 31 October 2025)",
+						"terms": "none stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan; the system is not stated"
+			}
+		],
+		"NL": [
+			{
+				"name": "Digitenne",
+				"key": "NL-digitenne",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://community.kpn.com/kennisbank-digitenne-138/digitenne-frequenties-transportstreams-en-regionale-omroepen-470554",
+						"content": "UHF channel per mast for the national and regional transport streams, regional broadcasters per mast",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www.kpn.com/televisie/digitenne/zenders",
+						"content": "channel list",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "KPN; licence holder Digitenne B.V."
+			}
+		],
+		"NO": [
+			{
+				"name": "NTV",
+				"key": "NO-ntv",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://ntv.no/sjekk-dekningskart/",
+						"content": "coverage map: name and channels of every transmitter and gap filler, no list to download",
+						"terms": "none for the content found; only facts are taken",
+						"access": "js-only",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-26"
+					}
+				]
+			}
+		],
+		"NZ": [
+			{
+				"name": "RSM",
+				"key": "NZ-rsm",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.rsm.govt.nz/assets/Uploads/documents/digital-television-channel-usage-table.pdf",
+						"content": "digital television channel usage table: the licence manager per channel DTV25-DTV39 (502-622 MHz) for 31 transmitter sites (PDF, version 2024-11)",
+						"terms": "Crown copyright; source and copyright status acknowledged (rsm.govt.nz/copyright); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-21",
+						"note": "linked on rsm.govt.nz/about/publications/digital-television-channel-usage-table; robots.txt allows it; fetched by the workflow cables-terrestrial-sources (feed nz-rsm; first run 2026-12-21: 59008 bytes, 132 transponders in 25 networks)"
+					}
+				],
+				"note": "Radio Spectrum Management"
+			}
+		],
+		"PL": [
+			{
+				"name": "UKE",
+				"key": "PL-uke",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://bip.uke.gov.pl/pozwolenia-radiowe/wykaz-pozwolen-radiowych-tresci/stacje-telewizyjne,5.html",
+						"content": "radio licences of every digital TV transmitter: multiplex, channel, centre frequency, station, voivodeship, coordinates, polarization, system (CSV of the licences in force, pozwolenia_ntc_r_<date>.csv, and of every licence, _h_)",
+						"terms": "UKE re-use terms: source, date made and date fetched named, processing stated; no CC licence",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-21",
+						"note": "robots.txt disallows /gfx/ (the legend), not /download/gfx/ (the CSV files); GitHub Actions reads the page and the CSV (2026-12-21); feed pl-uke"
+					}
+				],
+				"note": "Urząd Komunikacji Elektronicznej; the multiplexes are run by Emitel and others"
+			}
+		],
+		"RO": [
+			{
+				"name": "Radiocom",
+				"key": "RO-radiocom",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.radiocom.ro/despre-noi/dvb-t2-televiziune-digitala/",
+						"content": "DVB-T2 page that links the 228 transmitters of the national multiplex MUX 1: county, site, allotment, power, channel, date put into use (PDF, edition January 2021)",
+						"terms": "re-use not mentioned (© Radiocom); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23",
+						"note": "robots.txt only disallows /wp-admin/; feed ro-radiocom"
+					}
+				],
+				"note": "Societatea Națională de Radiocomunicații S.A., the state network operator"
+			}
+		],
+		"RS": [
+			{
+				"name": "RATEL",
+				"key": "RS-ratel",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.ratel.rs/storage/upload/2024/12/Pravilnik-plan-raspodele-frekvencija-%281%29.pdf",
+						"content": "allotment plan for 470 to 694 MHz: channel per area and multiplex, DVB-T2 (PDF, Official Gazette 103/2024 of 24 December 2024)",
+						"terms": "only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan; six national multiplexes"
+			}
+		],
+		"RU": [
+			{
+				"name": "RTRS",
+				"key": "RU-rtrs",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://moscow.rtrs.ru/tv/efirnoe-televeshchanie/",
+						"content": "per region (one subdomain per branch) the network of digital terrestrial TV: per district a table of the transmitter sites with district, multiplex (RTRS-1, RTRS-2) and UHF channel with its frequency in MHz (\"59 (778)\"); the tables are in the HTML, closed",
+						"terms": "© РТРС (ФГУП «Российская телевизионная и радиовещательная сеть»); no open licence stated; only facts are taken (site, district, multiplex, channel, frequency)",
+						"access": "geo filter",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-22",
+						"note": "The regional sites answer only addresses of some countries (HTTP 403 from GitHub Actions and from other countries); not worked around. robots.txt of the regional sites allows /tv/ (the old map karta.rtrs.ru is not used). The maintainers deliver the feed ru-rtrs. Region list: the subdomains of rtrs.ru found in public search results (2026-12-21); krasnodar shows the table under /prof/live-broadcasting/; first read 2026-12-22: all 83 answered (moris is Mordovia; moscow and mosoblast, spb and lenoblast show the same tables); crimea and sevastopol: listed as published by the source; territory disputed. The first read shows which subdomains answer."
+					}
+				],
+				"note": "Российская телевизионная и радиовещательная сеть, the operator of the two national multiplexes"
+			}
+		],
+		"SE": [
+			{
+				"name": "Teracom",
+				"key": "SE-teracom",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://driftstatus.teracom.se/tv/frekvenstabeller",
+						"content": "frequency tables per county (län): every transmitter site with the channel of each network; one page per county (/tv/frekvenstabeller/<county>), linked on this page (HTML)",
+						"terms": "no licence stated (© Teracom AB); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17",
+						"note": "robots.txt disallows /api/, where the table application loaded its data until December 2026 (that address now answers 404); the county pages themselves are allowed and are plain HTML. Fetched by the cables-terrestrial-sources workflow (the county pages, never /api/); feed se-teracom"
+					}
+				]
+			}
+		],
+		"SI": [
+			{
+				"name": "RTV Slovenija",
+				"key": "SI-rtv",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.rtvslo.si/oz/oddajniki/dvbt",
+						"content": "DVB-T transmitters of multiplex A: channel, frequency, polarization per site (HTML, undated)",
+						"terms": "no automated collection of content or data and no copying of works without written consent (terms of the site, read 2026-12-27); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"TW": [
+			{
+				"name": "NCC",
+				"key": "TW-ncc",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://data.gov.tw/dataset/95107",
+						"content": "digital terrestrial TV transmitters (CSV)",
+						"terms": "Open Government Data License v1.0",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "MODA",
+				"key": "TW-moda",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Mrbx00R7mtGIJje",
+						"content": "radio frequency supply plan: six bands of 6 MHz for terrestrial television, 530-596 MHz (PDF, February 2025)",
+						"terms": "none in the document (a regulation)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"UZ": [
+			{
+				"name": "Uzdigital TV",
+				"key": "UZ-uzdigitaltv",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://uzdtv.uz/ru/instructions/spisok-chastot-dlya-skanirovanie-telekanalov",
+						"content": "frequencies to scan: channel, frequency and system per place, for the social and two commercial packages (HTML table, no date)",
+						"terms": "all rights reserved; no terms of use found",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"VN": [
+			{
+				"name": "MST",
+				"key": "VN-mst",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2026-tt-bkhcn-469693.htm",
+						"content": "channel plan of digital television for 470 to 694 MHz: the channels of the whole country and of five zones (Circular 27/2026/TT-BKHCN, PDF, 31 May 2026)",
+						"terms": "the source must be named (congbao.chinhphu.vn)",
+						"access": "bot protection",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-24"
+					}
+				],
+				"note": "a plan; channels of before may be used until the end of 2028"
+			}
+		],
+		"XK": [
+			{
+				"name": "RATEL",
+				"key": "XK-ratel",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.ratel.rs/storage/upload/2024/12/Pravilnik-plan-raspodele-frekvencija-%281%29.pdf",
+						"content": "allotment plan for 470 to 694 MHz: three rows for Kosovo, DVB-T2 (PDF, Official Gazette 103/2024 of 24 December 2024)",
+						"terms": "only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan of the regulator of Serbia; no source from Kosovo was found"
+			}
+		],
+		"ZA": [
+			{
+				"name": "ICASA",
+				"key": "ZA-icasa",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.gov.za/sites/default/files/gcis_document/202005/43341gen284s.pdf",
+						"content": "frequency assignment plan for 470 to 694 MHz: channel per transmitter of multiplexes 1 and 2, DVB-T2, annexures A and B (PDF, 22 May 2020)",
+						"terms": "non-commercial informational or reference purposes (gov.za)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "a plan; without the channels per transmitter of multiplexes 3 to 7"
+			}
+		],
+		"ZW": [
+			{
+				"name": "BAZ",
+				"key": "ZW-baz",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.zbcnews.co.zw/wp-content/uploads/2025/05/Government-Gazette-Vol.-23-5-2025-FINAL.pdf",
+						"content": "Government Gazette of 23 May 2025, General Notices 1008 and 1009: four channels per site for digital television, DVB-T2 (PDF, on the site of the broadcaster ZBC)",
+						"terms": "none in the document; only facts are taken",
+						"access": "bot protection",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				],
+				"note": "a plan; a new one comes in another edition of the gazette"
+			}
+		]
+	}
+}

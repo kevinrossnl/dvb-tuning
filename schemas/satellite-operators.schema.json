@@ -1,0 +1,78 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-satellite-operators-v1",
+	"title": "The fleets of the satellite operators: curated/satellites/operators.json",
+	"description": "The satellites that carry television, per operator, for the position check. dvbgen/positions.py decides; the field \"about\" of the file explains every field at length.",
+	"x-files": ["curated/satellites/operators.json"],
+	"type": "object",
+	"required": ["about", "operators"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"operators": {
+			"type": "array",
+			"description": "The operators.",
+			"items": {
+				"type": "object",
+				"description": "An operator.",
+				"required": ["name", "fleet_url", "checked", "object_prefixes", "satellites"],
+				"properties": {
+					"name": {"type": "string", "minLength": 1, "description": "The name of the operator."},
+					"country": {
+						"type": "string",
+						"minLength": 1,
+						"description": "Its seat, ISO 3166-1 alpha-2; left out where the seat and the registration differ.",
+						"pattern": "^[A-Z]{2}$"
+					},
+					"fleet_url": {"type": "string", "pattern": "^https?://\\S+$", "description": "The page with its fleet."},
+					"fleet_access": {
+						"enum": ["ok", "cloudflare", "waf", "legacy-tls", "bad-certificate", "timeout", "robots", "script", "sec"],
+						"description": "How the fleet page answers automated requests."
+					},
+					"checked": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the list was last compared; null: not yet."},
+					"checked_source": {"type": "string", "minLength": 1, "description": "What it was compared with."},
+					"object_prefixes": {
+						"type": "array",
+						"description": "How the names of its objects start at CelesTrak.",
+						"items": {"type": "string", "minLength": 1, "description": "The start of a name."},
+						"minItems": 1
+					},
+					"satellites": {
+						"type": "array",
+						"description": "Its satellites.",
+						"items": {
+							"type": "object",
+							"description": "A satellite.",
+							"required": ["name", "position"],
+							"properties": {
+								"name": {"type": "string", "minLength": 1, "description": "The name of the satellite."},
+								"position": {"type": "number", "minimum": -180, "maximum": 180, "description": "The orbital position in degrees, east positive."},
+								"aliases": {
+									"type": "array",
+									"description": "Other names of the same satellite.",
+									"items": {"type": "string", "minLength": 1, "description": "A name."},
+									"minItems": 1,
+									"uniqueItems": true
+								},
+								"uncertain": {"const": true, "description": "The position is not confirmed."},
+								"uncertain_reason": {"type": "string", "minLength": 1, "description": "Why it is not."},
+								"inclination": {"type": "number", "minimum": 0, "maximum": 90, "description": "The inclination of the orbit in degrees, when it is above 1."},
+								"inclination_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day of the elements the inclination is from."}
+							},
+							"additionalProperties": false,
+							"dependentRequired": {
+								"uncertain": ["uncertain_reason"],
+								"uncertain_reason": ["uncertain"],
+								"inclination": ["inclination_date"],
+								"inclination_date": ["inclination"]
+							}
+						},
+						"minItems": 1
+					}
+				},
+				"additionalProperties": false
+			},
+			"minItems": 1
+		}
+	},
+	"additionalProperties": false
+}

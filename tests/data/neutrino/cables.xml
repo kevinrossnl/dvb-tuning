@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Friday, 18th of December 2026 12:00:00 [UTC]
+-->
+<cables>
+	<cable name="CableBruteforce Kurz" flags="9">
+		<transponder frequency="113000" symbol_rate="6900000" fec_inner="0" modulation="0" />
+	</cable>
+	<cable name="Ziggo" flags="9" countrycode="NLD">
+		<transponder frequency="156000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="164000" symbol_rate="6900000" fec_inner="15" modulation="3" inversion="1" />
+		<transponder frequency="172000" symbol_rate="6875000" fec_inner="3" modulation="4" />
+	</cable>
+	<cable name="Telenet" flags="9" countrycode="BEL">
+		<transponder frequency="314000" symbol_rate="6875000" fec_inner="8" modulation="1" />
+	</cable>
+	<cable name="Annex C" flags="9" countrycode="JPN">
+		<transponder frequency="333000" symbol_rate="5274000" fec_inner="0" modulation="5" system="1" />
+	</cable>
+</cables>

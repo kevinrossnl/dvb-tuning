@@ -1,0 +1,23 @@
+{
+	"about": "Lesotho: the sites of digital terrestrial television with the status \"ON AIR\" in the licence of Lesotho Television of July 2022, entered by hand (dvbgen/official/parsers/terrestrial_ls_lca.py). Sites that were off air, vandalised or without power are left out. official: the spelling of the table. scan_list: not every channel in use is known. system null: DVB-T or DVB-T2. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-overseas.md, \"LS\").",
+	"format": 1,
+	"country": "LS",
+	"system": null,
+	"checked": "2026-12-23",
+	"sources": {
+		"channels": "https://lca.org.ls/wp-content/uploads/2022/07/lesotho-television-final-LICENSE-DOCUMENT-2022-19-July-2022-Public.pdf"
+	},
+	"scan_list": [21, 58],
+	"areas": [
+		{"name": "Berea Plateau", "channels": [29]},
+		{"name": "Teyateyaneng", "channels": [44]},
+		{"name": "Leribe (Chafo)", "official": "Leribe - Chafo", "channels": [48]},
+		{"name": "Quthing (Sheep Stud)", "official": "Quthing – Sheep Stud", "channels": [45]},
+		{"name": "Mafeteng", "channels": [43]},
+		{"name": "Lebelonyane", "channels": [32]},
+		{"name": "Mokhotlong", "channels": [29]},
+		{"name": "Thaba Tseka", "channels": [46]},
+		{"name": "Thaba Tseka Town", "channels": [46]},
+		{"name": "Qacha's Nek", "official": "Qacha’s Nek", "channels": [58]}
+	]
+}

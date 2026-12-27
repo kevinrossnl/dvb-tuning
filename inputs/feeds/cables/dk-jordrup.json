@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "dk-jordrup", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Jordrup Antenneforening", "terms": "no licence stated (© Jordrup Antenneforening); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "DK-jordrupantenneforening", "name": "Jordrup Antenneforening (start frequency)", "frequency": 346000, "symbol_rate": 6900000, "modulation": 5, "nid": 100}
+ ]}

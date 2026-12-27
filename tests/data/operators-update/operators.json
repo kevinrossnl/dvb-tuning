@@ -1,0 +1,113 @@
+{
+	"about": "Test fleets for tests/generator/test_operators_update.py.",
+	"operators": [
+		{
+			"name": "SES",
+			"fleet_url": "https://ses.example/fleet",
+			"checked": "2026-12-01",
+			"checked_source": "fleet page",
+			"object_prefixes": [
+				"ASTRA",
+				"SES-"
+			],
+			"satellites": [
+				{
+					"name": "Astra 1KR",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1M",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1N",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1P",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1G",
+					"position": 31.5,
+					"uncertain": true,
+					"uncertain_reason": "not among CelesTrak's active objects, still in service according to other sources"
+				},
+				{
+					"name": "Astra 2E",
+					"position": 28.2
+				},
+				{
+					"name": "Astra 3B",
+					"position": 23.5
+				},
+				{
+					"name": "Astra 4A",
+					"position": 4.8,
+					"uncertain": true,
+					"uncertain_reason": "inclined orbit (1.5°, CelesTrak 2026-12-01)"
+				},
+				{
+					"name": "SES-5",
+					"position": 180.0
+				}
+			]
+		},
+		{
+			"name": "Eutelsat",
+			"fleet_url": "https://eutelsat.example/fleet",
+			"checked": null,
+			"object_prefixes": [
+				"EUTELSAT"
+			],
+			"satellites": [
+				{
+					"name": "Eutelsat 7B",
+					"position": 7.0
+				},
+				{
+					"name": "Eutelsat 16A",
+					"position": 16.0
+				},
+				{
+					"name": "Eutelsat 9B",
+					"position": 9.0,
+					"uncertain": true,
+					"uncertain_reason": "added from CelesTrak (2026-12-01); not yet compared with the operator's fleet page"
+				}
+			]
+		},
+		{
+			"name": "Intelsat",
+			"fleet_url": "https://intelsat.example/fleet",
+			"checked": null,
+			"object_prefixes": [
+				"INTELSAT"
+			],
+			"satellites": [
+				{
+					"name": "Intelsat 10-02",
+					"position": -1.0
+				}
+			]
+		},
+		{
+			"name": "Yahsat",
+			"fleet_url": "https://yahsat.example/fleet",
+			"checked": null,
+			"object_prefixes": [
+				"YAHSAT",
+				"AL YAH"
+			],
+			"satellites": [
+				{
+					"name": "Al Yah 1",
+					"aliases": [
+						"Yahsat 1A"
+					],
+					"position": 52.5
+				}
+			]
+		}
+	]
+}

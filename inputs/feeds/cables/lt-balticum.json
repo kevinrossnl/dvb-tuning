@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "lt-balticum", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Balticum TV", "terms": "no licence stated (© Balticum TV); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "LT-balticumtvcity", "name": "Balticum TV, city (start frequency)", "frequency": 378000, "symbol_rate": 6875000, "modulation": 5}
+ ]}

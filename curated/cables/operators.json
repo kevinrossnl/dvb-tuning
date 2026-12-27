@@ -1,0 +1,1686 @@
+{
+	"about": "Cable (DVB-C) providers per country, for checking the provider name of a receiver's cable opt-in and, later, official start frequencies. Maintained by hand from the maintainers' source inventory; facts only, no guesses: a country or provider without an official page is left out. Per country (ISO 3166-1 alpha-2): the providers, each with name, key (the network key the generator makes from the country and this name: dvbgen/networks.py network_key(), as CableRules groups the lines, \"<ISO2>-<compact name>\"), other_keys (optional: the network keys of cables.xml that belong to the same provider, e.g. a regional list or a former name), pages and note (optional, English). A page: url (https), content (what it gives), terms (licence or terms of the page; \"not stated\" when the page states none, \"not checked\" when nobody has looked yet), access (how the page answered the maintainers' check: ok, js-only, robots.txt, bot protection, timeout), reachable_from_actions (yes: tested from GitHub Actions; no: refused there or not allowed by robots.txt; unknown: not tested) and checked (the date of the last check, null = not checked by script). not_listed (optional): network keys of cables.xml that were looked up but are no entry, each with the reason (no official page found, provider unknown or gone without a successor, a list for no provider, filed under the wrong country); they stay under \"Looked up, without an entry\" of the .md with that reason. curated/cables/operators.md is generated from this file.",
+	"countries": {
+		"AT": [
+			{
+				"name": "AiNet",
+				"key": "AT-ainet",
+				"other_keys": [
+					"AT-ainettelekommunikationsnetzwerk"
+				],
+				"pages": [
+					{
+						"url": "https://www.ainet.at/download",
+						"content": "download centre with the cable TV frequency list (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "Cable-Net Imst",
+				"key": "AT-cablenetimst",
+				"other_keys": [
+					"AT-cni"
+				],
+				"pages": [
+					{
+						"url": "https://www.stwimst.at/cable-net-imst/service/downloads/",
+						"content": "downloads with the cable TV programme list (PDF)",
+						"access": "js-only",
+						"reachable_from_actions": "unknown",
+						"terms": "not checked",
+						"checked": null,
+						"note": "a script answers with a cookie page only; read by hand"
+					}
+				],
+				"note": "Stadtwerke Imst"
+			},
+			{
+				"name": "HiWay",
+				"key": "AT-hiway",
+				"other_keys": [
+					"AT-stadtwerkekapfenberghiway"
+				],
+				"pages": [
+					{
+						"url": "https://www.hiway.at/programmlisten.html",
+						"content": "programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "the cable network of Stadtwerke Kapfenberg"
+			},
+			{
+				"name": "kabelplus",
+				"key": "AT-kabelplus",
+				"other_keys": [
+					"AT-kabelsignal"
+				],
+				"pages": [
+					{
+						"url": "https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf",
+						"content": "digital programme list with frequency per channel; 256-QAM, symbol rate 6900, network ID 222 (PDF, dated)",
+						"terms": "no licence stated (© kabelplus GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Kabelsignal AG became kabelplus"
+			},
+			{
+				"name": "KarrerNet",
+				"key": "AT-karrernet",
+				"pages": [
+					{
+						"url": "https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf",
+						"content": "digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "Kaufmann Kabel-TV",
+				"key": "AT-kaufmannkabeltv",
+				"other_keys": [
+					"AT-ktvkrems"
+				],
+				"pages": [
+					{
+						"url": "https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf",
+						"content": "programme list (PDF; images, frequencies not readable as text)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "KTV Krems"
+			},
+			{
+				"name": "KufNet",
+				"key": "AT-kufnet",
+				"pages": [
+					{
+						"url": "https://www.kufnet.at/en/faqs/tv-faqs/",
+						"content": "start frequency 402 MHz, symbol rate 6900, 256-QAM, network ID 1",
+						"terms": "no licence stated (© Stadtwerke Kufstein); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "LIWEST",
+				"key": "AT-liwest",
+				"pages": [
+					{
+						"url": "https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung",
+						"content": "scan settings: home channel 530 MHz, network ID 222, no symbol rate or modulation",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Magenta",
+				"key": "AT-magenta",
+				"other_keys": [
+					"AT-cablecomvorarlberg",
+					"AT-telesystemtirol",
+					"AT-upckabelwien",
+					"AT-viennamagenta"
+				],
+				"pages": [
+					{
+						"url": "https://www.magenta.at/content/dam/magenta_at/pdfs/consumer/faq/Kurzanleitung_Magenta_CI-Modul.pdf",
+						"content": "CI module quick guide: start frequency and network ID per region, symbol rate 6900, 256-QAM (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "UPC Austria became Magenta in 2019; UPC had taken over Telesystem Tirol and the Vorarlberg cable network of Cablecom before"
+			},
+			{
+				"name": "NOPP",
+				"key": "AT-nopp",
+				"other_keys": [
+					"AT-tvnopp"
+				],
+				"pages": [
+					{
+						"url": "https://www.nopp.at/assets/kabel/dokumente/programmliste-dvbc-11-2019.pdf",
+						"content": "DVB-C programme list with frequency per channel (PDF, 11/2019)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "RKM Mölltal",
+				"key": "AT-rkmmolltal",
+				"pages": [
+					{
+						"url": "https://www.rkm.at/fernsehen-radio",
+						"content": "television page with the PDF of the programmes: channel, frequency (MHz), symbol rate 6900, 256-QAM (dated)",
+						"terms": "no licence stated (© RKM Regional Kabel-TV Mölltal); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23",
+						"note": "the PDF's address has the date of the edition; the feed at-rkm takes the link from the page"
+					}
+				],
+				"note": "Regional Kabel-TV Mölltal, Carinthia"
+			},
+			{
+				"name": "Salzburg AG",
+				"key": "AT-salzburgag",
+				"pages": [
+					{
+						"url": "https://www.salzburg-ag.at/internet-tv-telefon/fuer-privat/tv/senderliste.html",
+						"content": "channel list with frequency per channel; network frequency 474 MHz, symbol rate 6900, network ID 1, 256-QAM",
+						"terms": "no licence stated (© Salzburg AG); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Stadtwerke Judenburg",
+				"key": "AT-stadtwerkejudenburg",
+				"pages": [
+					{
+						"url": "https://stadtwerke.co.at/tv-internet/",
+						"content": "cable TV of Stadtwerke Judenburg with AiNet; links to AiNet's frequency lists",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"AX": [
+			{
+				"name": "Alcom",
+				"key": "AX-alcom",
+				"pages": [
+					{
+						"url": "https://www.alcom.ax/foretag/tv/kanalplatser-kabel-tv",
+						"content": "every multiplex with frequency (MHz) and TSID, 256-QAM, symbol rate 6900 (HTML)",
+						"terms": "no licence stated (© Ålcom); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "writes its name as Ålcom"
+			}
+		],
+		"BA": [
+			{
+				"name": "Supernova",
+				"key": "BA-supernova",
+				"pages": [
+					{
+						"url": "https://www.supernovabih.ba/wp-content/uploads/2023/11/Uputstvo-za-digitalnu-televiziju.pdf",
+						"content": "digital TV guide: 20 frequencies (559-786 MHz), symbol rate 6900, 256-QAM, no network ID (PDF, 2023)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"BE": [
+			{
+				"name": "Telenet",
+				"key": "BE-telenet",
+				"other_keys": [
+					"BE-indiintegan",
+					"BE-numericable",
+					"BE-vlaanderentelenet"
+				],
+				"pages": [
+					{
+						"url": "https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf",
+						"content": "channel search guide: 322 MHz, network ID 22 (Flanders) or 12 (Brussels), symbol rate 6875, 256-QAM (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/",
+						"content": "compact signal: start frequency 290 MHz, 256-QAM, symbol rate 6875 and a network ID per region",
+						"terms": "the terms of the site forbid storing, reproducing, changing and publishing its information without written consent (read 2026-12-26); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				],
+				"note": "the Numericable (later Coditel) and Integan networks went to Telenet"
+			},
+			{
+				"name": "VOO",
+				"key": "BE-voo",
+				"other_keys": [
+					"BE-voovod"
+				],
+				"pages": [
+					{
+						"url": "https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf",
+						"content": "CI+ user guide: 330 MHz, 64-QAM, symbol rate 6875; network ID per postcode (table in the guide) (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"BG": [
+			{
+				"name": "Vivacom",
+				"key": "BG-vivacom",
+				"pages": [
+					{
+						"url": "https://www.vivacom.bg/bg/files/21039-instrukcija-za-preskanirane.pdf",
+						"content": "rescan instructions: 183 MHz, symbol rate 6875, 256-QAM, network ID 0/auto (PDF, undated)",
+						"terms": "no licence stated (© Vivacom); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"BR": [
+			{
+				"name": "Claro",
+				"key": "BR-claro",
+				"other_keys": [
+					"BR-netbrasil",
+					"BR-netdigital"
+				],
+				"pages": [
+					{
+						"url": "https://www.claro.com.br/claro-tv-mais/assinar/",
+						"content": "Claro TV+ packages with the channel lists; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "NET merged into Claro"
+			}
+		],
+		"CH": [
+			{
+				"name": "breitband.ch",
+				"key": "CH-breitband",
+				"pages": [
+					{
+						"url": "https://www.breitband.ch/sendersuchlauf",
+						"content": "start frequency 266 MHz, symbol rate 6900, 256-QAM, network ID 186",
+						"terms": "no licence stated (© ImproWare AG (breitband.ch)); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "GGA Pratteln",
+				"key": "CH-ggapratteln",
+				"pages": [
+					{
+						"url": "https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/sendersuchlauf/",
+						"content": "scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 266 MHz",
+						"terms": "no passing on of data without consent (imprint)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					},
+					{
+						"url": "https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/tv-anschluss-einrichten/",
+						"content": "scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 306 MHz, end frequency 842 MHz (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14",
+						"note": "the channel search page gives 266-650 MHz, this page 306-842 MHz"
+					},
+					{
+						"url": "https://senderliste.gga-pratteln.ch/",
+						"content": "channel list with frequency (MHz) per channel",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "interGGA",
+				"key": "CH-intergga",
+				"pages": [
+					{
+						"url": "https://intergga.ch/hilfe-support/downloads",
+						"content": "downloads with the digital TV channel list (PDF, dated); the frequency list is on the Quickline page (feed ch-quickline)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "a Quickline partner"
+			},
+			{
+				"name": "Leucom",
+				"key": "CH-leucom",
+				"other_keys": [
+					"CH-leucomeschlikon",
+					"CH-leucomstafag"
+				],
+				"pages": [
+					{
+						"url": "https://www.leucom.ch/faqs/digital-tv/",
+						"content": "scan settings for the Stafag area and for Eschlikon: start frequency, network ID, symbol rate, 64-QAM",
+						"terms": "no copying of files without written consent (imprint); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Quickline",
+				"key": "CH-quickline",
+				"other_keys": [
+					"CH-quicklineewaarberg",
+					"CH-quicklineggsnet"
+				],
+				"pages": [
+					{
+						"url": "https://www.quickline.ch/tv/frequenzlisten",
+						"content": "frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate",
+						"terms": "no terms of use on the site (© Quickline); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon"
+			},
+			{
+				"name": "Rega Sense",
+				"key": "CH-regasense",
+				"pages": [
+					{
+						"url": "https://www.rega-sense.ch/tv_channels",
+						"content": "channel list with frequency per channel; scan: 290 MHz, network ID 1, symbol rate 6900, 256-QAM",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "sold as senseLAN"
+			}
+		],
+		"CZ": [
+			{
+				"name": "Vodafone",
+				"key": "CZ-vodafone",
+				"pages": [
+					{
+						"url": "https://www.vodafone.cz/televize/programy/",
+						"content": "TV channel overview; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "the former UPC Czech cable network"
+			}
+		],
+		"DE": [
+			{
+				"name": "Antennengemeinschaft Dittersdorf",
+				"key": "DE-antennengemeinschaftdittersdorf",
+				"pages": [
+					{
+						"url": "https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm",
+						"content": "links the channel table: channel, MHz, symbol rate 6875, 64- or 256-QAM (PDF, dated)",
+						"terms": "not stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "community antenna network in Amtsberg, Saxony"
+			},
+			{
+				"name": "Dachau CityCom",
+				"key": "DE-dachaucitycom",
+				"pages": [
+					{
+						"url": "https://www.dachau-citycom.de/service-hilfe/downloadcenter",
+						"content": "links the channel list with the frequency per programme; symbol rate 6900, 256-QAM, network ID 11111 (PDF, dated)",
+						"terms": "no copying for commercial purposes (imprint); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "subsidiary of Stadtwerke Dachau"
+			},
+			{
+				"name": "KEVAG Telekom",
+				"key": "DE-kevagtelekom",
+				"other_keys": [
+					"DE-kevagtelekomgmbhneuwiedkoblenz",
+					"DE-kevagtelekomgmbhwesterwaldkreis"
+				],
+				"pages": [
+					{
+						"url": "https://www.kevag-telekom.de/fileadmin/user_upload/Website_Inhalt/Downloads/PK/KTK_ON/Programmtabelle_Brey.pdf",
+						"content": "programme table with frequency per channel for one network area (Brey) (PDF); no table for Koblenz/Neuwied or the Westerwald found",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "KKS Mittweida",
+				"key": "DE-kksmittweida",
+				"other_keys": [
+					"DE-kksmoecklmittweida"
+				],
+				"pages": [
+					{
+						"url": "https://www.kks-mittweida.de/fernsehen",
+						"content": "frequency list for a manual scan (channel, MHz), 64-QAM SD and 256-QAM HD, symbol rate 6900 (dated)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "KKS Kabel-Kommunikations-Service GmbH, Mittweida"
+			},
+			{
+				"name": "komro",
+				"key": "DE-komro",
+				"other_keys": [
+					"DE-komrorosenheim"
+				],
+				"pages": [
+					{
+						"url": "https://www.komro.net/sites/default/files/downloads/komro_senderliste_rosenheim.pdf",
+						"content": "channel list for Rosenheim, Penzberg and Engelsberg with SD/HD frequency in MHz, symbol rate 6900, 256-QAM (PDF)",
+						"terms": "no use in other publications without consent (imprint); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "MDCC Magdeburg",
+				"key": "DE-mdccmagdeburg",
+				"pages": [
+					{
+						"url": "https://www.mdcc.de/privatkunden/service/hilfe/downloadcenter",
+						"content": "links the channel list with the frequency per programme; symbol rate 6900, 256-QAM (PDF, dated)",
+						"terms": "no terms of use stated (© MDCC GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "the network is changing to another channel raster, with a list for each"
+			},
+			{
+				"name": "NetAachen",
+				"key": "DE-netaachen",
+				"pages": [
+					{
+						"url": "https://www.netaachen.de/cms/api/fileadmin/user_upload/netaachen/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf",
+						"content": "digital channel list with channel/frequency per programme (PDF, dated)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "a NetCologne company"
+			},
+			{
+				"name": "NetCologne",
+				"key": "DE-netcologne",
+				"pages": [
+					{
+						"url": "https://www.netcologne.de/cms/api/fileadmin/user_upload/privatkunden/pdf/programmbelegungen-senderlisten/digitale-kanalbelegung.pdf",
+						"content": "digital channel list with channel/frequency per programme, no modulation and no symbol rate (PDF, dated)",
+						"terms": "no licence stated (© NetCologne GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "neu.sw",
+				"key": "DE-neusw",
+				"other_keys": [
+					"DE-neuswmedianet"
+				],
+				"pages": [
+					{
+						"url": "https://www.fitflat.de/tv/kabelfernsehen/programmangebot?view=senderliste",
+						"content": "channel list by frequency (MHz) of the Neubrandenburg cable network (fitflat, neu-medianet)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Neubrandenburger Stadtwerke; the cable products are sold as fitflat by neu-medianet"
+			},
+			{
+				"name": "Oschatzer Wohnstätten",
+				"key": "DE-oschatzerwohnstatten",
+				"pages": [
+					{
+						"url": "https://www.oschatz-wohnen.de/service/kabelfernsehen",
+						"content": "links the folder with the programmes: MHz, symbol rate 6900, 64- or 256-QAM (PDF, dated)",
+						"terms": "© Oschatzer Wohnstätten GmbH; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				],
+				"note": "Oschatz"
+			},
+			{
+				"name": "PŸUR",
+				"key": "DE-pyur",
+				"other_keys": [
+					"DE-primacom",
+					"DE-telecolumbusberlin",
+					"DE-telecolumbusplauen"
+				],
+				"pages": [
+					{
+						"url": "https://www.pyur.com/privat/fernsehen/senderliste",
+						"content": "channel lists and frequency lists per network (Backbone, Berlin, ...): channel, MHz, TSID, ONID, 256-QAM, symbol rate 6900 (PDF downloads, dated)",
+						"terms": "no licence stated (© Tele Columbus AG); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Tele Columbus became PŸUR in 2017; primacom was bought by Tele Columbus in 2015"
+			},
+			{
+				"name": "R-KOM",
+				"key": "DE-rkom",
+				"other_keys": [
+					"DE-rkomdeggendorf",
+					"DE-rkomregensburg",
+					"DE-rkomstraubing"
+				],
+				"pages": [
+					{
+						"url": "https://www.r-kom.de/downloads",
+						"content": "links the channel plan of each area: channel, MHz, 256-QAM, symbol rate 6900 (three PDFs, dated)",
+						"terms": "© R-KOM; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				],
+				"note": "Regensburg, Straubing, Deggendorf and Plattling"
+			},
+			{
+				"name": "RFT kabel",
+				"key": "DE-rftkabel",
+				"other_keys": [
+					"DE-rftkabelbrandenburg"
+				],
+				"pages": [
+					{
+						"url": "https://www.rftkabel.de/files/content/Downloads%20NEU/Senderliste/Senderliste-BRB.pdf",
+						"content": "channel list for Brandenburg an der Havel, Potsdam and other towns: frequency, symbol rate 6900, 256-QAM (PDF, dated)",
+						"terms": "no licence stated (© RFT Kabel Brandenburg GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Stadtwerke Barmstedt",
+				"key": "DE-stadtwerkebarmstedt",
+				"pages": [
+					{
+						"url": "https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf",
+						"content": "channel list: channel, MHz, symbol rate 6900 and 256-QAM per programme (PDF, dated)",
+						"terms": "© Stadtwerke Barmstedt; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				]
+			},
+			{
+				"name": "Stadtwerke Engen",
+				"key": "DE-stadtwerkeengen",
+				"pages": [
+					{
+						"url": "https://www.stadtwerke-engen.de/produkte/kabelfernsehen/",
+						"content": "links the technical programme list: MHz, symbol rate 6900, 64- or 256-QAM, channel (PDF, dated)",
+						"terms": "no copying for commercial purposes (imprint); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Engen (Hegau)"
+			},
+			{
+				"name": "SYNVIA",
+				"key": "DE-synvia",
+				"other_keys": [
+					"DE-hanausynvia"
+				],
+				"pages": [
+					{
+						"url": "https://synvia.de/kabel-tv/",
+						"content": "cable TV offer; says the channels are received with the DVB-C tuner of the TV; no frequencies (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf",
+						"content": "programme table for Hanau with the frequency (MHz) per channel, e.g. Das Erste 322, ZDF 314, RTL 282; no symbol rate or modulation (PDF, dated 2020-01-31)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14",
+						"note": "not linked from the current site; the table names the fibre connection, so the TV signal is the RF overlay of the fibre network"
+					}
+				],
+				"note": "Hanau"
+			},
+			{
+				"name": "Vodafone",
+				"key": "DE-vodafone",
+				"other_keys": [
+					"DE-hessenunitymedia",
+					"DE-iesy",
+					"DE-kabelbw",
+					"DE-kabelhannover",
+					"DE-kabelvodafonedresden",
+					"DE-nrwvodafone",
+					"DE-regensburgvodafone",
+					"DE-unitymedia",
+					"DE-vodafonekd",
+					"DE-vodafonemuenchen",
+					"DE-vodafoneold"
+				],
+				"pages": [
+					{
+						"url": "https://www.vodafone.de/hilfe/frequenzumbelegung.html",
+						"content": "frequency re-allocation and scan help; no start frequency, network ID or symbol rate",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf",
+						"content": "channel list in the order of the automatic sorting (PDF, 06/2025)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "one nationwide frequency plan since 2022-2023; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone"
+			},
+			{
+				"name": "wilhelm.tel",
+				"key": "DE-wilhelmtel",
+				"other_keys": [
+					"DE-wtnet"
+				],
+				"pages": [
+					{
+						"url": "https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf",
+						"content": "digital TV channel list with frequency and LCN, symbol rate 6900 (PDF, dated)",
+						"terms": "no licence stated (© wilhelm.tel GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "WTNET is wilhelm.tel's former domain and short name"
+			}
+		],
+		"DK": [
+			{
+				"name": "AURA",
+				"key": "DK-aura",
+				"pages": [
+					{
+						"url": "https://www.aura.dk/viden/tv-streaming/kabel-tv/",
+						"content": "start frequency 234 MHz, symbol rate 6875, 256-QAM, network ID 100",
+						"terms": "no licence stated (© AURA); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Glenten",
+				"key": "DK-glenten",
+				"pages": [
+					{
+						"url": "https://glenten.dk/om-glenten/guides/kanalsoegning-paa-tv-trin-for-trin-til-samsung-lg-m-fl/",
+						"content": "start frequency 434 MHz, symbol rate 6875, 256-QAM, network ID 1",
+						"terms": "no licence stated (© Glenten); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Jordrup Antenneforening",
+				"key": "DK-jordrupantenneforening",
+				"pages": [
+					{
+						"url": "https://jordrup.dk/jordrup-antenneforening/",
+						"content": "start frequency 346 MHz, symbol rate 6900, 256-QAM, network ID 100",
+						"terms": "no licence stated (© Jordrup Antenneforening); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "YouSee",
+				"key": "DK-yousee",
+				"pages": [
+					{
+						"url": "https://yousee.dk/hjaelp/artikler/opdater-dine-tv-kanaler-med-en-kanalsogning",
+						"content": "channel search: start frequency 450 MHz (EWII customers 143 MHz), network ID 100 (fixed packages) or 111 (Grundpakke, Bland Selv); 64-QAM and symbol rate 6875 in the text of the screenshot (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"EE": [
+			{
+				"name": "Elisa",
+				"key": "EE-elisa",
+				"pages": [
+					{
+						"url": "https://www.elisa.ee/et/abi/abikeskus/televisioon/vanemad-tv-teenused/klassik/klassik-kaabliga-teenuse-lisainfo",
+						"content": "every multiplex of the cable service Klassik with its frequency (MHz), 256-QAM, symbol rate 6875 (HTML)",
+						"terms": "no licence stated (© Elisa Eesti AS); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					},
+					{
+						"url": "https://www.elisa.ee/et/kanalid-ja-paketid",
+						"content": "channels and packages; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "STV",
+				"key": "EE-stv",
+				"pages": [
+					{
+						"url": "https://stv.ee/kanalite-nimekiri/",
+						"content": "channel list per package; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"ES": [
+			{
+				"name": "Euskaltel",
+				"key": "ES-euskaltel",
+				"pages": [
+					{
+						"url": "https://www.euskaltel.com/tv/canales",
+						"content": "TV channel list; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "Vodafone",
+				"key": "ES-vodafone",
+				"other_keys": [
+					"ES-ono"
+				],
+				"pages": [
+					{
+						"url": "https://www.vodafone.es/c/television/",
+						"content": "Vodafone TV page with the channel packages; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Vodafone Spain took over ONO in 2014"
+			}
+		],
+		"FI": [
+			{
+				"name": "DNA",
+				"key": "FI-dna",
+				"other_keys": [
+					"FI-dnawelho"
+				],
+				"pages": [
+					{
+						"url": "https://www.dna.fi/tuki/viihde/kaapeli-tv",
+						"content": "cable TV channel list with channel numbers; no frequencies (HTML)",
+						"terms": "not checked",
+						"access": "bot protection",
+						"reachable_from_actions": "unknown",
+						"checked": null,
+						"note": "a script gets 403 or a maintenance page (robots.txt too); read by hand"
+					}
+				],
+				"note": "Welho is part of DNA"
+			},
+			{
+				"name": "Elisa",
+				"key": "FI-elisa",
+				"other_keys": [
+					"FI-elisapks"
+				],
+				"pages": [
+					{
+						"url": "https://elisa.fi/asiakaspalvelu/tv-palvelut/verkkomaaritykset/",
+						"content": "every multiplex with its frequency (MHz), 256-QAM, symbol rate 6900 (HTML)",
+						"terms": "no licence stated (© Elisa Oyj); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					},
+					{
+						"url": "https://elisa.fi/asiakaspalvelu/aihe/kaapeli-tv/ohje/kanavapaikat/",
+						"content": "cable TV channel positions (LCN only, no frequencies)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			},
+			{
+				"name": "Kaisanet",
+				"key": "FI-kaisanet",
+				"other_keys": [
+					"FI-kaisa"
+				],
+				"pages": [
+					{
+						"url": "https://www.kaisanet.fi/tv-viihde/kaapeli-tv/",
+						"content": "cable TV page with the PDF of multiplexes and frequencies (MHz) per channel (dated), no symbol rate",
+						"terms": "non-commercial and personal use only (terms of the site); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Kaisa (KaisaTV) is Kaisanet's TV brand"
+			},
+			{
+				"name": "Lounea",
+				"key": "FI-lounea",
+				"pages": [
+					{
+						"url": "https://lounea.fi/fi/tuki-ja-ohjeet/palveluiden-kayttoohjeet-vikatilanteet/lounean-kaapeli-tvn-tekniset-tiedot-ja-alueelliset-sisallot/",
+						"content": "support page with the PDF \"Kanavaniput & taajuudet Kaapeli-TV\": per area (a list of towns) every multiplex with frequency (MHz), symbol rate (6875 kBd) and QAM (HTML, the PDF linked)",
+						"terms": "no licence stated (© Lounea Oy); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17",
+						"note": "the PDF's address has the year and month of the edition; the feed fi-lounea takes the link from the page"
+					}
+				],
+				"note": "cable TV in south-western Finland and other towns"
+			},
+			{
+				"name": "Telia",
+				"key": "FI-telia",
+				"pages": [
+					{
+						"url": "https://www.telia.fi/asiakastuki/tv-ja-viihde/kanavapaikat",
+						"content": "cable TV channel positions and frequencies per multiplex: frequency, modulation, symbol rate (e.g. 266 MHz, 256 QAM, SR 6900), 266-434 MHz (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17"
+					}
+				]
+			},
+			{
+				"name": "MPY",
+				"key": "FI-mpy",
+				"pages": [
+					{
+						"url": "https://mpy.fi/wp-content/uploads/2022/09/mpy_ktv_kanavaniput_taajuudet_uusin.pdf",
+						"content": "every multiplex with frequency (MHz), 256-QAM, symbol rate 6875, network ID 191 (PDF, 11/2025)",
+						"terms": "no terms for the content found; only facts are taken",
+						"access": "bot protection",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-24"
+					}
+				],
+				"note": "Mikkeli"
+			}
+		],
+		"FR": [
+			{
+				"name": "SFR",
+				"key": "FR-sfr",
+				"other_keys": [
+					"FR-noosnumericable",
+					"FR-numericablereffreqxxx000",
+					"FR-numericablereffreqxxx000alternative",
+					"FR-numericablereffreqxxx125",
+					"FR-numericablereffreqxxx250",
+					"FR-numericablereffreqxxx375"
+				],
+				"pages": [
+					{
+						"url": "https://www.sfr.fr/tv-sfr/toutes-les-chaines",
+						"content": "list of all SFR TV channels; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Noos merged into Numericable, which merged with SFR"
+			}
+		],
+		"GB": [
+			{
+				"name": "Virgin Media",
+				"key": "GB-virginmedia",
+				"other_keys": [
+					"GB-virginmediaallsystems",
+					"GB-virginmediaexcw",
+					"GB-virginmediapure",
+					"GB-virginmediatelewest"
+				],
+				"pages": [
+					{
+						"url": "https://www.virginmedia.com/the-edit/tv/virgin-tv-channel-guide",
+						"content": "TV channel guide (channel numbers per package); no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "NTL, Telewest and the former Cable & Wireless networks became Virgin Media"
+			}
+		],
+		"HR": [
+			{
+				"name": "A1",
+				"key": "HR-a1",
+				"pages": [
+					{
+						"url": "https://www.a1.hr/privatni/televizija/popis-programa",
+						"content": "channel list and TV guide; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"HU": [
+			{
+				"name": "One",
+				"key": "HU-one",
+				"other_keys": [
+					"HU-digikabel"
+				],
+				"pages": [
+					{
+						"url": "https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-Digitalis-KabelTV-hasznalati-utmutato-148X200mm-Online.pdf",
+						"content": "digital cable TV manual: a network ID per town (in a separate list); no frequencies or symbol rate (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://multimedia.one.hu/pdf/one/beuzemeles/tv/One-VF-MEDIACARD-hasznalati-utmutato-65x100-Online.pdf",
+						"content": "Mediacard manual: start frequency 346 MHz, symbol rate 6900, 64-QAM and a network ID per town (PDF, undated)",
+						"terms": "personal, non-business use only; its content may not be passed on (terms of the site); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "formerly Vodafone Hungary (and UPC); DIGI Hungary merged into One Hungary (4iG group)"
+			},
+			{
+				"name": "Tarr",
+				"key": "HU-tarr",
+				"pages": [
+					{
+						"url": "https://www.tarr.hu/lakossagi/ujrahangolas",
+						"content": "retuning: start frequency 370 MHz, 6875 kS/s, 256-QAM (\"256QA\" on the page) and network ID 102, one set for the whole network; no other frequencies",
+						"terms": "© TARR Kft., all rights reserved; nothing about copying or automatic reading; robots.txt allows it",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				]
+			}
+		],
+		"IE": [
+			{
+				"name": "Virgin Media",
+				"key": "IE-virginmedia",
+				"other_keys": [
+					"IE-virginmediabruteforce"
+				],
+				"pages": [
+					{
+						"url": "https://www.virginmedia.ie/television/channels/",
+						"content": "TV channel list; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"LI": [
+			{
+				"name": "Dorfnetz",
+				"key": "LI-dorfnetz",
+				"other_keys": [
+					"LI-kabeldorfnetz"
+				],
+				"pages": [
+					{
+						"url": "https://dorfnetz.li/downloads/",
+						"content": "downloads: TV channel lists, one of them with frequencies (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17"
+					},
+					{
+						"url": "https://dorfnetz.li/wp-content/uploads/2026/10/38-Senderlisten-m.-Frequenz-2024-12-09-2.pdf",
+						"content": "TV channel list with LCN and channel with frequency (MHz) per programme, e.g. Das Erste HD S30 (378), ORF1 HD S39 (450); no symbol rate (PDF, dated 2024-12-09)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17",
+						"note": "the file name changes with each new list; find it on the downloads page"
+					}
+				],
+				"note": "the cable network of TV-COM AG"
+			}
+		],
+		"LT": [
+			{
+				"name": "Balticum TV, city",
+				"key": "LT-balticumtvcity",
+				"pages": [
+					{
+						"url": "https://www.balticum.lt/file/manual/Failai/skaitmenines-tv-derinimas-mieste.pdf",
+						"content": "start frequency 378 MHz, symbol rate 6875, 256-QAM (document of 2025-09-25)",
+						"terms": "no licence stated (© Balticum TV); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "Balticum TV, outside the city",
+				"key": "LT-balticumtvoutsidethecity",
+				"pages": [
+					{
+						"url": "https://www.balticum.lt/file/manual/Failai/skaitmenines-tc-derinimas-uzmiestyje.pdf",
+						"content": "start frequency 234 MHz, symbol rate 6875, 64-QAM (document of 2025-09-25)",
+						"terms": "no licence stated (© Balticum TV); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"MC": [
+			{
+				"name": "Monaco Telecom",
+				"key": "MC-monacotelecom",
+				"pages": [
+					{
+						"url": "https://monaco-telecom.mc/en/support-mt/television-support/the-universal-television-service-support/",
+						"content": "universal TV service: 345.125 MHz, network ID 44100, symbol rate 6875, 64-QAM (one section says 256-QAM)",
+						"terms": "no licence stated (© Monaco Telecom); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"MD": [
+			{
+				"name": "IDC",
+				"key": "MD-idc",
+				"pages": [
+					{
+						"url": "https://idc.md/support/tv/instructions",
+						"content": "every multiplex with frequency, 64-QAM, symbol rate 6900 (the PDF \"steps for migrating\" linked there, of January 2015)",
+						"terms": "no terms for the content found (© IDC, all rights reserved); only facts are taken",
+						"access": "timeout",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-24"
+					}
+				],
+				"note": "Interdnestrcom; the site breaks off the connection of a program"
+			}
+		],
+		"MK": [
+			{
+				"name": "Telekabel",
+				"key": "MK-telekabel",
+				"other_keys": [
+					"MK-telekabelbitola",
+					"MK-telekabeldelcevo",
+					"MK-telekabelgevgelija",
+					"MK-telekabelkavadarci",
+					"MK-telekabelkocani",
+					"MK-telekabelnegotino",
+					"MK-telekabelohrid",
+					"MK-telekabelprilep",
+					"MK-telekabelprobistip",
+					"MK-telekabelradovis",
+					"MK-telekabelskopje",
+					"MK-telekabelstip",
+					"MK-telekabelstrumica",
+					"MK-telekabelsvetinikole",
+					"MK-telekabelveles"
+				],
+				"pages": [
+					{
+						"url": "https://telekabel.com.mk/frekvencii-po-gradovi/",
+						"content": "index of the frequency pages per town (frekvencii-<town>): the digital multiplex frequencies (MHz) with their channels, and the analogue channels; Prilep and Negotino have no page of their own (HTML)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17"
+					},
+					{
+						"url": "https://telekabel.com.mk/premium-kanali/",
+						"content": "notice with the frequencies of the Arena Sport and Arena Premium multiplexes per town, Prilep and Negotino included (e.g. Bitola 498 MHz), symbol rate 6900, 256-QAM (HTML, 2025)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "yes",
+						"checked": "2026-12-17"
+					}
+				],
+				"note": "the notice groups Prilep with Bitola and Negotino with Kavadarci"
+			}
+		],
+		"MT": [
+			{
+				"name": "Melita",
+				"key": "MT-melita",
+				"pages": [
+					{
+						"url": "https://www.melita.com/help/television/cam-card/cam-card-general-information/",
+						"content": "CAM card help: 554 to 562 MHz, 64-QAM; the symbol rate there is 6857, no usual value",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"NL": [
+			{
+				"name": "DELTA",
+				"key": "NL-delta",
+				"other_keys": [
+					"NL-caiway2000hendrikidoambachtenalbrandswaa",
+					"NL-caiway2222krimpenadijssel",
+					"NL-caiway224922572273366765367244",
+					"NL-caiway4458hilvarenbeek",
+					"NL-caiway4683middengouda",
+					"NL-caiway5636loenen",
+					"NL-caiway62276228maassluis",
+					"NL-caiway7224ijsselstein",
+					"NL-caiway7524stkabeltelevisiebrabantgelderl",
+					"NL-caiway8387test",
+					"NL-cogas",
+					"NL-deltadoorlopendkanaalraster",
+					"NL-rekamcaiwgouda"
+				],
+				"pages": [
+					{
+						"url": "https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/",
+						"content": "CI+ module installation: 402 MHz, network ID per region of Zeeland (1000, 2000, 3000); no symbol rate; the former Caiway networks are not covered",
+						"terms": "not checked",
+						"access": "bot protection",
+						"reachable_from_actions": "no",
+						"checked": null,
+						"note": "a script gets a 403 maintenance page (robots.txt answers 403 too); read by hand"
+					}
+				],
+				"note": "DELTA Fiber Nederland; Caiway (CAIW, which had taken over REKAM in Gouda) went on as DELTA, and Cogas sold its share of the Cogas cable network to DELTA Fiber"
+			},
+			{
+				"name": "Kabelnoord",
+				"key": "NL-kabelnoord",
+				"pages": [
+					{
+						"url": "https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio",
+						"content": "scan settings: 306 MHz, symbol rate 6875, network ID 9100, 256-QAM; links to the channel lists",
+						"terms": "no copying of any part of the site without consent (disclaimer)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "SKV",
+				"key": "NL-skv",
+				"pages": [
+					{
+						"url": "https://www.skv.nl/digitale-tv-instellen/",
+						"content": "scan settings: 234 MHz, network ID 9641, 64-QAM, symbol rate 6875",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "the cable network of Veendam"
+			},
+			{
+				"name": "Ziggo",
+				"key": "NL-ziggo",
+				"other_keys": [
+					"NL-ziggodoorlopendkanaalraster"
+				],
+				"pages": [
+					{
+						"url": "https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging",
+						"content": "the settings when the TV asks for them: start frequency 474 MHz, network ID per kind of customer (5555, 4444, 6666, 3333), QAM256, symbol rate 6900",
+						"terms": "not stated (© VodafoneZiggo); only facts are taken",
+						"access": "robots.txt",
+						"reachable_from_actions": "no",
+						"checked": "2026-12-21",
+						"note": "robots.txt of ziggo.nl disallows everything outside /content/dam/ for automated requests; the maintainers deliver the feed nl-ziggo"
+					},
+					{
+						"url": "https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv",
+						"content": "digital TV help pages",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"NO": [
+			{
+				"name": "Telia",
+				"key": "NO-telia",
+				"other_keys": [
+					"NO-osloget"
+				],
+				"pages": [
+					{
+						"url": "https://www.telia.no/tv/innholdsoversikt/",
+						"content": "content overview (channels and streaming services); no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Get became Telia in Norway"
+			}
+		],
+		"PL": [
+			{
+				"name": "Toya",
+				"key": "PL-toya",
+				"pages": [
+					{
+						"url": "https://toya.net.pl/dokumenty/pobierz/instrukcja-modulu-cam-toya-ci",
+						"content": "start frequency 362 MHz, symbol rate 6875, 64-QAM, network ID 1 (document of 2017-10-18)",
+						"terms": "no licence stated (© Toya); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			},
+			{
+				"name": "ZW Media",
+				"key": "PL-zwmedia",
+				"pages": [
+					{
+						"url": "https://zwmedia.pl/dokumenty/",
+						"content": "documents, with the technical requirements of digital television: every frequency, symbol rate 6900, 256-QAM, network ID 1 (DOCX of 2026-01-11)",
+						"terms": "no licence stated (© ZW Media); the site asks to name ZW Media, Zduńska Wola; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23",
+						"note": "the name of the file changes with the edition; the feed pl-zwmedia takes the link from the page"
+					}
+				],
+				"note": "Zduńska Wola"
+			}
+		],
+		"PT": [
+			{
+				"name": "DIGI",
+				"key": "PT-digi",
+				"other_keys": [
+					"PT-nowo"
+				],
+				"pages": [
+					{
+						"url": "https://www.digi.pt/downloads/sintonia-digital",
+						"content": "digital tuning guide: network ID 3501, 322/394 MHz, 256-QAM, symbol rate 6900 (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Digi bought NOWO in 2024"
+			},
+			{
+				"name": "NOS",
+				"key": "PT-nos",
+				"other_keys": [
+					"PT-noslisbon"
+				],
+				"pages": [
+					{
+						"url": "https://www.nos.pt/menu/tv/canais-streaming/canas-e-guia-tv",
+						"content": "channel list and TV guide; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"RO": [
+			{
+				"name": "DIGI",
+				"key": "RO-digi",
+				"other_keys": [
+					"RO-devadigitv",
+					"RO-digibucharest",
+					"RO-digitv",
+					"RO-timisoaradigitv"
+				],
+				"pages": [
+					{
+						"url": "https://www.digi.ro/grila",
+						"content": "channel grid, with TV scan guides per TV brand (PDF): start frequency 306 MHz, symbol rate 6900",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				]
+			}
+		],
+		"RU": [
+			{
+				"name": "Metro-Set",
+				"key": "RU-metroset",
+				"pages": [
+					{
+						"url": "https://metro-set.ru/data/cabinet/Nastroika_kanalov_dlya_razlichnih_modelei_televizorov.pdf",
+						"content": "channel setup guide: 338 MHz, symbol rate 6875, 128-QAM (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-17",
+						"note": "robots.txt allows /data/ (the address with www redirects to this one); a public PDF, but no public page of the site links to it (probably only the customer portal), so it is not used"
+					}
+				]
+			}
+		],
+		"SE": [
+			{
+				"name": "Köpings Kabel-TV",
+				"key": "SE-kopingskabeltv",
+				"pages": [
+					{
+						"url": "https://koping.net/tv/",
+						"content": "start frequency 314 MHz, symbol rate 6875, 64-QAM, network ID 41001",
+						"terms": "no licence stated (© Köpings Kabel-TV); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				]
+			}
+		],
+		"SI": [
+			{
+				"name": "Telemach",
+				"key": "SI-telemach",
+				"pages": [
+					{
+						"url": "https://telemach.si/wp-content/uploads/2020/08/D3cam-navodila.pdf",
+						"content": "guide of the D3 module: start frequency 434 MHz, 64-QAM, symbol rate 6875, network ID 501 (PDF, 2020)",
+						"terms": "© Telemach; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-26"
+					}
+				]
+			}
+		],
+		"SK": [
+			{
+				"name": "Slovanet",
+				"key": "SK-slovanet",
+				"pages": [
+					{
+						"url": "https://www.slovanet.net/wp-content/uploads/2024/09/slovanet_navod-preladenie-ktv-dvbc_2024-09.pdf",
+						"content": "DVB-C retune guide: network ID 5; frequencies per locality on slovanet.sk/ktv (PDF, 2024-09)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		],
+		"UA": [
+			{
+				"name": "Briz",
+				"key": "UA-briz",
+				"pages": [
+					{
+						"url": "https://briz.ua/en/help/avtonastroika-tv-kanalov",
+						"content": "automatic channel setup: 346 MHz, symbol rate 6875",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				],
+				"note": "Odesa"
+			},
+			{
+				"name": "Maxnet",
+				"key": "UA-maxnet",
+				"pages": [
+					{
+						"url": "https://maxnet.ua/en/b2c/tsifrovoye-tv/",
+						"content": "DVB-C settings: start 514 MHz, symbol rate 6875, 256-QAM, six frequencies for manual tuning (HTML)",
+						"terms": "no licence stated (© LLC MAXNET); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-23"
+					}
+				],
+				"note": "Kharkiv"
+			}
+		],
+		"VN": [
+			{
+				"name": "SCTV",
+				"key": "VN-sctv",
+				"other_keys": [
+					"VN-buonmathuotdvbcsctv"
+				],
+				"pages": [
+					{
+						"url": "https://www.sctv.com.vn/bang-kenh",
+						"content": "channel list; no frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-14"
+					}
+				]
+			}
+		]
+	},
+	"not_listed": {
+		"AT-ggapratteln": "GGA Pratteln is a Swiss network (Pratteln, BL; its official pages are under its CH entry); the list is filed under Austria in cables.xml, so it cannot be an entry of CH",
+		"AT-innline": "provider not found; no official page",
+		"AT-innsbruck": "city name only: the provider cannot be told from the name",
+		"AT-kabelbraunau": "Kabel Braunau did not answer over https (connection refused); no official page to list",
+		"AT-kabelvienna": "name only: the provider cannot be told from the name (Magenta runs the main Vienna network, but that is not proven for this list)",
+		"AT-pircher": "provider not confirmed: pircher.at is an electricity supplier without a cable TV page",
+		"AT-vienna": "city name only: the provider cannot be told from the name",
+		"CH-bernupccablecom": "UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable",
+		"CH-cablecom": "UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable",
+		"CH-oberwallisewcom": "provider not found (no website under the name); possibly a Quickline partner in the Upper Valais, not proven",
+		"CH-sionesr": "the Sion network belongs to the netplus group, but no official page with frequencies or a channel list for it was found",
+		"CH-video2000": "provider's website does not answer over https (certificate error); no official page found",
+		"CH-zuerichupccablecom": "UPC Cablecom is now Sunrise; Sunrise's cable support pages (channel list, channel search) answer 'page not found', and its channel list (sunrise.ch/en/internet-tv/channel-list) is for Sunrise TV (box, app), without frequencies and without a word on cable",
+		"CZ-moravianet": "provider not found; no official page",
+		"DE-aggrossschoenauev": "a local antenna association; no website or official page found",
+		"DE-antennengemeinschaftmarbach": "not proven: ERZNET (Erzgebirge, Saxony) serves an 'AG Marbach' (Leubsdorf OT Marbach) and publishes its channel table (from 122 MHz, 6875 kS/s, 256-QAM), but the list in cables.xml (130-466 MHz, 6900 kS/s) is not shown to be that network, and several places are called Marbach",
+		"DE-antennentechnikweserems": "provider not found; no official page",
+		"DE-berlin": "city name only: several providers run cable networks in Berlin",
+		"DE-boschhamburg": "provider not found; no official page",
+		"DE-brandenburghavel": "city name only: the provider cannot be told from the name (RFT kabel serves the town, but that is not proven for this list)",
+		"DE-ewtbreitbandnetz": "provider not found; no official page",
+		"DE-faks": "provider not found; its likely domain is for sale",
+		"DE-jskdresden": "provider not found; no official page",
+		"DE-kabelberlin": "name only: several providers run cable networks in Berlin",
+		"DE-kabelcomrheinhessen": "provider not found; no official page",
+		"DE-kabelnetzguben": "provider not found; no official page",
+		"DE-kmsmuenchen": "provider not found; the frequencies match the Vodafone raster in Munich, but that is no proof",
+		"DE-lehrbaumkabeltv": "no longer active: the domain is reserved without content",
+		"DE-marienfeldmmduisburg": "the former domain now leads to a housing company's multimedia page without frequencies or channel list",
+		"DE-martenstvhamburg": "provider not found; no official page",
+		"DE-muenchen": "city name only: the provider cannot be told from the name",
+		"DE-neftv": "provider not found; its likely domain is for sale",
+		"DE-netzwerksuche": "no provider: a generic 'network search' list",
+		"DE-rksberlin": "provider not found; no official page",
+		"DE-wtcberlin": "provider not found; no official page",
+		"DE-wwzzug": "WWZ is a Swiss provider (Zug); the list is filed under Germany in cables.xml, so it cannot be an entry of CH (wwz.ch sends its channel search help to blizz.ch, whose help pages load by script; no frequencies read)",
+		"DK-aarhusantenneforening": "no official page found (the likely domains belong to other organisations)",
+		"DK-copenhagenafdk": "provider not identified: afdk.dk belongs to another organisation",
+		"DK-odense": "city name only: the provider cannot be told from the name",
+		"DK-stofa": "Stofa is now Norlys; no Norlys page with cable frequencies or a cable channel list found (its cable TV pages give no scan settings)",
+		"FI-elmonet": "provider not found; no official page",
+		"FI-htv": "provider not identified with certainty (possibly the former Helsinki cable company, now DNA); no official page",
+		"FI-jkl": "abbreviation only (Jyväskylä?): the provider cannot be told from the name",
+		"FI-joensuutikka": "provider not found; no official page",
+		"FI-ttv": "abbreviation only: the provider cannot be told from the name",
+		"FI-turku": "city name only: the provider cannot be told from the name",
+		"FI-vaasaoncable": "provider not identified with certainty (an old Vaasa cable brand); no official page",
+		"IE-cablesurfdungarvan": "no longer active: the domain does not resolve",
+		"IL-hot": "hot.net.il answers a script only with a redirect to its home page (robots.txt too); a channel list without frequencies is reported at /heb/tv/channels/hotchannels/, but it could not be read",
+		"LU-ettelbruckace": "no official page: the likely domain is parked",
+		"NL-kabeltex": "Kabeltex (Texel) stopped its TV, internet and telephone services on 1 December 2026; its customers moved to KPN, which offers no DVB-C",
+		"NL-kpnitnstelfortenevoverigeiptvprovidersvi": "KPN's TV signal on the coax output of fibre connections; no official KPN page with frequencies found",
+		"NO-oslocanaldigital": "the cable business of Canal Digital changed hands; the current provider of this list is not proven",
+		"PL-ttv": "provider not identified: ttv.pl is a TV channel, not a cable network",
+		"SE-comhem": "Com Hem is now Tele2; no Tele2 page with cable frequencies or a full channel list found",
+		"SE-gothnet": "no official page with frequencies or a channel list found",
+		"SK-upc": "UPC Slovakia (bought by O2 Slovakia); upc.sk gives no frequencies or channel list to a script"
+	}
+}

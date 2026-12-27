@@ -1,0 +1,242 @@
+name: tests
+# workflow_dispatch: the merge job of receiver-uploads starts it on main after an automatic merge (a merge with the
+# workflow token starts no push workflows), so every receiver merge is tested too.
+# Every pull request (from a fork or from a branch of this repository) is tested by its pull_request run; a push tests
+# main only, so a branch with a pull request is not tested twice. No job is skipped on a pull request: the main ruleset
+# requires unit and lint, and a skipped job counts as a passed check (docs/maintainers/when-public.md).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+# Runs of one branch (pushes and the start after a merge on main) wait for each other: one runs, at most one waits and
+# a newer run replaces the waiting one; a running test is never cancelled. A series of merges is so tested by one run
+# of the newest main. Each pull request has a group of its own.
+concurrency:
+  group: tests-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.ref }}
+  cancel-in-progress: false
+jobs:
+  # The self-hosted runner only when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md). A
+  # pull_request run tests the code of a fork: on the self-hosted runner only while the repository is private
+  # (github.event.repository.private), so a public repository runs it on GitHub's runners whatever the variable says.
+  unit:
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
+    timeout-minutes: 25  # about 15 on a busy self-hosted runner, with the code coverage
+    # actions: read for the artifact coverage-total of main (the comparison of the code coverage)
+    permissions:
+      contents: read
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        # The version of the other workflows, the oldest version the generator and the plugin support (setup-python
+        # has no 3.9 for ubuntu-latest, 26.04, so that one runs on 24.04) and the newest Python release (3.14: a
+        # change of the language shows before an image has it). The same pinned packages.
+        include:
+          - python: "3.12"
+            os: ubuntu-latest
+          - python: "3.9"
+            os: ubuntu-24.04
+          - python: "3.14"
+            os: ubuntu-latest
+    steps:
+      # The full history: scripts/docs/testing_matrix.py --check works out the 🕓 cells of the test overview from it.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+      # A real twisted and a real QR reader for the two kinds of tests that need them, only in the Python 3.12 job.
+      # NEEDS_EXTRA_MODULES below makes those tests fail instead of skip when a module is missing.
+      - name: twisted and opencv for the tests that need them
+        if: matrix.python == '3.12'
+        run: pip install -q --require-hashes -r requirements-tests-extra.txt --only-binary ':all:'
+      # The Lua version of Neutrino, for the tests of its menu and of the checksum without sha256sum.
+      - name: Lua 5.2 for the tests that need it
+        if: matrix.python == '3.12'
+        run: command -v lua5.2 >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q lua5.2; }
+      # One pytest-xdist worker per core, at most TEST_WORKERS (default 6: up to four self-hosted runners share
+      # a host of 24 cores; GitHub's runners have fewer cores and get one worker each). The serial command still works.
+      # Code coverage, only in the Python 3.12 job (coverage 7.18 needs 3.11+): .coveragerc, also of the Python
+      # scripts the tests start as subprocesses (their data goes to COVERAGE_DIR). Information only, no lower bound.
+      - name: generator, receiver tool and checks (also the slow tests)
+        env:
+          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}
+          PYTEST_ADDOPTS: ${{ matrix.python == '3.12' && '--cov --cov-config=.coveragerc --cov-report=json:coverage.json --cov-report=html' || '' }}
+          COVERAGE_DIR: ${{ github.workspace }}
+          NEEDS_EXTRA_MODULES: ${{ matrix.python == '3.12' && '1' || '' }}
+        run: python3 -m pytest -q tests -n auto --maxprocesses "$TEST_WORKERS"
+      # The total of the newest passed main run (artifact coverage-total): a drop of more than 0.5 percentage point is a
+      # warning in the job summary, never a failure. Without it: no comparison.
+      - name: The code coverage of main (to compare with)
+        if: always() && matrix.python == '3.12'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/checks/coverage_baseline.py "$RUNNER_TEMP/coverage-main.json" || true
+      - name: Code coverage in the job summary (information only)
+        if: always() && matrix.python == '3.12'
+        run: python3 scripts/checks/coverage_summary.py coverage.json --baseline "$RUNNER_TEMP/coverage-main.json" >> "$GITHUB_STEP_SUMMARY" || true
+      # Only a main run whose tests passed sets the baseline of the next runs.
+      - name: The total of the code coverage of main
+        if: success() && matrix.python == '3.12' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: python3 scripts/checks/coverage_summary.py coverage.json --save-total coverage-total.json
+      - name: The total of the code coverage as the baseline of the next runs
+        if: success() && matrix.python == '3.12' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: coverage-total
+          path: coverage-total.json
+          retention-days: 90
+      # For the SonarQube Cloud analysis (job sonar): a Cobertura report of the same data with every path relative to the
+      # root of the repository (no rcfile: with the sources of .coveragerc the paths would be relative to each source
+      # folder, and the same file name in two of them is ambiguous), its source ".", so the analysis resolves the files
+      # whatever folder its runner checks out into. One day is enough. Advisory: after the baseline of main, only for the
+      # runs the job sonar analyses (main, a pull request of this repository; never a fork), and a failure here never
+      # fails this required job (continue-on-error). Whether SONAR_TOKEN is set is not checked here: that would put a
+      # secret in a required job; the job sonar skips the analysis without it.
+      - name: The coverage report for SonarQube Cloud
+        id: sonar-coverage
+        if: matrix.python == '3.12' && ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main'))
+        continue-on-error: true
+        run: |
+          python3 -m coverage xml --rcfile=/dev/null --data-file=.coverage -o coverage.xml
+          sed -i "s#<source>$GITHUB_WORKSPACE</source>#<source>.</source>#" coverage.xml
+      - name: The coverage report as an artifact for the analysis
+        if: steps.sonar-coverage.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: coverage-xml
+          path: coverage.xml
+          retention-days: 1
+      - name: The HTML report of the code coverage
+        if: always() && matrix.python == '3.12'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: coverage-html
+          path: coverage-html/
+          if-no-files-found: ignore
+          retention-days: 14
+  # Channel Lists Update Lite (clients/enigma2-lite) runs on Python 2.7 images (VTi, OpenATV 6.x): its tests also run
+  # on Python 2.7 (the unit job runs them on 3.x). No container: the self-hosted runner has no Docker daemon. Ubuntu's
+  # Python 2.7.18 packages (22.04) are unpacked instead, from Launchpad's permanent file store and checked against their
+  # SHA-256 before they run; unittest only, as pytest no longer runs on 2.7.
+  py2:
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Python 2.7
+        env:
+          VERSION: 2.7.18-13ubuntu1.5
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/py27"
+          cd "$RUNNER_TEMP/py27"
+          for p in python2.7-minimal libpython2.7-minimal libpython2.7-stdlib; do
+            curl -fsSL --proto =https --proto-redir =https -o "$p.deb" \
+              "https://launchpad.net/ubuntu/+archive/primary/+files/${p}_${VERSION}_amd64.deb"
+          done
+          sha256sum -c - <<'END'
+          5a8cc3e4ad31e2f5ada7c8be8131a577044a779d4b0c81ba31ae46b76ce758de  python2.7-minimal.deb
+          350c720e95475850b1838e11320de5461c58f8aeafb923b935e9ae54b7731aae  libpython2.7-minimal.deb
+          1098942dda0aabbc0391dff376ae1db98afce223ccb86da0cebdddcb10aa6f69  libpython2.7-stdlib.deb
+          END
+          for d in *.deb; do dpkg-deb -x "$d" root; done
+          PYTHONHOME="$PWD/root/usr" root/usr/bin/python2.7 --version
+      - name: Channel Lists Update Lite on Python 2.7
+        run: |
+          PYTHONHOME="$RUNNER_TEMP/py27/root/usr" "$RUNNER_TEMP/py27/root/usr/bin/python2.7" -m unittest discover -v \
+            -s tests/clients/enigma2-lite -p 'test_lite_plugin*.py'
+  lint:
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'  # pyflakes 4.0.3 among them
+      - name: privacy check (no personal details; docs/maintainers/privacy.md)
+        run: python3 scripts/checks/privacy.py
+      - name: pyflakes on the generator and its scripts
+        run: python3 -m pyflakes dvbgen scripts
+      # Also the code that runs on the receivers (the shared module, the plugin, the lite plugin, TVHeadend)
+      - name: pyflakes on the clients
+        run: python3 -m pyflakes clients/common clients/enigma2 clients/enigma2-lite clients/tvheadend
+      - name: actionlint on the workflows
+        env:
+          VERSION: 1.7.12
+          SHA256: 8aca8db96f1b94770f1b0d72b6dddcb1ebb8123cb3712530b08cc387b349a3d8
+        run: |
+          set -eu
+          curl -fsSL --proto =https -o actionlint.tar.gz \
+            "https://github.com/rhysd/actionlint/releases/download/v$VERSION/actionlint_${VERSION}_linux_amd64.tar.gz"
+          echo "$SHA256  actionlint.tar.gz" | sha256sum -c -
+          tar -xzf actionlint.tar.gz actionlint
+          ./actionlint -color
+      # The shell clients (enigma2 update-only script, Neutrino) and the functions they share (sh + BusyBox); a pinned
+      # shellcheck, as actionlint.
+      - name: shellcheck on the shell clients
+        env:
+          VERSION: 0.11.0
+          SHA256: 8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198
+        run: |
+          set -eu
+          curl -fsSL --proto =https -o shellcheck.tar.xz \
+            "https://github.com/koalaman/shellcheck/releases/download/v$VERSION/shellcheck-v$VERSION.linux.x86_64.tar.xz"
+          echo "$SHA256  shellcheck.tar.xz" | sha256sum -c -
+          tar -xJf shellcheck.tar.xz "shellcheck-v$VERSION/shellcheck"
+          "./shellcheck-v$VERSION/shellcheck" -x clients/neutrino/channel-lists-update-neutrino.sh clients/shell/lists-common.sh \
+            clients/shell/channel-lists-update.sh clients/shell/bundle.sh clients/vdr/channel-lists-update-vdr.sh
+          # The scripts of the workflows (sh; git_read_auth.sh is sourced and has no first line that says so). SC2100 takes
+          # "dtv-c" for a subtraction.
+          "./shellcheck-v$VERSION/shellcheck" -x -s sh -e SC2100 scripts/*/*.sh
+  # SonarQube Cloud (docs/maintainers/code-analysis.md, sonar-project.properties): after the unit tests passed, with
+  # their coverage report. A push or a run by hand on main is analysed as main, a pull request from a branch of this
+  # repository as that pull request (the scanner reads it from the event). Never the code of a fork (no secrets), and
+  # without the secret SONAR_TOKEN no analysis, never a failure. No required check. The token is a credential:
+  # PUBLISH_RUNNER.
+  sonar:
+    needs: unit
+    if: (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main')
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    env:
+      SONAR_CONFIGURED: ${{ secrets.SONAR_TOKEN != '' }}
+    steps:
+      # The full history: SonarQube Cloud works out the new code and the blame from it.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      # Without the report (its advisory steps in the unit job failed) the analysis runs without coverage.
+      - name: The coverage report of the unit job
+        if: env.SONAR_CONFIGURED == 'true'
+        continue-on-error: true
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: coverage-xml
+          path: ${{ runner.temp }}/coverage
+      - name: coverage.xml in the checkout
+        if: env.SONAR_CONFIGURED == 'true'
+        run: if [ -f "$RUNNER_TEMP/coverage/coverage.xml" ]; then mv "$RUNNER_TEMP/coverage/coverage.xml" coverage.xml; fi
+      - name: SonarQube Cloud analysis
+        if: env.SONAR_CONFIGURED == 'true'
+        uses: SonarSource/sonarqube-scan-action@df8fcbf68e4d0aa897a60b23717c13dec6bfe079 # v9.0.0
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      - name: No analysis without the secret
+        if: env.SONAR_CONFIGURED != 'true'
+        run: echo "No SonarQube Cloud analysis in this run (the secret SONAR_TOKEN is not set)."

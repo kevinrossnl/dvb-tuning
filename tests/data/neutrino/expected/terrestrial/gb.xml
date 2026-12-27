@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Neutrino terrestrial.xml (install as /var/tuxbox/config/terrestrial.xml), made from the enigma2 lists of this run
+	File created on Friday, 18th of December 2026 12:00:00 [UTC]
+	Format and values: docs/data/formats/neutrino.md of the main branch
+-->
+<locations>
+	<terrestrial name="Winter Hill (Europe DVB-T/T2)" flags="5">
+		<transponder frequency="474000" bandwidth="0" constellation="3" transmission_mode="1" code_rate_HP="2" code_rate_LP="9" guard_interval="0" hierarchy="0" system="0" />
+		<transponder frequency="490000" bandwidth="0" constellation="5" transmission_mode="6" code_rate_HP="2" code_rate_LP="9" guard_interval="5" hierarchy="4" system="1" plp_id="0" />
+		<transponder frequency="474167" bandwidth="0" constellation="1" transmission_mode="2" code_rate_HP="3" code_rate_LP="6" guard_interval="4" hierarchy="4" system="1" plp_id="2" />
+	</terrestrial>
+</locations>

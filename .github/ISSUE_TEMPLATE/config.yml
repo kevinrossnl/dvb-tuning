@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability
+    url: https://github.com/kevinrossnl/dvb-tuning/security/advisories/new
+    about: Never in a public issue. Report it privately to the maintainers (SECURITY.md).
+  - name: Receiver problem with the plugin? Let the plugin fill in the form
+    url: https://github.com/kevinrossnl/dvb-tuning/blob/main/docs/users/test-and-report.md
+    about: Test and report a problem > Report (BLUE) on the box opens the form "Receiver problem" with the self-test filled in.

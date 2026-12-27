@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "lu-ilr", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Institut Luxembourgeois de Régulation (ILR)", "terms": "© ILR; reproduction for non-commercial purposes when the source is named (ilr.lu/mentions-legales); only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "LU-dudelange", "name": "Dudelange", "centre_frequency": 522000000, "bandwidth": 0, "system": 0}
+ ]}

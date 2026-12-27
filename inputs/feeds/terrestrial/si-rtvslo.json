@@ -1,0 +1,13 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "si-rtvslo", "generated": "2026-12-22", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-22T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: RTV Slovenija (channels); dvbt.uporabi.net and satbroadcasts.com (areas)", "terms": "© RTV Slovenija; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "SI-center", "name": "Slovenija center", "centre_frequency": 522000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-center", "name": "Slovenija center", "centre_frequency": 562000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-center", "name": "Slovenija center", "centre_frequency": 618000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-vzhod", "name": "Slovenija vzhod", "centre_frequency": 522000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-vzhod", "name": "Slovenija vzhod", "centre_frequency": 562000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-vzhod", "name": "Slovenija vzhod", "centre_frequency": 618000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-zahod", "name": "Slovenija zahod", "centre_frequency": 522000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-zahod", "name": "Slovenija zahod", "centre_frequency": 530000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-zahod", "name": "Slovenija zahod", "centre_frequency": 538000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "SI-zahod", "name": "Slovenija zahod", "centre_frequency": 562000000, "bandwidth": 0, "system": 0}
+ ]}

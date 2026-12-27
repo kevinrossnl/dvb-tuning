@@ -1,0 +1,84 @@
+             Technische Programmliste Stadtwerke Engen
+Programmpaket                                             Frequenz Symbol- Modu-    Kanal
+Name                                 Sender Name            Mhz      rate  lation   Name
+                                          NITRO
+                                             ntv
+                                        RTL Bayern
+                                       RTL HB NDS
+                                        RTL HH SH
+                 SD
+                                   RTL Regional NRW
+           up
+                                     RTL Television         330     6900   256QAM   S24
+         ro
+        G
+                                           RTLup
+      TL
+                                         RTLZWEI
+     R
+                                       SUPER RTL
+                                       TOGGO plus
+                                      TOGGO Radio
+                                            VOX
+                                         kabel eins
+                                     kabel eins Doku
+                                        Pro7 MAXX
+                                         ProSieben
+                 SD
+                                           SAT.1
+            up
+                                                            338     6900   256QAM   S25
+         ro
+                                      SAT.1 Bayern
+       tG
+                                        SAT.1 Gold
+     Sa
+                                       SAT.1 NRW
+                                            sixx
+                                           WELT
+                                        Astra Demo
+            en
+                                         DOKUSAT            346     6900   64QAM    S26
+         SD
+         st
+       Er
+                                       volksmusik.tv
+                                        Crime Time
+                                 Deluxe Dance by Kontor
+                                        Deluxe Rap
+                                      DYN Sport Mix
+             SD
+                                       Höhenrausch
+                                                            354     6900   64QAM    S27
+                                         HGTV
+    Schlager SD                                               394     6900   256QAM   S32
+                                    Schlager Deluxe
+                                        1.BuMux
+                                        2.BuMux
+                                                                  618     6900   64QAM    C39
+                            op
+                                            Canal Algerie
+                         sh
+                                          QVC Deutschland
+                       le
+                     Te
+                                          SBN International
+              D D
+                                               3sat HD
+            H S    n
+                   p
+                tue
+                                              KiKA HD             330
+                                                                  626     6900   256QAM   S24
+                                                                                          C40
+            eroi
+          wG
+                                             ZDFinfo HD
+      TLZ
+     R
+                                                  Dlf
+                                              Dlf Kultur
+                         D
+                                              Dlf Nova
+                        H
+                                                                  634     6900   256QAM   C41

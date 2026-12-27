@@ -1,0 +1,26 @@
+{
+ "name": "vusolo4k",
+ "contributor": "kross123",
+ "region": "NL",
+ "positions": [
+  130,
+  192,
+  235,
+  282
+ ],
+ "scanned": "2026-12-22",
+ "tool": "plugin",
+ "format": 2,
+ "version": "1.0",
+ "dishes": [
+  {
+   "size": "85-90",
+   "positions": [
+    130,
+    192,
+    235,
+    282
+   ]
+  }
+ ]
+}

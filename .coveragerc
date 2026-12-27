@@ -1,0 +1,31 @@
+# Code coverage of the unit tests (tests.yml, job unit with Python 3.12; tests/README.md "Coverage").
+# Information only: no lower bound fails the run. Measured: the generator, the shared client code, the plugin logic
+# that runs without enigma2 and the scripts, also when a test starts them as a Python subprocess (patch = subprocess;
+# the data of every process goes to COVERAGE_DIR, the checkout, whatever folder the test runs in).
+[run]
+branch = True
+parallel = True
+patch = subprocess
+data_file = ${COVERAGE_DIR-.}/.coverage
+source =
+    dvbgen
+    clients/common
+    clients/enigma2/plugin/ChannelListsUpdate
+    clients/enigma2-lite/plugin
+    clients/tvheadend
+    scripts
+omit =
+    */__pycache__/*
+    tests/*
+
+[report]
+show_missing = False
+skip_empty = True
+precision = 1
+exclude_also =
+    if __name__ == .__main__.:
+    raise NotImplementedError
+
+[html]
+directory = coverage-html
+title = dvb-tuning unit test coverage

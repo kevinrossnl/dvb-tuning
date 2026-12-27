@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "pl-toya", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Toya", "terms": "no licence stated (© Toya); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "PL-toya", "name": "Toya (start frequency)", "frequency": 362000, "symbol_rate": 6875000, "modulation": 3, "nid": 1}
+ ]}

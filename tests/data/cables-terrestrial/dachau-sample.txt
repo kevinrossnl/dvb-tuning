@@ -1,0 +1,47 @@
+          Technische Daten für Sendersuchlauf:
+              ➢ Symbolrate: 6.900
+              ➢ Modulation: QAM 256
+              ➢ Anbieter: „Andere“ / „Weitere“. Sollte es Probleme bei TV-Geräten der Marke Sony geben, Anbieter „Unity Media“
+                  oder „Tele Columbus“ verwenden
+              ➢ Netz-ID: 11111
+              ➢ Die Frequenzen für einen manuellen Sendersuchlauf entnehmen Sie bitte unserer Senderliste
+          TV – Senderübersicht: frei empfangbare Sender
+          Stand: 15. Dezember 2026
+
+                                      SD      HD                                                  SD               HD
+          Frei empfangbare Sender                    Sprache   Frei empfangbare Sender                                           Sprache
+                                     (MHz)   (MHz)                                               (MHz)            (MHz)
+          1-2-3.tv                   490     370      deu      K-TV                                                386                 deu
+          3sat                               538      deu      Kabel Eins                          442                                 deu
+          Al Jazeera English                 370      eng      Kabel Eins Doku                     370                                 deu
+          ANIXE                      450     546      deu      KiKA                                                538                 deu
+          ARD alpha                          394      deu      krone.tv                            458                                 deu
+          ARD-Test-1                         394      deu      MDR S-Anhalt                                        506                 deu
+                                    (MHz)   (MHz)             Kabel-HD
+          RTLup                     450              deu
+                                                                                                  SD               HD
+          RTPi                      498               por     Kostenpflichtige Sender                                            Sprache
+                                                                                                 (MHz)            (MHz)
+          SAT.1                     442              deu      ProSieben                                            266                 deu
+          SAT.1 Bayern              482              deu      SAT.1                                                266                 deu
+          SAT.1 Gold                442              deu      SAT.1 Gold                                           266                 deu
+          SAT.1 NRW                 482              deu      Kabel Eins                                           266                 deu
+          SBN International         562                       Sixx                                                 266                 deu
+          Sixx                      450              deu      ProSieben MAXX                                       274                 deu
+          Sonnenklar TV             490              deu      Kabel Eins Doku                                      274                 deu
+          TV – Senderübersicht: Alle TV-Sender nach Frequenz
+          Stand: 15. Dezember 2026
+
+            MHz    TV-Sender nach Frequenz   HD / SD   MHz   TV-Sender nach Frequenz                                  HD / SD
+             370   Kabel Eins Doku             SD      450   VOXup                                                          SD
+             370   N24 Doku                    SD      450   ANIXE                                                          SD
+             370   Spirit TV                   SD      458   TOGGO plus                                                     SD
+             370   HSE24 Extra                 HD      458   rfo Regional Fernsehen Oberbayern                              HD
+             370   Al Jazeera English          HD      458   Genius Plus TV                                                 SD
+          Stand: 15. Dezember 2026
+
+          Sender                     Sprache   Sender                                                  Sprache
+          106.4 Top FM                474      Klassik Radio                                              546
+          1LIVE                       394      MDR AKTUELL                                                506
+          1LIVE diGGi                 394      MDR JUMP                                                   506
+          Alpin FM                    562      MDR KLASSIK                                                506

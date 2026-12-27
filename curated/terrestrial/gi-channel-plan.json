@@ -1,0 +1,12 @@
+{
+	"about": "Gibraltar: the television channel of Gibraltar Freeview since 29 September 2020 (announcement in the Gibraltar Chronicle of 24 September 2020), entered by hand (dvbgen/official/parsers/terrestrial_gi_freeview.py). system null: DVB-T or DVB-T2. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"GI\").",
+	"format": 1,
+	"country": "GI",
+	"name": "Gibraltar",
+	"system": null,
+	"checked": "2026-12-23",
+	"sources": {
+		"channel": "https://www.chronicle.gi/gib-freeview-announces-channel-changes/"
+	},
+	"channels": [30]
+}

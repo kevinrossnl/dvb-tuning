@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "dk-aura", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: AURA", "terms": "no licence stated (© AURA); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "DK-aura", "name": "AURA (start frequency)", "frequency": 234000, "symbol_rate": 6875000, "modulation": 5, "nid": 100}
+ ]}

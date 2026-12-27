@@ -1,0 +1,15 @@
+Frequenzliste Quickline TV/Radio: ggs netz ag
+
+Sender-
+          Service-                         Sender-             Frequenz                          Netz:
+Platz                Sender Name                     TS-ID              Modulation Verschlüsselt
+          ID (SID)                         Typ                 [kHz]                             Network-ID (NID) Netz-Name
+mit LCN
+        1       2021 SRF 1 HD              HDTV          621      362000 QAM256     nein         NID=566, ggsnet
+        2       2023 SRF zwei HD           HDTV          621      362000 QAM256     nein
+        3       2030 SRF info HD           HDTV          601      378000 QAM256     nein
+        5       2148 Tele M1 HD            HDTV          602      386000 QAM256     nein
+        6       2112 TeleBärn HD           HDTV          603      402000 QAM256     nein
+      11        2186 3+ Adrenalin HD       HDTV          607      370000 QAM256     nein
+      19        2467 3+ Family HD          HDTV          605      418000 QAM256     nein
+      21        2211 Das Erste HD          HDTV          622      594000 QAM256     nein

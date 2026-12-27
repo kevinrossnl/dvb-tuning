@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "bg-vivacomcable", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "cable", "attribution": "Source: Vivacom", "terms": "no licence stated (© Vivacom); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "BG-vivacom", "name": "Vivacom (start frequency)", "frequency": 183000, "symbol_rate": 6875000, "modulation": 5}
+ ]}

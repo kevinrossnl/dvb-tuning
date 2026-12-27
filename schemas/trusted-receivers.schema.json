@@ -1,0 +1,33 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-trusted-receivers-v1",
+	"title": "The accounts whose scans count fully on their own: curated/trusted-receivers.json",
+	"description": "dvbgen and scripts/results/compare.sh read it.",
+	"x-files": ["curated/trusted-receivers.json"],
+	"type": "object",
+	"required": ["about", "accounts"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"accounts": {
+			"type": "array",
+			"description": "The accounts.",
+			"items": {
+				"type": "object",
+				"description": "An account.",
+				"required": ["id", "login"],
+				"properties": {
+					"id": {
+						"type": "integer",
+						"description": "The id of the GitHub account; it stays when the login changes.",
+						"minimum": 1,
+						"maximum": 9007199254740992
+					},
+					"login": {"type": "string", "minLength": 1, "description": "The login, only to see who it is."}
+				},
+				"additionalProperties": false
+			},
+			"uniqueItems": true
+		}
+	},
+	"additionalProperties": false
+}

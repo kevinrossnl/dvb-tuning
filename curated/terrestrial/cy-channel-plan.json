@@ -1,0 +1,16 @@
+{
+	"about": "Cyprus: the channels of the DVB-T2 platform of the private broadcasters since 1 July 2026, entered by hand (dvbgen/official/parsers/terrestrial_cy_dvbt2.py). Famagusta: the free area. The public broadcaster is not listed apart, so scan_list has every UHF channel for television, first and last. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"CY\").",
+	"format": 1,
+	"country": "CY",
+	"system": "DVB-T2",
+	"checked": "2026-12-23",
+	"sources": {
+		"channels": "https://dialogos.com.cy/tileoptikes-sychnotites-ti-allaxe-apo-simera/",
+		"channels 35 and 48": "https://news.rik.cy/article/2026/6/29/teleoraseis-suntonisteite-stis-sukhnotetes-35-kai-48-tes-tekhnologias-dvb-t2/"
+	},
+	"scan_list": [21, 48],
+	"areas": [
+		{"name": "Cyprus: commercial channels", "channels": [35, 48]},
+		{"name": "Famagusta", "channels": [23, 26]}
+	]
+}

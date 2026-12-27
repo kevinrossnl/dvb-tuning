@@ -1,0 +1,23 @@
+Digitale TV-Senderliste mit Frequenzen
+   Programmname                           Sprache    Frequenz     LCN    Programmbouquet
+   123.live HD                                       754          501    FreeTV
+   13th Street                            ,          738          828    Pay-TV (SKY)
+   13th Street HD (WT)                    ,          754          267    Pay-TV (WT)
+   24H HD (WT)                                       682          730    Pay-TV (WT)
+   3sat HD                                ,,         610          111    FreeTV
+   Al Jazeera English                                634          603    FreeTV
+Stand: 01.12.2026                      Informationen unter www.wilhelm-tel.de              Seite: 1 / 7
+                                                    QAM Symbolrate: 6900 kB
+
+Digitale TV-Senderliste mit Frequenzen
+   Programmname                        Sprache    Frequenz     LCN    Programmbouquet
+   ZDFinfo HD                     ,          610          329    FreeTV
+   Zee Cinema (WT)                           762          648    Pay-TV (WT)
+   Zee TV (WT)                               762          649    Pay-TV (WT)
+
+
+
+
+Stand: 01.12.2026              Informationen unter www.wilhelm-tel.de              Seite: 7 / 7
+                                            QAM Symbolrate: 6900 kB
+

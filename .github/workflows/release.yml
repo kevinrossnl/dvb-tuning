@@ -1,0 +1,89 @@
+name: release
+# A tag vX.Y publishes version X.Y of the receiver plugin as a GitHub release: the .ipk, an .ipk per language pack, channel-lists-update.sh,
+# channel-lists-update-neutrino.tar.gz (the Neutrino client), SHA256SUMS and an opkg feed
+# index (Packages, Packages.gz). The package installs the feed
+#   src/gz channellistsupdate-feed https://github.com/<owner>/<repo>/releases/latest/download
+# so boxes get new versions with opkg update/upgrade (once the repository is public). The .ipk is also published under
+# a name without the version (enigma2-plugin-extensions-channellistsupdate_all.ipk, also checksummed, not in Packages),
+# so the install command of the documentation (releases/latest/download/<that name>) works after every release. The
+# package of Channel Lists Update Lite (clients/enigma2-lite) is published the same way, also checksummed, not in Packages.
+# The tag must match VERSION in
+# clients/common/channel_lists_update.py, be on a commit of main, and docs/plugin/releases.md must have an entry for the version
+# under "Changes".
+on:
+  push:
+    tags: ["v*"]
+permissions: {}
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
+  # that can write or holds a credential follows PUBLISH_RUNNER instead.
+  release:
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 40  # every test (tests.yml, unit: 25), then the packages
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: The tag is on main
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -eu
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main || { echo "tag $TAG is on $GITHUB_SHA, which is not on main: not published"; exit 1; }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+      - name: Tests (all, also the slow check and publish tests)
+        env:
+          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the unit job of tests.yml
+        run: python3 -m pytest -q tests -n auto --maxprocesses "$TEST_WORKERS"
+      - name: Version of the tag and of the plugin
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -eu
+          version=$(python3 clients/enigma2/build_ipk.py --print-version)
+          [ "$TAG" = "v$version" ] || { echo "tag $TAG does not match VERSION $version in clients/common/channel_lists_update.py"; exit 1; }
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+      - name: Package, checksums, opkg index and release notes
+        env:
+          FEED_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          python3 clients/enigma2/build_ipk.py dist --feed-repo "$FEED_REPO" --language-packs
+          python3 scripts/release/opkg_index.py dist dist/*.ipk
+          # the same package under a fixed name for the install command of the documentation (after the index: opkg
+          # sees it once)
+          cp "dist/enigma2-plugin-extensions-channellistsupdate_${VERSION}_all.ipk" dist/enigma2-plugin-extensions-channellistsupdate_all.ipk
+          # Channel Lists Update Lite (Python 2 images), with the version of the tag, also under a fixed name. After the
+          # index: the feed is the one of the full plugin, and its boxes do not need the lite one.
+          python3 clients/enigma2-lite/build_ipk.py dist --version "$VERSION"
+          cp "dist/enigma2-plugin-extensions-channellistsupdate-lite_${VERSION}_all.ipk" dist/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk
+          # the update-only script as one file: lists-common.sh inlined (one download to install on a box)
+          sh clients/shell/bundle.sh > dist/channel-lists-update.sh
+          sh -n dist/channel-lists-update.sh
+          # the Neutrino client: the script, the shared functions it needs, the Lua menu and the cron example, all
+          # unpacked into /var/tuxbox/plugins (docs/users/neutrino.md)
+          tar -czf dist/channel-lists-update-neutrino.tar.gz --owner=0 --group=0 \
+            -C "$PWD/clients/neutrino" channel-lists-update-neutrino.sh channel-lists-update.lua channel-lists-update.cfg \
+            channellistsupdate-neutrino.cron.example -C "$PWD/clients/shell" lists-common.sh
+          (cd dist && sha256sum -- *.ipk channel-lists-update.sh channel-lists-update-neutrino.tar.gz Packages Packages.gz > SHA256SUMS)
+          python3 scripts/release/release_notes.py "$VERSION" > dist/notes.md
+          ls -l dist
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          # --latest: the feed of the boxes, never left to GitHub (the lists have releases too, scripts/results/weekly_release.py)
+          gh release create "$TAG" --repo "$REPO" --latest --title "Channel Lists Update $VERSION" --notes-file dist/notes.md \
+            dist/*.ipk dist/channel-lists-update.sh dist/channel-lists-update-neutrino.tar.gz dist/Packages dist/Packages.gz dist/SHA256SUMS

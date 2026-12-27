@@ -1,0 +1,20 @@
+{
+	"about": "The digital cable channels of Antennengemeinschaft Dittersdorf (Amtsberg, Saxony), entered by hand; docs/sources/cables-notes.md. frequencies: MHz per QAM.",
+	"format": 1,
+	"country": "DE",
+	"name": "Antennengemeinschaft Dittersdorf",
+	"checked": "2026-12-23",
+	"source": {
+		"title": "Kanalbelegungen, 31 March 2026",
+		"url": "https://www.antennengemeinschaft-dittersdorf.de/downloads/2026-03_Kanalbelegungen.pdf"
+	},
+	"symbol_rate": 6875,
+	"frequencies": {
+		"64": [394, 410, 434, 506, 530, 538, 738],
+		"256": [306, 314, 322, 330, 338, 346, 354, 362, 370, 378, 386, 402, 418, 426, 442, 450, 458, 466, 482, 514, 522, 546, 554, 562, 570, 578, 586, 594, 602, 610, 618, 626, 634, 642, 674, 682, 690, 698, 706, 722, 730, 746]
+	},
+	"left_out": {
+		"free": [490, 498, 650, 658, 714],
+		"analogue television or a test camera": [471, 663.25, 826, 855.25]
+	}
+}

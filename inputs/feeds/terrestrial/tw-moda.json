@@ -1,0 +1,9 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "tw-moda", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Ministry of Digital Affairs (MODA), Taiwan", "terms": "a regulation of the ministry, no terms in the document; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 533000000, "bandwidth": 2},
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 545000000, "bandwidth": 2},
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 557000000, "bandwidth": 2},
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 569000000, "bandwidth": 2},
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 581000000, "bandwidth": 2},
+  {"delivery": "terrestrial", "network": "TW-taiwan", "name": "Taiwan", "centre_frequency": 593000000, "bandwidth": 2}
+ ]}

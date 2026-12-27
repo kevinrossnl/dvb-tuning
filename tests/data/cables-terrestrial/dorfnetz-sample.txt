@@ -1,0 +1,11 @@
+DORFNETZ TV-Senderliste mit Frequenzen
+
+Programm                TYP LCN Kanal (MHz)               Programm                    TYP LCN Kanal (MHz)          Programm                 TYP LCN Kanal (MHz)
+Das Erste HD             HD 1 S30 (378)                   Comedy Central               SD 69 CH31 (554)            Rai Gulp                  SD 140 CH39 (618)
+ZDF HD                   HD 2 S30 (378)                   TELEGOLD                     SD 70 S40 (458)             Rai Movie HD              HD 141 CH39 (618)
+ORF1 HD                  HD 3 S39 (450)                   DELUXE MUSIC                 SD 71 CH31 (554)            Rai Premium               SD 142 CH39 (618)
+ORF2W HD                 HD 4 S39 (450)                   Melodie TV                   SD 72 CH32 (562)            Rai Sport HD              HD 143 CH38 (610)
+ORF2V HD                 HD 5 S39 (450)                   Volksmusik.TV                SD 73 CH43 (650)            Rai YoYo                  SD 144 CH35 (586)
+
+  Netzwerk-ID:335 | QAM:QAM256 |Symbolrate:6900
+a.tv HD (AllgäuTV)        HD 202 S40 458

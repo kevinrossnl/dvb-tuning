@@ -1,0 +1,453 @@
+name: receiver-uploads
+# Pull requests from forks that add or update a receiver scan (inputs/receivers/<account>/<receiver>.lamedb5 and
+# .json). "check" fetches exactly the commit of the pull request event (files only) and checks it with
+# scripts/checks/receiver_pr.py from the base branch: no code from the pull request is executed (pull_request_target
+# runs the workflow of the base branch). Outcomes:
+#   pass   -> "merge" turns on GitHub's auto-merge for the pull request (squash, only that commit): GitHub merges it
+#             once the required checks of the main ruleset (unit and lint of tests.yml) passed, at once when it is
+#             already mergeable. A merge with the workflow token starts no push workflows, so the tests and results
+#             workflows on main are started here: by "merge" after a merge at once, else by "start", which runs when the
+#             tests of the pull request end (workflow_run), also when a first-time contributor's runs waited for a
+#             maintainer's approval. No job waits for the tests. A refusal because main moved at that moment ("Base
+#             branch was modified", HTTP 405) is tried again up to 3 times; when the pull request really conflicts
+#             with main (a fork that is behind) it posts one comment that asks for Sync fork and a new upload;
+#   review -> valid, but a maintainer looks first (a scan that drops more than half or adds more than twice its
+#             transponders, changes more than half of them, or is the sixth of its account in 24 hours, the open pull
+#             requests counted too; a new opt-in name; a channel name with a link; transponders on a position without an active object or ITU filing, checked with the derived
+#             position reference of the cache branch when it is there): label "needs-review" and a comment explaining why,
+#             no merge. The first scan of an account is no reason: one account that is not trusted only makes
+#             proposals (docs/how-it-works/);
+#   fail   -> the reasons are posted as a comment, with what the contributor can do about them.
+# After the merge of a scan, also one by a maintainer, "tell" says once that the next run uses it and what it counts for.
+# After review and fail, "stop" turns off the auto-merge of an earlier check of the same pull request.
+# Before pass or review, the generator runs with the scan (scripts/checks/receiver_generate.sh: the code and data of the
+# base branch with the open sources of the GitHub Actions cache of main (only restored here, never saved), and the
+# checks of the results workflow); when it would stop
+# the results, the pull request fails instead of breaking main; without the open sources it could not run, and a
+# maintainer looks first.
+# Accounts younger than 30 days, accounts and receivers in inputs/denylist.json and more than 5 receivers per account
+# are refused. While this repository is not public: allow workflows from fork pull requests in Settings > Actions.
+# "edited" and no branch filter, so that a change of the base (for example to a data branch) starts the workflow
+# again and cancels the running one (concurrency group of the pull request); the check runs only for base main, and the
+# merge job reads the base again right before every merge attempt.
+# runs-on: all jobs can write (comments, labels, the merge), so they follow the repository variable PUBLISH_RUNNER,
+# like the other jobs with write rights, and only while the repository is private (github.event.repository.private):
+# the jobs read files of a fork, so a public repository always runs them on GitHub's runners, whatever the variables
+# say. Never set RUNNER or PUBLISH_RUNNER in a public repository (docs/maintainers/self-hosted-runner.md, "Self-hosted runner"). The check
+# runs no code of the pull request either way (above), and the step that reads its files has no token beyond the
+# one of this job; the generator check runs without it.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited, closed]  # closed: for the job "tell" only
+  workflow_run:  # for the job "start" only
+    workflows: [tests]
+    types: [completed]
+permissions: {}
+concurrency:
+  # A closed pull request has its own group: it never cancels a check or a merge. So has an edit of only the title or
+  # the description (a review bot edits it within a minute): its run checks nothing, so it must not cancel the
+  # check that waits or runs. A change of the base stays in the group of the check and cancels it.
+  group: receiver-uploads-${{ github.event.action == 'closed' && 'closed-' || (github.event.action == 'edited' && !github.event.changes.base) && 'text-' || '' }}${{ github.event.pull_request.number || github.event.workflow_run.id }}
+  cancel-in-progress: true
+jobs:
+  check:
+    # Only pull requests from forks into main; the maintainers' own branches are reviewed by hand. Of the edits only a
+    # change of the base runs the check (not a new title or description).
+    if: >-
+      github.event.pull_request.head.repo.full_name != github.repository &&
+      github.event.pull_request.base.ref == 'main' && github.event.action != 'closed' &&
+      (github.event.action != 'edited' || github.event.changes.base)
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: write
+    outputs:
+      result: ${{ steps.check.outputs.result }}
+      # "transponders" or "transponders and services" (s: lines in the scan), for the subject of the merge
+      what: ${{ steps.check.outputs.what }}
+      # "<account>/<receiver>" of the checked scan (empty unless it passed), for the subject of the merge
+      name: ${{ steps.check.outputs.name }}
+      # the commit of the base branch the check compared with (the merge job refuses when the receiver changed since)
+      base_sha: ${{ steps.check.outputs.base_sha }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.event.pull_request.base.ref }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Fetch the commit of the pull request (files only, nothing is run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          # Blobs up to the size limit of the check only (one limit, from the check itself): a larger file is
+          # refused for its size, read from the tree, and never fetched.
+          filter=$(python3 scripts/checks/receiver_pr.py --print-filter)
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" fetch -q --filter="$filter" \
+            "https://github.com/$REPO.git" "refs/pull/$NUMBER/head"
+          [ "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA" ] || { echo "the pull request changed during the check; it runs again"; exit 1; }
+          git update-ref refs/remotes/pr/head "$HEAD_SHA"
+      - name: Position check data from the cache branch (optional; without it no position is held back)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          # The derived lists (ITU filings, geostationary objects) with their download dates; no downloaded file.
+          if gh api -H "Accept: application/vnd.github.raw" "repos/$REPO/contents/positions/positions-reference.json?ref=cache" \
+              > /tmp/positions-reference.json 2>/dev/null; then
+            echo "position check data found"
+          else
+            rm -f /tmp/positions-reference.json
+            echo "no position check data: positions are not checked"
+          fi
+      - name: Downloaded open sources for the generator check (GitHub Actions cache of main, read only; without it a maintainer looks first)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/open-sources.zip
+          key: open-sources-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: open-sources-
+      - name: Inputs of the generator check (Actions cache, cache and results branches; without the open sources a maintainer looks first)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          mkdir -p /tmp/gen
+          # get PATH REF FILE: a file of a branch of this repository; a missing one is fine, any other error stops.
+          get() {
+            if gh api -H "Accept: application/vnd.github.raw" "repos/$REPO/contents/$1?ref=$2" > "$3" 2> /tmp/gen/err; then
+              echo "$2:$1 found"
+            elif grep -q "HTTP 404" /tmp/gen/err; then
+              rm -f "$3"; echo "$2:$1 not there"
+            else
+              cat /tmp/gen/err; exit 1
+            fi
+          }
+          if [ -f raw-cache/open-sources.zip ]; then cp raw-cache/open-sources.zip /tmp/gen/open-sources.zip; echo "open sources found"; fi
+          # The list of before and its retention state, both of the results branch (dvbgen/layout.py), as in the results run
+          get formats/enigma2/satellites.xml results /tmp/gen/previous.xml
+          get state/satellites-retention.json results /tmp/gen/satellites-retention.json
+          # cables.xml and terrestrial.xml of the results: the frequencies of cable and terrestrial lines are compared
+          # with the lists of their country (a missing file: the check says it could not compare)
+          mkdir -p /tmp/networks
+          # (formats/enigma2/ of the results branch, dvbgen/layout.py)
+          kinds=$(python3 -m dvbgen.deliveries folders --networks)
+          for f in $kinds; do get "formats/enigma2/$f.xml" results "/tmp/networks/$f.xml"; done
+          # the same lists are the previous versions of the deviation check of the generator check
+          for f in $kinds; do [ ! -f "/tmp/networks/$f.xml" ] || cp "/tmp/networks/$f.xml" "/tmp/gen/previous-$f.xml"; done
+          [ ! -f /tmp/positions-reference.json ] || cp /tmp/positions-reference.json /tmp/gen/positions-reference.json
+      - name: Check the receiver files
+        id: check
+        # Values from the pull request only via the environment, never pasted into the script (no injection).
+        env:
+          BASE: ${{ github.event.pull_request.base.ref }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          # The account id stays when a login is renamed or given up: account.json, denylist and trust go by it.
+          AUTHOR_ID: ${{ github.event.pull_request.user.id }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          # Nothing is fetched behind the check's back (a blob left out by the filter stays out).
+          GIT_NO_LAZY_FETCH: "1"
+          # The generator check uses the same repository variables as the results run (tests/workflows/test_workflows.py
+          # keeps the two lists the same): weights and switches of results.yml, step "Combine and report".
+          SETTINGS_WEIGHT_OPENPLI_COMMUNITY: ${{ vars.SETTINGS_WEIGHT_OPENPLI_COMMUNITY || '1.5' }}
+          REMOVE_AFTER_DAYS: ${{ vars.REMOVE_AFTER_DAYS || '3' }}
+          RESULTS_SERVICES: ${{ vars.RESULTS_SERVICES || 'auto' }}
+          RESULTS_CABLE_TERRESTRIAL: ${{ vars.RESULTS_CABLE_TERRESTRIAL || 'auto' }}
+          CABLES_TERRESTRIAL_FEEDS_VOTE: ${{ vars.CABLES_TERRESTRIAL_FEEDS_VOTE || 'off' }}
+          COMPLETE_FEED_MAX_AGE_DAYS: ${{ vars.COMPLETE_FEED_MAX_AGE_DAYS || '45' }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set +e
+          # The log of the generator can hold text of the scan: no line of it is a command for the runner.
+          show_log() {
+            token=$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n'); [ "${#token}" = 32 ] || return
+            echo "::stop-commands::$token"
+            "$@" /tmp/gen/log
+            echo
+            echo "::$token::"
+          }
+          created=$(gh api "users/$AUTHOR" --jq .created_at 2>/dev/null)
+          # The author's pull requests opened before this one and still open count for the receiver limit (a
+          # count that can not be read counts as 0: the limit on main still holds) and for the scans of a day
+          earlier=$(gh pr list --repo "$REPO" --author "$AUTHOR" --state open --limit 200 --json number \
+            --jq "map(select(.number < $NUMBER)) | length" 2>/dev/null)
+          case $earlier in ''|*[!0-9]*) earlier=0 ;; esac
+          python3 scripts/checks/receiver_pr.py --base "origin/$BASE" --head refs/remotes/pr/head --author "$AUTHOR" --author-id "$AUTHOR_ID" \
+            --author-created "$created" --summary /tmp/summary.md --positions /tmp/positions-reference.json --what /tmp/what \
+            --networks /tmp/networks --earlier-open "$earlier" \
+            --name-out /tmp/name
+          code=$?
+          # The base the check saw: the merge job refuses when the receiver's files changed on main since.
+          echo "base_sha=$(git rev-parse "origin/$BASE")" >> "$GITHUB_OUTPUT"
+          # The generator with this scan, as the next results run would use it: code and data of the base branch,
+          # the scan only read; without the token in its environment.
+          name=$(cat /tmp/name 2>/dev/null)
+          if [ "$code" = 0 ] || [ "$code" = 3 ]; then
+            env -u GH_TOKEN sh scripts/checks/receiver_generate.sh "origin/$BASE" refs/remotes/pr/head "$name" /tmp/gen > /tmp/gen/log 2>&1
+            gen=$?
+            case $gen in
+              0) show_log tail -n 3 ;;
+              2) # The run without the scan stops too: main's problem, the pull request waits for a maintainer
+                 show_log cat
+                 code=3
+                 printf 'Receiver check: review needed\n\n- the generator check of the results stops, also without this scan: a problem on main, not caused by this scan; a maintainer looks into it\n' > /tmp/summary.md ;;
+              4) # No open sources in the cache: the scan was not tried
+                 show_log cat
+                 [ "$code" = 3 ] || printf 'Receiver check: review needed\n\n' > /tmp/summary.md
+                 code=3
+                 printf -- '- the generator check could not run (no cached open sources): a maintainer looks at the scan first\n' >> /tmp/summary.md ;;
+              *) show_log cat
+                 code=1
+                 python3 scripts/checks/receiver_pr.py --generator-stops /tmp/gen/error --run "$RUN_URL" --summary /tmp/summary.md ||
+                   printf 'Receiver check failed:\n\n- the generator stops with this scan (%s); a maintainer looks into it\n' "$RUN_URL" > /tmp/summary.md ;;
+            esac
+          fi
+          what=$(cat /tmp/what 2>/dev/null)
+          case "$what" in
+            "transponders and services") echo "what=transponders and services" >> "$GITHUB_OUTPUT" ;;
+            *) echo "what=transponders" >> "$GITHUB_OUTPUT" ;;
+          esac
+          # Only a name of the checked form goes on (account and receiver as the check allows them)
+          if printf '%s' "$name" | grep -Eqx '[A-Za-z0-9-]{1,39}/[a-z0-9][a-z0-9-]{1,31}'; then
+            echo "name=$name" >> "$GITHUB_OUTPUT"
+          fi
+          case $code in
+            0) echo "result=pass" >> "$GITHUB_OUTPUT"; exit 0 ;;
+            3) echo "result=review" >> "$GITHUB_OUTPUT"
+               gh label create needs-review --repo "$REPO" --color FBCA04 --description "A maintainer reviews this pull request" 2>/dev/null
+               gh pr edit "$NUMBER" --repo "$REPO" --add-label needs-review
+               gh pr comment "$NUMBER" --repo "$REPO" --body-file /tmp/summary.md
+               exit 0 ;;
+          esac
+          echo "result=fail" >> "$GITHUB_OUTPUT"
+          [ -s /tmp/summary.md ] || printf 'Receiver check failed:\n\n- internal error in the check (exit code %s); a maintainer looks into it\n' "$code" > /tmp/summary.md
+          gh pr comment "$NUMBER" --repo "$REPO" --body-file /tmp/summary.md
+          exit 1
+  merge:
+    needs: check
+    if: needs.check.outputs.result == 'pass'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    outputs:
+      merged: ${{ steps.merged.outputs.merged }}
+    steps:
+      - name: Squash-merge the pull request
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          WHAT: ${{ needs.check.outputs.what }}
+          NAME: ${{ needs.check.outputs.name }}
+          BASE_SHA: ${{ needs.check.outputs.base_sha }}
+        run: |
+          set -eu
+          # Subject "receiver: <account>/<receiver>: transponders (#N)", or "transponders and services" when the
+          # scan has s: lines (docs/maintainers/commit-subjects.md, "Commit subjects"; scripts/common/commit_subject.py, this job has no
+          # checkout). The name comes from the check job, which checked it (only the author's own folder, one
+          # receiver), also for a pull request that only changes the .json. The body is empty: nothing the
+          # contributor wrote (PR title, description, commit messages, Co-authored-by trailers) goes into main.
+          case "$WHAT" in "transponders and services") ;; *) WHAT=transponders ;; esac
+          [ -n "$NAME" ] || { echo "the check job gave no receiver name; not merged"; exit 1; }
+          # Merges of several pull requests at the same moment: GitHub refuses one with "Base branch was modified"
+          # (HTTP 405) although nothing conflicts. Try again up to 3 times with a growing wait; any
+          # other refusal is final.
+          # The base as it is now, not as it was in the event: never merge into another branch than main.
+          base_is_main() {
+            [ "$(gh api "repos/$REPO/pulls/$NUMBER" --jq .base.ref)" = main ] && return 0
+            echo "the base of the pull request is no longer main; not merged"
+            exit 1
+          }
+          # Two pull requests of the same receiver, or a change of its files on main after the check: the files
+          # on main must still be those the check compared with (the base it saw), else a maintainer looks first.
+          receiver_unchanged() {
+            [ -n "$BASE_SHA" ] || { echo "the check job gave no base; not merged"; exit 1; }
+            files=$(gh api --paginate "repos/$REPO/compare/$BASE_SHA...main?per_page=100" --jq '.files[].filename') || {
+              echo "could not compare main with the base of the check; not merged"; exit 1; }
+            if printf '%s\n' "$files" | grep -qiF "inputs/receivers/$NAME."; then
+              echo "the files of $NAME changed on main since the check; not merged"
+              gh label create needs-review --repo "$REPO" --color FBCA04 --description "A maintainer reviews this pull request" 2>/dev/null || true
+              gh pr edit "$NUMBER" --repo "$REPO" --add-label needs-review
+              gh pr comment "$NUMBER" --repo "$REPO" --body "The files of this receiver changed on main after the check (another pull request of the same receiver was merged): a maintainer looks at it first, or upload the scan again from the receiver."
+              exit 1
+            fi
+          }
+          receiver_unchanged
+          tries=0
+          until base_is_main && gh pr merge "$NUMBER" --repo "$REPO" --auto --squash --match-head-commit "$HEAD_SHA" \
+              --subject "receiver: $NAME: $WHAT (#$NUMBER)" --body "" 2> /tmp/merge.err; do
+            cat /tmp/merge.err >&2
+            tries=$((tries + 1))
+            if [ "$tries" -gt 3 ] || ! grep -qiE 'base branch was modified|HTTP 405' /tmp/merge.err; then
+              # Only a real conflict ("dirty") is the contributor's to solve (the comment below); anything else is not.
+              if [ "$(gh api "repos/$REPO/pulls/$NUMBER" --jq .mergeable_state)" = dirty ]; then
+                echo "conflict=true" >> "$GITHUB_OUTPUT"
+              fi
+              exit 1
+            fi
+            echo "merge refused while main moved; try $tries of 3 again in $((tries * 20)) s"
+            sleep $((tries * 20))
+          done
+      - name: Merged at once, or later
+        # At once when the required checks were ready already. Else GitHub merges when they pass, and the job "start"
+        # below, which runs when the tests of the pull request end, does the next step.
+        id: merged
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -eu
+          merged=$(gh api "repos/$REPO/pulls/$NUMBER" --jq .merged)
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+      - name: Start the tests and results workflows on main
+        if: steps.merged.outputs.merged == 'true'
+        # The merge commit is made with the workflow token, which starts no push workflows: without this the merged
+        # data would not be tested until the next push.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          gh workflow run tests.yml --repo "$REPO" --ref main
+          gh workflow run results.yml --repo "$REPO" --ref main
+      - name: Tell the contributor when the pull request conflicts with main (once)
+        # Only for a real conflict (GitHub reports the pull request as "dirty": the fork is behind and the branch
+        # conflicts with main), not for a merge that failed for another reason. The hidden marker keeps later runs from
+        # posting the same comment again.
+        if: failure() && steps.merge.outcome == 'failure' && steps.merge.outputs.conflict == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -eu
+          marker='<!-- receiver-uploads:not-mergeable -->'
+          if gh api --paginate "repos/$REPO/issues/$NUMBER/comments" --jq '.[].body' | grep -qF "$marker"; then
+            echo "the contributor was already told"; exit 0
+          fi
+          {
+            echo "$marker"
+            echo 'The receiver check passed, but this pull request can not be merged (GitHub reports a conflict, usually because your fork is behind).'
+            echo
+            echo 'Open your fork on github.com, press **Sync fork** and upload again from the receiver (the plugin then makes the branch again), or resolve the conflict in this pull request.'
+          } > /tmp/not-mergeable.md
+          gh pr comment "$NUMBER" --repo "$REPO" --body-file /tmp/not-mergeable.md
+  stop:
+    # A check that does not pass (again) turns off the auto-merge an earlier check of the pull request turned on.
+    needs: check
+    if: "!cancelled() && needs.check.result != 'skipped' && needs.check.outputs.result != 'pass'"
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Turn auto-merge off
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -eu
+          on=$(gh api "repos/$REPO/pulls/$NUMBER" --jq '.state == "open" and .auto_merge != null')
+          [ "$on" = true ] || { echo "auto-merge is not on"; exit 0; }
+          gh pr merge "$NUMBER" --repo "$REPO" --disable-auto
+  start:
+    # The tests of a pull request from a fork ended: when GitHub merges it now (auto-merge), start tests and results on
+    # main. No job waits while the tests run. Nothing of the pull request is read but its state.
+    if: >-
+      github.event_name == 'workflow_run' && github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name != github.repository
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      pull-requests: read
+    outputs:
+      number: ${{ steps.start.outputs.number }}  # of the merged pull request, empty when nothing was merged
+    steps:
+      - name: Start the tests and results workflows on main when the pull request is merged
+        id: start
+        # The merge follows the last required check within seconds; not merged after TRIES x PAUSE seconds (a check
+        # failed) is no error, the daily results run publishes a scan that is merged later.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          HEAD_OWNER: ${{ github.event.workflow_run.head_repository.owner.login }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          TRIES: "6"
+          PAUSE: "10"
+        run: |
+          set -eu
+          tries=0
+          while :; do
+            state=$(gh api -X GET "repos/$REPO/pulls" -f state=all -f base=main -f head="$HEAD_OWNER:$HEAD_BRANCH" --jq '
+              map(select(.head.sha == env.HEAD_SHA)) | if any(.merged_at != null)
+              then "merged \(map(select(.merged_at != null))[0].number)"
+              elif any(.state == "open" and .auto_merge != null) then "waiting" else "none" end')
+            tries=$((tries + 1))
+            if [ "$state" != waiting ] || [ "$tries" -ge "$TRIES" ]; then break; fi
+            sleep "$PAUSE"
+          done
+          case $state in "merged "*) ;; *) echo "nothing was merged ($state)"; exit 0 ;; esac
+          echo "number=${state#merged }" >> "$GITHUB_OUTPUT"
+          gh workflow run tests.yml --repo "$REPO" --ref main
+          gh workflow run results.yml --repo "$REPO" --ref main
+  tell:
+    # After the merge of a scan: one comment that the next run uses it. A job of its own, with the rights of "check" and no
+    # more, so that "start" gets no right to write in pull requests. It runs the code of main and reads of the pull request
+    # only its state, the id of its author and the names of its files; nothing of them is in the comment.
+    # Merged at once ("merge"), after the tests ("start"), or by a maintainer (closed; a merge with the workflow token
+    # starts no such run).
+    needs: [merge, start]
+    if: >-
+      !cancelled() && (needs.merge.outputs.merged == 'true' || needs.start.outputs.number != '' ||
+      (github.event.action == 'closed' && github.event.pull_request.merged && github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.head.repo.full_name != github.repository))
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 5
+    # One at a time for a pull request: the second one sees the comment of the first.
+    concurrency:
+      group: receiver-uploads-tell-${{ github.event.pull_request.number || needs.start.outputs.number }}
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Tell the contributor what happens with the merged scan (once)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.pull_request.number || needs.start.outputs.number }}
+          DOCS: ${{ github.server_url }}/${{ github.repository }}/blob/main/docs/how-it-works/receiver-scans.md#how-scans-count
+        run: |
+          set -eu
+          author=$(gh api "repos/$REPO/pulls/$NUMBER" --jq 'if .merged and .base.ref == "main" then .user.id // "" else "" end')
+          case $author in ''|*[!0-9]*) echo "not merged into main, or the account is gone: nothing to tell"; exit 0 ;; esac
+          # Only a comment of this workflow counts: anyone can write the marker.
+          marker='<!-- receiver-uploads:merged -->'
+          told=$(gh api --paginate "repos/$REPO/issues/$NUMBER/comments" \
+            --jq '.[] | select(.user.login == "github-actions[bot]") | .body')
+          case $told in *"$marker"*) echo "the contributor was already told"; exit 0 ;; esac
+          gh api --paginate "repos/$REPO/pulls/$NUMBER/files" --jq '.[].filename' > /tmp/files
+          python3 scripts/checks/receiver_pr.py --merged /tmp/files --author-id "$author" --docs "$DOCS" --summary /tmp/merged.md
+          [ -s /tmp/merged.md ] || { echo "nothing to tell the author about this pull request"; exit 0; }
+          printf '\n%s\n' "$marker" >> /tmp/merged.md
+          gh pr comment "$NUMBER" --repo "$REPO" --body-file /tmp/merged.md

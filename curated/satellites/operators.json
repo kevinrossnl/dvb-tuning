@@ -1,0 +1,1041 @@
+{
+	"about": "Fleets of the satellite operators that carry TV, for the position check (dvbgen/positions.py). Facts only: satellite name and orbital position in degrees (east positive, west negative). Maintained by hand from the fleet page (fleet_url) of each operator. country (optional): the seat of the operator, ISO 3166-1 alpha-2 (SA, IL, MY), only where it is unambiguous; left out where the seat and the registration differ (Intelsat, Hellas Sat, ABS); shown in curated/satellites/operators.md. checked: the date the list was last compared, null = not yet compared; checked_source: what it was compared with (the fleet page, or a second source where the page shows no positions or cannot be reached). Satellites that are out of service (retired, drifting, broken up) or not launched are left out. uncertain: true = the position is not confirmed (not on the fleet page or in a second source, or the satellite may have moved or be out of service). uncertain_reason: why, a short English text, required with \"uncertain\": true and not allowed without it (\"added from CelesTrak (2026-12-13); not yet compared with the operator's fleet page\", \"possibly out of service: missing from CelesTrak's active objects (date)\"); shown in curated/satellites/operators.md. The weekly proposals set it with every satellite they mark uncertain, never overwrite a reason that still holds and propose a new one (\"Reason changed\") when it no longer does; once a maintainer confirms the position by hand (fleet page or a second source, with checked), they remove uncertain and uncertain_reason together. The weekly proposals also use the fleet pages: an uncertain satellite on its operator's page (or in the maintainers' fleet list of a page that cannot be read automatically) whose CelesTrak object is in place within 0.3 degree of the listed position (whatever its inclination) is proposed as confirmed (uncertain and uncertain_reason removed); otherwise the reason says what the page shows (\"on the fleet page at 19.6E, listed at 19.2E (date)\", \"not on the operator's fleet page (date)\", \"fleet page shows no satellite names (date)\"). inclination and inclination_date (optional, together): the inclination of the orbit in degrees (rounded to 0.01) and the date of the CelesTrak elements it comes from, set by the weekly proposals when it is above 1 degree (updated only when it changes by more than 0.1 degree, removed at 1 degree or less); information only, shown in curated/satellites/operators.md as \"inclined orbit 2.46°\". An inclined orbit is no reason for uncertain: the longitude holds, and operators often let a satellite swing north-south on purpose (inclined-orbit operation) to save fuel; \"out of service\" or drifting (an eccentric orbit, a drift above the limit of the position check, or missing from CelesTrak) still is. aliases (optional): other names of the same satellite, as CelesTrak, the ITU or a fleet page write them (\"Al Yah 1\" with aliases [\"Yahsat 1A\"]); the weekly proposals and the position check link a satellite to the CelesTrak objects by its name and its aliases. The name itself has no second name in brackets. object_prefixes: how CelesTrak names the objects of this operator (for the list of objects without a position and the new objects of the weekly proposals). The weekly satellites-operators workflow (scripts/satellites/operators_update.py) proposes changes from the CelesTrak data in a pull request; it never sets checked. fleet_access: how the fleet page answers automated requests, the known situation for scripts/satellites/check_operators.py (ok; cloudflare or waf: a bot protection blocks them, the page is checked by hand; legacy-tls: the server only speaks old TLS; bad-certificate: the certificate is not trusted; timeout: the page does not answer automated requests in time and is checked by hand; robots: the robots.txt of the site does not allow automated requests (only named search engines), so no workflow fetches the page and the maintainers read it by hand; script: the page is built by scripts, its HTML holds no satellite names, and the weekly workflow reads its visible text with a headless browser); the weekly pull request reports only a difference from it. Only operators whose satellites carry TV that enigma2 receivers can tune are listed: Viasat and Inmarsat (Ka-band broadband, L-band mobile) were left out on 2026-12-13, so their objects are never proposed. scripts/satellites/check_operators.py fetches the fleet pages (with an explicit read-only fallback for legacy-tls; a page with an untrusted certificate is not used) and compares the satellite names on them with the list, for information only.",
+	"operators": [
+		{
+			"name": "SES",
+			"country": "LU",
+			"fleet_url": "https://www.ses.com/network-and-technology/technical-data-and-tools/satellite-orbital-data",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page shows no positions (script-driven); Wikipedia \"List of SES satellites\" and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ASTRA",
+				"SES-",
+				"NSS-"
+			],
+			"satellites": [
+				{
+					"name": "Astra 1KR",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1M",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1N",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 1P",
+					"position": 19.2
+				},
+				{
+					"name": "Astra 2E",
+					"position": 28.5
+				},
+				{
+					"name": "Astra 2F",
+					"position": 28.2
+				},
+				{
+					"name": "Astra 2G",
+					"position": 28.2
+				},
+				{
+					"name": "Astra 3B",
+					"position": 23.5,
+					"inclination": 1.93,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Astra 3C",
+					"aliases": [
+						"Astra 5B"
+					],
+					"position": 23.5
+				},
+				{
+					"name": "Astra 4A",
+					"position": 4.8
+				},
+				{
+					"name": "SES-5",
+					"position": 4.8
+				},
+				{
+					"name": "SES-4",
+					"position": -22.0
+				},
+				{
+					"name": "SES-6",
+					"position": -40.5
+				},
+				{
+					"name": "NSS-12",
+					"position": 57.0
+				},
+				{
+					"name": "SES-8",
+					"position": 95.0
+				},
+				{
+					"name": "SES-12",
+					"position": 95.0
+				},
+				{
+					"name": "SES-9",
+					"position": 108.2
+				},
+				{
+					"name": "SES-10",
+					"position": -67.0
+				},
+				{
+					"name": "SES-14",
+					"position": -47.5
+				},
+				{
+					"name": "SES-17",
+					"position": -67.1
+				},
+				{
+					"name": "NSS-9",
+					"position": -176.9,
+					"inclination": 1.72,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "SES-22",
+					"position": -139.0
+				},
+				{
+					"name": "SES-19",
+					"position": -134.9
+				},
+				{
+					"name": "SES-21",
+					"position": -131.0
+				},
+				{
+					"name": "SES-11",
+					"aliases": [
+						"EchoStar 105"
+					],
+					"position": -105.0
+				},
+				{
+					"name": "SES-20",
+					"position": -103.1
+				},
+				{
+					"name": "SES-18",
+					"position": -103.1
+				},
+				{
+					"name": "SES-3",
+					"position": -103.0,
+					"inclination": 1.78,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "SES-1",
+					"position": -101.0
+				},
+				{
+					"name": "SES-2",
+					"position": -87.0
+				},
+				{
+					"name": "Astra 1L",
+					"position": -24.5,
+					"inclination": 1.78,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "SES-7",
+					"aliases": [
+						"ProtoStar 2"
+					],
+					"position": 108.3
+				}
+			]
+		},
+		{
+			"name": "Intelsat (part of SES since 2025)",
+			"fleet_url": "https://my.intelsat.com/ephemeris/public",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "intelsat.com redirects to SES without a fleet list; Wikipedia \"List of Intelsat satellites\" and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"INTELSAT",
+				"IS-",
+				"GALAXY",
+				"HORIZONS"
+			],
+			"satellites": [
+				{
+					"name": "Intelsat 37e",
+					"position": -18.0
+				},
+				{
+					"name": "Intelsat 35e",
+					"position": -34.5
+				},
+				{
+					"name": "Intelsat 10-02",
+					"aliases": [
+						"IS-1002"
+					],
+					"position": -1.0
+				},
+				{
+					"name": "Intelsat 39",
+					"position": 62.0
+				},
+				{
+					"name": "Intelsat 17",
+					"position": 66.0
+				},
+				{
+					"name": "Intelsat 20",
+					"position": 68.5
+				},
+				{
+					"name": "Intelsat 36",
+					"position": 68.5,
+					"uncertain": true,
+					"uncertain_reason": "on the fleet page (2026-12-17); possibly out of service: not in place at CelesTrak, drifting or in an eccentric orbit (INTELSAT 36 (IS-36), elements 2026-12-17)"
+				},
+				{
+					"name": "Intelsat 901",
+					"position": -27.5,
+					"uncertain": true,
+					"uncertain_reason": "not among CelesTrak's active objects, still in service according to other sources"
+				},
+				{
+					"name": "Intelsat 18",
+					"position": -180.0
+				},
+				{
+					"name": "Galaxy 33",
+					"aliases": [
+						"G-33"
+					],
+					"position": -133.0
+				},
+				{
+					"name": "Galaxy 37",
+					"aliases": [
+						"G-37"
+					],
+					"position": -127.0
+				},
+				{
+					"name": "Galaxy 30",
+					"aliases": [
+						"G-30"
+					],
+					"position": -125.0
+				},
+				{
+					"name": "Galaxy 18",
+					"aliases": [
+						"G-18"
+					],
+					"position": -123.0
+				},
+				{
+					"name": "Galaxy 31",
+					"aliases": [
+						"G-31"
+					],
+					"position": -121.0
+				},
+				{
+					"name": "Galaxy 16",
+					"aliases": [
+						"G-16"
+					],
+					"position": -99.0
+				},
+				{
+					"name": "Galaxy 19",
+					"aliases": [
+						"G-19"
+					],
+					"position": -97.0
+				},
+				{
+					"name": "Galaxy 35",
+					"aliases": [
+						"G-35"
+					],
+					"position": -93.1
+				},
+				{
+					"name": "Galaxy 32",
+					"aliases": [
+						"G-32"
+					],
+					"position": -91.0
+				},
+				{
+					"name": "Intelsat 40e",
+					"position": -91.0
+				},
+				{
+					"name": "Galaxy 36",
+					"aliases": [
+						"G-36"
+					],
+					"position": -89.0
+				},
+				{
+					"name": "Intelsat 21",
+					"position": -58.0
+				},
+				{
+					"name": "Intelsat 34",
+					"position": -55.5
+				},
+				{
+					"name": "Intelsat 23",
+					"position": -53.0
+				},
+				{
+					"name": "Intelsat 14",
+					"position": -45.0
+				},
+				{
+					"name": "Intelsat 32e",
+					"aliases": [
+						"SKYB-1"
+					],
+					"position": -43.2
+				},
+				{
+					"name": "Intelsat 28",
+					"position": -31.7,
+					"inclination": 2.26,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Intelsat 22",
+					"position": 72.1
+				},
+				{
+					"name": "Intelsat 19",
+					"position": 166.0
+				},
+				{
+					"name": "Horizons 3e",
+					"aliases": [
+						"H-3E"
+					],
+					"position": 169.0
+				}
+			]
+		},
+		{
+			"name": "Eutelsat",
+			"country": "FR",
+			"fleet_url": "https://www.eutelsat.com/en/satellites.html",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page shows no positions (coverage map only); CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"EUTELSAT"
+			],
+			"satellites": [
+				{
+					"name": "Eutelsat Hotbird 13F",
+					"position": 13.0
+				},
+				{
+					"name": "Eutelsat Hotbird 13G",
+					"position": 13.0
+				},
+				{
+					"name": "Eutelsat 7B",
+					"position": 16.0
+				},
+				{
+					"name": "Eutelsat 7C",
+					"position": 7.0
+				},
+				{
+					"name": "Eutelsat 9B",
+					"position": 9.0
+				},
+				{
+					"name": "Eutelsat 10B",
+					"position": 10.0
+				},
+				{
+					"name": "Eutelsat 21B",
+					"position": 21.5
+				},
+				{
+					"name": "Eutelsat 33F",
+					"position": 33.0,
+					"inclination": 2.12,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Eutelsat 36D",
+					"position": 36.0
+				},
+				{
+					"name": "Eutelsat 36C",
+					"aliases": [
+						"Express AMU1"
+					],
+					"position": 36.0
+				},
+				{
+					"name": "Eutelsat 7 West A",
+					"position": -7.3
+				},
+				{
+					"name": "Eutelsat 8 West B",
+					"position": -8.0
+				},
+				{
+					"name": "Eutelsat 5 West B",
+					"position": -5.0
+				},
+				{
+					"name": "Eutelsat 70B",
+					"position": 70.5
+				},
+				{
+					"name": "Eutelsat 174A",
+					"position": 174.0,
+					"inclination": 4.67,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Eutelsat 117 West B",
+					"position": -117.0
+				},
+				{
+					"name": "Eutelsat 117 West A",
+					"position": -116.8
+				},
+				{
+					"name": "Eutelsat 115 West B",
+					"position": -114.9
+				},
+				{
+					"name": "Eutelsat 65 West A",
+					"position": -65.2
+				},
+				{
+					"name": "Eutelsat 3B",
+					"position": 3.1
+				},
+				{
+					"name": "Eutelsat 36B",
+					"position": 50.5,
+					"uncertain": true,
+					"uncertain_reason": "added from CelesTrak (2026-12-13); not on the operator's fleet page (2026-12-13)"
+				},
+				{
+					"name": "Eutelsat 53A",
+					"position": 53.0
+				},
+				{
+					"name": "Eutelsat 172B",
+					"position": 172.0
+				}
+			]
+		},
+		{
+			"name": "Hispasat",
+			"country": "ES",
+			"fleet_url": "https://www.hispasat.com/en/satellite-fleet",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"object_prefixes": [
+				"HISPASAT",
+				"AMAZONAS"
+			],
+			"satellites": [
+				{
+					"name": "Hispasat 30W-5",
+					"position": -30.0
+				},
+				{
+					"name": "Hispasat 30W-6",
+					"position": -30.0
+				},
+				{
+					"name": "Hispasat 36W-1",
+					"position": -36.0
+				},
+				{
+					"name": "Hispasat 72W-1",
+					"aliases": [
+						"Amazonas 2"
+					],
+					"position": -72.0,
+					"inclination": 2.27,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Hispasat 74W-1",
+					"aliases": [
+						"Amazonas 4A"
+					],
+					"position": -74.0
+				},
+				{
+					"name": "Amazonas 3",
+					"position": -61.0
+				},
+				{
+					"name": "Amazonas 5",
+					"position": -61.0
+				},
+				{
+					"name": "Amazonas Nexus",
+					"position": -61.0
+				}
+			],
+			"checked_source": "fleet page"
+		},
+		{
+			"name": "Türksat",
+			"country": "TR",
+			"fleet_url": "https://www.turksat.com.tr/en/satellite/satellite-fleet",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page",
+			"object_prefixes": [
+				"TURKSAT"
+			],
+			"satellites": [
+				{
+					"name": "Türksat 3A",
+					"position": 42.0
+				},
+				{
+					"name": "Türksat 4A",
+					"position": 42.0
+				},
+				{
+					"name": "Türksat 5B",
+					"position": 42.0
+				},
+				{
+					"name": "Türksat 6A",
+					"position": 42.0
+				},
+				{
+					"name": "Türksat 5A",
+					"position": 31.0
+				},
+				{
+					"name": "Türksat 4B",
+					"position": 50.0
+				}
+			]
+		},
+		{
+			"name": "Arabsat",
+			"country": "SA",
+			"fleet_url": "https://www.arabsat.com/the-fleet/",
+			"fleet_access": "cloudflare",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page refuses automated requests (403); Wikipedia \"Arabsat\" (fleet of January 2023) and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ARABSAT",
+				"BADR"
+			],
+			"satellites": [
+				{
+					"name": "Badr-4",
+					"position": 34.5,
+					"uncertain": true,
+					"uncertain_reason": "on the fleet page at 26.0E, listed at 34.5E (fleet list, 2026-12-14)",
+					"inclination": 2.46,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Badr-5",
+					"position": 30.5
+				},
+				{
+					"name": "Badr-7",
+					"position": 26.0
+				},
+				{
+					"name": "Badr-8",
+					"position": 26.0
+				},
+				{
+					"name": "Arabsat 5A",
+					"position": 30.5
+				},
+				{
+					"name": "Arabsat 6A",
+					"position": 30.5
+				},
+				{
+					"name": "Arabsat 5C",
+					"position": 20.0
+				}
+			]
+		},
+		{
+			"name": "Nilesat",
+			"country": "EG",
+			"fleet_url": "https://nilesat.org/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page (nilesat.org) names Nilesat 201 and 301 without positions; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"NILESAT"
+			],
+			"satellites": [
+				{
+					"name": "Nilesat 201",
+					"position": -7.0
+				},
+				{
+					"name": "Nilesat 301",
+					"position": -7.0
+				}
+			]
+		},
+		{
+			"name": "Hellas Sat",
+			"fleet_url": "https://www.hellas-sat.net/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page (Hellas Sat 3 and 4 at 39 degrees East) and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"HELLAS"
+			],
+			"satellites": [
+				{
+					"name": "Hellas Sat 3",
+					"position": 39.0
+				},
+				{
+					"name": "Hellas Sat 4",
+					"position": 39.0
+				}
+			]
+		},
+		{
+			"name": "Yahsat",
+			"country": "AE",
+			"fleet_url": "https://www.yahsat.com/",
+			"fleet_access": "timeout",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page times out; Wikipedia \"Yahsat\" and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"AL YAH",
+				"YAHSAT"
+			],
+			"satellites": [
+				{
+					"name": "Al Yah 1",
+					"aliases": [
+						"Yahsat 1A"
+					],
+					"position": 52.5
+				},
+				{
+					"name": "Al Yah 2",
+					"aliases": [
+						"Yahsat 1B"
+					],
+					"position": 47.5
+				}
+			]
+		},
+		{
+			"name": "Space Norway (Telenor Satellite)",
+			"country": "NO",
+			"fleet_url": "https://spacenorway.com/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page names THOR 5, 6 and 7 without positions; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"THOR"
+			],
+			"satellites": [
+				{
+					"name": "Thor 5",
+					"position": -0.8
+				},
+				{
+					"name": "Thor 6",
+					"position": -0.8
+				},
+				{
+					"name": "Thor 7",
+					"position": -0.8
+				}
+			]
+		},
+		{
+			"name": "Spacecom (Amos)",
+			"country": "IL",
+			"fleet_url": "https://amos-spacecom.com/",
+			"fleet_access": "cloudflare",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page refuses automated requests (403); AsiaSat fleet page (AsiaSat 8, formerly leased as Amos 7, back at 105.5 East) and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"AMOS"
+			],
+			"satellites": [
+				{
+					"name": "Amos 3",
+					"position": 78.0
+				},
+				{
+					"name": "Amos 17",
+					"position": 17.0
+				},
+				{
+					"name": "Amos 4",
+					"position": 65.0
+				}
+			]
+		},
+		{
+			"name": "Gazprom Space Systems",
+			"country": "RU",
+			"fleet_url": "https://www.gazprom-spacesystems.ru/en/infrastructure/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page shows no positions; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"YAMAL"
+			],
+			"satellites": [
+				{
+					"name": "Yamal 401",
+					"position": 90.0
+				},
+				{
+					"name": "Yamal 402",
+					"position": 55.0,
+					"inclination": 1.72,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Yamal 601",
+					"position": 49.0
+				},
+				{
+					"name": "Yamal 300K",
+					"position": -177.0
+				}
+			]
+		},
+		{
+			"name": "RSCC",
+			"country": "RU",
+			"fleet_url": "https://eng.rscc.ru/",
+			"fleet_access": "bad-certificate",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page has a certificate problem; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"EXPRESS"
+			],
+			"satellites": [
+				{
+					"name": "Express AM7",
+					"position": 40.0
+				},
+				{
+					"name": "Express AM8",
+					"position": -14.0
+				},
+				{
+					"name": "Express AMU1",
+					"position": 36.0
+				},
+				{
+					"name": "Express AT2",
+					"position": 56.0
+				},
+				{
+					"name": "Express AMU3",
+					"position": 103.0
+				},
+				{
+					"name": "Express AM5",
+					"position": 140.0
+				},
+				{
+					"name": "Express 80",
+					"position": 80.0
+				},
+				{
+					"name": "Express 103",
+					"position": 96.5
+				},
+				{
+					"name": "Express AMU7",
+					"position": 145.0
+				}
+			]
+		},
+		{
+			"name": "Thaicom (Gulf Space Technology since 2026)",
+			"country": "TH",
+			"fleet_url": "https://www.gulfspacetech.com/satellites/satellites",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "the fleet page of Gulf Space Technology (formerly Thaicom, renamed in 2026) names the satellites but shows no positions; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"THAICOM"
+			],
+			"satellites": [
+				{
+					"name": "Thaicom 6",
+					"position": 78.5
+				},
+				{
+					"name": "Thaicom 8",
+					"position": 78.5
+				}
+			]
+		},
+		{
+			"name": "AsiaSat",
+			"country": "HK",
+			"fleet_url": "https://www.asiasat.com/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ASIASAT"
+			],
+			"satellites": [
+				{
+					"name": "AsiaSat 5",
+					"position": 100.5
+				},
+				{
+					"name": "AsiaSat 7",
+					"position": 105.5
+				},
+				{
+					"name": "AsiaSat 9",
+					"position": 122.0
+				},
+				{
+					"name": "AsiaSat 6",
+					"position": 120.0
+				},
+				{
+					"name": "AsiaSat 8",
+					"position": 105.5
+				}
+			]
+		},
+		{
+			"name": "Measat",
+			"country": "MY",
+			"fleet_url": "https://www.measat.com/our-coverage/measat-fleet/",
+			"fleet_access": "robots",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page shows no positions; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"MEASAT"
+			],
+			"satellites": [
+				{
+					"name": "Measat 3a",
+					"position": 160.0
+				},
+				{
+					"name": "Measat 3b",
+					"position": 91.5
+				},
+				{
+					"name": "Measat 3d",
+					"position": 91.5
+				}
+			]
+		},
+		{
+			"name": "ABS",
+			"fleet_url": "https://www.absatellite.com/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ABS-"
+			],
+			"satellites": [
+				{
+					"name": "ABS-2",
+					"position": 75.0
+				},
+				{
+					"name": "ABS-2A",
+					"position": 75.0
+				},
+				{
+					"name": "ABS-3A",
+					"position": -3.0
+				},
+				{
+					"name": "ABS-6",
+					"position": 159.0
+				}
+			]
+		},
+		{
+			"name": "Star One",
+			"country": "BR",
+			"fleet_url": "https://www.starone.com.br/",
+			"fleet_access": "legacy-tls",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page has a certificate problem; CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"STAR ONE"
+			],
+			"satellites": [
+				{
+					"name": "Star One C2",
+					"position": -65.0,
+					"inclination": 1.69,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Star One C4",
+					"position": -70.0
+				},
+				{
+					"name": "Star One D2",
+					"position": -70.0
+				},
+				{
+					"name": "Star One D1",
+					"position": -84.0,
+					"uncertain": true,
+					"uncertain_reason": "added from CelesTrak (2026-12-13); not yet compared with the operator's fleet page"
+				},
+				{
+					"name": "Star One C3",
+					"position": -75.0,
+					"uncertain": true,
+					"uncertain_reason": "added from CelesTrak (2026-12-13); not yet compared with the operator's fleet page"
+				}
+			]
+		},
+		{
+			"name": "Telesat",
+			"country": "CA",
+			"fleet_url": "https://www.telesat.com/geo-satellites/",
+			"fleet_access": "ok",
+			"checked": "2026-12-13",
+			"checked_source": "fleet page (GEO satellites table) and CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ANIK",
+				"NIMIQ",
+				"TELSTAR"
+			],
+			"satellites": [
+				{
+					"name": "Telstar 11N",
+					"position": -37.5
+				},
+				{
+					"name": "Telstar 12 Vantage",
+					"position": -15.0
+				},
+				{
+					"name": "Telstar 19 Vantage",
+					"position": -63.0
+				},
+				{
+					"name": "Anik F1R",
+					"position": -107.3,
+					"inclination": 4.77,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Anik F2",
+					"position": -111.1,
+					"inclination": 3.74,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Anik F3",
+					"position": -118.7,
+					"inclination": 1.66,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "Anik G1",
+					"position": -107.3
+				},
+				{
+					"name": "Nimiq 6",
+					"position": -91.1
+				},
+				{
+					"name": "Nimiq 5",
+					"position": -72.7
+				},
+				{
+					"name": "Telstar 18 Vantage",
+					"position": 138.0
+				}
+			]
+		},
+		{
+			"name": "EchoStar",
+			"country": "US",
+			"fleet_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415404&type=10-Q&dateb=&owner=include&count=40",
+			"fleet_access": "sec",
+			"checked": "2026-12-13",
+			"checked_source": "Form 10-Q of EchoStar Corporation at the SEC for the quarter ended 2026-09-30 (satellite table of the Pay-TV segment, inputs/fleets/echostar.json); CelesTrak GP data of the active geosynchronous objects, 2026-12-13 (sub-satellite longitude)",
+			"object_prefixes": [
+				"ECHOSTAR"
+			],
+			"satellites": [
+				{
+					"name": "EchoStar 11",
+					"position": -110.0,
+					"inclination": 1.46,
+					"inclination_date": "2026-12-13"
+				},
+				{
+					"name": "EchoStar 14",
+					"position": -119.0
+				},
+				{
+					"name": "EchoStar 15",
+					"position": -118.8
+				},
+				{
+					"name": "EchoStar 25",
+					"position": -110.0
+				},
+				{
+					"name": "EchoStar 23",
+					"position": -109.9
+				},
+				{
+					"name": "EchoStar 16",
+					"position": -61.5
+				},
+				{
+					"name": "EchoStar 18",
+					"position": -61.4
+				}
+			]
+		}
+	]
+}

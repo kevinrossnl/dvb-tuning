@@ -1,0 +1,34 @@
+Kanavaniput & taajuudet Kaapeli-TV
+Kanavanippu 1
+101       Yle TV1 HD
+
+Kanavanippujen taajuudet alueilla
+
+Forssa, Urjala, Tammela, Humppila, Jokioinen
+  Mux     Taajuus    Symbolinop.   Modulaatio
+  01      298 MHz     6.875 MBd     128 Qam
+  02      306 MHz     6.875 MBd     128 Qam
+  03      314 MHz     6.875 MBd     128 Qam
+  04      322 MHz     6.875 MBd     128 Qam
+Kaarinan keskusta, Salo, Somero, Perniö, Paattinen, Paimio, Piikkiö, Marttila,
+Aura kirkonkylä, Koski TL, Tarvasjoki
+  Mux     Taajuus    Symbolinop.   Modulaatio
+  01      170 MHz     6.875 MBd     128 Qam
+  02      370 MHz     6.875 MBd     128 Qam
+  03      362 MHz     6.875 MBd     128 Qam
+
+                                     5
+
+
+
+
+Lohja, Mustio, Vihti, Karkkila
+Loimaa, Pöytyä, Lieto, Säkylä, Yläne, Alastaro, Oripää,
+Ypäjä, Aura taajamat, Auranlaakso, Jäkärlä, Littoinen, Kyrö
+   Mux     Taajuus    Symbolinop.   Modulaatio
+   01      234 MHZ     6.875 MBd     128 Qam
+   02      242 MHz     6.875 MBd     128 Qam
+   03      250 MHz     6.875 MBd     128 Qam
+   04      258 MHz     6.875 MBd     128 Qam
+
+Paikalliset sisällöt

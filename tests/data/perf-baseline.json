@@ -1,0 +1,61 @@
+{
+ "about": "Counts of scripts/checks/perf_budget.py on the fixed basis per Python minor version (the CI runs 3.9 and 3.12): opcodes and tracemalloc_peak_kb of one check per list. Lower them when a change makes the check cheaper; raise them only in the commit of a deliberate change, with its reason (docs/maintainers/performance.md).",
+ "python": {
+  "3.10": {
+   "cables": {
+    "opcodes": 3781327,
+    "tracemalloc_peak_kb": 9304
+   },
+   "satellites": {
+    "opcodes": 1564075,
+    "tracemalloc_peak_kb": 5683
+   },
+   "terrestrial": {
+    "opcodes": 6554833,
+    "tracemalloc_peak_kb": 14702
+   }
+  },
+  "3.12": {
+   "cables": {
+    "opcodes": 3666999,
+    "tracemalloc_peak_kb": 8513
+   },
+   "satellites": {
+    "opcodes": 1540955,
+    "tracemalloc_peak_kb": 5683
+   },
+   "terrestrial": {
+    "opcodes": 6360838,
+    "tracemalloc_peak_kb": 13621
+   }
+  },
+  "3.14": {
+   "cables": {
+    "opcodes": 4019931,
+    "tracemalloc_peak_kb": 8068
+   },
+   "satellites": {
+    "opcodes": 1683050,
+    "tracemalloc_peak_kb": 5683
+   },
+   "terrestrial": {
+    "opcodes": 6820854,
+    "tracemalloc_peak_kb": 12597
+   }
+  },
+  "3.9": {
+   "cables": {
+    "opcodes": 3770971,
+    "tracemalloc_peak_kb": 9304
+   },
+   "satellites": {
+    "opcodes": 1533664,
+    "tracemalloc_peak_kb": 5683
+   },
+   "terrestrial": {
+    "opcodes": 6540430,
+    "tracemalloc_peak_kb": 14702
+   }
+  }
+ }
+}

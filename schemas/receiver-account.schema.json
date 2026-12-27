@@ -1,0 +1,14 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-receiver-account-v1",
+	"title": "The account of a folder with receiver scans: inputs/receivers/<account>/account.json",
+	"description": "scripts/checks/receiver_pr.py decides.",
+	"x-files": ["inputs/receivers/*/account.json"],
+	"type": "object",
+	"required": ["id", "login"],
+	"properties": {
+		"id": {"type": "integer", "description": "The id of the GitHub account; it stays when the login changes.", "minimum": 1, "maximum": 9007199254740992},
+		"login": {"type": "string", "minLength": 1, "description": "The login of the account."}
+	},
+	"additionalProperties": false
+}

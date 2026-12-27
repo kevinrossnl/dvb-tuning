@@ -1,0 +1,13 @@
+{
+	"about": "Receiver accounts whose scans keep the full weight of the receiver group (3) on their own, also when no other account reports the same (docs/how-it-works/receiver-scans.md, \"Receiver scans\"). Only a maintainer changes this file: the receiver-uploads check refuses every file outside inputs/receivers/. The scans of any other account count by the number of accounts that agree (1, 2 or 3 or more: a third, two thirds or all of the group weight), and one such account alone changes nothing in satellites.xml: what it reports otherwise is listed under \"Proposals from receivers\" in the report. By GitHub account id (a login can be renamed, or taken by someone else after it was freed; an id stays); the login only shows who it is. A receiver folder has its id in inputs/receivers/<folder>/account.json, which the pull request check compares with the author.",
+	"accounts": [
+		{
+			"id": 116282141,
+			"login": "kevinrossnl"
+		},
+		{
+			"id": 70844789,
+			"login": "kross123"
+		}
+	]
+}

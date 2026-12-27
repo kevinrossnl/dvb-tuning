@@ -1,0 +1,3670 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Přispívat hledáním – krok 2 ze 2: propojit s GitHubem"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Naskenujte kód telefonem nebo otevřete %(url)s\n"
+"2. Přihlaste se na GitHub (nebo si zdarma založte účet) a zadejte kód "
+"nahoře.\n"
+"3. Stiskněte Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Proč? Vaše hledání se do projektu dostanou jako návrh pod vaším "
+"jménem. Proto musí přijímač umět za vás vytvořit kopii (fork) a návrh."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Poznámka: GitHub dává tomuto propojení právo zápisu do všech vašich "
+"veřejných repozitářů. Kdykoli ho můžete zrušit: github.com > Settings "
+"> Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Pozor: GitHub dává tomuto propojení právo zápisu do všech vašich "
+"veřejných repozitářů, i do jejich souborů workflow (aby byl fork "
+"aktuální). Zrušit to můžete kdykoli: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Nový satellites.xml se velmi liší od toho, který teď používáte "
+"(%(new)d místo %(old)d transpondérů). Může jít o chybu v seznamu "
+"projektu. Přesto nainstalovat? Vždy se můžete vrátit pomocí "
+"'%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Běží naplánovaná úloha; zkuste to později."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Probíhá nahrávání pořadu; zkuste to po jeho skončení."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Zavřít"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Nastavit z telefonu"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Naskenujte kód telefonem (ve stejné síti jako přijímač) nebo otevřete "
+"tuto adresu:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Vyplňte tam nastavení a stiskněte Uložit. Odkaz funguje, dokud je "
+"tato obrazovka otevřená, nejvýše 10 minut."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Odkaz funguje pro jeden telefon a jedno uložení."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Stahování satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Vrátit předchozí satellites.xml?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 načítá satellites.xml při startu GUI. Restartovat GUI nyní?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Odstranit přístupový token z tohoto přijímače? Nahrávání se zastaví, "
+"dokud nezadáte nový. Pokud mohl uniknout, zrušte ho i na GitHubu."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Token byl odstraněn."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Testování spojení ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Nahrávání ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Spustit nyní úplné hledání vybraných satelitů? Aktuální program se "
+"zastaví. Seznam kanálů se nejprve zálohuje a po hledání obnoví; může "
+"to trvat mnoho minut."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Zkontrolovat nyní transpondéry vybraných satelitů? Aktuální program "
+"se během kontroly zastaví; seznam kanálů se nezmění."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Propojit s GitHubem"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Token na TV"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Token přes telefon"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Nový %(file)s se velmi liší od toho, který teď používáte (%(new)d "
+"místo %(old)d transpondérů). Může jít o chybu v seznamu projektu. "
+"Přesto nainstalovat? Vždy se můžete vrátit pomocí '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Nový satellites.xml se velmi liší od toho, který teď používáte (chybí "
+"%(missing)d z %(total)d pozic). Může jít o chybu v seznamu projektu. "
+"Přesto nainstalovat? Vždy se můžete vrátit pomocí '%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Nahrát seznam kanálů přijímače (%(count)d transpondérů na "
+"%(positions)s) jako přijímač %(name)s?\n"
+"\n"
+"Bude veřejný v pull requestu do %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Novinky"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "ano"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Probíhá autotest ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Verze pluginu: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Nahlásit problém"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Naskenujte kód telefonem. Stránka zobrazí zprávu s tlačítkem, kterým "
+"s ní otevřete issue na GitHubu (je potřeba účet GitHub), a tlačítkem "
+"pro její zkopírování. Zpráva neobsahuje token, IP adresy ani sériová "
+"čísla."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Naskenujte kód a otevřete nový problém na GitHubu s krátkým shrnutím "
+"(je potřeba účet GitHub). Vložte do problému celé hlášení ze stránky "
+"pluginu v telefonu (Otestovat a nahlásit problém). Neobsahuje token, "
+"IP adresy, názvy hostitelů ani sériová čísla."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Nespuštěno: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif žádá uživatelské jméno a heslo přijímače."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Nastavení uloženo z telefonu (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Nepropojeno: přispívání zůstává vypnuté."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Propojit znovu"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Odebrat propojení tohoto přijímače"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Obnovit"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Ano"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Ne"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Zpět"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Uložit změny?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Nastavení uloženo z telefonu (převzato)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr ""
+"Odstranit satellites.xml projektu, aby se znovu použil soubor "
+"přijímače?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Vrátit předchozí %(file)s?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 čte %(files)s při startu GUI. Restartovat GUI nyní?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Stránka nastavení potřebuje OpenWebif, který na tomto přijímači není "
+"nainstalován nebo neběží."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Nový %(file)s se velmi liší od toho, který teď používáte (chybí "
+"%(missing)d z %(total)d sítí). Může jít o chybu v seznamu projektu. "
+"Přesto nainstalovat? Vždy se můžete vrátit pomocí '%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Kanály: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr "Také data kabelové nebo pozemní TV: ukazují přibližně, kde bydlíte."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Nahrát poslední hledání (%(when)s: %(count)d transpondérů na "
+"%(positions)s) jako přijímač %(name)s?\n"
+"\n"
+"Bude veřejné v pull requestu do %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "ne"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "neznámé"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Pro tunery nejsou nastaveny žádné satelity."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Test ladění: která pozice?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Ladění %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Vše v pořádku (%(count)d kontrol)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Přijímač: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Image: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Tunery: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr "Použít tyto změny provedené na webové stránce Channel Lists Update?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Čekání na telefon ... (zbývá %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Neuloženo: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Nastavení bylo mezitím změněno na stránce pro telefon. Přesto uložit "
+"hodnoty z této obrazovky?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Nastavení bylo mezitím změněno na stránce telefonu. ZELENÉ se zeptá, "
+"než je přepíše."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "Odstranit %(file)s projektu, aby se znovu použil soubor přijímače?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Tento image neumí hledat; nahrání lamedb5 a aktualizace "
+"satellites.xml přesto fungují."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Žádné naplánované hledání"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Čekání na GitHub ... (zbývá %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Žádost o kód od GitHubu ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "nebyly nalezeny žádné tunery"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "v satellites.xml nejsou žádné transpondéry pro %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Autotest po aktualizaci našel problém."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request z mého forku"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (jen správce repozitáře)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Další naplánované hledání: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Přihlášení přes GitHub: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Test ladění (ŽLUTÉ) naladí až %(count)d transpondérů jedné pozice, "
+"jen na volném tuneru."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Chyba: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Přihlášen: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Přihlášení zrušeno."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "motor"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "tuner nelze přečíst: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "SELHALO: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Autotest selhal: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Tuner %(tuner)s: %(old)s byl rozdělen na několik regionů. Který "
+"používáte?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Nevybírat; použít %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Udržuje satellites.xml, cables.xml a terrestrial.xml aktuální"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Udržuje satellites.xml, cables.xml a terrestrial.xml aktuální; "
+"volitelně přispívá tím, co tento přijímač najde"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Dohnat zmeškaný čas"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Vždy"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "jen do %(minutes)d min"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Vlastní nastavení (viz soubor nastavení)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Vítejte! Má tento plugin udržovat seznamy vašeho přijímače aktuální?\n"
+"\n"
+"Jde o seznam satelitů a frekvencí, který používá vyhledávání kanálů "
+"(satellites.xml).\n"
+"• Jednou týdně, když je přijímač v pohotovosti. Televize zůstane "
+"vypnutá.\n"
+"• Vaše kanály a oblíbené zůstanou, jak jsou.\n"
+"• Vždy se můžete vrátit k seznamu, který patřil k vašemu přístroji."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Nastavení se nepodařilo načíst. Plugin nyní používá výchozí "
+"nastavení.\n"
+"\n"
+"Starý soubor byl zachován: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Ano, udržovat aktuální"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Ne, teď ne"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Přihlášení přes GitHub zatím není k dispozici. Použijte přístupový "
+"token: fine-grained token jen pro váš fork (viz uživatelská příručka)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Kontrola %(position)s: %(done)d z %(total)d transpondérů, přijato "
+"%(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Úplné ladění %(position)s: zatím nalezeno kanálů: %(services)d."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Zbývá nejvýše %(minutes)d min."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Zavřením této obrazovky se ladění zastaví."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "Tyto texty jsou strojový překlad; vylepšení jsou vítána na GitHubu."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Přístupový token nastaven"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Zatím nepropojeno s GitHubem: přihlaste se přes GitHub, nebo vložte "
+"přístupový token."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Přihlásit se přes GitHub kódem/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Jen pro veřejné repozitáře: GitHub dává přihlášení právo zápisu do "
+"vašich veřejných repozitářů."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Nebo vložte přístupový token"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Klasický token: scope public_repo (repo pro soukromý repozitář), plus "
+"workflow pro automatickou aktualizaci vašeho forku. Nebo token "
+"fine-grained jen pro váš fork: Contents a Pull requests pro čtení i "
+"zápis."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Příspěvky jdou jako pull request z vašeho forku."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Vyplní se automaticky po propojení; potřeba jen, když je váš fork pod "
+"jiným účtem."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Větev komunitního repozitáře, která přijímá vaše pull requesty; "
+"ponechte."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Větev, do které se zapisuje přímo; jen pro správce repozitáře."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Propojeno jako %(login)s přihlášením"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Propojeno jako %(login)s přístupovým tokenem"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Propojeno přihlášením"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• a pošle výsledek do projektu jako návrh pod vaším jménem.\n"
+"Veřejné: vaše jméno na GitHubu, název a země přijímače, velikosti "
+"parabol, přijaté transpondéry a jejich signál.\n"
+"Nikdy: co sledujete, nahrávky, oblíbené, vaše IP adresa."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Veřejné také: číslo vašeho účtu na GitHubu a název tuneru."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "Veřejné je i to, co poskytovatelé o těchto transpondérech vysílají."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Zkusí i frekvence, které poskytovatelé oznamují a které v seznamu "
+"ještě nejsou."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"zkusí i frekvence, které poskytovatelé oznamují a které v seznamu "
+"ještě nejsou"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Pro vývojáře: měňte jen, pokud víte, co děláte"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Posílat i kanály"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Automaticky aktualizovat můj fork"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Zap.: plugin sám udržuje váš fork aktuální (s právem \"workflow\", o "
+"které žádá propojení). Vyp.: když fork zaostává, plugin vás jednou "
+"požádá stisknout Sync fork na github.com."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"„Aktualizovat můj fork automaticky“ je zapnuto. GitHub k tomu musí "
+"tomuto přijímači dát oprávnění \"workflow\": propojit znovu nyní?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"přihlaste se znovu přes GitHub (nebo dejte tokenu oprávnění "
+"\"workflow\"), aby plugin mohl aktualizovat váš fork"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Neodesláno: tvůj fork je pozadu. Projekt změnil něco ve svých "
+"automatických kontrolách. Tvou kopii (fork) na GitHubu je proto třeba "
+"jednou aktualizovat. To přijímač teď nesmí udělat sám."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Udělám to sám"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Od teď automaticky"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Později"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Otevři svůj fork na GitHubu (naskenuj kód):\n"
+"%(url)s\n"
+"Stiskni tam \"Sync fork\".\n"
+"Pak stiskni OK: Zkusit znovu."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Zkusit znovu"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Tvůj přístupový token nesmí aktualizovat tvůj fork: chybí mu "
+"oprávnění \"workflow\" (klasický token: zaškrtni workflow; fine-grained "
+"token: Workflows, čtení a zápis). Vytvoř na github.com token s ním a "
+"pošli ho přes telefon."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "tvůj fork na GitHubu je pozadu; stiskni tam \"Sync fork\""
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Otevřít tvůj fork na GitHubu"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Nový přístupový token (s oprávněním \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Stiskni tam \"Sync fork\". Přijímač odešle sken znovu při dalším "
+"plánovaném skenu, nebo hned tlačítkem Odeslat nyní na televizoru. Aby "
+"se to dělo automaticky: zapni v části Pokročilé \"Automaticky "
+"aktualizovat můj fork\" a propoj znovu."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Kabel a pozemní (volitelné)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Ve výchozím stavu vypnuto. Poskytovatel a region ukazují přibližně, "
+"kde bydlíte, a stanou se veřejnými; obec se neposílá."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"prázdné = nejčastější poskytovatel kanálů; nejvýše úroveň regionu, "
+"žádná obec"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Posílat i kanály (názvy a ID) nahraných transpondérů; nic o samotném "
+"přijímači."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"S tímto typem hledání se z kabelu ani antény nic neposílá: úplné "
+"hledání prochází jen satelity."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Rozumím tomu a chci data sdílet"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Země"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Parabola %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Motorová parabola %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Vyberte"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "více než 120 cm"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Nevím"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Povinné: velikost této paraboly (\"Nevím\" je také v pořádku). Posílá "
+"se s hledáním, aby šlo hodnoty signálu přijímačů porovnat."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr "Vyberte velikost každé paraboly: hledání se nahrají, až bude vybrána."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Paraboly"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Parabola %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "Paraboly: %(count)d"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "Na které parabole je který satelit"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Velikost každé paraboly. Povinné; \"Nevím\" je také v pořádku."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Satelity se stejným číslem jsou na stejné parabole. Změňte to, když "
+"přijímač odhadl špatně."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(vyberte zemi)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr "Vyberte zemi přijímače: skeny se nahrají až po jejím výběru."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Obnovit předchozí satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Znovu použít seznam přijímače"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Aktualizovat také %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Obnovit předchozí %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Znovu použít %(file)s přijímače"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Vrátit vlastní %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Vrátit vlastní %(file)s (ten z doby před první aktualizací)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr "Váš vlastní %(file)s je zpět; použije se po restartu rozhraní"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Propojeno přihlášením přes GitHub. Stiskněte OK pro nové propojení "
+"nebo odebrání propojení tohoto přijímače."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Propojeno přístupovým tokenem. Stiskněte OK pro nové propojení nebo "
+"odebrání propojení tohoto přijímače."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Zatím nepropojeno: stiskněte OK a propojte tento přijímač se svým "
+"účtem GitHub."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Zapnout: nejdřív uvidíte přesně, co se stane a co bude veřejné, pak "
+"propojíte svůj účet GitHub (jednou)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "Vypnutí zastaví hledání a odesílání; propojení zůstane uložené."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Token se nikdy nezobrazuje, jen tečky. Zadejte ho číselnými tlačítky "
+"nebo USB klávesnicí; snazší: Token přes telefon."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "Den v týdnu, kdy se to provede."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr "Začne přibližně v tuto dobu, jen když je přijímač v pohotovosti."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Hlásit problémy"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"neúplné: nebyly prohledány všechny pozice; poslední úplné hledání "
+"zůstává"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d transpondérů se zachytí jen s malou rezervou nad potřebným "
+"signálem. Přesnější nasměrování paraboly (nebo větší parabola) pomůže "
+"nejdřív jim:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "a dalších %(count)d"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Výchozí pro tento přijímač: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Všechny satelity"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Moje pozice"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Viditelný oblouk %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Země v %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Návrh: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Všechny země"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Vybrané země"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Pohraničí"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr "U hranic? Zvolte \"Vybrané země\" a zaškrtněte také %(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "nenalezena žádná země"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Vyhledávací seznamy kabelu"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Krátký (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Rozšířený (všechny seznamy)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Zatím všechny seznamy"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Každý %(day)s kolem %(time)s, v pohotovosti:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Každý den kolem %(time)s, v pohotovosti:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Jen když to spustíte sami:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "přijímač zkontroluje známé transpondéry (asi %(minutes)d min)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "přijímač prohledá satelity úplně (až 45 min)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "přijímač vezme svůj seznam kanálů (bez hledání)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Sdílet kabelové transpondéry a kanály"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Sdílet pozemní transpondéry a kanály"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Kabelový poskytovatel"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Pozemní region nebo poskytovatel"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Po každé aktualizaci plugin spustí autotest. Pokud najde chybu, "
+"přijímač jednou zobrazí hlášení s QR kódem, abyste mohli sami založit "
+"issue na GitHubu. Nic se neodesílá automaticky."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Udržuje seznam satelitů (a kabelový nebo anténní seznam, máte-li "
+"takový tuner) aktuální. Účet není potřeba."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Pomozte zlepšit seznam pro všechny: přijímač posílá do projektu "
+"transpondéry, které přijímá. Potřebujete bezplatný účet GitHub."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Zkontrolujte, že vše funguje, nebo vytvořte zprávu k nahlášení."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Nastavení, která skoro nikdy nepotřebujete."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"V pohotovosti přijímač hledá nový seznam. Pak se restartuje jen "
+"software přístroje; televize zůstane vypnutá. Zvolte Ne automaticky, "
+"chcete-li vše dělat sami."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Byl-li přijímač v plánovaný čas vypnutý nebo zaneprázdněný, "
+"aktualizace nebo hledání se doženou později. Zvolte, jak dlouho po "
+"čase je to ještě povoleno."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Vraťte se k předchozímu seznamu projektu nebo k seznamu, který patřil "
+"k vašemu přístroji."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Přijímač hledá sám přibližně ve zvolenou dobu, jen v pohotovosti. Ne "
+"automaticky: jen když stisknete Hledat nyní."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Po aktualizaci v pohotovosti televizor jednou, na deset sekund po "
+"zapnutí přijímače, ukáže, co se změnilo u vašich satelitů a regionů. "
+"Když se pro vás nic nezměnilo, nic se nezobrazí."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Odkud soubor v repozitáři pochází; nechte tak."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Zobrazí QR kód; vyplňte nastavení v telefonu."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Veřejné. 2 až 32 znaků: malá písmena, číslice a -. Žádný název "
+"místnosti ani jméno osoby."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Veřejné. Kde přijímač stojí."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr "Vyp.: hledání zůstane v přijímači, dokud nestisknete Odeslat nyní."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Komunitní repozitář (vlastník/repo); nechte tak."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Kdy přijímač hledá a které satelity."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Rychlé: asi %(minutes)d minut, seznam kanálů se nezmění. Důkladné: až "
+"45 minut, seznam kanálů se poté obnoví. Bez hledání: pošle seznam "
+"kanálů přístroje."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Které satelity se prohledávají."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Hledá i pozice dosažitelné jen polohovadlem; parabola se otáčí."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "nic nevybráno = všechny"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Stejný čas a stejné kontroly jako seznam satelitů."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Které satelity a země seznamy obsahují: menší seznamy nechají starší "
+"přijímač nastartovat rychleji."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Pozice nastavené v tuneru jsou v seznamu vždy."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Region nebo poskytovatel nastavený v tuneru je v seznamu vždy."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Krátký stačí většině přijímačů; rozšířený přidá všechny vyhledávací "
+"seznamy hrubou silou."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Jednou nainstaluje úplné seznamy, abyste mohli nastavit nový tuner, "
+"region nebo poskytovatele; další aktualizace opět použije vaši volbu."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "satellites.xml přijímače"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "začalo nahrávání"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "přijímač byl zapnut"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "obrazovka byla zavřena"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "nedokončilo se včas"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Nezdařilo se (podrobnosti v autotestu)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "VAROVÁNÍ"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "CHYBA"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "INFO"
+
+#: layout.py:1396
+msgid "box"
+msgstr "přijímač"
+
+#: layout.py:1396
+msgid "image"
+msgstr "image"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "plugin"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "multiboot"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "tunery"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "plán"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "repozitář"
+
+#: layout.py:1398
+msgid "account"
+msgstr "účet"
+
+#: layout.py:1398
+msgid "space"
+msgstr "místo"
+
+#: layout.py:1398
+msgid "state"
+msgstr "stav"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "signál"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "zdroj"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "hodiny"
+
+#: layout.py:1399
+msgid "security"
+msgstr "zabezpečení"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "kabel/terestrické"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Aktualizovat seznamy"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Přispívat hledáním"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Otestovat a nahlásit problém"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Pokročilé"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Kdy a co"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Satelity k hledání"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Sdílet kabel a anténu"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Přispívat hledáním – krok 1 ze 2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Přístupový token"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Velikost paraboly"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Satelity podle paraboly"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Které seznamy"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Vyp."
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Zap. · nepropojeno"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Zap."
+
+#: layout.py:401
+msgid "not linked"
+msgstr "nepropojeno"
+
+#: layout.py:402
+msgid "linked"
+msgstr "propojeno"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "pro tunery nejsou nastaveny žádné satelity"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "úplné hledání, seznam kanálů poté obnoven"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Otevřít"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Uložit"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Aktualizovat"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Odeslat nyní"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Test spojení"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Hledat nyní"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Souhlasím, dál"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Autotest"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Test ladění"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Hlášení"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "komunitní satellites.xml"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "vlastní satellites.xml v /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: vlastní soubor v /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Poslední hledání: nikdy"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Poslední nahrání: nikdy"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Poslední hledání: %(when)s, selhalo"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Poslední nahrání: %(when)s, selhalo"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "nahráno"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Poslední nahrání: %(when)s, transpondéry: %(count)d, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Žádná automatická aktualizace není naplánována"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Další automatická aktualizace: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "probíhá nahrávání"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "ve flash paměti přijímače není místo"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "flash paměť přijímače je jen pro čtení"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"repozitář nenalezen nebo je soukromý (bez tokenu lze číst jen veřejný "
+"repozitář)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "přístupový token nebyl přijat (401): zkontrolujte jej v nastavení"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"hodiny přijímače jdou špatně: nastavte čas (časový server) v "
+"nastavení image"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"byl dosažen limit GitHubu pro toto internetové připojení; zkusí se to "
+"znovu později"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "GitHub má problém (chyba serveru); zkusí se to znovu později"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "server není dostupný: zkontrolujte síťové připojení"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "aktualizace nebo nahrávání už běží; zkuste to později"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "nenainstalováno: velmi se liší od používaného souboru"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr "nenainstalováno: velmi se liší od používaného satellites.xml"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "dnes už nahráno (nejvýše jednou denně na přijímač)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr "žádné satelitní transpondéry k nahrání; nejprve spusťte hledání"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "nastavení pro přispívání nejsou úplná"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "žádný volný tuner"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "běží jiná úloha; zkuste to později"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml je už aktuální"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr "Předchozí satellites.xml je zpět; použije se po restartu GUI"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "Po restartu GUI se znovu použije satellites.xml přijímače"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr "Seznam projektu může být teď chybný; počkejte na další verzi."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Zkontrolujte propojení s GitHubem (Přispívat hledáním > GitHub) nebo "
+"propojte znovu."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Zkontrolujte síťové připojení přijímače."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Uvolněte trochu místa v přijímači."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Aktualizace pluginu nepřicházejí s aktualizací softwaru: nainstalujte "
+"plugin znovu z feedu projektu."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Aktualizujte satellites.xml nebo znovu použijte soubor přijímače."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"Tomuto image chybí část, kterou hledání potřebuje; aktualizace "
+"satellites.xml přesto funguje."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr "Restartujte GUI nebo počkejte na restart v pohotovosti."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Zkontrolujte nastavení tunerů přijímače."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Ne automaticky"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Týdně"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Denně"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Rychlé: známé transpondéry"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Důkladné: úplné hledání"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Bez hledání: seznam kanálů přístroje"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Zap. · týdně"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Zap. · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "všechny %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d z %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Automatické hledání"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Typ hledání"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Název přijímače"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "komunitní satellites.xml, %(count)d satelitů (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: poslední aktualizace selhala (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: nový soubor po příštím restartu GUI"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: soubor přijímače"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: komunitní soubor, %(count)d transpondérů (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Poslední hledání: %(when)s, transpondéry: %(count)d"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Poslední nahrání: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Rychlé vyhledávání: přeskočena %(count)d frekvence %(what)s, tuner je "
+"nastaven na %(type)s"
+msgstr[1] ""
+"Rychlé vyhledávání: přeskočeny %(count)d frekvence %(what)s, tuner je "
+"nastaven na %(type)s"
+msgstr[2] ""
+"Rychlé vyhledávání: přeskočeno %(count)d frekvencí %(what)s, tuner je "
+"nastaven na %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Rychlé vyhledávání: přeskočena %(count)d frekvence DVB-T2, tuner nemá "
+"DVB-T2"
+msgstr[1] ""
+"Rychlé vyhledávání: přeskočeny %(count)d frekvence DVB-T2, tuner nemá "
+"DVB-T2"
+msgstr[2] ""
+"Rychlé vyhledávání: přeskočeno %(count)d frekvencí DVB-T2, tuner nemá "
+"DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Zatím neaktualizováno; další kontrola: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "v %(time)s začíná časovač, během doby, kterou sken potřebuje"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr "repozitář nebo soubor nenalezen, nebo jej token nemůže číst (404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "přerušeno: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Nainstalováno: %(satellites)d satelitů, %(transponders)d transpondérů"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr ""
+"%(file)s nainstalován: %(networks)d sítí, %(transponders)d "
+"transpondérů"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s je již aktuální"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr "Předchozí %(file)s je zpět; použije se po restartu GUI"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "Po restartu GUI se znovu použije %(file)s přijímače"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Nahráno: pull request otevřen"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Nahráno: pull request aktualizován"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Nahráno: otevřete jednou pull request na GitHubu"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Nahráno: %(count)d transpondérů"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Hledání hotovo: přijato %(found)d z %(total)d transpondérů na "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Úplné hledání hotovo: %(found)d transpondérů na %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Hotovo."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Selhalo: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Satelity"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Zap. · denně"
+
+#: layout.py:408
+msgid "quick"
+msgstr "rychlé"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "důkladné"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "bez hledání"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Automatická aktualizace"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Po aktualizaci zobrazit novinky"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Odeslat hned po hledání"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Hledat i za polohovadlem"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Upstream repozitář"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Režim nahrávání"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Zdroj (větev:cesta)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "zap."
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Nyní používán: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: poslední aktualizace selhala (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Poslední nahrání: %(when)s, neodesláno: tvůj fork je pozadu"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Poslední hledání: %(when)s, hotovo"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "nic se nezměnilo"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request otevřen"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request aktualizován"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "otevřete pull request na GitHubu"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Přispívání je vypnuto: nic se nehledá ani nenahrává."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Přispívání je vypnuto: nic se nehledá."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d varování"
+msgstr[1] "%(count)d varování"
+msgstr[2] "%(count)d varování"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d chyba"
+msgstr[1] "%(count)d chyby"
+msgstr[2] "%(count)d chyb"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "rychlé vyhledávání není v tomto image dostupné"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "úplné ladění není v tomto image dostupné"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "restart GUI není v tomto image dostupný"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Nic se nezměnilo: repozitář už má těchto %(count)d transpondérů"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Ostatní"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Poznámka: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "Den"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Čas"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Vlastník forku"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request do větve"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Větev"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr "Po příštím restartu GUI: %(file)s (restart %(when)s nebo vámi)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Po příštím restartu GUI: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "CHYBA: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Novinky (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "frekvence"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "symbolová rychlost"
+
+#: changes.py:104
+msgid "system"
+msgstr "systém"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "modulace"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "šířka pásma"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "konstelace"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "kódový poměr"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "ochranný interval"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "režim přenosu"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "hierarchie"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "inverze"
+
+#: changes.py:105
+msgid "lines"
+msgstr "řádky"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Nový: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Odstraněný: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Změněný: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "žádné změny"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: přidané transpondéry: %(added)d, odstraněné: %(removed)d"
+msgstr[1] "%(file)s: přidané transpondéry: %(added)d, odstraněné: %(removed)d"
+msgstr[2] "%(file)s: přidané transpondéry: %(added)d, odstraněné: %(removed)d"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Změny u vašich satelitů a regionů:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Odstraněno z %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Přejmenováno (dříve %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"nahrazuje satellites.xml přijímače (satelity: %(satellites)d, "
+"transpondéry: %(transponders)d)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Nejnovější verze seznamu satelitů: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "O změnách této verze není nic známo."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s nahrazuje soubor přijímače (sítě: %(networks)d, "
+"transpondéry: %(transponders)d)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "přidáno: %(count)d"
+msgstr[1] "přidáno: %(count)d"
+msgstr[2] "přidáno: %(count)d"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "odstraněno: %(count)d"
+msgstr[1] "odstraněno: %(count)d"
+msgstr[2] "odstraněno: %(count)d"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "změněno: %(count)d"
+msgstr[1] "změněno: %(count)d"
+msgstr[2] "změněno: %(count)d"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "satelity: nové %(new)d, odstraněné %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"transpondéry: nové %(new)d, odstraněné %(removed)d, změněné "
+"%(changed)d, satelity: %(satellites)d"
+msgstr[1] ""
+"transpondéry: nové %(new)d, odstraněné %(removed)d, změněné "
+"%(changed)d, satelity: %(satellites)d"
+msgstr[2] ""
+"transpondéry: nové %(new)d, odstraněné %(removed)d, změněné "
+"%(changed)d, satelity: %(satellites)d"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: seznam teď odpovídá vašemu výběru zemí"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Bez hesla k OpenWebif může kdokoli ve vaší síti tento přijímač zcela "
+"ovládat, i tuto stránku; otázka na televizoru brání chybám, ne útokům."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "Tento název zde není znám: otevřete stránku s IP adresou přijímače."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr "Zatím nic není uloženo: stiskněte Uložit, aby se nastavení zachovalo."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Otestováno s uloženým účtem a repozitářem; jejich změny platí až po "
+"Uložit a Ano na televizi."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr "nastavení se mezitím změnilo; tato stránka ukazuje jeho současný stav"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"uložený přístupový token byl odstraněn, protože se změnil upstream "
+"repozitář; zadejte token pro nový"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "přístupový token stále chybí"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "zadejte přístupový token znovu"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Návrh, all nebo kódy zemí jako nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Vaše uživatelské jméno (vlastník forku)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "okno musí být 0 až %(max)d minut"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"Z této stránky vyžaduje %(signin)s ověřování OpenWebif; spusťte ho "
+"raději na televizi."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Přihlásit přes GitHub"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "země musí být %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "neznámý plán"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "neznámý typ ladění"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "neznámý den"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "čas musí být HH:MM"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "neznámý plán pro satellites.xml"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "zdroj satellites.xml musí být větev:cesta"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(prázdné)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Tato stránka není šifrovaná: používejte ji jen ve své síti."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Zkopírujte hlášení níže do nového problému, nebo otevřete problém s "
+"již vyplněným hlášením (je potřeba účet GitHub)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Otevřít issue na GitHubu s touto zprávou"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Kopírovat zprávu"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr ""
+"Zpráva je pro odkaz příliš dlouhá: nejprve ji zkopírujte a vložte do "
+"issue."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Potvrzeno na televizi a použito."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Odmítnuto na televizi; nic se nezměnilo."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Nepotvrzeno včas; nic se nezměnilo."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Staženo; nic se nezměnilo."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Před dalším spuštěním počkejte minutu."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Čeká se na potvrzení na televizoru: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Uloženo. Čeká se na potvrzení na televizoru: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "hodnoty nesmí obsahovat zalomení řádků ani řídicí znaky"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: povoleno %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "neznámé číslo paraboly"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "přístupový token musí být jeden řádek bez mezer"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "přihlášeno jako %(login)s; token je uložen"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "Den (týdně)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Token je uložen v přijímači; kdokoli s přístupem root k přijímači ho "
+"může přečíst. Dejte mu co nejméně práv a zrušte ho na GitHubu, až "
+"skončíte."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Spustí autotest pluginu a vytvoří hlášení pro problém na GitHubu (bez "
+"tokenu, IP adres, názvů hostitelů a sériových čísel)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Autotest a hlášení"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Zapomenout token"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Zkopírováno."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr "Režim: změny se použijí hned (ověřování OpenWebif je zapnuté)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr ""
+"Režim: změny se použijí hned (obrazovka s QR kódem je na televizi "
+"otevřená)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Režim: potvrzení na televizi. Změny účtu, repozitáře, zdroje "
+"satellites.xml a všeho, co přijímač nechá více hledat nebo odesílat, "
+"se použijí až po Ano na televizi; ostatní změny hned."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Zapněte ověřování OpenWebif, aby se tyto změny použily bez potvrzení "
+"na televizi."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Čeká se na Ano na televizi (zbývá %(minutes)d min)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Podívejte se na televizi a zvolte Ano."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr ""
+"Přijímač je v pohotovostním režimu: dotaz se objeví po zapnutí "
+"televize."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Tato stránka se obnovuje sama."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Nastavení"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Tento formulář vypršel nebo pochází z jiné stránky. Načtěte stránku "
+"znovu a zkuste to znovu."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Netestováno: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Uloženo."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "neznámá velikost paraboly"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "použijte auto, all nebo kódy zemí jako nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Jaký token?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Otevřete tuto stránku a zadejte kód níže:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Autotest zde není dostupný."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Přihlášení přes GitHub není dostupné."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Tento odkaz už nefunguje; pro další změny znovu otevřete obrazovku s "
+"QR kódem na TV."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "nový token"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "bude odstraněn"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "neznámá volba satelitů"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Čekání na GitHub (zbývá %(minutes)d min) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Tento odkaz už byl použit."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Neodstraněno: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "po"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "út"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "st"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "čt"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "pá"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "so"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "ne"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "pondělí"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "úterý"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "středa"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "čtvrtek"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "pátek"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "sobota"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "neděle"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; další příležitost: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s není v tomto image k dispozici (chybí: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: vypnuto"
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "denně v %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "týdně v %(day)s v %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "pouze do %(minutes)d minut po čase"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "zmeškaný čas se dožene, jakmile to půjde"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "selhalo"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "vypršel čas"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "rychlé vyhledávání"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "úplné vyhledávání"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "restart rozhraní"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"žádné zachycení na %(position)s (zkoušeno: %(tried)s); vyhledávání v "
+"pohotovostním režimu může přesto uspět"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "horní pásmo"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "dolní pásmo"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"tuner %(tuner)s (živé vysílání) je zachycen na %(frequency)d "
+"%(polarisation)s (%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"žádný volný tuner pro %(position)s; živé vysílání se nepřeruší, "
+"zkuste to znovu v pohotovostním režimu nebo na jiném kanálu"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"tuner %(tuner)s je zachycen na %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"kabel používá živé vysílání (%(live)s); zkuste to znovu v "
+"pohotovostním režimu"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Tuner %(tuner)s: region nebo poskytovatel %(old)s se nyní jmenuje "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Tuner %(tuner)s: %(old)s není v tomto seznamu; nyní se používá "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", poskytovatelé: %(networks)d, transpondéry: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", regiony: %(networks)d, transpondéry: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", seznamy: %(networks)d, transpondéry: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s staženo a ověřeno pomocí SHA256SUMS: poskytovatelé: "
+"%(networks)d, transpondéry: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s staženo a ověřeno pomocí SHA256SUMS: regiony: %(networks)d, "
+"transpondéry: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s staženo a ověřeno pomocí SHA256SUMS: seznamy: %(networks)d, "
+"transpondéry: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Tuner %(tuner)s: %(old)s není v seznamu. Vyberte region nebo "
+"poskytovatele znovu v konfiguraci tuneru."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Tuner %(tuner)s: region zatím nebyl vybrán. Návrh: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 čte %(path)s (soubor tohoto projektu), vytvořeno "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 čte %(path)s (soubor image), vytvořeno %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "slot neznámý"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "slot 0 (kořenový image)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "slot %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", pozice: %(positions)d, transpondéry: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "poslední vyhledávání"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "poslední odeslání"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "poslední aktualizace satellites.xml"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "poslední aktualizace cables.xml"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "poslední aktualizace terrestrial.xml"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "poslední aktualizace atsc.xml"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s SELHALO - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "žádný"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "verze %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg ponechává kontrolu certifikátu zdrojů na wget a tento "
+"wget ji nemusí provádět (GNU Wget ano)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"hledání je zapnuté, ale žádný tuner nemá nastavený satelit, takže "
+"každé hledání se hned zastaví: nastavte tunery v Menu > Nastavení > "
+"Vyhledávání programů > Konfigurace tuneru, nebo zvolte zdroj „Bez "
+"hledání: seznam kanálů přístroje“"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml staženo, %(size)d KB"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"stažený soubor prošel kontrolami: satelity: %(satellites)d, "
+"transpondéry: %(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "aktualizace satellites.xml"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "v příštím okně (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "jakmile to přijímač dovolí"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif nemá heslo, přestože je nastaven přístupový token: kdokoli "
+"ve vaší síti může ovládat tento přijímač, měnit jeho nastavení a "
+"odpovídat na jeho otázky na televizi; zapněte v OpenWebif ověřování "
+"(Nastavení, Povolit HTTP ověřování) a nastavte heslo uživatele root "
+"(passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "model neznámý (chybí %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "image neznámý"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (je potřeba %(minimum)s nebo novější)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "neexistuje %(ours)s ani %(image)s"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: volno %(free)d MB"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr ""
+"%(path)s chybí: aktualizace pluginu nepřicházejí s aktualizací "
+"softwaru image"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "%(path)s nemá řádek src"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"„%(setting)s“ je zapnuto, ale žádný tuner nemá nastavený satelit, "
+"takže každé hledání se hned zastaví: nastavte tunery v Menu > "
+"Nastavení > Vyhledávání programů > Konfigurace tuneru"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (bez tokenu lze číst jen veřejný repozitář)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "stažený soubor se velmi liší od souboru v přijímači: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "test připojení"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "vyhledávání"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"nový satellites.xml je nainstalován, ale ještě není aktivní: rozhraní "
+"se restartuje v pohotovostním režimu %(when)s, nebo ho restartujte "
+"sami"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif požaduje heslo"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "přispívání vyhledáváním je vypnuto: účet není potřeba"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "nelze přečíst %(ours)s ani %(image)s"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: nikdy"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"malá rezerva při posledním vyhledávání (dB nad potřebným SNR): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr ""
+"%(file)s: stažený soubor se velmi liší od souboru v přijímači: "
+"%(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "stažený soubor by byl odmítnut: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " a dalších %(count)d"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Většina tohoto pluginu je zatím v angličtině: jazykový balíček pro "
+"váš jazyk není nainstalován.\n"
+"\n"
+"Nainstalovat ho nyní? Přijímač k tomu potřebuje připojení k internetu."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Nainstalovat jazykový balíček"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Plugin je převážně v angličtině, dokud nenainstalujete jazykový "
+"balíček pro svůj jazyk."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Instaluje se jazykový balíček..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Jazykový balíček je nainstalován. Plugin je nyní ve vašem jazyce."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Jazykový balíček se nepodařilo nainstalovat. Zkontrolujte připojení "
+"přijímače k internetu a zkuste to později přes „%(line)s“."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Sdílet data kabelové nebo pozemní TV?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Na GitHubu se zveřejní: váš účet, vaše země a váš kabelový "
+"poskytovatel nebo oblast vysílání. Z toho mohou ostatní zjistit, kde "
+"přibližně bydlíte. Zůstane to v historii, i když později přestanete."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"nejprve vytvořte fork %(upstream)s na github.com (tlačítko Fork), "
+"dejte tokenu přístup k tomuto forku (token fine-grained: Contents a "
+"Pull requests pro čtení i zápis, jen pro tento repozitář) a zkuste to "
+"znovu"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "dvoupísmenný kód země podle ISO 3166-1, například NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"klasický token: scope workflow; token fine-grained: Workflows pro "
+"čtení i zápis; Přihlásit se přes GitHub: po zapnutí se přihlaste znovu"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"přístupový token není platný (obsahuje mezeru, konec řádku nebo jiný "
+"znak, který token nikdy nemá): zadejte ho znovu"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 písmen, číslic, mezer a . & + ' ( ) -, začínající písmenem nebo "
+"číslicí"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"není nastaveno client_id GitHubu: aplikace OAuth pro device flow "
+"ještě není zaregistrována (nastavte github_client_id v nastavení, viz "
+"README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "je potřeba repozitář upstream (vlastník/repo)"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "vlastník a repozitář nesmí obsahovat lomítka ani mezery"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "režim musí být pr nebo direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"název přijímače musí mít 2 až 32 malých písmen, číslic nebo '-' a "
+"začínat písmenem nebo číslicí"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "země přijímače není zvolena: zvolte ji (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "parabola musí mít velikost jako 80cm nebo 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr "velikost jedné paraboly není vybrána: vyberte ji v Přispívat hledáním"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "chybí přístupový token"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"server nepřijal přístupový token (401)%(more)s. Zkontrolujte token v "
+"nastavení."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"přístup odepřen (403)%(more)s: token potřebuje právo zápisu do "
+"%(repo)s (token fine-grained s Contents (a Pull requests) pro čtení i "
+"zápis)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"nenalezeno (404)%(more)s: zkontrolujte vlastníka a repozitář a zda "
+"token vidí %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"konflikt (409)%(more)s: soubor nebo větev se během nahrávání změnily, "
+"zkuste to znovu."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "server odmítl požadavek (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "nelze se spojit s %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "chybí větev"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "název větve není platný"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "chybí přístupový token (zadejte token nebo jej uložte do %(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "nelze přečíst uživatelské jméno tokenu; nastavte fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "token fine-grained"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "token"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"token nemá oprávnění workflow: automatická aktualizace forku není "
+"možná; když váš fork zaostává, plugin vás jednou požádá o stisknutí "
+"Sync fork na github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub odmítl přihlášení: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub nezahájil přihlášení (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "neočekávaná odpověď GitHubu (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "nastavení není úplné: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: není známo, zda smí měnit soubory workflow (GitHub to "
+"neuvádí); Automaticky aktualizovat můj fork je vypnuto: když váš fork "
+"zaostává, plugin vás jednou požádá o stisknutí Sync fork na github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"token má oprávnění workflow: plugin může váš fork aktualizovat sám "
+"(Automaticky aktualizovat můj fork je vypnuto, takže to nedělá)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Automaticky aktualizovat můj fork je zapnuto, ale token nemá "
+"oprávnění workflow: GitHub odmítá aktualizovat váš fork po změnách "
+"souborů workflow v upstream. Dejte tokenu toto oprávnění (%(hint)s), "
+"nebo nastavení vypněte a na výzvu stiskněte Sync fork na github.com"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow není pro aplikaci GitHub OAuth zapnut (zaškrtněte \"Enable "
+"Device Flow\" v jejím nastavení)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr ""
+"GitHub nezahájil přihlášení (HTTP %(status)s) - zkontrolujte "
+"github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "přihlášení zrušeno"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "platnost kódu vypršela; spusťte přihlášení znovu"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "přihlášení bylo na GitHubu odmítnuto"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow není pro aplikaci GitHub OAuth zapnut"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "token přijat (uživatel %(user)s, uveden jako přispěvatel)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s nalezen (výchozí větev %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s nalezen (výchozí větev neznámá)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: není známo, zda smí měnit soubory workflow (GitHub to "
+"neuvádí); Automaticky aktualizovat můj fork je zapnuto: plugin to "
+"zkusí a když GitHub odmítne, požádá o Sync fork na github.com"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "token má oprávnění workflow: plugin může váš fork aktualizovat sám"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr "nahrávání jde do %(branch)s forku, s pull request do %(repo)s %(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "fork %(fork)s zatím neexistuje; první nahrání ho vytvoří"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"token fine-grained: GitHub mu nedovolí otevřít pull request v "
+"repozitáři upstream; po prvním nahrání výsledek uvede odkaz, jak ho "
+"jednou otevřít na GitHubu, další nahrání ho aktualizují"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "právo zápisu"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "právo zápisu nebylo možné ověřit; ukáže to první nahrání"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "větev %(branch)s existuje"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr "větev %(branch)s zatím neexistuje; první nahrání ji vytvoří z %(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (uživatel tokenu je potřeba jako přispěvatel)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "token patří vlastníkovi %(repo)s: použijte režim direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "žádný fork %(fork)s (nebo k němu token nemá přístup): %(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "fork %(fork)s nalezen"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"token může číst %(repo)s, ale nemůže do něj zapisovat (režim direct "
+"je pro správce; použijte režim pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s existuje, ale není forkem %(repo)s"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "větev %(branch)s ve forku existuje"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "větev %(branch)s ve forku zatím neexistuje"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "výchozí větev"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"token nemůže zapisovat do forku %(fork)s (potřebuje tam Contents pro "
+"čtení i zápis)"

@@ -1,0 +1,61 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-region-map-v1",
+	"title": "Where the old names went: metadata/<terrestrial|cables>-region-map.json and curated/<terrestrial|cables>/region-map.json",
+	"description": "The names in the lists of the receiver images with the region or provider of this project. Made by scripts/results/region_ids.py; dvbgen/region_map.py decides. The one of the results branch is made by every run.",
+	"x-published": ["metadata/*-region-map.json"],
+	"x-files": ["curated/terrestrial/region-map.json", "curated/cables/region-map.json"],
+	"type": "object",
+	"required": ["about", "format", "source", "countries"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"source": {"type": "string", "minLength": 1, "description": "The list the old names are from in the first place."},
+		"countries": {
+			"type": "object",
+			"description": "The countries, ISO 3166-1 alpha-2; XX: lists for any country.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "array",
+				"description": "The old names of a country.",
+				"items": {
+					"type": "object",
+					"description": "An old name.",
+					"required": ["old", "kind", "new", "likely", "names"],
+					"properties": {
+						"old": {"type": "string", "minLength": 1, "description": "The old name."},
+						"key": {"type": "string", "minLength": 1, "description": "The network key of the old name.", "pattern": "^[A-Z]{2}-\\S+$"},
+						"kind": {
+							"enum": ["1:1", "n:1", "1:n", "dropped"],
+							"description": "What happened: the same, merged with others, split, or gone (to the list of the country)."
+						},
+						"new": {
+							"type": "array",
+							"description": "The IDs of the new regions or providers.",
+							"items": {"type": "string", "minLength": 1, "description": "A stable ID.", "pattern": "^[a-z]{2}(:[A-Za-z0-9-]+){1,2}$"},
+							"minItems": 1,
+							"uniqueItems": true
+						},
+						"likely": {"type": "string", "minLength": 1, "description": "The most likely one of \"new\".", "pattern": "^[a-z]{2}(:[A-Za-z0-9-]+){1,2}$"},
+						"names": {
+							"type": "array",
+							"description": "The names that belong to \"new\", in the same order.",
+							"items": {"type": "string", "minLength": 1, "description": "A name."},
+							"minItems": 1
+						},
+						"sources": {
+							"type": "array",
+							"description": "The lists that have the old name.",
+							"items": {"enum": ["oe-alliance", "openpli", "own"], "description": "A list; \"own\": a list of this project of before."},
+							"minItems": 1,
+							"uniqueItems": true
+						}
+					},
+					"additionalProperties": false
+				},
+				"minItems": 1
+			}
+		}
+	},
+	"additionalProperties": false
+}

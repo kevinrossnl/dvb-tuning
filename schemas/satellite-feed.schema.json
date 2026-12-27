@@ -1,0 +1,109 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-satellite-feed-v1",
+	"title": "A satellite feed: inputs/feeds/<source>.json",
+	"description": "The transponders of one source. dvbgen/feed.py decides.",
+	"x-files": ["inputs/feeds/*.json"],
+	"type": "object",
+	"required": ["format", "version", "source", "generated", "observations"],
+	"properties": {
+		"format": {"const": "dvb-tuning-satellite-feed", "description": "The name of this format."},
+		"version": {"const": 1, "description": "The version of this format."},
+		"source": {"type": "string", "minLength": 1, "description": "The short name of the source.", "pattern": "^[a-z0-9-]+$"},
+		"generated": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the feed was written."},
+		"source_fetched": {
+			"type": "string",
+			"minLength": 1,
+			"description": "When the source was read (ISO 8601, UTC).",
+			"maxLength": 40,
+			"pattern": "^\\d{4}-\\d{2}-\\d{2}(T[\\d:.]+(Z|[+-]\\d{2}:\\d{2}))?$"
+		},
+		"weight_hint": {"type": "number", "exclusiveMinimum": 0, "description": "The weight the source has in the vote."},
+		"schema_version": {"enum": [1, 2, 3], "description": "The version of the optional fields."},
+		"observations": {
+			"type": "array",
+			"description": "The transponders, one per line.",
+			"items": {
+				"type": "object",
+				"description": "A transponder.",
+				"required": ["position", "satellite", "frequency", "polarization", "symbol_rate"],
+				"properties": {
+					"position": {
+						"type": "integer",
+						"description": "Tenths of a degree, east positive; C band one step and Ka band two steps further out.",
+						"minimum": -1802,
+						"maximum": 1802
+					},
+					"satellite": {"type": "string", "maxLength": 100, "description": "The name of the satellite."},
+					"frequency": {"type": "integer", "description": "kHz.", "minimum": 1, "maximum": 100000000},
+					"polarization": {"enum": ["H", "V", "L", "R"], "description": "Horizontal, vertical, left or right."},
+					"symbol_rate": {"type": "integer", "description": "Symbols per second.", "minimum": 1, "maximum": 1000000000},
+					"fec": {"enum": ["auto", "1/2", "2/3", "3/4", "5/6", "7/8", "8/9", "3/5", "4/5", "9/10", "6/7"], "description": "The code rate."},
+					"system": {"enum": ["DVB-S", "DVB-S2"], "description": "The system."},
+					"modulation": {"enum": ["auto", "QPSK", "8PSK", "QAM16", "16APSK", "32APSK"], "description": "The modulation."},
+					"is_id": {"type": "integer", "description": "The input stream (MIS).", "minimum": 0},
+					"pls_mode": {"type": "integer", "description": "The PLS mode.", "minimum": 0},
+					"pls_code": {"type": "integer", "description": "The PLS code.", "minimum": 0},
+					"t2mi_plp_id": {"type": "integer", "description": "The PLP in the T2MI stream.", "minimum": 0},
+					"t2mi_pid": {"type": "integer", "description": "The PID of the T2MI stream.", "minimum": 0},
+					"updated": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the source last changed the line."},
+					"source_changed": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the source gives as the last change of the transponder or a channel on it. Only to show: no weight."},
+					"delivery": {"const": "satellite", "description": "Left out: satellite."},
+					"tsid": {"type": "integer", "description": "Transport stream ID.", "minimum": 0, "maximum": 65535},
+					"onid": {"type": "integer", "description": "Original network ID.", "minimum": 0, "maximum": 65535},
+					"services": {
+						"type": "array",
+						"description": "The services on it.",
+						"items": {
+							"type": "object",
+							"description": "A service.",
+							"required": ["sid", "name", "provider", "type"],
+							"properties": {
+								"sid": {"type": "integer", "description": "Service ID.", "minimum": 1, "maximum": 65535},
+								"name": {"type": "string", "maxLength": 255, "description": "The name of the service."},
+								"provider": {"type": "string", "maxLength": 255, "description": "The provider of the service."},
+								"type": {"type": "integer", "description": "The service type of DVB.", "minimum": 0, "maximum": 255},
+								"lcn": {"type": ["integer", "null"], "minimum": 0, "maximum": 65535, "description": "The channel number."}
+							},
+							"additionalProperties": false
+						},
+						"maxItems": 2000
+					},
+					"status": {
+						"enum": ["normal", "test", "data", "feed", "analogue", "regional", "inactive", "planned", "implausible", "unsupported", "unlisted"],
+						"description": "What the line is; left out for a normal one. Only normal lines are in the lists. normal: in use; test: a test signal; data: data only, no television or radio for the public; feed: temporary use (news and sports links); analogue: analogue television; regional: a local or regional multiplex of another broadcaster than the source describes; inactive: not on the air, stopped, or not licensed; planned: still to come: planned, but not assigned or not built yet; implausible: values that can not be right, or that differ from the signal on the air; unsupported: a system or modulation satellites.xml has no value for; the line has the nearest one, extra the real one; unlisted: the source shows it, but leaves it out of the list it publishes."
+					},
+					"note": {"type": "string", "minLength": 1, "description": "Why it has that status, in our own words.", "maxLength": 200},
+					"rolloff": {"type": "string", "minLength": 1, "description": "The roll-off as the source gives it.", "maxLength": 100},
+					"pilot": {"type": "string", "minLength": 1, "description": "The pilot as the source gives it.", "maxLength": 100},
+					"beam": {"type": "string", "minLength": 1, "description": "The beam as the source gives it.", "maxLength": 100},
+					"first_seen": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the source first had the line."},
+					"last_seen": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day the source last had the line."},
+					"extra": {
+						"type": "object",
+						"maxProperties": 16,
+						"propertyNames": {"pattern": "^[a-z][a-z0-9_]{0,31}$"},
+						"additionalProperties": {
+							"anyOf": [
+								{"type": "boolean"},
+								{"type": "integer"},
+								{"type": "string", "minLength": 1, "maxLength": 100},
+								{
+									"type": "array",
+									"maxItems": 32,
+									"items": {"anyOf": [{"type": "boolean"}, {"type": "integer"}, {"type": "string", "minLength": 1, "maxLength": 100}]}
+								}
+							],
+							"description": "A text, a whole number, true or false, or a short list of them."
+						},
+						"description": "Anything else the source knows about the line; the generator does not read it."
+					}
+				},
+				"additionalProperties": false,
+				"dependentRequired": {"tsid": ["onid"], "onid": ["tsid"], "services": ["tsid"]}
+			},
+			"maxItems": 200000
+		}
+	},
+	"additionalProperties": false
+}

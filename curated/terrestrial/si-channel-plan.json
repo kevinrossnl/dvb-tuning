@@ -1,0 +1,18 @@
+{
+	"about": "Slovenia: the channels of multiplex A, the only national DVB-T multiplex, in each of its three programme areas, entered by hand (dvbgen/official/parsers/terrestrial_si_rtvslo.py). main: the channel of the main transmitters; relays: the other channels, of small transmitters. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"SI\").",
+	"format": 1,
+	"country": "SI",
+	"multiplex": "A",
+	"system": "DVB-T",
+	"checked": "2026-12-22",
+	"sources": {
+		"channels": "https://www.rtvslo.si/oz/oddajniki/dvbt",
+		"system": "https://arhiv.akos-rs.si/digital-tv-networks",
+		"areas": ["https://dvbt.uporabi.net/", "https://satbroadcasts.com/DVB-T_multiplex_MUX-AV_in_Slovenia.html"]
+	},
+	"areas": [
+		{"area": "vzhod", "name": "Slovenija vzhod", "main": 27, "relays": [32, 39]},
+		{"area": "center", "name": "Slovenija center", "main": 32, "relays": [27, 39]},
+		{"area": "zahod", "name": "Slovenija zahod", "main": 27, "relays": [28, 29, 32]}
+	]
+}

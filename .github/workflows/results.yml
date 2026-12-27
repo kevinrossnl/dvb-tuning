@@ -1,0 +1,689 @@
+name: results
+# Combine all sources and publish satellites.xml and the report on the "results" branch:
+# - the open sources (channel lists, and for cable, terrestrial and ATSC the lists of dtv-scan-tables), downloaded at most once per 24 hours (kept in the
+#   GitHub Actions cache, never published);
+# - for the check of terrestrial.xml: the official transmitter lists of a few regulators (dvbgen/official/), read from
+#   the feeds of the next point (information only): this workflow asks no official source itself;
+# - the cable and terrestrial feeds of official sources (workflow cables-terrestrial-sources, cache branch, and the ones
+#   the maintainers deliver in inputs/feeds/terrestrial/ and inputs/feeds/cables/): in the
+#   report, and voting only with the repository variable CABLES_TERRESTRIAL_FEEDS_VOTE on;
+# - the feeds in inputs/feeds/ (contributed by the maintainers: processed LyngSat and KingOfSat data);
+# - the receiver scans in inputs/receivers/<account>/ (contributed by pull request);
+# - for the position check and the position gate: the ITU list of geostationary networks (at most once per 30 days)
+#   and the CelesTrak elements of the geosynchronous objects (at most once per 24 hours): the downloaded files in the
+#   Actions cache, only the derived lists with the download dates in the "cache" branch (positions/positions-reference.json),
+#   curated/satellites/operators.json and curated/satellites/positions-allowlist.json. The gate holds back new positions without an active
+#   object or ITU filing (see docs/how-it-works/); without the data nothing is held back. A position that lost its
+#   active object since the previous run gets an issue (label position-check; information only).
+# Two jobs: "compare" downloads and parses all of the above with read rights only (no stored credentials; the
+# token reaches git only in the steps that read the branches of this repository) and leaves the output as artifacts;
+# "publish" (and "save-cache") only take those artifacts and write the branches, without reading data of third
+# parties. Downloaded files are never published: they stay in the Actions cache of this repository. A run that fails
+# after a merge gets an issue (job "report-failure", label results-failed; the next run that publishes closes it).
+# A run whose code (anything outside
+# inputs/ and curated/) differs from the code of the last publication publishes only after the fast tests passed (job
+# "fast-tests", read rights only, next to "compare"), whatever started it, so a mistake that a unit test catches never
+# reaches the published lists. metadata/run.json of the results branch has the commit of the last publication.
+# New code that makes other lists from the same data waits for a maintainer (scripts/results/approval.py; docs/how-it-works/
+# results-and-branches.md, "New code and results-dev"): "compare" makes the lists with both codes, "publish-dev" puts the new
+# ones on the branch results-dev with an issue (label results-approval), and "publish" gives results those of the code
+# published last. A run by hand with "approve" publishes them. Before the launch nothing is held back.
+# Only a run on main writes branches or issues; a run by hand on another branch ends with its artifacts.
+# This workflow never fetches LyngSat or KingOfSat. Runs by hand, on every change to the code or the sources in main,
+# after the receiver-uploads workflow merged a scan (a merge with the workflow token starts no push workflows, so
+# receiver-uploads starts this one explicitly), and once a day (without pushes or scans the open sources are still
+# read again, and outdated scans and missing transponders still leave after their days). GitHub turns the schedule of a
+# public repository off after 60 days without activity: docs/maintainers/runbook.md, "When nobody is there for a while".
+on:
+  schedule:
+    - cron: '43 1 * * *'  # daily 01:43 UTC: an odd minute, outside the Monday/Tuesday runs of 03:00-06:00 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish even when satellites.xml, cables.xml or terrestrial.xml differs a lot from the previous version (a change that is meant), or without a previous version when the results branch is gone"
+        type: boolean
+        default: false
+      restore:
+        description: "Put lists of before back: a commit of the history branch, and which lists (a1b2c3d terrestrial; without a name all four). Repair the cause first: docs/maintainers/runbook.md"
+        type: string
+        default: ""
+      approve:
+        description: "Publish the lists of the new code: the branch results-dev is right (issue results-approval)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["dvbgen/**", "scripts/**", "inputs/**", "curated/**", ".github/workflows/results.yml"]
+permissions: {}
+concurrency:
+  group: results
+  cancel-in-progress: false
+jobs:
+  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
+  # that can write or holds a credential follows PUBLISH_RUNNER instead.
+  compare:
+    # Reads third-party data: read rights only, no stored credentials.
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 30
+    outputs:
+      hold: ${{ steps.approval.outputs.hold == 'true' }}  # the lists of the new code wait for an approval
+      # held back: whether there are lists of the code published last
+      publish: ${{ steps.approval.outputs.hold != 'true' || steps.finish.outputs.ok == 'true' }}
+    permissions:
+      contents: read
+      actions: read  # monitoring: the workflow runs of the last 24 hours
+      pull-requests: read  # monitoring: pull requests of the last 24 hours
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Downloaded open sources (GitHub Actions cache; never published)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/open-sources.zip
+          key: open-sources-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: open-sources-
+      - name: Downloaded sources of the position check (GitHub Actions cache; never published)
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/positions-sources.zip
+          key: positions-sources-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: positions-sources-
+      - name: Derived data of the cache branch (position reference, feeds)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          # state/ goes to the job publish next to out/; the note keeps it in the artifact also when it holds nothing
+          # else (upload-artifact would otherwise drop the out/ level).
+          mkdir -p /tmp/caches state raw-cache/new
+          echo "previous state of the results run (CHANGELOG.md, previous-positions.json)" > state/about.txt
+          scripts/common/fetch_cache.sh sources-cache
+      - name: satellites.xml files and channel lists (cache younger than 24 h, else download)
+        id: open
+        run: |
+          python3 -u scripts/results/open_sources_cached.py open --cache raw-cache/open-sources.zip --new-cache raw-cache/new/open-sources.zip
+          if [ -f raw-cache/new/open-sources.zip ]; then
+            mv raw-cache/new/open-sources.zip raw-cache/open-sources.zip
+            echo "save=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the new download in the GitHub Actions cache (open-sources)
+        if: steps.open.outputs.save == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/open-sources.zip
+          key: open-sources-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Position check sources (ITU at most once per 30 days, CelesTrak at most once per 24 h; without them the gate is off)
+        id: positions
+        run: |
+          python3 -u scripts/satellites/positions_sources_cached.py open/positions --cache raw-cache/positions-sources.zip \
+            --new-cache raw-cache/new/positions-sources.zip --reference sources-cache/positions-reference.json \
+            --new-reference /tmp/caches/positions-reference.json || echo "position check sources not available"
+          if [ -f raw-cache/new/positions-sources.zip ]; then
+            mv raw-cache/new/positions-sources.zip raw-cache/positions-sources.zip
+            echo "save=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the new download in the GitHub Actions cache (positions-sources)
+        if: steps.positions.outputs.save == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: raw-cache/positions-sources.zip
+          key: positions-sources-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Official terrestrial lists (read from the feeds, no source is asked here; information only, never fails the run)
+        if: vars.RESULTS_CABLE_TERRESTRIAL != 'off'
+        run: |
+          python3 -u scripts/cables-terrestrial/check_official.py fetch open/official --feeds inputs/feeds \
+            || echo "official terrestrial lists not available"
+      - name: Feeds of official sources (cables-terrestrial-sources workflow and the maintainers' inputs/feeds/<type>/; reported, vote only with CABLES_TERRESTRIAL_FEEDS_VOTE on)
+        if: vars.RESULTS_CABLE_TERRESTRIAL != 'off'
+        run: |
+          zip=sources-cache/cables-terrestrial-feeds.zip
+          [ -f "$zip" ] || { echo "no cable and terrestrial feeds of the workflow yet"; zip=-; }
+          python3 -u scripts/cables-terrestrial/sources.py unpack "$zip" open/network-feeds --maintainers inputs/feeds \
+            || { echo "::error::the feeds of the official sources can not be read: nothing is published without them"; exit 1; }
+      - name: The new position reference for the cache branch (saved by the job save-cache, also when a later step fails)
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: caches
+          path: /tmp/caches/
+          if-no-files-found: ignore
+          retention-days: 1
+      - name: Previous position check (for the issues about positions that lost their active object)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          mkdir -p state  # the previous state for the job publish
+          # A branch that can not be read stops the run; only a branch that does not exist counts as a first run.
+          results=$(scripts/common/fetch_branch.sh results)
+          if [ "$results" = found ] && git show FETCH_HEAD:metadata/satellites-positions.json > state/previous-positions.json 2>/dev/null; then
+            echo "previous position check found"
+          else
+            rm -f state/previous-positions.json
+            echo "no previous position check"
+          fi
+      - name: Previous cables.xml and terrestrial.xml with their retention state (a line that leaves stays for REMOVE_AFTER_DAYS days), and the changes of before
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          results=$(scripts/common/fetch_branch.sh results)  # an error stops the run (see the position check above)
+          if [ "$results" = found ]; then
+            # A file at its place on the branch (dvbgen/layout.py). A state that is not there starts again: every line that is
+            # missing now stays for all its days.
+            show() { git show "FETCH_HEAD:$1" 2>/dev/null; }
+            kinds=$(python3 -m dvbgen.deliveries folders --networks)
+            for f in $kinds; do
+              show "formats/enigma2/$f.xml" > "open/previous-$f.xml" || rm -f "open/previous-$f.xml"
+              show "state/$f-retention.json" > "open/$f-retention.json" || rm -f "open/$f-retention.json"
+              # the stable IDs and the table of names of before (dvbgen/region_ids.py, dvbgen/region_map.py)
+              for n in regions region-map; do
+                show "metadata/$f-$n.json" > "open/previous-$f-$n.json" || rm -f "open/previous-$f-$n.json"
+              done
+            done
+            # The changes files and CHANGES.md of before, kept by a run that changes nothing
+            kinds=$(python3 -m dvbgen.deliveries folders)
+            for f in $kinds; do
+              show "metadata/$f-changes.json" > "open/previous-$f-changes.json" || rm -f "open/previous-$f-changes.json"
+            done
+            # with every line (the files above are the extracts the receivers read; dvbgen/changes.py keep_last_run)
+            for f in $kinds; do
+              show "metadata/$f-changes-full.json" > "open/previous-$f-changes-full.json" \
+                || rm -f "open/previous-$f-changes-full.json"
+            done
+            show CHANGES.md > open/previous-CHANGES.md || rm -f open/previous-CHANGES.md
+            # the check against the official terrestrial lists of the previous run (for the new differences)
+            show metadata/terrestrial-official.json > open/previous-terrestrial-official.json \
+              || rm -f open/previous-terrestrial-official.json
+            # The lists per country (dvbgen/parts.py): a full list frozen above the limit of the receivers is compared
+            # as its current version (its parts put together), the frozen file kept as open/frozen-<kind>.xml.
+            mkdir -p open/previous-enigma2
+            if git archive --format=tar FETCH_HEAD formats/enigma2 2>/dev/null | tar -x -C open/previous-enigma2 --strip-components=2; then
+              python3 scripts/results/parts.py previous open/previous-enigma2 open
+            fi
+          fi
+          ls open/previous-*.xml 2>/dev/null || echo "no previous cables.xml or terrestrial.xml"
+      - name: Previous services (first_seen; a missing service stays for REMOVE_AFTER_DAYS days)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          mkdir -p open/previous-services
+          results=$(scripts/common/fetch_branch.sh results)  # an error stops the run (see the position check above)
+          if [ "$results" = found ] && git archive --format=tar FETCH_HEAD services | tar -x -C open/previous-services --strip-components=1; then
+            echo "previous services found"
+          else
+            rm -rf open/previous-services
+            echo "no previous services"
+          fi
+      - name: Previous results per source (who reports a change first; information only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          mkdir -p open/previous-results
+          results=$(scripts/common/fetch_branch.sh results)  # an error stops the run (see the position check above)
+          if [ "$results" = found ] && git archive --format=tar FETCH_HEAD provenance sources state | tar -x -C open/previous-results; then
+            echo "previous results found"
+          else
+            rm -rf open/previous-results
+            echo "no previous results"
+          fi
+      - name: Previous output (satellite names are kept from it)
+        env:
+          FORCE: ${{ inputs.force && '--force' || '' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          # The comparison with the previous version, the retention and the position gate depend on it. The list and its
+          # state both come from the results branch, so they always belong to the same run. A branch that can not be
+          # read stops the run, and only a branch that does not exist counts as a first run.
+          mkdir -p state
+          results=$(scripts/common/fetch_branch.sh results)
+          if [ "$results" = found ] && git show FETCH_HEAD:formats/enigma2/satellites.xml > open/previous.xml 2>/dev/null; then
+            # Transponders that are missing and kept for now (scripts/satellites/keep_missing.py)
+            git show FETCH_HEAD:state/satellites-retention.json > open/satellites-retention.json 2>/dev/null \
+              || { rm -f open/satellites-retention.json; echo "no retention state: the days of the missing lines start again"; }
+          else
+            rm -f open/previous.xml
+          fi
+          history=$(scripts/common/fetch_branch.sh history)
+          if [ "$history" = found ]; then
+            # The changelog: the list of the last runs, and the file of this month, where the run adds its changes
+            rm -rf state/changelog
+            for f in CHANGELOG.md $(git ls-tree -r --name-only FETCH_HEAD changelog/ | grep "^changelog/$(date -u +%Y-%m)" || true); do
+              mkdir -p "$(dirname "state/$f")"
+              git show "FETCH_HEAD:$f" > "state/$f" 2>/dev/null || rm -f "state/$f"
+            done
+            # No satellites.xml on results but one on history: not a first run. Publishing without the previous version
+            # only when started by hand with "force".
+            if [ ! -f open/previous.xml ] && [ -z "$FORCE" ] && git cat-file -e FETCH_HEAD:formats/enigma2/satellites.xml 2>/dev/null; then
+              echo "::error::the results branch has no satellites.xml while history has one; start the run by hand with force to publish without the previous version"
+              exit 1
+            fi
+          fi
+          [ -f open/previous.xml ] || echo "no previous output yet"
+      - name: Put lists of before back (only a run started by hand with "restore")
+        if: inputs.restore
+        env:
+          RESTORE: ${{ inputs.restore }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          python3 scripts/results/restore_lists.py "$RESTORE" open
+      - name: Is there other code than the lists on results were made with? (approve, by hand, takes the code of results-dev as it is)
+        id: code
+        env:
+          APPROVE: ${{ inputs.approve && '--approve' || '' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          for b in results results-dev; do
+            state=$(scripts/common/fetch_branch.sh "$b")  # an error stops the run (see the position check above)
+            if [ "$state" = found ]; then git update-ref "refs/approval/$b" FETCH_HEAD; else git update-ref -d "refs/approval/$b"; fi
+          done
+          python3 scripts/results/approval.py plan ${APPROVE:+"$APPROVE"} >> "$GITHUB_OUTPUT"
+      - name: Combine and report
+        env:
+          # Channel lists (scripts/results/compare.sh): 0 leaves a list out. Another list only with a licence or the maker's permission.
+          # Its weight variable is SETTINGS_WEIGHT_<MAKER> (default 0); add the maker to scripts/satellites/fetch_settings.py.
+          SETTINGS_WEIGHT_OPENPLI_COMMUNITY: ${{ vars.SETTINGS_WEIGHT_OPENPLI_COMMUNITY || '1.5' }}
+          # A missing transponder leaves satellites.xml after this many days in a row without enough sources.
+          REMOVE_AFTER_DAYS: ${{ vars.REMOVE_AFTER_DAYS || '3' }}
+          # Services next to the transponders (docs/data/services.md): written when a source reports them; "off" switches them off.
+          RESULTS_SERVICES: ${{ vars.RESULTS_SERVICES || 'auto' }}
+          # cables.xml and terrestrial.xml (docs/how-it-works/cables-terrestrial.md, "Cable and terrestrial"): written when there are sources;
+          # "off" switches them off (the satellite output is the same either way).
+          RESULTS_CABLE_TERRESTRIAL: ${{ vars.RESULTS_CABLE_TERRESTRIAL || 'auto' }}
+          # The feeds of official sources (dvbgen/official/vote.py): "on" lets them vote in cables.xml and terrestrial.xml
+          # (weight 2 terrestrial, 1.5 cable; the vote of a feed never removes a line); default off: only in the report.
+          CABLES_TERRESTRIAL_FEEDS_VOTE: ${{ vars.CABLES_TERRESTRIAL_FEEDS_VOTE || 'off' }}
+          # A complete official list (dvbgen/official/complete.py) makes the lines only the open lists give in its
+          # regions unconfirmed while it was read at most this many days ago.
+          COMPLETE_FEED_MAX_AGE_DAYS: ${{ vars.COMPLETE_FEED_MAX_AGE_DAYS || '45' }}
+        run: scripts/results/compare.sh open out
+      - name: The same data with the code published last (other lists wait for an approval)
+        id: approval
+        if: steps.code.outputs.published != ''
+        env:
+          PUBLISHED: ${{ steps.code.outputs.published }}
+          # As "Combine and report"
+          SETTINGS_WEIGHT_OPENPLI_COMMUNITY: ${{ vars.SETTINGS_WEIGHT_OPENPLI_COMMUNITY || '1.5' }}
+          REMOVE_AFTER_DAYS: ${{ vars.REMOVE_AFTER_DAYS || '3' }}
+          RESULTS_SERVICES: ${{ vars.RESULTS_SERVICES || 'auto' }}
+          RESULTS_CABLE_TERRESTRIAL: ${{ vars.RESULTS_CABLE_TERRESTRIAL || 'auto' }}
+          CABLES_TERRESTRIAL_FEEDS_VOTE: ${{ vars.CABLES_TERRESTRIAL_FEEDS_VOTE || 'off' }}
+          COMPLETE_FEED_MAX_AGE_DAYS: ${{ vars.COMPLETE_FEED_MAX_AGE_DAYS || '45' }}
+        run: |
+          scripts/results/published_code.sh "$PUBLISHED" open out >> "$GITHUB_OUTPUT"
+          if [ -f approval/README.md ]; then cat approval/README.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: The full tables of what is tested (reports/testing-matrix*.md; docs/maintainers/testing-register.md; information only)
+        # Of the code of this run, also in the lists of the code published last
+        run: python3 scripts/docs/testing_matrix.py --reports out published-code/out || echo "::warning::no tables of what is tested in this run"
+      - name: Monitoring (pull requests, failed merges, API requests left, queue, repository size; information only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 scripts/results/monitor.py collect --repo "$REPO" --out out || echo "monitoring not available"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: results
+          path: out/
+          retention-days: 30
+      - name: Check that enigma2 reads satellites.xml as meant (nothing is published otherwise; the artifact above is kept for checking)
+        run: |
+          set -eu
+          python3 scripts/checks/enigma2_parse.py out/satellites.xml
+          # The files per source pass the same check.
+          for f in out/sources/satellites/*.xml; do if [ -f "$f" ]; then python3 scripts/checks/enigma2_parse.py "$f"; fi; done
+          # cables.xml and terrestrial.xml and their files per source, with enigma2's readCables / readTerrestrials.
+          kinds=$(python3 -m dvbgen.deliveries folders --networks)
+          for k in $kinds; do
+            for f in "out/$k.xml" out/sources/"$k"/*.xml; do
+              if [ -f "$f" ]; then python3 scripts/checks/enigma2_parse.py "$f"; fi
+            done
+          done
+          # The services: every lamedb5 read as enigma2 reads it gives exactly its services.json (no folder: nothing to check).
+          python3 scripts/checks/services.py out/services
+      - name: Check the output (an error, such as a satellite without transponders or a cable or terrestrial line outside the broadcasting bands, stops the publication; warnings, such as two names on one position, do not)
+        run: |
+          set -eu
+          python3 scripts/satellites/check_output.py out/satellites.xml
+          kinds=$(python3 -m dvbgen.deliveries folders --networks)
+          for f in $kinds; do
+            if [ -f "out/$f.xml" ]; then python3 scripts/cables-terrestrial/check_output.py "out/$f.xml"; fi
+          done
+      - name: Check it as the receivers do (value checks, and not too different from the previous version, also cables.xml and terrestrial.xml; nothing is published otherwise)
+        env:
+          # Lists that wait for an approval go to results-dev only: there a big difference is shown, not refused
+          FORCE: ${{ (inputs.force || steps.approval.outputs.hold == 'true') && '--force' || '' }}
+        run: |
+          set -eu
+          python3 scripts/checks/previous.py out/satellites.xml open/previous.xml ${FORCE:+"$FORCE"}
+          # cables.xml and terrestrial.xml (when written) with the limits of the box against the previous version
+          # of the results branch
+          kinds=$(python3 -m dvbgen.deliveries folders --networks)
+          for f in $kinds; do
+            if [ -f "out/$f.xml" ]; then python3 scripts/checks/previous.py "out/$f.xml" "open/previous-$f.xml" ${FORCE:+"$FORCE"}; fi
+          done
+      - name: The layout of the results branch (dvbgen/layout.py; formats/enigma2/ with the lists per country and position, formats/<format>/ with its archive for every other format of dvbgen/formats/registry.py, metadata/, reports/)
+        # with the lists per country and per position (dvbgen/parts.py; open/: the previous lists, for a frozen one)
+        run: python3 scripts/results/layout.py out --previous open
+      - name: Check the files of the other formats (dvbv5, Neutrino, VDR, ...; every format of dvbgen/formats/registry.py as its programs read it; nothing is published otherwise)
+        run: python3 scripts/results/export_format.py --check-all out/formats
+      - name: Quality report per source (docs/data/source-quality.md; information only, never fails the run)
+        run: python3 scripts/results/source_quality.py out --previous open/previous-results || echo "::warning::no quality report per source in this run"
+      - name: The commit, run and sources of this run (metadata/run.json; the next run tests its code when it differs from this commit)
+        run: python3 -m dvbgen run-info finish out --open open --feeds inputs/feeds
+      - name: Checksums (SHA256SUMS and the SHA256SUMS of every folder of formats/, of provenance/ and of reports/, published with the results)
+        run: python3 scripts/results/version.py sums out
+      - name: Check the published files (every JSON filled and in its format, provenance equal to the lists, report names, README title, SOURCES.md and sources/, SHA256SUMS, the layout; an error stops the publication)
+        run: python3 scripts/results/check_published.py out
+      - name: The checked output and the previous state for the publication
+        if: steps.approval.outputs.hold != 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: publish
+          path: |
+            out/
+            state/
+          if-no-files-found: error
+          retention-days: 1
+      - name: The lists of the new code for results-dev, and the differences
+        if: steps.approval.outputs.hold == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: results-dev
+          path: |
+            out/
+            approval/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Check the lists of the code published last (without them results stays as it is)
+        id: finish
+        if: steps.approval.outputs.hold == 'true'
+        env:
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: |
+          cd published-code
+          if [ ! -f failed ] && scripts/results/finish.sh ${FORCE:+"$FORCE"}; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::no lists of the code published last: the results branch stays as it is until the new code is approved or repaired"
+          fi
+      - name: The checked lists of the code published last and the previous state for the publication
+        if: steps.finish.outputs.ok == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: publish
+          path: |
+            published-code/out/
+            published-code/state/
+          if-no-files-found: error
+          retention-days: 1
+  fast-tests:
+    # The tests without the slow ones (`-m "not slow"`), when the code differs from the code published last
+    # (scripts/checks/push_touches_code.py); otherwise the job passes at once. Runs the code of main with read rights only and
+    # without credentials or secrets; "publish" waits for it.
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 25  # as the unit job of tests.yml: a busy runner needs about 15
+    permissions:
+      contents: read
+    steps:
+      # The full history: tests/workflows/test_testing_matrix.py works out the 🕓 cells of the test overview from it, and
+      # origin/results names the commit that was published last.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: Is there code (outside inputs/ and curated/) that was not published before?
+        id: code
+        run: python3 scripts/checks/push_touches_code.py check origin/results >> "$GITHUB_OUTPUT"
+      - if: steps.code.outputs.code == 'true'
+        run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+      - name: The fast tests (a red test stops the publication)
+        if: steps.code.outputs.code == 'true'
+        env:
+          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the unit job of tests.yml
+        run: python3 -m pytest -q tests -m "not slow" -n auto --maxprocesses "$TEST_WORKERS"
+  save-cache:
+    # Writes the new position reference (derived lists and download dates, no downloaded file) to the cache branch,
+    # also when the comparison failed later on (so ITU and CelesTrak are not asked again within their cache time, even
+    # when the Actions cache is lost). The downloaded files are saved in the Actions cache by "compare". Nothing of
+    # third parties is read here.
+    needs: compare
+    if: always() && needs.compare.result != 'skipped' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false  # the token reaches git only in the push step (git_read_auth.sh)
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        continue-on-error: true  # no new cache in this run: nothing to save
+        with:
+          name: caches
+          path: /tmp/caches
+      - name: Save the new position reference in the cache branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          . scripts/common/git_read_auth.sh
+          git config --global --add safe.directory "$PWD"
+          day=$(date -u '+%Y-%m-%d')
+          scripts/common/save_cache.sh /tmp/caches/positions-reference.json positions/positions-reference.json "$(python3 scripts/common/commit_subject.py cache 'positions reference' "$day")" || echo "position reference not saved"
+  publish:
+    # Only the checked output of "compare" (artifact "publish") goes to the branches; no data of third parties is
+    # downloaded or parsed here.
+    # fast-tests: a red test of code that was not published before stops the publication.
+    needs: [compare, save-cache, fast-tests]
+    if: needs.compare.result == 'success' && needs.compare.outputs.publish == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false  # the token reaches git only in the push step (git_read_auth.sh)
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      # Unpacked outside the checkout (this job has write rights: an artifact unpacked over the workspace could
+      # replace the scripts that run next), then only out/ and state/ are moved into the workspace by name.
+      - name: The checked output (out/) and the previous state (state/) of the job compare
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: publish
+          path: ${{ runner.temp }}/publish
+      - name: Only out/ and state/ of the artifact into the workspace
+        run: |
+          set -eu
+          rm -rf out state
+          mv "$RUNNER_TEMP/publish/out" out
+          mv "$RUNNER_TEMP/publish/state" state
+      - name: Publish on the results and history branches
+        # results: the newest run only (the branch does not grow); the full output of older runs is kept as the
+        # "results" artifact of that run. history: the lists, their changes and what they were made from, with every
+        # version, text only, so git stores just the differences and changes stay readable.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # The files of a run that the history branch keeps, at the same place as on results (dvbgen/layout.py): this is
+          # the only list of them. Its README.md, CHANGELOG.md and changelog/ are made for that branch.
+          HISTORY_FILES: >-
+            formats/enigma2/satellites.xml
+            formats/enigma2/cables.xml
+            formats/enigma2/terrestrial.xml
+            formats/enigma2/atsc.xml
+            metadata/run.json
+            metadata/satellites-changes-full.json
+            metadata/cables-changes-full.json
+            metadata/terrestrial-changes-full.json
+            metadata/atsc-changes-full.json
+        run: |
+          set -eu
+          . scripts/common/git_read_auth.sh
+          git config --global --add safe.directory "$PWD"
+          when=$(date -u '+%Y-%m-%d %H:%M UTC')
+          subject=$(python3 scripts/common/commit_subject.py results "$when")  # docs/maintainers/commit-subjects.md, "Commit subjects"
+          set --
+          # Every file of out/, also in its folders (dvbgen/layout.py TOP_FOLDERS); those folders are replaced as a whole, so
+          # a source or service group that disappears loses its files.
+          # (find -print0 and read -d '': a space in a file name can not split it)
+          while IFS= read -r -d '' f; do f=${f#./}; set -- "$@" "$f=out/$f"; done < <(cd out && find . -type f -print0 | sort -z)
+          PUBLISH_REPLACE="formats services metadata provenance reports sources state" \
+            scripts/common/publish_branch.sh latest results "$subject" "$@"
+          # The changelog for users: a new entry only when one of the lists really changed.
+          changelog=$(mktemp -d)
+          set --
+          kinds=$(python3 -m dvbgen.deliveries folders --networks)
+          for f in $kinds; do set -- "$@" --also "out/metadata/$f-changes.json"; done
+          python3 scripts/results/update_changelog.py state "$changelog" out/CHANGES.md out/metadata/satellites-changes.json "$when" "$@"
+          # A list this run did not make leaves the branch too (PUBLISH_REPLACE), so every commit is one run.
+          # The months of changelog/ that are not named here stay as they are.
+          set -- README.md=scripts/results/history-readme.txt
+          while IFS= read -r -d '' f; do f=${f#./}; set -- "$@" "$f=$changelog/$f"; done < <(cd "$changelog" && find . -type f -print0 | sort -z)
+          for f in $HISTORY_FILES; do
+            if [ -f "out/$f" ]; then set -- "$@" "$f=out/$f"; fi
+          done
+          PUBLISH_REPLACE="formats metadata" scripts/common/publish_branch.sh history history "$subject" "$@"
+      - name: The branch results-dev has the same lists when none wait for an approval
+        if: needs.compare.outputs.hold != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          . scripts/common/git_read_auth.sh
+          # The commit of results itself: a receiver that tests with results-dev never stays behind.
+          results=$(scripts/common/fetch_branch.sh results) || results=unread  # published already: no reason for a red run
+          if [ "$results" = found ] && git push -q --force origin FETCH_HEAD:refs/heads/results-dev; then
+            number=$(gh issue list --repo "$REPO" --label results-approval --state open --json number --jq '.[0].number // empty')
+            if [ -n "$number" ]; then
+              gh issue close "$number" --repo "$REPO" --comment "No lists wait for an approval any more; closed automatically."
+            fi
+          else
+            echo "::warning::results-dev was not brought up to date; the next run tries again"
+          fi
+      - name: Issues for positions that lost their active object (information only, never fails the run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 scripts/satellites/position_issues.py state/previous-positions.json out/metadata/satellites-positions.json --repo "$REPO" || true
+      - name: Issue when the load of the project is past a threshold (information only, never fails the run)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 scripts/results/monitor.py issue out/state/monitor.json --repo "$REPO" || true
+      - name: Weekly release of the lists (off until the first public release; repository variable RESULTS_VERSIONS)
+        # The first run of a week (Monday to Sunday, UTC) makes the release lists-YYYY-MM-DD when a list changed since the
+        # last one, so images can use a fixed version; a week whose release failed is tried again by its next run. Never the
+        # "latest" release: that one is the plugin's feed. Turning it on: docs/maintainers/releases.md, "Weekly releases of the lists".
+        if: vars.RESULTS_VERSIONS == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: python3 scripts/results/weekly_release.py out --repo "$REPO" || echo "::warning::no weekly release of the lists; the next run of this week tries again"
+      - name: Close the open results-failed issue (the run published again)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          number=$(gh issue list --repo "$REPO" --label results-failed --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --repo "$REPO" --comment "The results run $RUN_URL published again; closed automatically."
+          fi
+  publish-dev:
+    # The lists of new code that wait for an approval, on results-dev, and one open issue with what differs. As "publish":
+    # only the artifact of "compare", no data of third parties, and never code with a red test.
+    needs: [compare, fast-tests]
+    if: needs.compare.outputs.hold == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false  # the token reaches git only in the push step (git_read_auth.sh)
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+      - name: The lists of the new code (out/) and the differences (approval/), outside the checkout
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          name: results-dev
+          path: ${{ runner.temp }}/results-dev
+      - name: Publish on the results-dev branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          . scripts/common/git_read_auth.sh
+          git config --global --add safe.directory "$PWD"
+          rm -rf out
+          mv "$RUNNER_TEMP/results-dev/out" out
+          subject=$(python3 scripts/common/commit_subject.py results "$(date -u '+%Y-%m-%d %H:%M UTC')")
+          set --
+          while IFS= read -r -d '' f; do f=${f#./}; set -- "$@" "$f=out/$f"; done < <(cd out && find . -type f -print0 | sort -z)
+          PUBLISH_REPLACE="formats services metadata provenance reports sources state" \
+            scripts/common/publish_branch.sh latest results-dev "$subject" "$@"
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          body="$RUNNER_TEMP/results-dev/approval/README.md"
+          printf '\nRun: %s\n' "$RUN_URL" >> "$body"
+          number=$(gh issue list --repo "$REPO" --label results-approval --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --repo "$REPO" --body-file "$body"  # no comment a day while it waits
+          else
+            gh label create results-approval --repo "$REPO" --color FBCA04 --description "Lists of new code wait for an approval" 2>/dev/null || true
+            gh issue create --repo "$REPO" --title "New code makes other lists: approve or repair" --label results-approval --body-file "$body"
+          fi
+  report-failure:
+    # A run that does not publish (for example after an automatic merge of a receiver scan) gets an issue, so a failed
+    # results run is seen: one open issue with the label results-failed, a comment per further failure. A job past its
+    # timeout-minutes is "cancelled" for GitHub, not failed, so on main a cancelled job counts too (also in a run stopped
+    # by hand). A waiting run that a newer one replaces starts no jobs, so it gets no issue.
+    needs: [compare, fast-tests, save-cache, publish, publish-dev]
+    if: github.ref == 'refs/heads/main' && (failure() || (always() && contains(needs.*.result, 'cancelled')))
+    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open or update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          text="The results run $RUN_URL did not publish. Look at the failed step; a receiver scan merged just before is the first suspect (revert it, or add the receiver to inputs/denylist.json). A failed job fast-tests means a change of the code on main broke a test: fix it on main. A cancelled job ran into its time limit or was stopped by hand: start the run again."
+          number=$(gh issue list --repo "$REPO" --label results-failed --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue comment "$number" --repo "$REPO" --body "$text"
+          else
+            gh label create results-failed --repo "$REPO" --color D93F0B --description "A results run did not publish" 2>/dev/null || true
+            gh issue create --repo "$REPO" --title "The results workflow did not publish" --label results-failed --body "$text"
+          fi

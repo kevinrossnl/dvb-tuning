@@ -1,0 +1,53 @@
+# The licence of every file in one place, in the format of the REUSE specification (https://reuse.software, version 3.3):
+# no licence line per file. The last annotation that matches a file counts. What the
+# licences mean for the output and the data: docs/data/licences.md. tests/workflows/test_licences.py checks that every
+# file is covered and every licence text is in LICENSES/; `reuse lint` gives the same answer.
+version = 1
+
+# Code, documentation, curated lists, translations and tests of this project
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "The dvb-tuning contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+# Derived from enigma2, whose repositories carry the GPL version 2 without "or any later version"
+[[annotations]]
+path = ["dvbgen/namespace.py", "dvbgen/formats/enigma2.py", "dvbgen/formats/lamedb5.py"]
+SPDX-FileCopyrightText = ["The dvb-tuning contributors", "The authors of enigma2 (OpenATV, OpenPLi)"]
+SPDX-License-Identifier = "GPL-2.0-only"
+
+# Third-party code
+[[annotations]]
+path = "clients/enigma2/plugin/ChannelListsUpdate/qrcodegen.py"
+SPDX-FileCopyrightText = "Copyright (c) Project Nayuki. (MIT License)"
+SPDX-License-Identifier = "MIT"
+
+# Receiver scans that contributors send in (DATA-LICENSE)
+[[annotations]]
+path = "inputs/receivers/**"
+SPDX-FileCopyrightText = "The contributors of the scans"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Data of other sources: feeds, fleet lists and the samples of the tests keep the terms of their source
+[[annotations]]
+path = ["inputs/feeds/**", "inputs/fleets/**", "tests/data/cables-terrestrial/**", "tests/data/operators-update/**",
+	"tests/data/positions/**", "tests/data/sec/**"]
+SPDX-FileCopyrightText = "The sources named in docs/sources/attribution.md"
+SPDX-License-Identifier = "LicenseRef-Source-Terms"
+
+# Copies of the lists of other projects, for the tests
+[[annotations]]
+path = "tests/data/oe-alliance-satellites.xml"
+SPDX-FileCopyrightText = "The authors of oe-alliance-tuxbox-common"
+SPDX-License-Identifier = "GPL-2.0-only"
+
+[[annotations]]
+path = "tests/data/openpli-satellites.xml"
+SPDX-FileCopyrightText = "The authors of OpenPLi's tuxbox-xml"
+SPDX-License-Identifier = "GPL-3.0-only"
+
+# The pages that explain those folders are documentation of this project
+[[annotations]]
+path = ["inputs/**/README.md", "inputs/README.md"]
+SPDX-FileCopyrightText = "The dvb-tuning contributors"
+SPDX-License-Identifier = "GPL-2.0-or-later"

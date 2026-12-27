@@ -1,0 +1,21 @@
+                                                                                                                            Kiirgus-   Saateantenni    Saateantenni
+                Saatejaam         Koordinaadid           Kanal   Kesksagedus   Multipleks            Antenni kõrgus         võimsus      peakiire     polarisatsioon             Märkused
+                                   N          E                     (MHz)                                 (m)                 (kW)      suund (o )
+        1 Tallinn,Teletorn     59˚28'16'' 24˚53'15''     E28         530       MUX1                       289                 18,8         ring             H
+                                                         E25         506       MUX2                       289                 14,7         ring             H
+                                                         E45         666       MUX3                       289                 14,7         ring             H
+                                                         E37         602       MUX4                       289                 19,7         ring             H          edastus ajutiselt peatatud!
+                                                         E30         546       MUX6                       289                 19,7         ring             H
+                                                         E42         642       MUX7                       289                 18,8         ring             H          DVB-T2
+        9 Ruhnu                57˚48'14''   23˚15'30''   E38         610       MUX1                        80                0,007         250              H
+                                                         E26         530       MUX2                        80                0,007         250              H
+       12 Haapsalu, Uuemõisa   58˚56'44'' 23˚35'16''     E28         530       MUX1                       117                  0,3         ring             H
+                                                         E25         506       MUX2                       117                  0,3         ring             H
+                                                         E45         666       MUX3                       117                  0,3         ring             H
+                                                         E37         602       MUX4                       117                 0,53         ring             H          edastus ajutiselt peatatud!
+                                                         E30         546       MUX6                       117                 0,57         ring             H
+                                                         E42         642       MUX7                       112                  0,7         ring             H          DVB-T2
+       15 Sõrve                58˚02'59''   22˚07'44''   E38         610       MUX1                        60                 0,35         190              V
+                                                         E24         498       MUX7                        60                 0,35         190              V          DVB-T2
+
+AS Levira                                                                             Digilevi saatejaamad / 1.juuli 2025                                                                            2/2

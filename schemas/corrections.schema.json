@@ -1,0 +1,79 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-xml-corrections-v1",
+	"title": "Maintainers' corrections v1: curated/satellites|cables|terrestrial|atsc/corrections.json",
+	"description": "Corrections the maintainers make by hand, one per entry with its reason and evidence. The generator checks the files itself (dvbgen/corrections.py, which decides; this schema is for editors and readers). How they count: docs/how-it-works/sources-and-weights.md, \"Maintainers' corrections\".",
+	"x-files": ["curated/*/corrections.json"],
+	"type": "object",
+	"required": ["format", "corrections"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"corrections": {"type": "array", "items": {"$ref": "#/$defs/correction"}, "description": "The corrections; empty when there are none."}
+	},
+	"additionalProperties": false,
+	"$defs": {
+		"correction": {
+			"type": "object",
+			"required": ["action", "transponder", "reason", "evidence"],
+			"properties": {
+				"action": {
+					"enum": ["add", "remove"],
+					"description": "add: the line as it should be (a vote that outweighs all other sources); remove: leave the matching lines out"
+				},
+				"position": {
+					"type": "integer",
+					"description": "satellites only (and required there): the position as satellites.xml writes it, tenths of a degree, east positive"
+				},
+				"network": {
+					"type": "string",
+					"pattern": "^[A-Z]{2}-[a-z0-9]+$",
+					"description": "cables, terrestrial and atsc only (and required there): the network key (dvbgen/networks.py)"
+				},
+				"name": {"type": "string", "minLength": 1, "description": "optional: the name of the position or network, only used when no other source has one"},
+				"date": {"type": "string", "format": "date", "description": "optional: when the correction was added", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+				"transponder": {
+					"type": "object",
+					"minProperties": 1,
+					"properties": {
+						"frequency": {"type": "integer", "description": "Satellite and cable: kHz."},
+						"polarization": {"type": "integer", "description": "Satellite: 0 H, 1 V, 2 L, 3 R."},
+						"symbol_rate": {"type": "integer", "description": "Symbols per second."},
+						"fec_inner": {"type": "integer", "description": "The code rate, the number in the enigma2 file."},
+						"system": {"type": "integer", "description": "The system, the number in the enigma2 file."},
+						"modulation": {"type": "integer", "description": "The modulation, the number in the enigma2 file."},
+						"is_id": {"type": "integer", "description": "Satellite: the input stream (MIS)."},
+						"pls_mode": {"type": "integer", "description": "Satellite: the PLS mode."},
+						"pls_code": {"type": "integer", "description": "Satellite: the PLS code."},
+						"t2mi_plp_id": {"type": "integer", "description": "Satellite: the PLP in the T2MI stream."},
+						"t2mi_pid": {"type": "integer", "description": "Satellite: the PID of the T2MI stream."},
+						"inversion": {"type": "integer", "description": "The inversion, the number in the enigma2 file."},
+						"centre_frequency": {"type": "integer", "description": "Terrestrial: Hz."},
+						"bandwidth": {"type": "integer", "description": "The bandwidth, the number in the enigma2 file."},
+						"constellation": {"type": "integer", "description": "The constellation, the number in the enigma2 file."},
+						"code_rate_hp": {"type": "integer", "description": "The code rate of the high priority stream, the number in the enigma2 file."},
+						"code_rate_lp": {"type": "integer", "description": "The code rate of the low priority stream, the number in the enigma2 file."},
+						"guard_interval": {"type": "integer", "description": "The guard interval, the number in the enigma2 file."},
+						"transmission_mode": {"type": "integer", "description": "The transmission mode, the number in the enigma2 file."},
+						"hierarchy_information": {"type": "integer", "description": "The hierarchy, the number in the enigma2 file."},
+						"plp_id": {"type": "integer", "description": "Terrestrial: the PLP."},
+						"frequency_hz": {"type": "integer", "description": "ATSC: Hz."}
+					},
+					"additionalProperties": false,
+					"anyOf": [{"required": ["frequency"]}, {"required": ["centre_frequency"]}, {"required": ["frequency_hz"]}],
+					"description": "Values as in the enigma2 files. satellite: frequency, symbol_rate, polarization, fec_inner, system, modulation (add: all of these; remove: frequency and polarization at least), optional is_id, pls_mode, pls_code, t2mi_plp_id, t2mi_pid; cable: frequency and symbol_rate (add), frequency (remove), optional modulation, fec_inner, inversion, system; terrestrial: centre_frequency, optional the other attributes of terrestrial.xml; atsc: frequency_hz, optional modulation, inversion, system"
+				},
+				"reason": {"type": "string", "minLength": 1, "pattern": "\\S", "description": "why: what is wrong and what is right"},
+				"evidence": {
+					"type": "string",
+					"minLength": 1,
+					"pattern": "\\S",
+					"description": "where it can be checked: a link, or what was seen where (for example a scan of a trusted receiver)"
+				}
+			},
+			"additionalProperties": false,
+			"oneOf": [{"required": ["position"]}, {"required": ["network"]}],
+			"description": "A correction."
+		}
+	}
+}

@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "be-telenetcompact", "generated": "2026-12-27", "weight_hint": 1.5, "schema_version": 3, "source_fetched": "2026-12-26T21:30:47Z", "delivery": "cable", "attribution": "Source: Telenet", "terms": "© Telenet BV; only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "BE-telenet", "name": "Telenet", "frequency": 290000, "symbol_rate": 6875000, "modulation": 5}
+ ]}

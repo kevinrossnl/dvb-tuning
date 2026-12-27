@@ -1,0 +1,10 @@
+{"stations": [
+{"id": "72335", "callSign": "WDPB", "communityState": "DE", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "24"},
+{"id": "1283", "callSign": "WDPN-TV", "communityState": "DE", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "2"},
+{"id": "72338", "callSign": "WHYY-TV", "communityState": "DE", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "13"},
+{"id": "189357", "callSign": "WMDE", "communityState": "DE", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "5"},
+{"id": "51984", "callSign": "WPPX-TV", "communityState": "DE", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "34"},
+{"id": "156779", "callSign": "K229BN", "communityState": "OR", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "229"},
+{"id": "156551", "callSign": "K252EQ", "communityState": "OR", "activeInd": "Y", "service": "Digital TV", "status": "LICENSED", "rfChannel": "252"},
+{"id": "48659", "callSign": "KABY-TV", "communityState": "SD", "activeInd": "N", "service": "Digital TV", "status": "LICENSED AND SILENT", "rfChannel": "9"}
+]}

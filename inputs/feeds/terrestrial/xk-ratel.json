@@ -1,0 +1,10 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "xk-ratel", "generated": "2026-12-23", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-23T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: Official Gazette of the Republic of Serbia 103/2024 of 24 December 2024 (RATEL)", "terms": "only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 474000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 554000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 602000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 658000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 674000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 682000000, "bandwidth": 0, "system": 1},
+  {"delivery": "terrestrial", "network": "XK-kosovo", "name": "Kosovo", "centre_frequency": 690000000, "bandwidth": 0, "system": 1}
+ ]}

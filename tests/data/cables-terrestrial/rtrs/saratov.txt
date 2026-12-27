@@ -1,0 +1,8 @@
+Extract of the tables of the RTRS page https://saratov.rtrs.ru/tv/efirnoe-televeshchanie/ with its closed tables (read 2026-12-22): only the technical data of the tables (site, district, multiplex, channel and frequency), nothing else of the page except the region it names.
+
+Ваш регион Саратовская область?
+
+Tables not shown on the page (closed):
+Пункт установки	Район	Канал/Станция	ТВК/Частота, МГц
+Саратов	Муниципальное образование г. Саратов	РТРС-1	36 / 594
+Саратов	Муниципальное образование г. Саратов	РТРС-2	40 / 626

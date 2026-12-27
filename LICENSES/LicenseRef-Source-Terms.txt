@@ -1,0 +1,6 @@
+Data of other sources
+
+These files hold facts (frequencies, names of sites and satellites, and the like) taken from the websites and lists of
+other parties, or short samples of their pages for the tests. The terms of each source apply to its data. Every source
+with its URL, its licence or terms and the attribution it asks for: docs/sources/attribution.md. A source that wants its
+data removed: docs/sources/takedown.md.

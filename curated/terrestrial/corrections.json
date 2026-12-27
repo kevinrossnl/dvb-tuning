@@ -1,0 +1,24 @@
+{
+	"about": "Corrections of terrestrial.xml made by hand by the maintainers, one per entry, each with the reason and the evidence (a link, or where it was seen). \"add\": the line as it should be, a vote of the source \"maintainers' corrections\" that outweighs all other sources together; \"remove\": the lines of that network it matches (centre frequency within 1 MHz, plus any other field given) are left out. Name, country and flags of a network are not corrected here but in names.json. Format: schemas/corrections.schema.json; docs/how-it-works/sources-and-weights.md, \"Maintainers' corrections\"; see curated/terrestrial/README.md.",
+	"format": 1,
+	"corrections": [
+		{"action": "remove", "network": "AU-ballarat", "transponder": {"centre_frequency": 620625000}, "date": "2026-12-26",
+			"reason": "The same channel as 620.5 MHz of the site Ballarat East, with an offset it does not have.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-ballarateast 620.5 MHz"},
+		{"action": "remove", "network": "AU-ballarat", "transponder": {"centre_frequency": 634625000}, "date": "2026-12-26",
+			"reason": "The same channel as 634.5 MHz of the site Ballarat East, with an offset it does not have.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-ballarateast 634.5 MHz"},
+		{"action": "remove", "network": "AU-canberra", "transponder": {"centre_frequency": 205625000}, "date": "2026-12-26",
+			"reason": "Channel 9A. Television left channels 9 and 9A, which are kept free for digital radio; only some remote areas still use them. ACMA has no television there on this channel.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-canberra; https://www.itu.int/en/ITU-R/GE06-Symposium-2015/Session2/201%20%20Digital%20Terrestrial%20Television%20in%20Australia%20-%20ITU%20Symposium%20-%2017%20June%202015.pdf"},
+		{"action": "remove", "network": "AU-hobart", "transponder": {"centre_frequency": 205500000}, "date": "2026-12-26",
+			"reason": "Channel 9A. Television left channels 9 and 9A, which are kept free for digital radio; only some remote areas still use them. ACMA has no television there on this channel.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-hobart; https://www.itu.int/en/ITU-R/GE06-Symposium-2015/Session2/201%20%20Digital%20Terrestrial%20Television%20in%20Australia%20-%20ITU%20Symposium%20-%2017%20June%202015.pdf"},
+		{"action": "remove", "network": "AU-mackay", "transponder": {"centre_frequency": 205500000}, "date": "2026-12-26",
+			"reason": "Channel 9A. Television left channels 9 and 9A, which are kept free for digital radio; only some remote areas still use them. ACMA has no television there on this channel.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-mackay; https://www.itu.int/en/ITU-R/GE06-Symposium-2015/Session2/201%20%20Digital%20Terrestrial%20Television%20in%20Australia%20-%20ITU%20Symposium%20-%2017%20June%202015.pdf"},
+		{"action": "remove", "network": "AU-tamworth", "transponder": {"centre_frequency": 205625000}, "date": "2026-12-26",
+			"reason": "Channel 9A. Television left channels 9 and 9A, which are kept free for digital radio; only some remote areas still use them. ACMA has no television there on this channel.",
+			"evidence": "The licence data of ACMA (feed au-acma, read 2026-12-26): AU-tamworth; https://www.itu.int/en/ITU-R/GE06-Symposium-2015/Session2/201%20%20Digital%20Terrestrial%20Television%20in%20Australia%20-%20ITU%20Symposium%20-%2017%20June%202015.pdf"}
+	]
+}

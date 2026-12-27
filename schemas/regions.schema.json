@@ -1,0 +1,59 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-regions-v1",
+	"title": "How the terrestrial regions of a country are made: curated/terrestrial/regions.json",
+	"description": "dvbgen/regions.py decides.",
+	"x-files": ["curated/terrestrial/regions.json"],
+	"type": "object",
+	"required": ["about", "format", "countries"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"limit": {"type": "integer", "description": "The largest number of transponders of a list.", "minimum": 1},
+		"countries": {
+			"type": "object",
+			"description": "The countries with an official feed, ISO 3166-1 alpha-2.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "object",
+				"description": "The settings of a country.",
+				"required": ["fold", "main_channels", "areas"],
+				"properties": {
+					"fold": {"type": "boolean", "description": "Whether the sites that are no main station go into the lists of their area and country."},
+					"main_channels": {
+						"type": ["integer", "null"],
+						"minimum": 1,
+						"description": "From how many channels a site is a main station with a region of its own; null: none by count."
+					},
+					"areas": {"enum": ["feed", "map", null], "description": "Where the areas come from: the feed, \"areas\" of this file, or none."}
+				},
+				"additionalProperties": false
+			}
+		},
+		"main": {
+			"type": "array",
+			"description": "Sites that are a main station whatever their number of channels.",
+			"items": {"type": "string", "minLength": 1, "description": "A network key.", "pattern": "^[A-Z]{2}-[a-z0-9]+$"},
+			"uniqueItems": true
+		},
+		"relay": {
+			"type": "array",
+			"description": "Sites that are never a main station.",
+			"items": {"type": "string", "minLength": 1, "description": "A network key.", "pattern": "^[A-Z]{2}-[a-z0-9]+$"},
+			"uniqueItems": true
+		},
+		"areas": {
+			"type": "object",
+			"description": "The area of sites the source places in none, by network key.",
+			"propertyNames": {"pattern": "^[A-Z]{2}-[a-z0-9]+$"},
+			"additionalProperties": {"type": "string", "minLength": 1, "description": "The name of the area.", "maxLength": 100}
+		},
+		"same": {
+			"type": "object",
+			"description": "Regions that are the same as another one: the network key of the one that stays.",
+			"propertyNames": {"pattern": "^[A-Z]{2}-[a-z0-9]+$"},
+			"additionalProperties": {"type": "string", "minLength": 1, "description": "A network key.", "pattern": "^[A-Z]{2}-[a-z0-9]+$"}
+		}
+	},
+	"additionalProperties": false
+}

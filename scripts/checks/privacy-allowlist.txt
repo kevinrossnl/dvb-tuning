@@ -1,0 +1,5 @@
+# Deliberate exceptions to scripts/checks/privacy.py, as few as possible.
+# path-glob  rule (ip|email|word)  value-glob  reason ("*" in a glob also matches "/")
+tests/*  ip  10.20.30.*  made-up LAN addresses: the tests check that the receiver code scrubs or accepts private addresses
+inputs/receivers/*  word  18  the name of a receiver folder, which is the login of its account (the upload and the pull request check need that)
+curated/trusted-receivers.json  word  18  a login in the list of trusted receiver accounts

@@ -1,0 +1,19 @@
+                 Digital Television Channel Usage Table
+                 Version: November 2024
+                         Channel            DTV25       DTV26      DTV27       DTV28     DTV29       DTV30      DTV31      DTV32      DTV33       DTV34      DTV35      DTV36      DTV37      DTV38    DTV39
+                    Frequency (MHz)         502-510     510-518    518-526    526-534    534-542    542-550     550-558    558-566    566-574     574-582    582-590    590-598    598-606   606-614   614-622
+                                Manager
+                                                                                                      Crown Spectrum Management Right                                                           Te Mātāwai
+                 Location & Pol
+  Whangarei      Parahaki              V                                        JDA                  Crown                Discovery                TVNZ                   JDA                 MTS
+                 Waiatarua             H                            Kordia                TVNZ                   Crown                Discovery              Kordia                 Kordia              MTS
+                 Skytower              V                                       TVNZ                  Crown                Discovery                Kordia                Kordia               MTS
+  Auckland       Waiheke               V                                       TVNZ                  Crown                Discovery                Kordia                Kordia               MTS
+                 Remuera               V                Kordia                 TVNZ                  Crown                Discovery                Kordia                Kordia               MTS
+                 Pinehill              H                N.Jang                 TVNZ                  Crown                Discovery                Kordia                Kordia               MTS
+                 Te Aroha              H                                       Kordia                Crown                Discovery                TVNZ                  Kordia               MTS
+   Waikato
+                 Hamilton              V                                                  Kordia                 Crown                Discovery               TVNZ                  Kordia              MTS
+   Oamaru        Cape Wanbrow          V                                                                                                          45 South
+                            Channel          DTV25      DTV26      DTV27       DTV28      DTV29      DTV30      DTV31      DTV32       DTV33      DTV34      DTV35      DTV36      DTV37     DTV38     DTV39
+                 DTV channels 40-48 (622 - 694 MHz) are allocated for DTV in NZ but assignment is subject to future Cabinet decisions and they are not currently available for licencing.

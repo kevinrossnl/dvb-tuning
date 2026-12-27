@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Search - dvb-tuning</title>
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><nav>{{nav}}</nav></header>
+<main>
+<h1>Search the data</h1>
+<p>Every line of the published lists in one <a href="dvb-tuning.sqlite">SQLite file</a>, searched on your own device: nothing you type is sent anywhere.</p>
+<p id="status" role="status">Needs JavaScript.</p>
+<form id="form" class="search" hidden>
+<p><label for="query">Ready-made search</label> <select id="query"></select></p>
+<div id="params"></div>
+<details><summary>SQL</summary>
+<p>Views to read from: {{views}}; table <code>change</code>.</p>
+<p><label for="sql">Query</label><br><textarea id="sql" rows="9" spellcheck="false"></textarea></p></details>
+<p><button type="submit">Search</button> <button type="button" id="stop" disabled>Stop</button></p>
+</form>
+<div class="scroll"><table id="result"></table></div>
+</main>
+<footer>The data are under GPL-2.0-or-later. The search uses <a href="https://github.com/sql-js/sql.js">sql.js</a> (<a href="sqljs/LICENSE">MIT</a>).</footer>
+<script src="search.js"></script>
+</body>
+</html>

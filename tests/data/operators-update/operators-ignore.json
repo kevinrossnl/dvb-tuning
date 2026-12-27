@@ -1,0 +1,16 @@
+{
+	"about": "Test decisions.",
+	"keep": [
+		{
+			"name": "Astra 1G",
+			"reason": "test: kept",
+			"note": "test: in service according to other sources"
+		}
+	],
+	"objects": [
+		{
+			"name": "ASTRA 1L",
+			"reason": "test: no TV"
+		}
+	]
+}

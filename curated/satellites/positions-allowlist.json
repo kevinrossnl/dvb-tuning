@@ -1,0 +1,4 @@
+{
+	"about": "Positions (degrees, east positive, west negative) that a maintainer approved for satellites.xml although no active geostationary object and no ITU filing is near them (the position gate, dvbgen/gate.py; docs/maintainers/). Per entry: position, approved (date), note (why: for example a satellite in an inclined orbit that still carries TV).",
+	"positions": []
+}

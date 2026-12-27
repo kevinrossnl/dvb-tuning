@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: dataset
+message: "Cite the snapshot you used, with its version and DOI when it has one (docs/data/citable-data-set.md). For the lists of today, cite this repository and the date."
+title: "dvb-tuning: transponders of satellites, cable networks and terrestrial transmitters"
+authors:
+  - name: "The dvb-tuning contributors"
+license: GPL-2.0-or-later
+repository-code: "https://github.com/kevinrossnl/dvb-tuning"
+abstract: "Reception parameters of digital television and radio (DVB-S/S2, DVB-C, DVB-T/T2 and ATSC): frequency, symbol rate, polarization, system, modulation and error correction per satellite position, cable provider and terrestrial region. Each line is combined from open lists, official frequency lists, public websites and scans of receivers, and names its sources and the fields on which they disagree."
+keywords:
+  - DVB
+  - ATSC
+  - satellite television
+  - cable television
+  - terrestrial television
+  - transponders
+  - radio spectrum

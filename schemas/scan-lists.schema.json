@@ -1,0 +1,55 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-scan-lists-v1",
+	"title": "Lists to search every channel v1: curated/cables|terrestrial/scan-lists.json",
+	"description": "What the lists to search every channel are calculated from. The generator checks the files itself (dvbgen/sources/scan_lists.py, which decides; this schema is for editors and readers). docs/how-it-works/scan-lists.md.",
+	"x-files": ["curated/cables/scan-lists.json", "curated/terrestrial/scan-lists.json"],
+	"type": "object",
+	"required": ["about", "format", "lists"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"lists": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/list"}, "description": "The lists, each with a country or a name."}
+	},
+	"additionalProperties": false,
+	"$defs": {
+		"list": {
+			"type": "object",
+			"required": ["note"],
+			"properties": {
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2: the list \"<Country>: all possible channels\"."},
+				"name": {"type": "string", "minLength": 1, "description": "A list for any country, with the name the boxes know."},
+				"frequencies": {
+					"type": "array",
+					"minItems": 1,
+					"items": {"type": "array", "prefixItems": [{"type": "integer"}, {"type": "integer"}, {"type": "integer"}], "minItems": 3, "maxItems": 3},
+					"description": "Centre frequencies in kHz: [first, last, step]."
+				},
+				"channels": {
+					"type": "array",
+					"minItems": 1,
+					"items": {"type": "array", "prefixItems": [{"type": "integer"}, {"type": "integer"}], "minItems": 2, "maxItems": 2},
+					"description": "Terrestrial: [first, last] channel numbers of the plan of the country (without one: Europe)."
+				},
+				"symbol_rates": {"type": "array", "minItems": 1, "items": {"type": "integer"}, "description": "Cable: kBd."},
+				"modulations": {
+					"type": "array",
+					"minItems": 1,
+					"items": {"enum": ["QAM16", "QAM32", "QAM64", "QAM128", "QAM256", "auto"]},
+					"description": "Cable. auto: the tuner finds it itself; not every tuner can."
+				},
+				"also_for": {
+					"type": "object",
+					"minProperties": 1,
+					"propertyNames": {"pattern": "^[A-Z]{2}-[a-z0-9]+$"},
+					"additionalProperties": {"type": "string", "minLength": 1},
+					"description": "Cable, with a country: providers (key: name) of which only a start frequency is known. Their own list gets these lines too."
+				},
+				"system": {"enum": ["DVB-T", "DVB-T2"], "description": "Terrestrial, when only one is used."},
+				"note": {"type": "string", "minLength": 1, "description": "Why these values."}
+			},
+			"oneOf": [{"required": ["country"]}, {"required": ["name"]}],
+			"additionalProperties": false
+		}
+	}
+}

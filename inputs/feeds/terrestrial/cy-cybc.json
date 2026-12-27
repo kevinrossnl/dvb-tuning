@@ -1,0 +1,7 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "cy-cybc", "generated": "2026-12-27", "weight_hint": 2.0, "schema_version": 3, "source_fetched": "2026-12-26T21:31:03Z", "delivery": "terrestrial", "attribution": "Source: Cyprus Broadcasting Corporation (CyBC/RIK)", "terms": "© Cyprus Broadcasting Corporation, for personal use; only facts are taken",
+ "observations": [
+  {"delivery": "terrestrial", "network": "CY-publicbroadcaster", "name": "Cyprus: public broadcaster", "centre_frequency": 530000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CY-publicbroadcaster", "name": "Cyprus: public broadcaster", "centre_frequency": 570000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CY-publicbroadcaster", "name": "Cyprus: public broadcaster", "centre_frequency": 602000000, "bandwidth": 0},
+  {"delivery": "terrestrial", "network": "CY-publicbroadcaster", "name": "Cyprus: public broadcaster", "centre_frequency": 674000000, "bandwidth": 0}
+ ]}

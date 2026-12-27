@@ -1,0 +1,188 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-receiver-v1",
+	"title": "The description of a receiver scan: inputs/receivers/<account>/<receiver>.json",
+	"description": "The plugin writes it next to the .lamedb5. scripts/checks/receiver_pr.py decides, and checks more: the author, the date, and the scan itself.",
+	"x-files": ["inputs/receivers/*/*.json"],
+	"type": "object",
+	"required": ["name", "contributor", "region", "positions", "scanned", "tool", "format", "version"],
+	"properties": {
+		"name": {"type": "string", "minLength": 1, "description": "The name of the receiver, as in the file name."},
+		"contributor": {"type": "string", "minLength": 1, "description": "The login of the account."},
+		"region": {"type": "string", "minLength": 1, "description": "The country, ISO 3166-1 alpha-2.", "pattern": "^[A-Z]{2}$"},
+		"positions": {"type": "array", "description": "The orbital positions of the scan, tenths of a degree, east positive.", "items": {"type": "integer"}},
+		"scanned": {"type": "string", "minLength": 1, "description": "The date of the scan.", "pattern": "^\\d{4}-\\d{2}-\\d{2}(T[\\d:.]+(Z|[+-]\\d{2}:?\\d{2})?)?$"},
+		"tool": {"enum": ["plugin", "cron", "script"], "description": "What made the scan."},
+		"format": {"enum": [1, 2], "description": "The version of this format."},
+		"version": {"type": "string", "minLength": 1, "description": "The version of the plugin.", "pattern": "^\\d{1,4}(\\.\\d{1,4}){0,3}([-~]?rc\\d{1,4})?$"},
+		"dish": {"type": "string", "pattern": "^([0-9][0-9.,]{0,4} ?(cm|m))?$", "description": "Format 1: the size of the dish."},
+		"opt_in": {
+			"type": "array",
+			"description": "The delivery systems shared next to satellite.",
+			"items": {"enum": ["cable", "terrestrial"]},
+			"minItems": 1,
+			"uniqueItems": true
+		},
+		"cable": {
+			"type": "object",
+			"description": "What the receiver shares about cable.",
+			"required": ["country", "provider"],
+			"properties": {
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"provider": {"type": "string", "minLength": 1, "description": "The name of the provider, no town.", "pattern": "^[^\\W_][\\w .&+'()-]{0,39}$"}
+			},
+			"additionalProperties": false
+		},
+		"terrestrial": {
+			"type": "object",
+			"description": "What the receiver shares about terrestrial.",
+			"required": ["country", "region"],
+			"properties": {
+				"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
+				"region": {"type": "string", "minLength": 1, "description": "The name of the region, no town.", "pattern": "^[^\\W_][\\w .&+'()-]{0,39}$"}
+			},
+			"additionalProperties": false
+		},
+		"dishes": {
+			"type": "array",
+			"description": "Format 2: the dishes of the receiver.",
+			"items": {
+				"type": "object",
+				"description": "A dish.",
+				"required": ["size", "positions"],
+				"properties": {
+					"size": {"enum": ["45", "60", "65-70", "75-80", "85-90", "100", "120", ">120", "unknown"], "description": "The diameter in cm."},
+					"positions": {
+						"type": "array",
+						"description": "The positions it receives, tenths of a degree, east positive.",
+						"items": {"type": "integer", "minimum": -1800, "maximum": 1800},
+						"minItems": 1,
+						"uniqueItems": true
+					},
+					"motor": {"type": "boolean", "description": "Whether it has a motor."}
+				},
+				"additionalProperties": false
+			},
+			"minItems": 1,
+			"maxItems": 16
+		},
+		"signal": {
+			"type": "array",
+			"description": "Format 2: what the tuner measured per transponder.",
+			"items": {
+				"type": "object",
+				"description": "A tuned transponder.",
+				"required": ["pos", "freq", "pol", "sr", "lock"],
+				"properties": {
+					"pos": {"type": "integer", "description": "Tenths of a degree, east positive.", "minimum": -1800, "maximum": 1802},
+					"freq": {"type": "integer", "description": "kHz.", "minimum": 2500000, "maximum": 31000000},
+					"pol": {"type": "integer", "description": "Polarization, the number of enigma2.", "minimum": 0, "maximum": 3},
+					"sr": {"type": "integer", "description": "Symbols per second.", "minimum": 0, "maximum": 100000000},
+					"lock": {"type": "integer", "description": "1 when the tuner locked.", "minimum": 0, "maximum": 1},
+					"isid": {"type": "integer", "description": "The input stream (MIS).", "minimum": -1, "maximum": 255},
+					"plp": {"type": "integer", "description": "The T2MI PLP.", "minimum": -1, "maximum": 255},
+					"snr": {"type": "number", "minimum": 0, "maximum": 50, "multipleOf": 0.5, "description": "Signal to noise ratio in dB."},
+					"sig": {"type": "integer", "description": "Signal strength in %.", "minimum": 0, "maximum": 100, "multipleOf": 5},
+					"ber": {"type": "integer", "description": "Bit error rate, 0 or a power of ten.", "minimum": 0, "maximum": 4294967296},
+					"tuner": {
+						"type": "string",
+						"minLength": 1,
+						"description": "The name the driver gives the tuner.",
+						"pattern": "^[A-Za-z0-9][A-Za-z0-9 ()./_+-]{0,39}$"
+					}
+				},
+				"additionalProperties": false
+			},
+			"minItems": 1
+		},
+		"tuner": {"type": "string", "minLength": 1, "description": "The name the driver gives the tuner.", "pattern": "^[A-Za-z0-9][A-Za-z0-9 ()./_+-]{0,39}$"},
+		"si": {
+			"type": "array",
+			"description": "What the providers broadcast about the transponders of the scan.",
+			"items": {
+				"oneOf": [
+					{
+						"type": "object",
+						"description": "A satellite transponder.",
+						"required": ["type", "tsid", "onid", "nid", "pos", "freq", "pol", "sr", "fec", "sys", "mod"],
+						"properties": {
+							"type": {"const": "s", "description": "s: satellite."},
+							"tsid": {"type": "integer", "description": "Transport stream ID.", "minimum": 0, "maximum": 65535},
+							"onid": {"type": "integer", "description": "Original network ID.", "minimum": 0, "maximum": 65535},
+							"nid": {"type": "integer", "description": "Network ID.", "minimum": 0, "maximum": 65535},
+							"pos": {"type": "integer", "description": "Tenths of a degree, east positive.", "minimum": -1800, "maximum": 1802},
+							"freq": {"type": "integer", "description": "The frequency: kHz, terrestrial Hz.", "minimum": 2500000, "maximum": 31000000},
+							"pol": {"type": "integer", "description": "Polarization, the number of enigma2.", "minimum": 0, "maximum": 3},
+							"sr": {"type": "integer", "description": "Symbols per second.", "minimum": 100000, "maximum": 100000000},
+							"fec": {"type": "integer", "description": "The code rate, the number of enigma2.", "minimum": 0, "maximum": 9},
+							"sys": {"type": "integer", "description": "The system, the number of enigma2.", "minimum": 0, "maximum": 1},
+							"mod": {"type": "integer", "description": "The modulation, the number of enigma2.", "minimum": 0, "maximum": 3},
+							"isid": {"type": "integer", "description": "The input stream (MIS).", "minimum": 0, "maximum": 255},
+							"pls": {"type": "integer", "description": "The PLS code.", "minimum": 0, "maximum": 262143}
+						},
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"description": "A cable transponder.",
+						"required": ["type", "tsid", "onid", "nid", "freq", "sr", "fec", "mod"],
+						"properties": {
+							"type": {"const": "c", "description": "c: cable."},
+							"tsid": {"type": "integer", "description": "Transport stream ID.", "minimum": 0, "maximum": 65535},
+							"onid": {"type": "integer", "description": "Original network ID.", "minimum": 0, "maximum": 65535},
+							"nid": {"type": "integer", "description": "Network ID.", "minimum": 0, "maximum": 65535},
+							"freq": {"type": "integer", "description": "The frequency: kHz, terrestrial Hz.", "minimum": 47000, "maximum": 1218000},
+							"sr": {"type": "integer", "description": "Symbols per second.", "minimum": 900000, "maximum": 7200000},
+							"fec": {"type": "integer", "description": "The code rate, the number of enigma2.", "minimum": 0, "maximum": 9},
+							"mod": {"type": "integer", "description": "The modulation, the number of enigma2.", "minimum": 0, "maximum": 5}
+						},
+						"additionalProperties": false
+					},
+					{
+						"type": "object",
+						"description": "A terrestrial transponder.",
+						"required": ["type", "tsid", "onid", "nid", "sys"],
+						"properties": {
+							"type": {"const": "t", "description": "t: terrestrial."},
+							"tsid": {"type": "integer", "description": "Transport stream ID.", "minimum": 0, "maximum": 65535},
+							"onid": {"type": "integer", "description": "Original network ID.", "minimum": 0, "maximum": 65535},
+							"nid": {"type": "integer", "description": "Network ID.", "minimum": 0, "maximum": 65535},
+							"sys": {"type": "integer", "description": "The system, the number of enigma2.", "minimum": 0, "maximum": 1},
+							"freq": {"type": "integer", "description": "The frequency: kHz, terrestrial Hz.", "minimum": 47000000, "maximum": 1000000000},
+							"bw": {"type": "integer", "description": "Bandwidth, the number of enigma2.", "minimum": 0, "maximum": 6},
+							"con": {"type": "integer", "description": "Constellation, the number of enigma2.", "minimum": 0, "maximum": 3},
+							"hp": {"type": "integer", "description": "Code rate of the high priority stream, the number of enigma2.", "minimum": 0, "maximum": 5},
+							"lp": {"type": "integer", "description": "Code rate of the low priority stream, the number of enigma2.", "minimum": 0, "maximum": 5},
+							"gi": {"type": "integer", "description": "Guard interval, the number of enigma2.", "minimum": 0, "maximum": 7},
+							"tm": {"type": "integer", "description": "Transmission mode, the number of enigma2.", "minimum": 0, "maximum": 6},
+							"hi": {"type": "integer", "description": "Hierarchy, the number of enigma2.", "minimum": 0, "maximum": 3},
+							"plp": {"type": "integer", "description": "The PLP.", "minimum": 0, "maximum": 255},
+							"t2id": {"type": "integer", "description": "The T2 system ID.", "minimum": 0, "maximum": 65535}
+						},
+						"additionalProperties": false
+					}
+				]
+			},
+			"minItems": 1,
+			"maxItems": 5000
+		}
+	},
+	"additionalProperties": false,
+	"allOf": [
+		{
+			"if": {"properties": {"format": {"const": 2}}},
+			"then": {"required": ["dishes"]},
+			"else": {"properties": {"dishes": false, "signal": false, "tuner": false}}
+		},
+		{
+			"if": {"properties": {"opt_in": {"contains": {"const": "cable"}}}, "required": ["opt_in"]},
+			"then": {"required": ["cable"]},
+			"else": {"properties": {"cable": false}}
+		},
+		{
+			"if": {"properties": {"opt_in": {"contains": {"const": "terrestrial"}}}, "required": ["opt_in"]},
+			"then": {"required": ["terrestrial"]},
+			"else": {"properties": {"terrestrial": false}}
+		}
+	]
+}

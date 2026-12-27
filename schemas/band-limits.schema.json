@@ -1,0 +1,78 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-band-limits-v1",
+	"title": "The highest broadcasting frequency per country: curated/terrestrial/band-limits.json",
+	"description": "dvbgen/bandlimits.py decides.",
+	"x-files": ["curated/terrestrial/band-limits.json"],
+	"type": "object",
+	"required": ["about", "format", "groups", "countries"],
+	"properties": {
+		"about": {"type": "string", "minLength": 1, "description": "What the file is, for people who open it."},
+		"format": {"const": 1, "description": "The version of this format."},
+		"groups": {
+			"type": "array",
+			"description": "Countries with the same limit.",
+			"items": {
+				"type": "object",
+				"description": "A group of countries.",
+				"required": ["name", "countries", "limit_mhz", "from", "reference", "url"],
+				"properties": {
+					"name": {"type": "string", "minLength": 1, "description": "The name of the group."},
+					"countries": {
+						"type": "array",
+						"description": "Its countries, ISO 3166-1 alpha-2.",
+						"items": {"type": "string", "minLength": 1, "description": "A country.", "pattern": "^[A-Z]{2}$"},
+						"minItems": 1,
+						"uniqueItems": true
+					},
+					"limit_mhz": {"type": "integer", "minimum": 174, "maximum": 862, "description": "The highest centre frequency in MHz."},
+					"from": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day from which it applies."},
+					"reference": {"type": "string", "minLength": 1, "description": "The decision or page it is from.", "pattern": "\\S"},
+					"url": {"type": "string", "pattern": "^(https://\\S+)?$", "description": "The address of the reference; empty when there is none."}
+				},
+				"additionalProperties": false
+			}
+		},
+		"countries": {
+			"type": "object",
+			"description": "Countries with a limit of their own, instead of that of a group.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "object",
+				"description": "The limit of a country.",
+				"required": ["limit_mhz", "from", "reference", "url"],
+				"properties": {
+					"limit_mhz": {"type": ["integer", "null"], "minimum": 174, "maximum": 862, "description": "The highest centre frequency in MHz; null: no limit."},
+					"from": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day from which it applies."},
+					"reference": {"type": "string", "minLength": 1, "description": "The decision or page it is from.", "pattern": "\\S"},
+					"url": {"type": "string", "pattern": "^(https://\\S+)?$", "description": "The address of the reference; empty when there is none."}
+				},
+				"additionalProperties": false
+			}
+		},
+		"in_use": {
+			"type": "object",
+			"description": "Countries of which every channel in use is known.",
+			"propertyNames": {"pattern": "^[A-Z]{2}$"},
+			"additionalProperties": {
+				"type": "object",
+				"description": "The channels of a country.",
+				"required": ["mhz", "from", "reference", "url"],
+				"properties": {
+					"system": {"type": "string", "minLength": 1, "pattern": "\\S", "description": "The television system of the country when it is no DVB-T or DVB-T2 (then mhz is empty): a DVB-T tuner can not receive it."},
+					"mhz": {
+						"type": "array",
+						"description": "The centre frequencies in use, in MHz; empty: none.",
+						"items": {"type": "number", "minimum": 174, "maximum": 862},
+						"uniqueItems": true
+					},
+					"from": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "The day from which it applies."},
+					"reference": {"type": "string", "minLength": 1, "description": "The decision or page it is from.", "pattern": "\\S"},
+					"url": {"type": "string", "pattern": "^(https://\\S+)?$", "description": "The address of the reference; empty when there is none."}
+				},
+				"additionalProperties": false
+			}
+		}
+	},
+	"additionalProperties": false
+}

@@ -1,0 +1,84 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "dvb-tuning-services-v1",
+ "title": "dvb-tuning-services v1: the services (channels) of one orbital position, cable provider or terrestrial region",
+ "description": "services.json of the results branch (services/<delivery>/<group>/services.json); see docs/data/services.md. lamedb5 and channels.dvbv5 in the same folder are made from it.",
+ "x-published": ["services/*/*/services.json"],
+ "type": "object",
+ "required": ["format", "version", "delivery", "group", "generated", "summary", "transponders"],
+ "additionalProperties": false,
+ "properties": {
+  "format": {"const": "dvb-tuning-services"},
+  "version": {"const": 1},
+  "delivery": {"enum": ["satellite", "cable", "terrestrial"]},
+  "group": {"type": "string", "description": "satellite: the real orbital position, e.g. 19.2E or 0.8W (band step undone); cable: <ISO 3166-1 country>-<provider>; terrestrial: <ISO 3166-1 country>-<region>", "pattern": "^([0-9]{1,3}\\.[0-9][EW]|[A-Z]{2}-[A-Za-z0-9._-]+)$"},
+  "generated": {"type": "string", "format": "date"},
+  "summary": {
+   "type": "object",
+   "required": ["transponders", "services", "new", "gone", "kept_missing", "receivers"],
+   "properties": {
+    "transponders": {"type": "integer", "minimum": 0},
+    "services": {"type": "integer", "minimum": 0},
+    "new": {"type": "integer", "minimum": 0, "description": "services that were not in the previous version"},
+    "gone": {"type": "integer", "minimum": 0, "description": "services removed in this run (missing on REMOVE_AFTER_DAYS days)"},
+    "kept_missing": {"type": "integer", "minimum": 0, "description": "services that are missing but kept for now"},
+    "receivers": {"type": "integer", "minimum": 0, "description": "the highest number of receiver scans confirming one service"}
+   }
+  },
+  "transponders": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["namespace", "tsid", "onid", "services"],
+    "properties": {
+     "namespace": {"type": "string", "pattern": "^[0-9a-f]{8}$", "description": "DVB namespace as enigma2 computes it (dvbgen/namespace.py)"},
+     "tsid": {"type": "integer", "minimum": 0, "maximum": 65535},
+     "onid": {"type": "integer", "minimum": 0, "maximum": 65535},
+     "position": {"type": "integer", "description": "satellite: position as in satellites.xml (tenths of a degree, west negative, C band +1, Ka band +2)"},
+     "frequency": {"type": "integer", "description": "satellite and cable: kHz"},
+     "polarization": {"enum": ["H", "V", "L", "R"]},
+     "symbol_rate": {"type": "integer"},
+     "fec": {"type": "string"},
+     "system": {"type": ["string", "integer"], "description": "satellite: DVB-S or DVB-S2; cable/terrestrial: the enigma2 value"},
+     "modulation": {"type": ["string", "integer"]},
+     "is_id": {"type": "integer"},
+     "pls_mode": {"type": "integer"},
+     "pls_code": {"type": "integer"},
+     "t2mi_plp_id": {"type": "integer"},
+     "t2mi_pid": {"type": "integer"},
+     "fec_inner": {"type": "integer"},
+     "inversion": {"type": "integer"},
+     "centre_frequency": {"type": "integer", "description": "terrestrial: Hz"},
+     "bandwidth": {"type": "integer"},
+     "constellation": {"type": "integer"},
+     "code_rate_hp": {"type": "integer"},
+     "code_rate_lp": {"type": "integer"},
+     "guard_interval": {"type": "integer"},
+     "transmission_mode": {"type": "integer"},
+     "hierarchy_information": {"type": "integer"},
+     "plp_id": {"type": "integer"},
+     "services": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+       "type": "object",
+       "required": ["sid", "name", "provider", "type", "confirmations", "first_seen", "last_seen"],
+       "additionalProperties": false,
+       "properties": {
+        "sid": {"type": "integer", "minimum": 1, "maximum": 65535},
+        "name": {"type": "string", "maxLength": 100},
+        "provider": {"type": "string", "maxLength": 100},
+        "type": {"type": "integer", "minimum": 0, "maximum": 255, "description": "service type of the DVB service descriptor, as enigma2 keeps it"},
+        "lcn": {"type": "integer", "minimum": 0, "maximum": 65535},
+        "confirmations": {"type": "object", "description": "per source the number of its observations; receivers: number of receiver scans, receiver_accounts: number of accounts (no names)", "additionalProperties": {"type": "integer", "minimum": 1}},
+        "first_seen": {"type": "string", "format": "date"},
+        "last_seen": {"type": "string", "format": "date", "description": "the last day enough sources confirmed it"},
+        "missing_days": {"type": "array", "items": {"type": "string", "format": "date"}, "description": "only while it is missing and kept for now"}
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,42 @@
+NIM Socket 0:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 0
+NIM Socket 1:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 1
+NIM Socket 2:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 2
+NIM Socket 3:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 3
+NIM Socket 4:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 4
+NIM Socket 5:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 5
+NIM Socket 6:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 6
+NIM Socket 7:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(7376 FBC)
+	Frontend_Device: 7
+NIM Socket 8:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(AVL6222)
+	Frontend_Device: 8
+	I2C_Device: 4
+NIM Socket 9:
+	Type: DVB-S2
+	Name: Vuplus DVB-S NIM(AVL6222)
+	Frontend_Device: 9
+	I2C_Device: 4

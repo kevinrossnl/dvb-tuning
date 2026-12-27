@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<satellites>
+	<sat name="19.2E Astra" flags="1" position="192">
+		<transponder frequency="11229000" symbol_rate="22000000" polarization="1" fec_inner="2" system="1" modulation="2"/>
+	</sat>
+	<sat name="13.0E C-band test" flags="1" position="131">
+		<transponder frequency="4000000" symbol_rate="27500000" polarization="0" fec_inner="3" system="0" modulation="1"/>
+	</sat>
+	<sat name="30.0W Hispasat" flags="1" position="-300">
+		<transponder frequency="11000000" symbol_rate="27500000" polarization="0" fec_inner="3" system="0" modulation="1"/>
+	</sat>
+	<sat name="45.0E nothing" flags="1" position="450">
+		<transponder frequency="11000000" symbol_rate="27500000" polarization="0" fec_inner="3" system="0" modulation="1"/>
+	</sat>
+</satellites>

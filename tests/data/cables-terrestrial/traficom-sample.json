@@ -1,0 +1,269 @@
+{
+ "@odata.context": "https://opendata.traficom.fi/api/v13/$metadata#TVAsematiedot(Municipality,StationName,ChannelNumber,Frequency)",
+ "value": [
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Keski-Siikajärvi",
+   "ChannelNumber": 43,
+   "Frequency": 650000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Kuopio",
+   "ChannelNumber": 24,
+   "Frequency": 498000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Nilsiä",
+   "ChannelNumber": 30,
+   "Frequency": 546000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Pisa",
+   "ChannelNumber": 24,
+   "Frequency": 498000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Keski-Siikajärvi",
+   "ChannelNumber": 33,
+   "Frequency": 570000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Kuopio",
+   "ChannelNumber": 39,
+   "Frequency": 618000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Nilsiä",
+   "ChannelNumber": 31,
+   "Frequency": 554000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Pisa",
+   "ChannelNumber": 39,
+   "Frequency": 618000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Keski-Siikajärvi",
+   "ChannelNumber": 22,
+   "Frequency": 482000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Kuopio",
+   "ChannelNumber": 32,
+   "Frequency": 562000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Nilsiä",
+   "ChannelNumber": 35,
+   "Frequency": 586000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Pisa",
+   "ChannelNumber": 32,
+   "Frequency": 562000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Oulu",
+   "StationName": "Mux-A Oulu",
+   "ChannelNumber": 22,
+   "Frequency": 482000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Oulu",
+   "StationName": "Mux-C Oulu",
+   "ChannelNumber": 28,
+   "Frequency": 530000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Oulu",
+   "StationName": "Mux-D Oulu",
+   "ChannelNumber": 25,
+   "Frequency": 506000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-A Pyynikki",
+   "ChannelNumber": 45,
+   "Frequency": 666000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-A Tampere",
+   "ChannelNumber": 23,
+   "Frequency": 490000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-C Pyynikki",
+   "ChannelNumber": 47,
+   "Frequency": 682000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-C Tampere",
+   "ChannelNumber": 34,
+   "Frequency": 578000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-D Pyynikki",
+   "ChannelNumber": 32,
+   "Frequency": 562000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Tampere",
+   "StationName": "Mux-D Tampere",
+   "ChannelNumber": 24,
+   "Frequency": 498000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Keski-Siikajärvi",
+   "ChannelNumber": 43,
+   "Frequency": 650000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Kuopio",
+   "ChannelNumber": 24,
+   "Frequency": 498000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Nilsiä",
+   "ChannelNumber": 30,
+   "Frequency": 546000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-A Pisa",
+   "ChannelNumber": 24,
+   "Frequency": 498000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Keski-Siikajärvi",
+   "ChannelNumber": 33,
+   "Frequency": 570000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Kuopio",
+   "ChannelNumber": 39,
+   "Frequency": 618000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Nilsiä",
+   "ChannelNumber": 31,
+   "Frequency": 554000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-C Pisa",
+   "ChannelNumber": 39,
+   "Frequency": 618000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Keski-Siikajärvi",
+   "ChannelNumber": 22,
+   "Frequency": 482000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Kuopio",
+   "ChannelNumber": 32,
+   "Frequency": 562000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Nilsiä",
+   "ChannelNumber": 35,
+   "Frequency": 586000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  },
+  {
+   "Municipality": "Kuopio",
+   "StationName": "Mux-D Pisa",
+   "ChannelNumber": 32,
+   "Frequency": 562000000,
+   "LicenseOwner": "Digita Oy",
+   "EndingDate": "2027-01-10T00:00:00+02:00"
+  }
+ ]
+}

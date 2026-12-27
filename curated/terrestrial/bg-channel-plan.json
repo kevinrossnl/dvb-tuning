@@ -1,0 +1,22 @@
+{
+	"about": "Bulgaria: the channel of each single-frequency network (SFN zone) in the guide for viewers of Vivacom of January 2021, entered by hand (dvbgen/official/parsers/terrestrial_bg_vivacom.py). Sofia: 40 is the zone, 27 the private programmes in the city. Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"BG\").",
+	"format": 1,
+	"country": "BG",
+	"system": "DVB-T",
+	"checked": "2026-12-23",
+	"sources": {"channels": "https://vivacom.bg/download/terms/kak-da-priemame-cifrova-efirna-tv/1522"},
+	"areas": [
+		{"name": "Blagoevgrad", "channels": [29]},
+		{"name": "Burgas", "channels": [42]},
+		{"name": "Varna", "channels": [29]},
+		{"name": "Vidin", "channels": [32]},
+		{"name": "Kardzhali", "channels": [45]},
+		{"name": "Pleven", "channels": [41]},
+		{"name": "Plovdiv", "channels": [35]},
+		{"name": "Ruse", "channels": [26]},
+		{"name": "Smolyan", "channels": [34]},
+		{"name": "Sofia", "channels": [40, 27]},
+		{"name": "Stara Zagora", "channels": [37]},
+		{"name": "Shumen", "channels": [40]}
+	]
+}

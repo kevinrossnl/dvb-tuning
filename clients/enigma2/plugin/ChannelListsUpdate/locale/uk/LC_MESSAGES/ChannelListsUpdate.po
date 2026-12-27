@@ -1,0 +1,3718 @@
+# Translator: initial translation, please review
+msgid ""
+msgstr ""
+"Project-Id-Version: Channel Lists Update\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 "
+"&& n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: plugin.py:4547
+msgid "Contribute scans - step 2 of 2: link to GitHub"
+msgstr "Ділитися сканами – крок 2 з 2: зв'язати з GitHub"
+
+#: plugin.py:4548
+#, python-format
+msgid ""
+"1. Scan the code with your phone, or go to %(url)s\n"
+"2. Log in to GitHub (or create a free account) and enter the code "
+"above.\n"
+"3. Press Authorize."
+msgstr ""
+"1. Відскануйте код телефоном або відкрийте %(url)s\n"
+"2. Увійдіть у GitHub (або безкоштовно створіть обліковий запис) і "
+"введіть код вище.\n"
+"3. Натисніть Authorize."
+
+#: plugin.py:4550
+msgid ""
+"Why? Your scans go into the project as a proposal under your name. "
+"For that the receiver must be able to make a copy (fork) and a "
+"proposal for you."
+msgstr ""
+"Навіщо? Ваші скани потрапляють у проєкт як пропозиція від вашого "
+"імені. Для цього ресивер має вміти створити за вас копію (fork) і "
+"пропозицію."
+
+#: plugin.py:4552
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories. You can always revoke it: github.com > Settings > "
+"Applications."
+msgstr ""
+"Примітка: GitHub дає цій прив'язці право запису в усі ваші публічні "
+"репозиторії. Її завжди можна відкликати: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4554
+msgid ""
+"Note: GitHub gives this link write access to all your public "
+"repositories, also to their workflow files (to keep your fork up to "
+"date). You can always revoke it: github.com > Settings > Applications."
+msgstr ""
+"Увага: GitHub дає цьому зв'язку право запису в усі ваші публічні "
+"репозиторії, зокрема в їхні файли workflow (щоб fork залишався "
+"актуальним). Відкликати можна будь-коли: github.com > Settings > "
+"Applications."
+
+#: plugin.py:4577
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(new)d instead of %(old)d transponders). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Новий satellites.xml дуже відрізняється від того, який ви "
+"використовуєте зараз (%(new)d транспондерів замість %(old)d). "
+"Можливо, це помилка в списку проєкту. Усе одно встановити? Ви завжди "
+"можете повернутися через '%(restore)s'."
+
+#: plugin.py:1496
+msgid "The scheduled job is running; try again later."
+msgstr "Виконується запланована задача; спробуйте пізніше."
+
+#: plugin.py:1498
+msgid "A recording is running; try again when it has finished."
+msgstr "Триває запис; спробуйте, коли він закінчиться."
+
+#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+msgid "Close"
+msgstr "Закрити"
+
+#: layout.py:526 plugin.py:2873
+msgid "Set up from your phone"
+msgstr "Налаштування з телефону"
+
+#: plugin.py:2879
+#, python-format
+msgid ""
+"Scan the code with your phone (on the same network as the receiver) "
+"or open this address:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Fill in the settings there and press Save. The link works while this "
+"screen is open, at most 10 minutes."
+msgstr ""
+"Відскануйте код телефоном (у тій самій мережі, що й ресивер) або "
+"відкрийте цю адресу:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Заповніть там налаштування і натисніть «Зберегти». Посилання працює, "
+"поки відкритий цей екран, не довше 10 хвилин."
+
+#: plugin.py:2881 webconfig.py:98
+msgid "The link works for one phone and one save."
+msgstr "Посилання діє для одного телефона й одного збереження."
+
+#: plugin.py:4014 plugin.py:4023
+msgid "Downloading satellites.xml ..."
+msgstr "Завантаження satellites.xml ..."
+
+#: plugin.py:4050
+msgid "Put the previous satellites.xml back?"
+msgstr "Повернути попередній satellites.xml?"
+
+#: plugin.py:4090
+msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
+msgstr ""
+"enigma2 читає satellites.xml під час запуску GUI. Перезапустити GUI "
+"зараз?"
+
+#: plugin.py:4098
+msgid ""
+"Remove the access token from this receiver? Uploads stop until you "
+"enter a new one. Revoke it on GitHub too if it may have leaked."
+msgstr ""
+"Видалити токен доступу з цього ресивера? Надсилання зупиниться, доки "
+"ви не введете новий. Відкличте його й на GitHub, якщо він міг витекти."
+
+#: plugin.py:4113 webconfig.py:1585
+msgid "The token was removed."
+msgstr "Токен видалено."
+
+#: plugin.py:4198
+msgid "Testing the connection ..."
+msgstr "Перевірка з'єднання ..."
+
+#: plugin.py:4232
+msgid "Uploading ..."
+msgstr "Надсилання ..."
+
+#: plugin.py:4337
+msgid ""
+"Run a full scan of the chosen satellites now? The live service is "
+"stopped. The channel list is backed up first and restored when the "
+"scan has finished; this can take many minutes."
+msgstr ""
+"Запустити повний пошук вибраних супутників зараз? Поточний канал буде "
+"зупинено. Список каналів спочатку зберігається і після пошуку "
+"відновлюється; це може тривати багато хвилин."
+
+#: plugin.py:4340
+msgid ""
+"Check the transponders of the chosen satellites now? The live service "
+"is stopped during the check; the channel list is not changed."
+msgstr ""
+"Перевірити транспондери вибраних супутників зараз? Поточний канал на "
+"час перевірки зупиниться; список каналів не зміниться."
+
+#: plugin.py:4436
+msgid "Link to GitHub"
+msgstr "Зв'язати з GitHub"
+
+#: plugin.py:4458
+msgid "Token on the TV"
+msgstr "Токен на ТБ"
+
+#: plugin.py:4286 plugin.py:4459
+msgid "Token via phone"
+msgstr "Токен з телефона"
+
+#: plugin.py:4569
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now (%(new)d "
+"instead of %(old)d transponders). This may be a mistake in the "
+"project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Новий %(file)s дуже відрізняється від того, який ви використовуєте "
+"зараз (%(new)d транспондерів замість %(old)d). Можливо, це помилка в "
+"списку проєкту. Усе одно встановити? Ви завжди можете повернутися "
+"через '%(restore)s'."
+
+#: plugin.py:4574
+#, python-format
+msgid ""
+"The new satellites.xml is very different from the one you use now "
+"(%(missing)d of %(total)d positions missing). This may be a mistake "
+"in the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Новий satellites.xml дуже відрізняється від того, який ви "
+"використовуєте зараз (бракує %(missing)d з %(total)d позицій). "
+"Можливо, це помилка в списку проєкту. Усе одно встановити? Ви завжди "
+"можете повернутися через '%(restore)s'."
+
+#: plugin.py:4606
+#, python-format
+msgid ""
+"Upload the channel list of the box (%(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Надіслати список каналів ресивера (%(count)d транспондерів на "
+"%(positions)s) як ресивер %(name)s?\n"
+"\n"
+"Він стане публічним у pull request до %(repo)s."
+
+#: layout.py:479 plugin.py:4621 webconfig.py:1146
+msgid "What's new"
+msgstr "Нове"
+
+#: plugin.py:4786
+msgid "yes"
+msgstr "так"
+
+#: plugin.py:5079
+msgid "Running the self-test ..."
+msgstr "Виконується самотест ..."
+
+#: plugin.py:5163
+#, python-format
+msgid "Plugin version: %(version)s"
+msgstr "Версія плагіна: %(version)s"
+
+#: plugin.py:5164
+msgid "Details"
+msgstr "Подробиці"
+
+#: plugin.py:5176
+msgid "Report a problem"
+msgstr "Повідомити про проблему"
+
+#: plugin.py:5181
+msgid ""
+"Scan the code with your phone. The page shows the report with a "
+"button to open a GitHub issue with it (a GitHub account is needed) "
+"and a button to copy it. The report contains no token, IP addresses "
+"or serial numbers."
+msgstr ""
+"Відскануйте код телефоном. На сторінці є звіт із кнопкою, щоб "
+"відкрити з ним issue на GitHub (потрібен обліковий запис GitHub), і "
+"кнопкою, щоб його скопіювати. Звіт не містить токена, IP-адрес і "
+"серійних номерів."
+
+#: plugin.py:5186
+msgid ""
+"Scan the code to open a new issue on GitHub with a short summary "
+"filled in (a GitHub account is needed). Paste the full report from "
+"the phone page of the plugin (Test and report a problem) into the "
+"issue. It contains no token, IP addresses, host names or serial "
+"numbers."
+msgstr ""
+"Відскануйте код, щоб відкрити новий issue на GitHub з коротким описом "
+"(потрібен обліковий запис GitHub). Вставте в issue повний звіт зі "
+"сторінки плагіна на телефоні («Перевірка і повідомлення про "
+"проблему»). У ньому немає токена, IP-адрес, імен хостів і серійних "
+"номерів."
+
+#: plugin.py:1501
+#, python-format
+msgid "Not started: %(reason)s."
+msgstr "Не запущено: %(reason)s."
+
+#: plugin.py:2883
+msgid "OpenWebif asks for the user name and password of the receiver."
+msgstr "OpenWebif запитує ім'я користувача і пароль ресивера."
+
+#: plugin.py:2898
+#, python-format
+msgid "Settings saved from the phone (%(time)s)."
+msgstr "Налаштування збережено з телефону (%(time)s)."
+
+#: plugin.py:3789
+msgid "Not linked: contributing stays off."
+msgstr "Не зв'язано: надсилання лишається вимкненим."
+
+#: plugin.py:3881
+msgid "Link again"
+msgstr "Зв'язати знову"
+
+#: plugin.py:3881
+msgid "Remove the link of this receiver"
+msgstr "Видалити зв'язок цього ресивера"
+
+#: layout.py:481 plugin.py:3903
+msgid "Restore"
+msgstr "Відновити"
+
+#: plugin.py:3918
+msgid "Yes"
+msgstr "Так"
+
+#: plugin.py:3918
+msgid "No"
+msgstr "Ні"
+
+#: plugin.py:3918
+msgid "Back"
+msgstr "Назад"
+
+#: plugin.py:3920 plugin.py:3923
+msgid "Save the changes?"
+msgstr "Зберегти зміни?"
+
+#: plugin.py:3995
+msgid "Settings saved from the phone (taken over)."
+msgstr "Налаштування збережено з телефона (застосовано)."
+
+#: plugin.py:4052
+msgid ""
+"Remove the project's satellites.xml, so the one that came with the "
+"box is used again?"
+msgstr ""
+"Видалити satellites.xml проєкту, щоб знову використовувався файл "
+"ресивера?"
+
+#: plugin.py:4069
+#, python-format
+msgid "Put the previous %(file)s back?"
+msgstr "Повернути попередній %(file)s?"
+
+#: plugin.py:4092
+#, python-format
+msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
+msgstr "enigma2 читає %(files)s під час запуску GUI. Перезапустити GUI зараз?"
+
+#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+msgid ""
+"The settings page needs OpenWebif, which is not installed or not "
+"running on this receiver."
+msgstr ""
+"Сторінці налаштувань потрібен OpenWebif, який не встановлено або не "
+"запущено на цьому ресивері."
+
+#: plugin.py:4566
+#, python-format
+msgid ""
+"The new %(file)s is very different from the one you use now "
+"(%(missing)d of %(total)d networks missing). This may be a mistake in "
+"the project's list. Install it anyway? You can always go back with "
+"'%(restore)s'."
+msgstr ""
+"Новий %(file)s дуже відрізняється від того, який ви використовуєте "
+"зараз (бракує %(missing)d з %(total)d мереж). Можливо, це помилка в "
+"списку проєкту. Усе одно встановити? Ви завжди можете повернутися "
+"через '%(restore)s'."
+
+#: plugin.py:4599
+#, python-format
+msgid "Channels: %(services)d"
+msgstr "Канали: %(services)d"
+
+#: plugin.py:4601
+msgid "Also cable or terrestrial data: it shows roughly where you live."
+msgstr ""
+"Також дані кабельного або ефірного ТБ: вони приблизно показують, де "
+"ви живете."
+
+#: plugin.py:4604
+#, python-format
+msgid ""
+"Upload the last scan (%(when)s: %(count)d transponders on "
+"%(positions)s) as receiver %(name)s?\n"
+"\n"
+"It becomes public in a pull request to %(repo)s."
+msgstr ""
+"Надіслати останнє сканування (%(when)s: %(count)d транспондерів на "
+"%(positions)s) як ресивер %(name)s?\n"
+"\n"
+"Воно стане публічним у pull request до %(repo)s."
+
+#: plugin.py:4786
+msgid "no"
+msgstr "ні"
+
+#: changes.py:116 plugin.py:4786 selftest.py:173
+msgid "unknown"
+msgstr "невідомо"
+
+#: plugin.py:5102
+msgid "No satellites configured for the tuners."
+msgstr "Для тюнерів не налаштовано супутники."
+
+#: plugin.py:5105
+msgid "Tune test: which position?"
+msgstr "Тест налаштування: яка позиція?"
+
+#: plugin.py:5112
+#, python-format
+msgid "Tuning %(position)s ..."
+msgstr "Налаштування на %(position)s ..."
+
+#: plugin.py:5142
+#, python-format
+msgid "Everything OK (%(count)d checks)"
+msgstr "Усе гаразд (%(count)d перевірок)"
+
+#: plugin.py:5158
+#, python-format
+msgid "Box: %(model)s"
+msgstr "Ресивер: %(model)s"
+
+#: plugin.py:5160
+#, python-format
+msgid "Image: %(image)s"
+msgstr "Образ: %(image)s"
+
+#: plugin.py:5162
+#, python-format
+msgid "Tuners: %(tuners)s"
+msgstr "Тюнери: %(tuners)s"
+
+#: plugin.py:2656
+msgid "Apply these changes made on the web page of Channel Lists Update?"
+msgstr "Застосувати ці зміни, зроблені на веб-сторінці Channel Lists Update?"
+
+#: plugin.py:2905
+#, python-format
+msgid "Waiting for the phone ... (%(time)s left)"
+msgstr "Очікування телефону ... (залишилося %(time)s)"
+
+#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#, python-format
+msgid "Not saved: %(reason)s"
+msgstr "Не збережено: %(reason)s"
+
+#: plugin.py:3955
+msgid ""
+"The settings were changed on the phone page meanwhile. Save the "
+"values of this screen anyway?"
+msgstr ""
+"Тим часом налаштування було змінено на сторінці для телефону. Все "
+"одно зберегти значення цього екрана?"
+
+#: plugin.py:3998
+msgid ""
+"The settings were changed on the phone page meanwhile. GREEN asks "
+"before it overwrites them."
+msgstr ""
+"Налаштування тим часом змінено на сторінці телефона. ЗЕЛЕНА спитає, "
+"перш ніж їх перезаписати."
+
+#: plugin.py:4070
+#, python-format
+msgid ""
+"Remove the project's %(file)s, so the one that came with the box is "
+"used again?"
+msgstr "Видалити %(file)s проєкту, щоб знову використовувався файл ресивера?"
+
+#: plugin.py:4181
+msgid ""
+"This image can not scan; uploading the box's lamedb5 and updating "
+"satellites.xml still work."
+msgstr ""
+"Цей образ не вміє шукати; надсилання lamedb5 ресивера й оновлення "
+"satellites.xml все одно працюють."
+
+#: plugin.py:4185
+msgid "No scheduled scan"
+msgstr "Немає запланованого пошуку"
+
+#: plugin.py:4492
+#, python-format
+msgid "Waiting for GitHub ... (%(time)s left)"
+msgstr "Очікування GitHub ... (залишилося %(time)s)"
+
+#: plugin.py:4494 webconfig.py:1283
+msgid "Asking GitHub for a code ..."
+msgstr "Запит коду в GitHub ..."
+
+#: plugin.py:4751 selftest.py:499
+msgid "no tuners found"
+msgstr "тюнери не знайдено"
+
+#: plugin.py:4960
+#, python-format
+msgid "no transponders in satellites.xml for %(position)s"
+msgstr "у satellites.xml немає транспондерів для %(position)s"
+
+#: plugin.py:5190
+msgid "The self-test after the update found a problem."
+msgstr "Самоперевірка після оновлення виявила проблему."
+
+#: plugin.py:3036
+msgid "pull request from my fork"
+msgstr "pull request з мого форку"
+
+#: plugin.py:3036
+msgid "direct (repository maintainer only)"
+msgstr "direct (лише супровідник репозиторію)"
+
+#: plugin.py:4185
+#, python-format
+msgid "Next scheduled scan: %(when)s"
+msgstr "Наступний запланований пошук: %(when)s"
+
+#: plugin.py:4480
+#, python-format
+msgid "Sign in with GitHub: %(reason)s"
+msgstr "Вхід через GitHub: %(reason)s"
+
+#: plugin.py:5054
+#, python-format
+msgid ""
+"The tune test (YELLOW) tunes up to %(count)d transponders of a "
+"position, only on a free tuner."
+msgstr ""
+"Тест налаштування (ЖОВТА) налаштовує до %(count)d транспондерів "
+"однієї позиції, лише на вільному тюнері."
+
+#: plugin.py:127 plugin.py:4511
+#, python-format
+msgid "Error: %(reason)s"
+msgstr "Помилка: %(reason)s"
+
+#: plugin.py:4499
+#, python-format
+msgid "Signed in: %(user)s"
+msgstr "Виконано вхід: %(user)s"
+
+#: plugin.py:4507 webconfig.py:1570
+msgid "Sign-in cancelled."
+msgstr "Вхід скасовано."
+
+#: plugin.py:4759
+msgid "positioner"
+msgstr "мотор"
+
+#: plugin.py:4778
+#, python-format
+msgid "a tuner could not be read: %(error)s"
+msgstr "не вдалося прочитати тюнер: %(error)s"
+
+#: layout.py:368 plugin.py:5118
+msgid "OK: "
+msgstr "OK: "
+
+#: plugin.py:5118
+msgid "FAILED: "
+msgstr "НЕВДАЧА: "
+
+#: plugin.py:5094
+#, python-format
+msgid "Self-test failed: %(reason)s"
+msgstr "Самотест не вдався: %(reason)s"
+
+#: layout.py:38
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s was split into several regions. Which one do "
+"you use?"
+msgstr ""
+"Тюнер %(tuner)s: %(old)s поділено на кілька регіонів. Який ви "
+"використовуєте?"
+
+#: layout.py:39
+#, python-format
+msgid "Do not choose; use %(new)s"
+msgstr "Не вибирати; використовувати %(new)s"
+
+#: layout.py:42
+msgid "Keep satellites.xml, cables.xml and terrestrial.xml up to date"
+msgstr "Підтримує satellites.xml, cables.xml і terrestrial.xml актуальними"
+
+#: layout.py:43
+msgid ""
+"Keep satellites.xml, cables.xml and terrestrial.xml up to date; "
+"optionally contribute what this receiver finds"
+msgstr ""
+"Підтримує satellites.xml, cables.xml і terrestrial.xml актуальними; "
+"за бажанням надсилає те, що знаходить цей ресивер"
+
+#: layout.py:46
+msgid "Catch up a missed time"
+msgstr "Надолужити пропущений час"
+
+#: layout.py:47
+msgid "Always"
+msgstr "Завжди"
+
+#: layout.py:48
+#, python-format
+msgid "only within %(minutes)d min"
+msgstr "лише протягом %(minutes)d хв"
+
+#: layout.py:49
+msgid "Own setting (see the settings file)"
+msgstr "Власне налаштування (див. файл налаштувань)"
+
+#: layout.py:50
+msgid ""
+"Welcome! Should this plugin keep your receiver's lists up to date?\n"
+"\n"
+"This is the list of satellites and frequencies the channel search "
+"uses (satellites.xml).\n"
+"• Once a week while the receiver is in standby. The TV stays off.\n"
+"• Your channels and favourites stay as they are.\n"
+"• You can always go back to the list that came with your box."
+msgstr ""
+"Ласкаво просимо! Підтримувати списки вашого ресивера актуальними?\n"
+"\n"
+"Йдеться про список супутників і частот, який використовує пошук "
+"каналів (satellites.xml).\n"
+"• Раз на тиждень, поки ресивер у режимі очікування. Телевізор "
+"лишається вимкненим.\n"
+"• Ваші канали й обране лишаються як є.\n"
+"• Ви завжди можете повернутися до списку, що був у вашому приймачі."
+
+#: layout.py:55
+#, python-format
+msgid ""
+"The settings could not be read. The plugin now uses its default "
+"settings.\n"
+"\n"
+"The old file was kept: %(file)s"
+msgstr ""
+"Не вдалося прочитати налаштування. Плагін тепер використовує типові "
+"налаштування.\n"
+"\n"
+"Старий файл збережено: %(file)s"
+
+#: layout.py:56
+msgid "Yes, keep up to date"
+msgstr "Так, підтримувати"
+
+#: layout.py:57
+msgid "No, not now"
+msgstr "Ні, не зараз"
+
+#: layout.py:59
+msgid ""
+"Sign in with GitHub is not available yet. Use an access token "
+"instead: a fine-grained token for your fork only (see the user guide)."
+msgstr ""
+"Вхід через GitHub поки недоступний. Використайте токен доступу: "
+"fine-grained токен лише для вашого форку (див. посібник користувача)."
+
+#: layout.py:99
+#, python-format
+msgid ""
+"Checking %(position)s: %(done)d of %(total)d transponders, %(found)d "
+"received."
+msgstr ""
+"Перевірка %(position)s: %(done)d з %(total)d транспондерів, прийнято "
+"%(found)d."
+
+#: layout.py:100
+#, python-format
+msgid "Full scan of %(position)s: %(services)d channels found so far."
+msgstr "Повний пошук %(position)s: поки знайдено каналів: %(services)d."
+
+#: layout.py:101
+#, python-format
+msgid "At most %(minutes)d min left."
+msgstr "Залишилося не більше %(minutes)d хв."
+
+#: layout.py:102
+msgid "Closing this screen stops the scan."
+msgstr "Закриття цього екрана зупиняє пошук."
+
+#: layout.py:127
+msgid ""
+"These texts are a machine translation; improvements are welcome on "
+"GitHub."
+msgstr "Ці тексти — машинний переклад; покращення вітаються на GitHub."
+
+#: layout.py:287
+msgid "Access token set"
+msgstr "Токен доступу задано"
+
+#: layout.py:289
+msgid ""
+"Not linked to GitHub yet: sign in with GitHub, or paste an access "
+"token."
+msgstr ""
+"Ще не пов'язано з GitHub: увійдіть через GitHub або вставте токен "
+"доступу."
+
+#: layout.py:290
+msgid "Sign in with GitHub via code/QR"
+msgstr "Увійти через GitHub за кодом/QR"
+
+#: layout.py:291
+msgid ""
+"Only for public repositories: GitHub gives the sign-in write access "
+"to your public repositories."
+msgstr ""
+"Лише для публічних репозиторіїв: GitHub надає входу право запису до "
+"ваших публічних репозиторіїв."
+
+#: layout.py:292
+msgid "Or paste an access token"
+msgstr "Або вставте токен доступу"
+
+#: layout.py:293
+msgid ""
+"Classic token: scope public_repo (repo for a private repository), "
+"plus workflow to update your fork automatically. Or a fine-grained "
+"token for your fork only: Contents and Pull requests read and write."
+msgstr ""
+"Класичний токен: scope public_repo (repo для приватного репозиторію), "
+"плюс workflow для автоматичного оновлення вашого форку. Або "
+"fine-grained токен лише для вашого форку: Contents і Pull requests на "
+"читання й запис."
+
+#: layout.py:296
+msgid "Contributions go as a pull request from your fork."
+msgstr "Внески надсилаються як pull request з вашого форка."
+
+#: layout.py:297
+msgid ""
+"Filled in automatically after linking; only needed when your fork is "
+"under another account."
+msgstr ""
+"Заповнюється автоматично після прив'язки; потрібно, лише якщо ваш "
+"форк в іншому обліковому записі."
+
+#: layout.py:298
+msgid ""
+"The branch of the community repository that receives your pull "
+"requests; leave it as it is."
+msgstr ""
+"Гілка репозиторію спільноти, що приймає ваші pull request; залиште як "
+"є."
+
+#: layout.py:299
+msgid ""
+"The branch that is written to directly; only for repository "
+"maintainers."
+msgstr "Гілка, у яку пишуть напряму; лише для супровідників репозиторію."
+
+#: layout.py:300
+#, python-format
+msgid "Linked as %(login)s via sign-in"
+msgstr "Пов'язано як %(login)s через вхід"
+
+#: layout.py:301
+#, python-format
+msgid "Linked as %(login)s via access token"
+msgstr "Пов'язано як %(login)s через токен доступу"
+
+#: layout.py:302
+msgid "Linked via sign-in"
+msgstr "Пов'язано через вхід"
+
+#: layout.py:545
+#, python-format
+msgid ""
+"%(when)s\n"
+"• %(what)s\n"
+"• and sends the result to the project, as a proposal under your name.\n"
+"Public: your GitHub name, the name and country of the receiver, the "
+"dish sizes, the transponders received and their signal.\n"
+"Never: what you watch, recordings, favourites, your IP address."
+msgstr ""
+"%(when)s\n"
+"• %(what)s\n"
+"• і надсилає результат у проєкт як пропозицію від вашого імені.\n"
+"Публічно: ваше ім'я на GitHub, назва й країна ресивера, розміри "
+"антен, прийняті транспондери та їхній сигнал.\n"
+"Ніколи: що ви дивитеся, записи, обране, ваша IP-адреса."
+
+#: layout.py:549
+msgid ""
+"Also public: the number of your GitHub account and the name of the "
+"tuner."
+msgstr "Публічно також: номер вашого облікового запису GitHub і назва тюнера."
+
+#: layout.py:551
+msgid "Also public: what the providers broadcast about these transponders."
+msgstr "Публічне й те, що провайдери передають про ці транспондери."
+
+#: layout.py:554
+msgid ""
+"It also tries frequencies that providers announce and that are not in "
+"the list yet."
+msgstr ""
+"Також пробує частоти, які повідомляють провайдери і яких ще немає у "
+"списку."
+
+#: layout.py:556
+msgid ""
+"also tries frequencies that providers announce and that are not in "
+"the list yet"
+msgstr ""
+"також пробує частоти, які повідомляють провайдери і яких ще немає у "
+"списку"
+
+#: layout.py:624
+msgid "For developers: only change this if you know what you are doing"
+msgstr "Для розробників: змінюйте, лише якщо знаєте, що робите"
+
+#: layout.py:648
+msgid "Send the channels too"
+msgstr "Надсилати й канали"
+
+#: layout.py:652
+msgid "Update my fork automatically"
+msgstr "Автоматично оновлювати мій fork"
+
+#: layout.py:654
+msgid ""
+"On: the plugin keeps your fork up to date itself (with the permission "
+"\"workflow\" that linking asks for). Off: when your fork is behind, the "
+"plugin asks you once to press Sync fork on github.com."
+msgstr ""
+"Увімк.: плагін сам оновлює ваш fork (з правом \"workflow\", яке "
+"запитується під час зв'язування). Вимк.: якщо fork відстає, плагін "
+"один раз попросить натиснути Sync fork на github.com."
+
+#: layout.py:656
+msgid ""
+"Update my fork automatically is on. For it GitHub must give this "
+"receiver the permission \"workflow\": link again now?"
+msgstr ""
+"«Оновлювати мій fork автоматично» увімкнено. Для цього GitHub має "
+"дати цьому ресиверу дозвіл \"workflow\": прив'язати знову зараз?"
+
+#: layout.py:658
+msgid ""
+"sign in with GitHub again (or give your token the permission "
+"\"workflow\"), so that the plugin may update your fork"
+msgstr ""
+"увійдіть через GitHub ще раз (або надайте токену право \"workflow\"), "
+"щоб плагін міг оновлювати ваш fork"
+
+#: layout.py:661
+msgid ""
+"Not sent: your fork is behind. The project changed something in its "
+"automatic checks. Your copy (fork) on GitHub must therefore be "
+"updated once. The receiver may not do that itself now."
+msgstr ""
+"Не надіслано: ваш fork відстає. Проєкт змінив щось у своїх "
+"автоматичних перевірках. Тому вашу копію (fork) на GitHub треба один "
+"раз оновити. Зараз ресивер не може зробити це сам."
+
+#: layout.py:663
+msgid "Do it myself"
+msgstr "Зробити самому"
+
+#: layout.py:664
+msgid "Automatically from now on"
+msgstr "Надалі автоматично"
+
+#: layout.py:665
+msgid "Later"
+msgstr "Пізніше"
+
+#: layout.py:666
+#, python-format
+msgid ""
+"Open your fork on GitHub (scan the code):\n"
+"%(url)s\n"
+"Press \"Sync fork\" there.\n"
+"Then press OK: Try again."
+msgstr ""
+"Відкрийте свій fork на GitHub (зіскануйте код):\n"
+"%(url)s\n"
+"Натисніть там \"Sync fork\".\n"
+"Потім натисніть OK: Спробувати ще раз."
+
+#: layout.py:667
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+#: layout.py:668
+msgid ""
+"Your access token may not update your fork: it lacks the permission "
+"\"workflow\" (classic token: tick workflow; fine-grained token: "
+"Workflows, read and write). Make a token with it on github.com and "
+"send it via your phone."
+msgstr ""
+"Ваш токен доступу не може оновлювати fork: у нього немає дозволу "
+"\"workflow\" (класичний токен: позначте workflow; fine-grained токен: "
+"Workflows, читання і запис). Створіть на github.com токен з ним і "
+"надішліть його з телефона."
+
+#: layout.py:670
+msgid "your fork on GitHub is behind; press \"Sync fork\" there"
+msgstr "ваш fork на GitHub відстає; натисніть там \"Sync fork\""
+
+#: layout.py:671
+msgid "Open your fork on GitHub"
+msgstr "Відкрити свій fork на GitHub"
+
+#: layout.py:672
+msgid "New access token (with the permission \"workflow\")"
+msgstr "Новий токен доступу (з дозволом \"workflow\")"
+
+#: layout.py:673
+msgid ""
+"Press \"Sync fork\" there. The receiver sends the scan again at the "
+"next scheduled scan, or at once with Send now on the TV. To have this "
+"done automatically: switch on \"Update my fork automatically\" under "
+"Advanced and link again."
+msgstr ""
+"Натисніть там \"Sync fork\". Ресивер знову надішле сканування під час "
+"наступного запланованого сканування або одразу кнопкою Надіслати "
+"зараз на телевізорі. Щоб це відбувалося автоматично: увімкніть "
+"\"Автоматично оновлювати мій fork\" у розділі Додатково і прив'яжіть "
+"знову."
+
+#: layout.py:696
+msgid "Cable and terrestrial (opt-in)"
+msgstr "Кабель і ефір (за бажанням)"
+
+#: layout.py:700
+msgid ""
+"Off by default. Provider and region show roughly where you live and "
+"become public; no town is sent."
+msgstr ""
+"Типово вимкнено. Оператор і регіон приблизно показують, де ви живете, "
+"і стають публічними; населений пункт не надсилається."
+
+#: layout.py:701
+msgid ""
+"empty = the most common provider of the channels; region level at "
+"most, no town"
+msgstr ""
+"порожньо = найчастіший оператор каналів; не точніше регіону, без "
+"населеного пункту"
+
+#: layout.py:702
+msgid ""
+"Also send the channels (names and IDs) of the uploaded transponders; "
+"nothing of the box itself."
+msgstr ""
+"Надсилати й канали (назви та ID) завантажених транспондерів; нічого "
+"про сам ресивер."
+
+#: layout.py:704
+msgid ""
+"Nothing of cable or terrestrial is sent with this scan type: the full "
+"scan only scans satellites."
+msgstr ""
+"З цим типом сканування нічого з кабелю чи ефіру не надсилається: "
+"повне сканування шукає лише супутники."
+
+#: layout.py:706
+msgid "I understand this and want to share it"
+msgstr "Я розумію це і хочу ділитися"
+
+#: layout.py:728
+msgid "Country"
+msgstr "Країна"
+
+#: layout.py:731
+#, python-format
+msgid "Dish %(positions)s"
+msgstr "Антена %(positions)s"
+
+#: layout.py:732
+#, python-format
+msgid "Motor dish %(positions)s"
+msgstr "Моторизована антена %(positions)s"
+
+#: layout.py:733
+msgid "Choose"
+msgstr "Виберіть"
+
+#: layout.py:734
+msgid "more than 120 cm"
+msgstr "понад 120 см"
+
+#: layout.py:735
+msgid "Don't know"
+msgstr "Не знаю"
+
+#: layout.py:736
+msgid ""
+"Required: the size of this dish (\"Don't know\" is fine). It goes with "
+"your scans, so that the signal values of receivers can be compared."
+msgstr ""
+"Обов'язково: розмір цієї антени (\"Не знаю\" теж підходить). Він "
+"надсилається зі сканами, щоб значення сигналу ресиверів можна було "
+"порівняти."
+
+#: layout.py:738
+msgid ""
+"Choose the size of every dish: scans are only uploaded once it is "
+"chosen."
+msgstr "Виберіть розмір кожної антени: скани завантажуються лише після вибору."
+
+#: layout.py:755
+msgid "Dishes"
+msgstr "Антени"
+
+#: layout.py:756
+#, python-format
+msgid "Dish %(number)d"
+msgstr "Антена %(number)d"
+
+#: layout.py:757
+#, python-format
+msgid "%(count)d dishes"
+msgstr "Антен: %(count)d"
+
+#: layout.py:758
+msgid "Which dish each satellite is on"
+msgstr "На якій антені кожен супутник"
+
+#: layout.py:759
+msgid "The size of every dish. Required; \"Don't know\" is fine."
+msgstr "Розмір кожної антени. Обов'язково; \"Не знаю\" теж підходить."
+
+#: layout.py:760
+msgid ""
+"Satellites with the same number are on the same dish. Change it when "
+"the receiver guessed wrong."
+msgstr ""
+"Супутники з однаковим номером на одній антені. Змініть, якщо ресивер "
+"вгадав неправильно."
+
+#: layout.py:785
+msgid "(choose a country)"
+msgstr "(виберіть країну)"
+
+#: layout.py:786
+msgid ""
+"Choose the country of the receiver: scans are only uploaded once it "
+"is chosen."
+msgstr ""
+"Виберіть країну ресивера: результати сканування завантажуються лише "
+"після вибору."
+
+#: layout.py:795
+msgid "Restore the previous satellites.xml"
+msgstr "Відновити попередній satellites.xml"
+
+#: layout.py:796
+msgid "Use the list that came with the box again"
+msgstr "Знову використовувати список ресивера"
+
+#: layout.py:797
+#, python-format
+msgid "Also update %(file)s"
+msgstr "Оновлювати також %(file)s"
+
+#: layout.py:798
+#, python-format
+msgid "Restore the previous %(file)s"
+msgstr "Відновити попередній %(file)s"
+
+#: layout.py:799
+#, python-format
+msgid "Use the %(file)s that came with the box again"
+msgstr "Знову використовувати %(file)s ресивера"
+
+#: layout.py:801
+#, python-format
+msgid "Put your own %(file)s back"
+msgstr "Повернути свій %(file)s"
+
+#: layout.py:802
+#, python-format
+msgid "Put your own %(file)s back (the one of before the first update)?"
+msgstr "Повернути свій %(file)s (той, що був до першого оновлення)?"
+
+#: layout.py:803
+#, python-format
+msgid "Your own %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"Ваш власний %(file)s повернуто; він використовується після "
+"перезапуску інтерфейсу"
+
+#: layout.py:804
+msgid ""
+"Linked via sign-in with GitHub. Press OK to link again or to remove "
+"the link of this receiver."
+msgstr ""
+"Зв'язано через вхід у GitHub. Натисніть OK, щоб зв'язати знову або "
+"видалити зв'язок цього ресивера."
+
+#: layout.py:805
+msgid ""
+"Linked with an access token. Press OK to link again or to remove the "
+"link of this receiver."
+msgstr ""
+"Зв'язано токеном доступу. Натисніть OK, щоб зв'язати знову або "
+"видалити зв'язок цього ресивера."
+
+#: layout.py:806
+msgid "Not linked yet: press OK to link this receiver to your GitHub account."
+msgstr ""
+"Ще не зв'язано: натисніть OK, щоб зв'язати ресивер з вашим обліковим "
+"записом GitHub."
+
+#: layout.py:807
+msgid ""
+"Switch on: you first see exactly what happens and what becomes "
+"public, then you link your GitHub account (once)."
+msgstr ""
+"Увімкнути: спершу ви точно побачите, що відбувається і що стає "
+"публічним, потім зв'яжете обліковий запис GitHub (один раз)."
+
+#: layout.py:809
+msgid "Switching off stops scanning and sending; your link stays saved."
+msgstr "Вимкнення зупиняє сканування й надсилання; зв'язок зберігається."
+
+#: layout.py:810
+msgid ""
+"The token is never shown, only dots. Type it with the number keys or "
+"a USB keyboard; easier: Token via phone."
+msgstr ""
+"Токен ніколи не показується, лише крапки. Введіть його цифровими "
+"кнопками або USB-клавіатурою; простіше: Токен з телефона."
+
+#: layout.py:812
+msgid "The day of the week on which this happens."
+msgstr "День тижня, коли це відбувається."
+
+#: layout.py:813
+msgid "It starts around this time, only while the receiver is in standby."
+msgstr ""
+"Починається приблизно в цей час, лише поки ресивер у режимі "
+"очікування."
+
+#: layout.py:815
+msgid "Report problems"
+msgstr "Повідомляти про проблеми"
+
+#: layout.py:1250
+msgid ""
+"incomplete: not every position was scanned; the last complete scan is "
+"kept"
+msgstr ""
+"неповне: не всі позиції проскановано; останнє повне сканування "
+"зберігається"
+
+#: layout.py:1349
+#, python-format
+msgid ""
+"%(count)d transponders lock with little margin above the signal they "
+"need. Pointing the dish more precisely (or a bigger dish) helps these "
+"first:"
+msgstr ""
+"%(count)d транспондерів ловляться з невеликим запасом над потрібним "
+"їм сигналом. Точніше налаштування антени (або більша антена) допоможе "
+"спершу їм:"
+
+#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#, python-format
+msgid "and %(count)d more"
+msgstr "і ще %(count)d"
+
+#: layout.py:1509
+#, python-format
+msgid "Default of this box: %(choice)s"
+msgstr "Типово для цього приймача: %(choice)s"
+
+#: layout.py:1510
+msgid "All satellites"
+msgstr "Усі супутники"
+
+#: layout.py:1511
+msgid "My positions"
+msgstr "Мої позиції"
+
+#: layout.py:1512
+#, python-format
+msgid "Visible arc %(range)s"
+msgstr "Видима дуга %(range)s"
+
+#: layout.py:1513
+#, python-format
+msgid "Countries in %(file)s"
+msgstr "Країни у %(file)s"
+
+#: layout.py:1514
+#, python-format
+msgid "Proposal: %(countries)s"
+msgstr "Пропозиція: %(countries)s"
+
+#: layout.py:1515
+msgid "All countries"
+msgstr "Усі країни"
+
+#: layout.py:1516
+msgid "Chosen countries"
+msgstr "Вибрані країни"
+
+#: layout.py:1517
+msgid "Border area"
+msgstr "Прикордоння"
+
+#: layout.py:1518
+#, python-format
+msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
+msgstr ""
+"Біля кордону? Виберіть \"Вибрані країни\" й позначте також "
+"%(countries)s."
+
+#: layout.py:1519
+msgid "no country found"
+msgstr "країну не знайдено"
+
+#: layout.py:1520
+msgid "Search lists for cable"
+msgstr "Списки пошуку для кабелю"
+
+#: layout.py:1521
+msgid "Short (CableBruteforce Kurz)"
+msgstr "Короткий (CableBruteforce Kurz)"
+
+#: layout.py:1522
+msgid "Extended (all search lists)"
+msgstr "Розширений (усі списки)"
+
+#: layout.py:1523
+msgid "All lists for now"
+msgstr "Поки що всі списки"
+
+#: layout.py:557
+#, python-format
+msgid "Every %(day)s around %(time)s, in standby:"
+msgstr "Щоразу в %(day)s близько %(time)s, у режимі очікування:"
+
+#: layout.py:557
+#, python-format
+msgid "Every day around %(time)s, in standby:"
+msgstr "Щодня близько %(time)s, у режимі очікування:"
+
+#: layout.py:558
+msgid "Only when you start it:"
+msgstr "Лише коли ви запускаєте самі:"
+
+#: layout.py:559
+#, python-format
+msgid "the receiver checks the known transponders (about %(minutes)d min)"
+msgstr "ресивер перевіряє відомі транспондери (близько %(minutes)d хв)"
+
+#: layout.py:560
+msgid "the receiver scans the satellites completely (up to 45 min)"
+msgstr "ресивер повністю сканує супутники (до 45 хв)"
+
+#: layout.py:561
+msgid "the receiver takes its channel list (no scan)"
+msgstr "ресивер бере свій список каналів (без сканування)"
+
+#: layout.py:697
+msgid "Share cable transponders and channels"
+msgstr "Ділитися кабельними транспондерами й каналами"
+
+#: layout.py:698
+msgid "Share terrestrial transponders and channels"
+msgstr "Ділитися ефірними транспондерами й каналами"
+
+#: layout.py:699
+msgid "Cable provider"
+msgstr "Кабельний оператор"
+
+#: layout.py:699
+msgid "Terrestrial region or provider"
+msgstr "Ефірний регіон або оператор"
+
+#: layout.py:817
+msgid ""
+"After every update the plugin runs its self-test. If it finds a "
+"failure, the box shows the report once with a QR code, so you can "
+"open an issue on GitHub yourself. Nothing is sent by itself."
+msgstr ""
+"Після кожного оновлення плагін виконує самоперевірку. Якщо вона "
+"знаходить помилку, ресивер один раз показує звіт із QR-кодом, щоб ви "
+"могли самі відкрити issue на GitHub. Нічого не надсилається "
+"автоматично."
+
+#: layout.py:818
+msgid ""
+"Keeps the satellite list (and the cable or terrestrial list if you "
+"have such a tuner) up to date. No account needed."
+msgstr ""
+"Підтримує актуальним список супутників (і кабельний чи ефірний "
+"список, якщо маєте такий тюнер). Обліковий запис не потрібен."
+
+#: layout.py:819
+msgid ""
+"Help make the list better for everyone: your receiver sends the "
+"transponders it receives to the project. Free GitHub account needed."
+msgstr ""
+"Допоможіть покращити список для всіх: ресивер надсилає в проєкт "
+"транспондери, які приймає. Потрібен безкоштовний обліковий запис "
+"GitHub."
+
+#: layout.py:820
+msgid "Check that everything works, or make a report for an issue."
+msgstr "Перевірте, чи все працює, або створіть звіт для звернення."
+
+#: layout.py:821
+msgid "Settings you hardly ever need."
+msgstr "Налаштування, які майже ніколи не потрібні."
+
+#: layout.py:823
+msgid ""
+"In standby the receiver checks for a new list. Then only the box's "
+"software restarts; the TV stays off. Choose Not automatically to do "
+"everything yourself."
+msgstr ""
+"У режимі очікування ресивер шукає новий список. Потім "
+"перезапускається лише ПЗ приймача; телевізор лишається вимкненим. "
+"Виберіть Не автоматично, щоб робити все самому."
+
+#: layout.py:824
+msgid ""
+"When the receiver was busy or switched off at the planned time, the "
+"update or scan is caught up later. Choose how long after the time "
+"that may still happen."
+msgstr ""
+"Якщо в запланований час ресивер був вимкнений чи зайнятий, оновлення "
+"або сканування виконується пізніше. Виберіть, наскільки пізніше це ще "
+"дозволено."
+
+#: layout.py:825
+msgid ""
+"Go back to the project's previous list, or to the list that came with "
+"your box."
+msgstr ""
+"Повернутися до попереднього списку проєкту або до списку, що був у "
+"вашому приймачі."
+
+#: layout.py:830
+msgid ""
+"The receiver scans by itself around the chosen time, only in standby. "
+"Not automatically: only when you press Scan now."
+msgstr ""
+"Ресивер сам сканує приблизно у вибраний час, лише в режимі "
+"очікування. Не автоматично: лише коли ви натиснете Шукати зараз."
+
+#: layout.py:831
+msgid ""
+"After an update in standby the TV shows once, for ten seconds after "
+"you switch the receiver on, what changed for your satellites and "
+"regions. Nothing changed for you: no note."
+msgstr ""
+"Після оновлення в режимі очікування телевізор один раз, на десять "
+"секунд, після ввімкнення ресивера показує, що змінилося для ваших "
+"супутників і регіонів. Якщо для вас нічого не змінилося, повідомлення "
+"немає."
+
+#: layout.py:832 webconfig.py:1220
+msgid "Where the file comes from in the repository; leave it as it is."
+msgstr "Звідки береться файл у репозиторії; залиште як є."
+
+#: layout.py:833
+msgid "Shows a QR code; fill in the settings on your phone."
+msgstr "Показує QR-код; заповніть налаштування на телефоні."
+
+#: layout.py:834
+msgid ""
+"Public. 2 to 32 characters: lower-case letters, digits and -. No room "
+"or personal name."
+msgstr ""
+"Публічно. Від 2 до 32 символів: малі літери, цифри та -. Без назв "
+"кімнат та імен людей."
+
+#: layout.py:835
+msgid "Public. Where the receiver is."
+msgstr "Публічно. Де стоїть ресивер."
+
+#: layout.py:836
+msgid "Off: the scan stays on the receiver until you press Send now."
+msgstr ""
+"Вимк.: скан лишається на ресивері, доки ви не натиснете Надіслати "
+"зараз."
+
+#: layout.py:837
+msgid "The community repository (owner/repo); leave it as it is."
+msgstr "Репозиторій спільноти (власник/repo); залиште як є."
+
+#: layout.py:843
+msgid "When the receiver scans and which satellites."
+msgstr "Коли ресивер сканує і які супутники."
+
+#: layout.py:844
+#, python-format
+msgid ""
+"Quick: about %(minutes)d minutes, your channel list does not change. "
+"Thorough: up to 45 minutes, your channel list is put back afterwards. "
+"No scan: sends the channel list of the box."
+msgstr ""
+"Швидко: близько %(minutes)d хвилин, список каналів не змінюється. "
+"Ретельно: до 45 хвилин, список каналів потім відновлюється. Без "
+"сканування: надсилає список каналів приймача."
+
+#: layout.py:845
+msgid "Which satellites are scanned."
+msgstr "Які супутники скануються."
+
+#: layout.py:846
+msgid ""
+"Also scans positions that only a positioner reaches; this moves the "
+"dish."
+msgstr "Сканує й позиції, доступні лише через позиціонер; антена повертається."
+
+#: layout.py:847 webconfig.py:1193
+msgid "none chosen = all"
+msgstr "нічого не вибрано = всі"
+
+#: layout.py:859 layout.py:860 layout.py:861
+msgid "Same time and checks as the satellite list."
+msgstr "Той самий час і ті самі перевірки, що й для списку супутників."
+
+#: layout.py:862
+msgid ""
+"Which satellites and countries the lists hold: smaller lists let an "
+"older receiver start faster."
+msgstr ""
+"Які супутники й країни містять списки: менші списки дають старому "
+"приймачу запускатися швидше."
+
+#: layout.py:863
+msgid "Positions set in a tuner are always in the list."
+msgstr "Позиції, задані в тюнері, завжди є у списку."
+
+#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+msgid "A region or provider set in a tuner is always in the list."
+msgstr "Регіон або провайдер, заданий у тюнері, завжди є у списку."
+
+#: layout.py:868
+msgid ""
+"Short is enough for most receivers; extended adds every brute-force "
+"search list."
+msgstr ""
+"Короткого вистачає більшості приймачів; розширений додає всі списки "
+"пошуку перебором."
+
+#: layout.py:869
+msgid ""
+"Installs the full lists once, to set up a new tuner, region or "
+"provider; the next update takes your choice again."
+msgstr ""
+"Один раз встановлює повні списки, щоб налаштувати новий тюнер, регіон "
+"або провайдера; наступне оновлення знову бере ваш вибір."
+
+#: layout.py:1089
+msgid "the satellites.xml that came with the box"
+msgstr "satellites.xml ресивера"
+
+#: layout.py:1216
+msgid "a recording started"
+msgstr "почався запис"
+
+#: layout.py:1216
+msgid "the receiver was switched on"
+msgstr "ресивер увімкнено"
+
+#: layout.py:1217
+msgid "the screen was closed"
+msgstr "екран закрито"
+
+#: layout.py:1217
+msgid "it did not end in time"
+msgstr "не завершилося вчасно"
+
+#: layout.py:1379
+msgid "Failed (details in the self-test)"
+msgstr "Помилка (подробиці в самотесті)"
+
+#: layout.py:1395
+msgid "WARN"
+msgstr "УВАГА"
+
+#: layout.py:1395
+msgid "FAIL"
+msgstr "ПОМИЛКА"
+
+#: layout.py:1395
+msgid "INFO"
+msgstr "ІНФО"
+
+#: layout.py:1396
+msgid "box"
+msgstr "ресивер"
+
+#: layout.py:1396
+msgid "image"
+msgstr "образ"
+
+#: layout.py:1396
+msgid "plugin"
+msgstr "плагін"
+
+#: layout.py:1397
+msgid "multiboot"
+msgstr "мультизавантаження"
+
+#: layout.py:1397
+msgid "tuners"
+msgstr "тюнери"
+
+#: layout.py:1397
+msgid "schedule"
+msgstr "розклад"
+
+#: layout.py:1397
+msgid "repository"
+msgstr "репозиторій"
+
+#: layout.py:1398
+msgid "account"
+msgstr "обліковий запис"
+
+#: layout.py:1398
+msgid "space"
+msgstr "місце"
+
+#: layout.py:1398
+msgid "state"
+msgstr "стан"
+
+#: layout.py:1398
+msgid "signal"
+msgstr "сигнал"
+
+#: layout.py:1398
+msgid "feed"
+msgstr "фід"
+
+#: layout.py:1399
+msgid "clock"
+msgstr "годинник"
+
+#: layout.py:1399
+msgid "security"
+msgstr "безпека"
+
+#: layout.py:1399
+msgid "cables/terrestrial"
+msgstr "кабель/ефір"
+
+#: layout.py:65
+msgid "Update lists"
+msgstr "Оновлювати списки"
+
+#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+msgid "Contribute scans"
+msgstr "Ділитися сканами"
+
+#: layout.py:67
+msgid "Test and report a problem"
+msgstr "Перевірка і повідомлення про проблему"
+
+#: layout.py:68
+msgid "Advanced"
+msgstr "Додатково"
+
+#: layout.py:69
+msgid "When and what"
+msgstr "Коли і що"
+
+#: layout.py:70 webconfig.py:1193
+msgid "Satellites to scan"
+msgstr "Супутники для пошуку"
+
+#: layout.py:71
+msgid "Share cable and terrestrial"
+msgstr "Ділитися кабелем і ефіром"
+
+#: layout.py:72
+msgid "Contribute scans - step 1 of 2"
+msgstr "Ділитися сканами – крок 1 з 2"
+
+#: layout.py:73 layout.py:517 webconfig.py:610
+msgid "Access token"
+msgstr "Токен доступу"
+
+#: layout.py:74
+msgid "Dish size"
+msgstr "Розмір антени"
+
+#: layout.py:75
+msgid "Satellites per dish"
+msgstr "Супутники за антенами"
+
+#: layout.py:76 layout.py:77 layout.py:78
+msgid "Which lists"
+msgstr "Які списки"
+
+#: layout.py:385 layout.py:392 layout.py:421
+msgid "Off"
+msgstr "Вимк."
+
+#: layout.py:394
+msgid "On · not linked"
+msgstr "Увімк. · не зв'язано"
+
+#: layout.py:395 layout.py:421
+msgid "On"
+msgstr "Увімк."
+
+#: layout.py:401
+msgid "not linked"
+msgstr "не зв'язано"
+
+#: layout.py:402
+msgid "linked"
+msgstr "зв'язано"
+
+#: layout.py:415 layout.py:1284 webconfig.py:1197
+msgid "no satellites configured for the tuners"
+msgstr "для тюнерів не налаштовано супутники"
+
+#: layout.py:603 webconfig.py:626
+msgid "full scan, channel list restored afterwards"
+msgstr "повний пошук, список каналів потім відновлюється"
+
+#: layout.py:905
+msgid "Open"
+msgstr "Відкрити"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+msgid "Save"
+msgstr "Зберегти"
+
+#: layout.py:906
+msgid "Update now"
+msgstr "Оновити зараз"
+
+#: layout.py:907
+msgid "Send now"
+msgstr "Надіслати зараз"
+
+#: layout.py:907 webconfig.py:1201
+msgid "Test connection"
+msgstr "Перевірити зв'язок"
+
+#: layout.py:908
+msgid "Scan now"
+msgstr "Шукати зараз"
+
+#: layout.py:914
+msgid "Agree, continue"
+msgstr "Згоден, далі"
+
+#: layout.py:537 layout.py:919
+msgid "Self-test"
+msgstr "Самотест"
+
+#: layout.py:537 layout.py:919
+msgid "Tune test"
+msgstr "Тест налаштування"
+
+#: layout.py:537 layout.py:919 webconfig.py:1246
+msgid "Report"
+msgstr "Звіт"
+
+#: layout.py:1086
+msgid "community satellites.xml"
+msgstr "satellites.xml спільноти"
+
+#: layout.py:1088
+msgid "own satellites.xml in /etc/enigma2"
+msgstr "власний satellites.xml у /etc/enigma2"
+
+#: layout.py:1142
+#, python-format
+msgid "%(file)s: own file in /etc/enigma2"
+msgstr "%(file)s: власний файл у /etc/enigma2"
+
+#: layout.py:1148
+msgid "Last scan: never"
+msgstr "Останній пошук: ніколи"
+
+#: layout.py:1148
+msgid "Last upload: never"
+msgstr "Останнє надсилання: ніколи"
+
+#: layout.py:1149
+#, python-format
+msgid "Last scan: %(when)s, failed"
+msgstr "Останній пошук: %(when)s, невдало"
+
+#: layout.py:1149
+#, python-format
+msgid "Last upload: %(when)s, failed"
+msgstr "Останнє надсилання: %(when)s, невдало"
+
+#: layout.py:1164 layout.py:1164
+msgid "uploaded"
+msgstr "надіслано"
+
+#: layout.py:1167
+#, python-format
+msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
+msgstr "Останнє надсилання: %(when)s, транспондерів: %(count)d, %(outcome)s"
+
+#: layout.py:1189
+msgid "No automatic update planned"
+msgstr "Автооновлення не заплановано"
+
+#: layout.py:1193
+#, python-format
+msgid "Next automatic update: %(when)s"
+msgstr "Наступне автооновлення: %(when)s"
+
+#: layout.py:1226
+msgid "a recording is running"
+msgstr "триває запис"
+
+#: layout.py:1236
+msgid "no space left on the flash of the receiver"
+msgstr "у флеш-пам'яті приймача немає місця"
+
+#: layout.py:1238
+msgid "the flash of the receiver is read-only"
+msgstr "флеш-пам'ять приймача доступна лише для читання"
+
+#: layout.py:1262
+msgid ""
+"repository not found or private (without a token only a public "
+"repository can be read)"
+msgstr ""
+"репозиторій не знайдено або він приватний (без токена можна читати "
+"лише відкритий репозиторій)"
+
+#: layout.py:1264
+msgid "the access token was not accepted (401): check it in the settings"
+msgstr "токен доступу не прийнято (401): перевірте його в налаштуваннях"
+
+#: layout.py:1266
+msgid ""
+"the clock of the receiver is wrong: set the time (time server) in the "
+"settings of the image"
+msgstr ""
+"годинник приймача йде неправильно: встановіть час (сервер часу) в "
+"налаштуваннях образу"
+
+#: layout.py:1268
+msgid ""
+"GitHub's limit for this internet connection was reached; it is tried "
+"again later"
+msgstr ""
+"досягнуто ліміту GitHub для цього інтернет-з'єднання; спробу буде "
+"повторено пізніше"
+
+#: layout.py:1270
+msgid "GitHub has a problem (server error); it is tried again later"
+msgstr "у GitHub проблема (помилка сервера); спробу буде повторено пізніше"
+
+#: layout.py:1272
+msgid "the server could not be reached: check the network connection"
+msgstr "сервер недоступний: перевірте мережеве з'єднання"
+
+#: layout.py:1274
+msgid "another update or upload is running; try again later"
+msgstr "оновлення або надсилання вже виконується; спробуйте пізніше"
+
+#: layout.py:1276
+msgid "not installed: very different from the file in use"
+msgstr "не встановлено: дуже відрізняється від файлу, що використовується"
+
+#: layout.py:1278
+msgid "not installed: very different from the satellites.xml in use"
+msgstr ""
+"не встановлено: дуже відрізняється від satellites.xml, що "
+"використовується"
+
+#: layout.py:1280
+msgid "already uploaded today (at most once a day per receiver)"
+msgstr "вже надіслано сьогодні (не частіше разу на день на ресивер)"
+
+#: layout.py:1282
+msgid "no satellite transponders to upload; run a scan first"
+msgstr ""
+"немає супутникових транспондерів для надсилання; спочатку виконайте "
+"сканування"
+
+#: layout.py:1288
+msgid "the settings for contributing are not complete"
+msgstr "налаштування для надсилання сканів не заповнені"
+
+#: layout.py:1296
+msgid "no free tuner"
+msgstr "немає вільного тюнера"
+
+#: layout.py:1298
+msgid "another job is running; try again later"
+msgstr "виконується інше завдання; спробуйте пізніше"
+
+#: layout.py:1316
+msgid "satellites.xml is already up to date"
+msgstr "satellites.xml уже актуальний"
+
+#: layout.py:1318
+msgid "The previous satellites.xml is back; it is used after a GUI restart"
+msgstr ""
+"Попередній satellites.xml повернуто; він використовуватиметься після "
+"перезапуску інтерфейсу"
+
+#: layout.py:1320
+msgid ""
+"The satellites.xml that came with the box is used again after a GUI "
+"restart"
+msgstr "satellites.xml ресивера знову використовується після перезапуску GUI"
+
+#: layout.py:1482
+msgid "The project's list may be wrong for now; wait for the next version."
+msgstr ""
+"Список проєкту зараз, можливо, помилковий; дочекайтеся наступної "
+"версії."
+
+#: layout.py:1484 layout.py:1488
+msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
+msgstr ""
+"Перевірте зв'язок з GitHub (Ділитися сканами > GitHub) або зв'яжіть "
+"знову."
+
+#: layout.py:1486
+msgid "Check the network connection of the receiver."
+msgstr "Перевірте мережеве підключення ресивера."
+
+#: layout.py:1490
+msgid "Free some space on the receiver."
+msgstr "Звільніть трохи місця на ресивері."
+
+#: layout.py:1492
+msgid ""
+"Plugin updates do not come with the software update: install the "
+"plugin again from the project's feed."
+msgstr ""
+"Оновлення плагіна не надходять з оновленням ПЗ: установіть плагін "
+"заново з фіду проєкту."
+
+#: layout.py:1494
+msgid "Update satellites.xml, or use the file that came with the box again."
+msgstr "Оновіть satellites.xml або знову використовуйте файл ресивера."
+
+#: layout.py:1496
+msgid ""
+"This image lacks a part the scan needs; updating satellites.xml still "
+"works."
+msgstr ""
+"У цьому образі немає частини, потрібної для сканування; оновлення "
+"satellites.xml усе одно працює."
+
+#: layout.py:1498
+msgid "Restart the GUI, or wait for the restart in standby."
+msgstr ""
+"Перезапустіть інтерфейс або дочекайтеся перезапуску в режимі "
+"очікування."
+
+#: layout.py:1500
+msgid "Check the tuner setup of the receiver."
+msgstr "Перевірте налаштування тюнерів ресивера."
+
+#: layout.py:374 webconfig.py:74
+msgid "Not automatically"
+msgstr "Не автоматично"
+
+#: layout.py:374 webconfig.py:74
+msgid "Weekly"
+msgstr "Щотижня"
+
+#: layout.py:374 webconfig.py:74
+msgid "Daily"
+msgstr "Щодня"
+
+#: layout.py:379 webconfig.py:73
+msgid "Quick: known transponders"
+msgstr "Швидко: відомі транспондери"
+
+#: layout.py:379 webconfig.py:73
+msgid "Thorough: full scan"
+msgstr "Ретельно: повне сканування"
+
+#: layout.py:379 webconfig.py:73
+msgid "No scan: the box's channel list"
+msgstr "Без сканування: список каналів приймача"
+
+#: layout.py:385
+msgid "On · weekly"
+msgstr "Увімк. · щотижня"
+
+#: layout.py:395
+#, python-format
+msgid "On · %(login)s"
+msgstr "Увімк. · %(login)s"
+
+#: layout.py:417
+#, python-format
+msgid "all %(count)d"
+msgstr "усі %(count)d"
+
+#: layout.py:417
+#, python-format
+msgid "%(chosen)d of %(count)d"
+msgstr "%(chosen)d з %(count)d"
+
+#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+msgid "Automatic scan"
+msgstr "Автоматичне сканування"
+
+#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+msgid "Scan type"
+msgstr "Тип пошуку"
+
+#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+msgid "Receiver name"
+msgstr "Назва ресивера"
+
+#: layout.py:1084
+#, python-format
+msgid "community satellites.xml, %(count)d satellites (%(when)s)"
+msgstr "satellites.xml спільноти, супутників: %(count)d (%(when)s)"
+
+#: layout.py:1134
+#, python-format
+msgid "%(file)s: the last update failed (%(when)s)"
+msgstr "%(file)s: останнє оновлення не вдалося (%(when)s)"
+
+#: layout.py:1136
+#, python-format
+msgid "%(file)s: new file after the next GUI restart"
+msgstr "%(file)s: новий файл після наступного перезапуску GUI"
+
+#: layout.py:1138
+#, python-format
+msgid "%(file)s: the file that came with the box"
+msgstr "%(file)s: файл ресивера"
+
+#: layout.py:1140
+#, python-format
+msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
+msgstr "%(file)s: файл спільноти, %(count)d транспондерів (%(when)s)"
+
+#: layout.py:1161
+#, python-format
+msgid "Last scan: %(when)s, %(count)d transponders"
+msgstr "Останній пошук: %(when)s, транспондерів: %(count)d"
+
+#: layout.py:1166
+#, python-format
+msgid "Last upload: %(when)s, %(outcome)s"
+msgstr "Останнє надсилання: %(when)s, %(outcome)s"
+
+#: layout.py:1176
+#, python-format
+msgid ""
+"Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
+"%(type)s"
+msgid_plural ""
+"Quick scan: %(count)d %(what)s frequencies skipped, the tuner is set "
+"to %(type)s"
+msgstr[0] ""
+"Швидке сканування: пропущено %(count)d частоту %(what)s, тюнер "
+"налаштовано на %(type)s"
+msgstr[1] ""
+"Швидке сканування: пропущено %(count)d частоти %(what)s, тюнер "
+"налаштовано на %(type)s"
+msgstr[2] ""
+"Швидке сканування: пропущено %(count)d частот %(what)s, тюнер "
+"налаштовано на %(type)s"
+
+#: layout.py:1179
+#, python-format
+msgid ""
+"Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
+"DVB-T2"
+msgid_plural ""
+"Quick scan: %(count)d DVB-T2 frequencies skipped, the tuner has no "
+"DVB-T2"
+msgstr[0] ""
+"Швидке сканування: пропущено %(count)d частоту DVB-T2, тюнер не має "
+"DVB-T2"
+msgstr[1] ""
+"Швидке сканування: пропущено %(count)d частоти DVB-T2, тюнер не має "
+"DVB-T2"
+msgstr[2] ""
+"Швидке сканування: пропущено %(count)d частот DVB-T2, тюнер не має "
+"DVB-T2"
+
+#: layout.py:1192
+#, python-format
+msgid "Not updated yet; next check: %(when)s"
+msgstr "Ще не оновлено; наступна перевірка: %(when)s"
+
+#: layout.py:1224
+#, python-format
+msgid "a timer starts at %(time)s, within the time the scan needs"
+msgstr "таймер починається о %(time)s, у межах часу, потрібного для пошуку"
+
+#: layout.py:1261
+msgid "repository or file not found, or the token cannot read it (404)"
+msgstr ""
+"репозиторій або файл не знайдено, або токен не може його прочитати "
+"(404)"
+
+#: layout.py:1294
+#, python-format
+msgid "aborted: %(reason)s"
+msgstr "перервано: %(reason)s"
+
+#: layout.py:1314
+#, python-format
+msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
+msgstr "Установлено: супутників %(satellites)d, транспондерів %(transponders)d"
+
+#: layout.py:1322
+#, python-format
+msgid ""
+"%(file)s installed: %(networks)d networks, %(transponders)d "
+"transponders"
+msgstr ""
+"%(file)s встановлено: %(networks)d мереж, %(transponders)d "
+"транспондерів"
+
+#: layout.py:1324
+#, python-format
+msgid "%(file)s is already up to date"
+msgstr "%(file)s уже актуальний"
+
+#: layout.py:1326
+#, python-format
+msgid "The previous %(file)s is back; it is used after a GUI restart"
+msgstr ""
+"Попередній %(file)s повернуто; він використовується після перезапуску "
+"GUI"
+
+#: layout.py:1330
+#, python-format
+msgid "The %(file)s that came with the box is used again after a GUI restart"
+msgstr "%(file)s ресивера знову використовується після перезапуску GUI"
+
+#: layout.py:1336
+msgid "Uploaded: pull request opened"
+msgstr "Надіслано: pull request відкрито"
+
+#: layout.py:1338
+msgid "Uploaded: pull request updated"
+msgstr "Надіслано: pull request оновлено"
+
+#: layout.py:1340
+msgid "Uploaded: open the pull request on GitHub once"
+msgstr "Надіслано: відкрийте pull request один раз на GitHub"
+
+#: layout.py:1341
+#, python-format
+msgid "Uploaded: %(count)d transponders"
+msgstr "Надіслано: транспондерів %(count)d"
+
+#: layout.py:1343
+#, python-format
+msgid ""
+"Scan finished: %(found)d of %(total)d transponders received on "
+"%(positions)s"
+msgstr ""
+"Сканування завершено: прийнято %(found)d з %(total)d транспондерів на "
+"%(positions)s"
+
+#: layout.py:1345
+#, python-format
+msgid "Full scan finished: %(found)d transponders on %(positions)s"
+msgstr "Повний пошук завершено: транспондерів %(found)d на %(positions)s"
+
+#: layout.py:1372
+msgid "Finished."
+msgstr "Готово."
+
+#: layout.py:1375 layout.py:1378
+#, python-format
+msgid "Failed: %(reason)s"
+msgstr "Не вдалося: %(reason)s"
+
+#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+msgid "Satellites"
+msgstr "Супутники"
+
+#: layout.py:385
+msgid "On · daily"
+msgstr "Увімк. · щодня"
+
+#: layout.py:408
+msgid "quick"
+msgstr "швидко"
+
+#: layout.py:408
+msgid "thorough"
+msgstr "ретельно"
+
+#: layout.py:408
+msgid "no scan"
+msgstr "без сканування"
+
+#: layout.py:471 webconfig.py:1137
+msgid "Automatic update"
+msgstr "Автоматичне оновлення"
+
+#: layout.py:520 webconfig.py:1211
+msgid "Show what's new after an update"
+msgstr "Показувати нове після оновлення"
+
+#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+msgid "Send right after the scan"
+msgstr "Надсилати одразу після сканування"
+
+#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+msgid "Also scan behind a positioner"
+msgstr "Сканувати й за позиціонером"
+
+#: layout.py:528 webconfig.py:59
+msgid "Upstream repository"
+msgstr "Основний репозиторій"
+
+#: layout.py:529 webconfig.py:58
+msgid "Upload mode"
+msgstr "Режим надсилання"
+
+#: layout.py:534 webconfig.py:614 webconfig.py:1220
+msgid "Source (branch:path)"
+msgstr "Джерело (гілка:шлях)"
+
+#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+msgid "on"
+msgstr "увімк."
+
+#: layout.py:1117 layout.py:1123
+#, python-format
+msgid "In use now: %(file)s"
+msgstr "Зараз використовується: %(file)s"
+
+#: layout.py:1125
+#, python-format
+msgid "satellites.xml: the last update failed (%(when)s)"
+msgstr "satellites.xml: останнє оновлення не вдалося (%(when)s)"
+
+#: layout.py:1155
+#, python-format
+msgid "Last upload: %(when)s, not sent: your fork is behind"
+msgstr "Останнє надсилання: %(when)s, не надіслано: ваш fork відстає"
+
+#: layout.py:1160
+#, python-format
+msgid "Last scan: %(when)s, done"
+msgstr "Останній пошук: %(when)s, готово"
+
+#: layout.py:1162
+msgid "nothing changed"
+msgstr "нічого не змінилося"
+
+#: layout.py:1162
+msgid "pull request opened"
+msgstr "pull request відкрито"
+
+#: layout.py:1163
+msgid "pull request updated"
+msgstr "pull request оновлено"
+
+#: layout.py:1163
+msgid "open the pull request on GitHub"
+msgstr "відкрийте pull request на GitHub"
+
+#: layout.py:1210
+msgid "Contributing is off: nothing is scanned or uploaded."
+msgstr "Участь вимкнено: нічого не шукається і не надсилається."
+
+#: layout.py:1212
+msgid "Contributing is off: nothing is scanned."
+msgstr "Участь вимкнено: нічого не шукається."
+
+#: layout.py:1245
+#, python-format
+msgid "%(count)d warning"
+msgid_plural "%(count)d warnings"
+msgstr[0] "%(count)d попередження"
+msgstr[1] "%(count)d попередження"
+msgstr[2] "%(count)d попереджень"
+
+#: layout.py:1246
+#, python-format
+msgid "%(count)d failure"
+msgid_plural "%(count)d failures"
+msgstr[0] "%(count)d помилка"
+msgstr[1] "%(count)d помилки"
+msgstr[2] "%(count)d помилок"
+
+#: layout.py:1301
+msgid "the quick scan is not available on this image"
+msgstr "швидке сканування недоступне в цьому образі"
+
+#: layout.py:1302
+msgid "the full scan is not available on this image"
+msgstr "повне сканування недоступне в цьому образі"
+
+#: layout.py:1303
+msgid "restarting the GUI is not available on this image"
+msgstr "перезапуск GUI недоступний в цьому образі"
+
+#: layout.py:1334
+#, python-format
+msgid ""
+"Nothing changed: the repository already has these %(count)d "
+"transponders"
+msgstr "Нічого не змінилося: у репозиторії вже є ці транспондери (%(count)d)"
+
+#: layout.py:526 layout.py:1626
+msgid "Other"
+msgstr "Інше"
+
+#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#, python-format
+msgid "Note: %(warning)s."
+msgstr "Примітка: %(warning)s."
+
+#: layout.py:473 layout.py:498
+msgid "Day"
+msgstr "День"
+
+#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+msgid "Time"
+msgstr "Час"
+
+#: layout.py:531
+msgid "Fork owner"
+msgstr "Власник форка"
+
+#: layout.py:531 webconfig.py:61
+msgid "Pull request to branch"
+msgstr "Pull request у гілку"
+
+#: layout.py:533 webconfig.py:62
+msgid "Branch"
+msgstr "Гілка"
+
+#: layout.py:1119
+#, python-format
+msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
+msgstr ""
+"Після наступного перезапуску інтерфейсу: %(file)s (перезапуск "
+"%(when)s або вами)"
+
+#: layout.py:1121
+#, python-format
+msgid "After the next GUI restart: %(file)s"
+msgstr "Після наступного перезапуску інтерфейсу: %(file)s"
+
+#: layout.py:368
+msgid "ERROR: "
+msgstr "ПОМИЛКА: "
+
+#: layout.py:479
+#, python-format
+msgid "What's new (%(date)s)"
+msgstr "Нове (%(date)s)"
+
+#: changes.py:104
+msgid "frequency"
+msgstr "частота"
+
+#: changes.py:104
+msgid "symbol rate"
+msgstr "символьна швидкість"
+
+#: changes.py:104
+msgid "system"
+msgstr "система"
+
+#: changes.py:104
+msgid "modulation"
+msgstr "модуляція"
+
+#: changes.py:104
+msgid "bandwidth"
+msgstr "ширина смуги"
+
+#: changes.py:104
+msgid "constellation"
+msgstr "сузір'я"
+
+#: changes.py:105
+msgid "code rate"
+msgstr "швидкість коду"
+
+#: changes.py:105
+msgid "guard interval"
+msgstr "захисний інтервал"
+
+#: changes.py:105
+msgid "transmission mode"
+msgstr "режим передачі"
+
+#: changes.py:105
+msgid "hierarchy"
+msgstr "ієрархія"
+
+#: changes.py:105
+msgid "inversion"
+msgstr "інверсія"
+
+#: changes.py:105
+msgid "lines"
+msgstr "рядки"
+
+#: changes.py:103
+#, python-format
+msgid "New: %(what)s"
+msgstr "Новий: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Removed: %(what)s"
+msgstr "Видалено: %(what)s"
+
+#: changes.py:103
+#, python-format
+msgid "Changed: %(what)s"
+msgstr "Змінено: %(what)s"
+
+#: changes.py:139 changes.py:166
+msgid "no changes"
+msgstr "без змін"
+
+#: changes.py:206
+#, python-format
+msgid "%(file)s: %(added)d transponder added, %(removed)d removed"
+msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
+msgstr[0] "%(file)s: додано транспондерів: %(added)d, видалено: %(removed)d"
+msgstr[1] "%(file)s: додано транспондерів: %(added)d, видалено: %(removed)d"
+msgstr[2] "%(file)s: додано транспондерів: %(added)d, видалено: %(removed)d"
+
+#: changes.py:259 changes.py:272
+msgid "Changed for your satellites and regions:"
+msgstr "Зміни для ваших супутників і регіонів:"
+
+#: changes.py:119
+#, python-format
+msgid "Removed from %(file)s."
+msgstr "Видалено з %(file)s."
+
+#: changes.py:122
+#, python-format
+msgid "Renamed (was %(name)s)."
+msgstr "Перейменовано (було %(name)s)."
+
+#: changes.py:130
+#, python-format
+msgid ""
+"replaces the satellites.xml that came with the box (%(satellites)d "
+"satellites, %(transponders)d transponders)"
+msgstr ""
+"замінює satellites.xml ресивера (супутників: %(satellites)d, "
+"транспондерів: %(transponders)d)"
+
+#: changes.py:162
+#, python-format
+msgid "Newest version of the satellite list: %(changes)s"
+msgstr "Найновіша версія списку супутників: %(changes)s"
+
+#: changes.py:172
+msgid "Nothing is known about the changes of this version."
+msgstr "Про зміни цієї версії нічого не відомо."
+
+#: changes.py:198
+#, python-format
+msgid ""
+"%(file)s replaces the file that came with the box (%(networks)d "
+"networks, %(transponders)d transponders)"
+msgstr ""
+"%(file)s замінює файл ресивера (мереж: %(networks)d, транспондерів: "
+"%(transponders)d)"
+
+#: changes.py:95
+#, python-format
+msgid "%(count)d added"
+msgid_plural "%(count)d added"
+msgstr[0] "додано: %(count)d"
+msgstr[1] "додано: %(count)d"
+msgstr[2] "додано: %(count)d"
+
+#: changes.py:96
+#, python-format
+msgid "%(count)d removed"
+msgid_plural "%(count)d removed"
+msgstr[0] "видалено: %(count)d"
+msgstr[1] "видалено: %(count)d"
+msgstr[2] "видалено: %(count)d"
+
+#: changes.py:97
+#, python-format
+msgid "%(count)d changed"
+msgid_plural "%(count)d changed"
+msgstr[0] "змінено: %(count)d"
+msgstr[1] "змінено: %(count)d"
+msgstr[2] "змінено: %(count)d"
+
+#: changes.py:142
+#, python-format
+msgid "satellites: %(new)d new, %(removed)d removed"
+msgstr "супутники: нових %(new)d, вилучено %(removed)d"
+
+#: changes.py:144
+#, python-format
+msgid ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellite"
+msgid_plural ""
+"transponders: %(new)d new, %(removed)d removed, %(changed)d changed "
+"on %(satellites)d satellites"
+msgstr[0] ""
+"транспондери: нових %(new)d, вилучено %(removed)d, змінено "
+"%(changed)d, супутників: %(satellites)d"
+msgstr[1] ""
+"транспондери: нових %(new)d, вилучено %(removed)d, змінено "
+"%(changed)d, супутників: %(satellites)d"
+msgstr[2] ""
+"транспондери: нових %(new)d, вилучено %(removed)d, змінено "
+"%(changed)d, супутників: %(satellites)d"
+
+#: changes.py:203
+#, python-format
+msgid "%(file)s: the list now follows your choice of countries"
+msgstr "%(file)s: список тепер відповідає вибраним вами країнам"
+
+#: webconfig.py:94
+msgid ""
+"Without an OpenWebif password anyone on your network can control this "
+"receiver completely, also this page; the question on the TV prevents "
+"mistakes, not attacks."
+msgstr ""
+"Без пароля OpenWebif будь-хто у вашій мережі може повністю керувати "
+"цим приймачем, зокрема цією сторінкою; питання на телевізорі захищає "
+"від помилок, а не від атак."
+
+#: webconfig.py:97
+msgid ""
+"This name is not known here: open the page with the IP address of the "
+"receiver."
+msgstr "Це ім'я тут невідоме: відкрийте сторінку за IP-адресою ресивера."
+
+#: webconfig.py:99
+msgid "Nothing is saved yet: press Save to keep these settings."
+msgstr ""
+"Ще нічого не збережено: натисніть Зберегти, щоб залишити ці "
+"налаштування."
+
+#: webconfig.py:100
+msgid ""
+"Tested with the saved account and repository; changes to them are "
+"used only after Save and Yes on the TV."
+msgstr ""
+"Перевірено зі збереженими обліковим записом і репозиторієм; їхні "
+"зміни діють лише після Зберегти і Так на телевізорі."
+
+#: webconfig.py:101
+msgid ""
+"the settings were changed meanwhile; this page shows them as they are "
+"now"
+msgstr "налаштування тим часом змінено; сторінка показує їхній поточний стан"
+
+#: webconfig.py:246
+msgid ""
+"the saved access token was removed because the upstream repository "
+"changed; enter a token for the new one"
+msgstr ""
+"збережений токен доступу вилучено, бо основний репозиторій змінився; "
+"введіть токен для нового"
+
+#: webconfig.py:247
+msgid "the access token is still missing"
+msgstr "токена доступу все ще немає"
+
+#: webconfig.py:248
+msgid "enter the access token again"
+msgstr "введіть токен доступу ще раз"
+
+#: webconfig.py:935
+msgid "The proposal, all, or country codes such as nl,de"
+msgstr "Пропозиція, all або коди країн, як-от nl,de"
+
+#: webconfig.py:60
+msgid "Your user name (fork owner)"
+msgstr "Ваше ім'я користувача (власник форку)"
+
+#: webconfig.py:258
+#, python-format
+msgid "the window must be 0 to %(max)d minutes"
+msgstr "вікно має бути від 0 до %(max)d хвилин"
+
+#: webconfig.py:870
+#, python-format
+msgid ""
+"From this page, %(signin)s needs OpenWebif authentication; start it "
+"on the TV instead."
+msgstr ""
+"З цієї сторінки «%(signin)s» потребує автентифікації OpenWebif; "
+"запустіть його на телевізорі."
+
+#: webconfig.py:870 webconfig.py:1273
+msgid "Sign in with GitHub"
+msgstr "Вхід через GitHub"
+
+#: channel_lists_update.py:407 webconfig.py:354
+#, python-format
+msgid "the country must be %(hint)s"
+msgstr "країна має бути %(hint)s"
+
+#: webconfig.py:376
+msgid "unknown schedule"
+msgstr "невідомий розклад"
+
+#: webconfig.py:379
+msgid "unknown scan type"
+msgstr "невідомий тип сканування"
+
+#: webconfig.py:382 webconfig.py:411
+msgid "unknown day"
+msgstr "невідомий день"
+
+#: webconfig.py:386 webconfig.py:415
+msgid "the time must be HH:MM"
+msgstr "час має бути у форматі ГГ:ХХ"
+
+#: webconfig.py:408
+msgid "unknown satellites.xml schedule"
+msgstr "невідомий розклад для satellites.xml"
+
+#: webconfig.py:421
+msgid "the satellites.xml source must be branch:path"
+msgstr "джерело satellites.xml має бути у форматі гілка:шлях"
+
+#: webconfig.py:598
+msgid "(empty)"
+msgstr "(порожньо)"
+
+#: webconfig.py:1222
+msgid "This page is not encrypted: use it only on your own network."
+msgstr "Ця сторінка не зашифрована: використовуйте її лише у своїй мережі."
+
+#: webconfig.py:1247
+msgid ""
+"Copy the report below into a new issue, or open the issue with the "
+"report filled in (a GitHub account is needed)."
+msgstr ""
+"Скопіюйте звіт нижче в новий issue або відкрийте issue з уже "
+"заповненим звітом (потрібен обліковий запис GitHub)."
+
+#: webconfig.py:1248
+msgid "Open a GitHub issue with this report"
+msgstr "Відкрити issue на GitHub з цим звітом"
+
+#: webconfig.py:1248
+msgid "Copy report"
+msgstr "Копіювати звіт"
+
+#: webconfig.py:1250
+msgid ""
+"The report is too long for the link: copy it first and paste it into "
+"the issue."
+msgstr ""
+"Звіт задовгий для посилання: спочатку скопіюйте його та вставте в "
+"issue."
+
+#: webconfig.py:1412
+msgid "Confirmed on the TV and applied."
+msgstr "Підтверджено на телевізорі й застосовано."
+
+#: webconfig.py:1412
+msgid "Refused on the TV; nothing was changed."
+msgstr "Відхилено на телевізорі; нічого не змінено."
+
+#: webconfig.py:1413
+msgid "Not confirmed in time; nothing was changed."
+msgstr "Не підтверджено вчасно; нічого не змінено."
+
+#: webconfig.py:1413
+msgid "Withdrawn; nothing was changed."
+msgstr "Відкликано; нічого не змінено."
+
+#: webconfig.py:1512
+msgid "Wait a minute before running it again."
+msgstr "Зачекайте хвилину, перш ніж запускати знову."
+
+#: webconfig.py:1655
+#, python-format
+msgid "Waiting for Yes on the TV: %(changes)s."
+msgstr "Очікується підтвердження на телевізорі: %(changes)s."
+
+#: webconfig.py:1578 webconfig.py:1655
+#, python-format
+msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
+msgstr "Збережено. Очікується підтвердження на телевізорі: %(changes)s."
+
+#: webconfig.py:310
+msgid "the values must not contain line breaks or control characters"
+msgstr "значення не повинні містити переносів рядка чи керівних символів"
+
+#: webconfig.py:315
+#, python-format
+msgid "%(label)s must be %(hint)s"
+msgstr "%(label)s: допустимо %(hint)s"
+
+#: webconfig.py:333 webconfig.py:337
+msgid "unknown dish number"
+msgstr "невідомий номер антени"
+
+#: webconfig.py:358
+msgid "the access token must be one line without spaces"
+msgstr "токен доступу має бути одним рядком без пробілів"
+
+#: webconfig.py:794
+#, python-format
+msgid "signed in as %(login)s; the token is saved"
+msgstr "вхід виконано як %(login)s; токен збережено"
+
+#: webconfig.py:1139 webconfig.py:1189
+msgid "Day (weekly)"
+msgstr "День (щотижня)"
+
+#: webconfig.py:1179
+msgid ""
+"The token is stored on the receiver; anyone with root access to the "
+"receiver can read it. Give it as few rights as possible and revoke it "
+"on GitHub when you stop."
+msgstr ""
+"Токен зберігається на ресивері; будь-хто з root-доступом до ресивера "
+"може його прочитати. Дайте йому якомога менше прав і відкличте його "
+"на GitHub, коли закінчите."
+
+#: webconfig.py:1204
+msgid ""
+"Runs the self-test of the plugin and makes a report for a GitHub "
+"issue (no token, IP addresses, host names or serial numbers)."
+msgstr ""
+"Запускає самотест плагіна і створює звіт для issue на GitHub (без "
+"токена, IP-адрес, імен хостів і серійних номерів)."
+
+#: webconfig.py:1205
+msgid "Self-test and report"
+msgstr "Самотест і звіт"
+
+#: webconfig.py:1226
+msgid "Forget the token"
+msgstr "Забути токен"
+
+#: webconfig.py:1256
+msgid "Copied."
+msgstr "Скопійовано."
+
+#: webconfig.py:1397
+msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
+msgstr ""
+"Режим: зміни застосовуються одразу (автентифікацію OpenWebif "
+"увімкнено)."
+
+#: webconfig.py:1399
+msgid ""
+"Mode: changes are applied at once (the QR code screen is open on the "
+"TV)."
+msgstr ""
+"Режим: зміни застосовуються одразу (екран із QR-кодом відкрито на "
+"телевізорі)."
+
+#: webconfig.py:1400
+msgid ""
+"Mode: confirm on the TV. Changes to the account, the repository or "
+"the satellites.xml source, and everything that makes the receiver "
+"scan or send more, are applied only after Yes on the TV; other "
+"changes at once."
+msgstr ""
+"Режим: підтвердження на телевізорі. Зміни облікового запису, "
+"репозиторію, джерела satellites.xml і все, через що ресивер більше "
+"шукає чи надсилає, застосовуються лише після «Так» на телевізорі; "
+"решта одразу."
+
+#: webconfig.py:1403
+msgid ""
+"Turn on OpenWebif authentication to apply these changes without "
+"confirming on the TV."
+msgstr ""
+"Увімкніть автентифікацію OpenWebif, щоб застосовувати ці зміни без "
+"підтвердження на телевізорі."
+
+#: webconfig.py:1408 webconfig.py:1424
+#, python-format
+msgid "Waiting for Yes on the TV (%(minutes)d min left)."
+msgstr "Очікування «Так» на телевізорі (залишилось %(minutes)d хв)."
+
+#: webconfig.py:1423
+msgid "Look at the TV and choose Yes."
+msgstr "Подивіться на телевізор і виберіть «Так»."
+
+#: webconfig.py:1410 webconfig.py:1426
+msgid ""
+"The receiver is in standby: the question appears when the TV is "
+"switched on."
+msgstr ""
+"Ресивер у режимі очікування: питання з'явиться, коли телевізор "
+"увімкнуть."
+
+#: webconfig.py:1429
+msgid "This page refreshes itself."
+msgstr "Ця сторінка оновлюється сама."
+
+#: webconfig.py:1434
+msgid "Settings"
+msgstr "Налаштування"
+
+#: webconfig.py:1554
+msgid ""
+"This form has expired or comes from another page. Reload the page and "
+"try again."
+msgstr ""
+"Ця форма застаріла або надійшла з іншої сторінки. Оновіть сторінку й "
+"спробуйте ще раз."
+
+#: webconfig.py:1613
+#, python-format
+msgid "Not tested: %(reason)s"
+msgstr "Не перевірено: %(reason)s"
+
+#: webconfig.py:1665 webconfig.py:1667
+msgid "Saved."
+msgstr "Збережено."
+
+#: webconfig.py:346
+msgid "unknown dish size"
+msgstr "невідомий розмір антени"
+
+#: webconfig.py:1032
+msgid "use auto, all or country codes such as nl,de"
+msgstr "використовуйте auto, all або коди країн, як-от nl,de"
+
+#: webconfig.py:1177
+msgid "Which token?"
+msgstr "Який токен?"
+
+#: webconfig.py:1280
+msgid "Open this page and enter the code below:"
+msgstr "Відкрийте цю сторінку і введіть код нижче:"
+
+#: webconfig.py:1588
+msgid "The self-test is not available here."
+msgstr "Самотест тут недоступний."
+
+#: webconfig.py:1600
+msgid "Sign in with GitHub is not available."
+msgstr "Вхід через GitHub недоступний."
+
+#: webconfig.py:1665
+msgid ""
+"This link no longer works; open the QR code screen on the TV again to "
+"change more."
+msgstr ""
+"Це посилання більше не працює; знову відкрийте екран з QR-кодом на "
+"ТБ, щоб змінити ще щось."
+
+#: webconfig.py:610
+msgid "new token"
+msgstr "новий токен"
+
+#: webconfig.py:610
+msgid "will be removed"
+msgstr "буде вилучено"
+
+#: webconfig.py:1022
+msgid "unknown choice of satellites"
+msgstr "невідомий вибір супутників"
+
+#: webconfig.py:1276 webconfig.py:1281
+#, python-format
+msgid "Waiting for GitHub (%(minutes)d min left) ..."
+msgstr "Очікування GitHub (залишилося %(minutes)d хв) ..."
+
+#: webconfig.py:1549
+msgid "This link was already used."
+msgstr "Це посилання вже використано."
+
+#: webconfig.py:1583
+#, python-format
+msgid "Not removed: %(reason)s"
+msgstr "Не видалено: %(reason)s"
+
+#: scanlogic.py:39
+msgid "Mon"
+msgstr "пн"
+
+#: scanlogic.py:39
+msgid "Tue"
+msgstr "вт"
+
+#: scanlogic.py:39
+msgid "Wed"
+msgstr "ср"
+
+#: scanlogic.py:39
+msgid "Thu"
+msgstr "чт"
+
+#: scanlogic.py:39
+msgid "Fri"
+msgstr "пт"
+
+#: scanlogic.py:39
+msgid "Sat"
+msgstr "сб"
+
+#: scanlogic.py:39
+msgid "Sun"
+msgstr "нд"
+
+#: scanlogic.py:124
+msgid "Monday"
+msgstr "понеділок"
+
+#: scanlogic.py:124
+msgid "Tuesday"
+msgstr "вівторок"
+
+#: scanlogic.py:124
+msgid "Wednesday"
+msgstr "середа"
+
+#: scanlogic.py:124
+msgid "Thursday"
+msgstr "четвер"
+
+#: scanlogic.py:124
+msgid "Friday"
+msgstr "пʼятниця"
+
+#: scanlogic.py:124
+msgid "Saturday"
+msgstr "субота"
+
+#: scanlogic.py:124
+msgid "Sunday"
+msgstr "неділя"
+
+#: scanlogic.py:425
+#, python-format
+msgid "%(title)s: %(when)s, %(limit)s; next chance: %(chance)s"
+msgstr "%(title)s: %(when)s, %(limit)s; наступна нагода: %(chance)s"
+
+#: scanlogic.py:1072
+#, python-format
+msgid "%(what)s is not available on this image (missing: %(missing)s)"
+msgstr "%(what)s недоступно в цьому образі (бракує: %(missing)s)"
+
+#: scanlogic.py:417
+#, python-format
+msgid "%(title)s: off"
+msgstr "%(title)s: вимк."
+
+#: scanlogic.py:420
+#, python-format
+msgid "daily at %(time)s"
+msgstr "щодня о %(time)s"
+
+#: scanlogic.py:421
+#, python-format
+msgid "weekly on %(day)s at %(time)s"
+msgstr "щотижня, %(day)s о %(time)s"
+
+#: scanlogic.py:423
+#, python-format
+msgid "only within %(minutes)d minutes after the time"
+msgstr "лише протягом %(minutes)d хвилин після часу"
+
+#: scanlogic.py:424
+msgid "a missed time is caught up whenever possible"
+msgstr "пропущений час надолужується за першої нагоди"
+
+#: scanlogic.py:631
+msgid "failed"
+msgstr "помилка"
+
+#: scanlogic.py:631
+msgid "timeout"
+msgstr "тайм-аут"
+
+#: scanlogic.py:1071
+msgid "the quick scan"
+msgstr "швидке сканування"
+
+#: scanlogic.py:1071
+msgid "the full scan"
+msgstr "повне сканування"
+
+#: scanlogic.py:1071
+msgid "restarting the GUI"
+msgstr "перезапуск інтерфейсу"
+
+#: scanlogic.py:633
+#, python-format
+msgid ""
+"no lock on %(position)s (tried: %(tried)s); a scan in standby may "
+"still work"
+msgstr ""
+"немає захоплення на %(position)s (випробувано: %(tried)s); сканування "
+"в режимі очікування все ж може вдатися"
+
+#: scanlogic.py:606
+msgid "high band"
+msgstr "верхній діапазон"
+
+#: scanlogic.py:606
+msgid "low band"
+msgstr "нижній діапазон"
+
+#: scanlogic.py:622
+#, python-format
+msgid ""
+"tuner %(tuner)s (live TV) is locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr ""
+"тюнер %(tuner)s (прямий ефір) захопив %(frequency)d %(polarisation)s "
+"(%(position)s)"
+
+#: scanlogic.py:629
+#, python-format
+msgid ""
+"no free tuner for %(position)s; live TV is not interrupted, try again "
+"in standby or on another channel"
+msgstr ""
+"немає вільного тюнера для %(position)s; прямий ефір не переривається, "
+"повторіть у режимі очікування або на іншому каналі"
+
+#: scanlogic.py:617
+#, python-format
+msgid ""
+"tuner %(tuner)s locked on %(frequency)d %(polarisation)s "
+"(%(position)s)"
+msgstr "тюнер %(tuner)s захопив %(frequency)d %(polarisation)s (%(position)s)"
+
+#: scanlogic.py:628
+#, python-format
+msgid "the cable is in use by live TV (%(live)s); try again in standby"
+msgstr ""
+"кабель зайнятий прямим ефіром (%(live)s); повторіть у режимі "
+"очікування"
+
+#: selftest.py:304
+#, python-format
+msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
+msgstr ""
+"Тюнер %(tuner)s: регіон або провайдер %(old)s тепер називається "
+"%(new)s."
+
+#: selftest.py:305
+#, python-format
+msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
+msgstr ""
+"Тюнер %(tuner)s: %(old)s немає в цьому списку; тепер використовується "
+"%(new)s."
+
+#: selftest.py:197
+#, python-format
+msgid ", %(networks)d providers, %(transponders)d transponders"
+msgstr ", провайдерів: %(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:198
+#, python-format
+msgid ", %(networks)d regions, %(transponders)d transponders"
+msgstr ", регіонів: %(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:199
+#, python-format
+msgid ", %(networks)d lists, %(transponders)d transponders"
+msgstr ", списків: %(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:200
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"providers, %(transponders)d transponders"
+msgstr ""
+"%(file)s завантажено й перевірено за SHA256SUMS: провайдерів: "
+"%(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:201
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"regions, %(transponders)d transponders"
+msgstr ""
+"%(file)s завантажено й перевірено за SHA256SUMS: регіонів: "
+"%(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:202
+#, python-format
+msgid ""
+"%(file)s downloaded and checked against SHA256SUMS: %(networks)d "
+"lists, %(transponders)d transponders"
+msgstr ""
+"%(file)s завантажено й перевірено за SHA256SUMS: списків: "
+"%(networks)d, транспондерів: %(transponders)d"
+
+#: selftest.py:307
+#, python-format
+msgid ""
+"Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
+"provider again in the tuner configuration."
+msgstr ""
+"Тюнер %(tuner)s: %(old)s немає в списку. Виберіть регіон або "
+"провайдера знову в налаштуваннях тюнера."
+
+#: selftest.py:308
+#, python-format
+msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
+msgstr "Тюнер %(tuner)s: регіон ще не вибрано. Пропозиція: %(new)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (this project's file), created "
+"%(created)s%(extra)s"
+msgstr ""
+"enigma2 читає %(path)s (файл цього проєкту), створено "
+"%(created)s%(extra)s"
+
+#: selftest.py:171
+#, python-format
+msgid ""
+"enigma2 reads %(path)s (the image's file), created "
+"%(created)s%(extra)s"
+msgstr "enigma2 читає %(path)s (файл образу), створено %(created)s%(extra)s"
+
+#: selftest.py:94
+msgid "slot unknown"
+msgstr "слот невідомий"
+
+#: selftest.py:95
+msgid "slot 0 (root image)"
+msgstr "слот 0 (кореневий образ)"
+
+#: selftest.py:95 selftest.py:125
+#, python-format
+msgid "slot %(slot)s"
+msgstr "слот %(slot)s"
+
+#: selftest.py:165
+#, python-format
+msgid ", %(positions)d positions, %(transponders)d transponders"
+msgstr ", позицій: %(positions)d, транспондерів: %(transponders)d"
+
+#: selftest.py:281
+msgid "last scan"
+msgstr "останнє сканування"
+
+#: selftest.py:281
+msgid "last upload"
+msgstr "останнє надсилання"
+
+#: selftest.py:281
+msgid "last satellites.xml update"
+msgstr "останнє оновлення satellites.xml"
+
+#: selftest.py:282
+msgid "last cables.xml update"
+msgstr "останнє оновлення cables.xml"
+
+#: selftest.py:282
+msgid "last terrestrial.xml update"
+msgstr "останнє оновлення terrestrial.xml"
+
+#: selftest.py:283
+msgid "last atsc.xml update"
+msgstr "останнє оновлення atsc.xml"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s OK - %(message)s"
+msgstr "%(label)s: %(when)s OK - %(message)s"
+
+#: selftest.py:292
+#, python-format
+msgid "%(label)s: %(when)s FAILED - %(message)s"
+msgstr "%(label)s: %(when)s ПОМИЛКА - %(message)s"
+
+#: selftest.py:126
+msgid "none"
+msgstr "немає"
+
+#: selftest.py:146
+#, python-format
+msgid "version %(version)s"
+msgstr "версія %(version)s"
+
+#: selftest.py:258
+#, python-format
+msgid ""
+"%(wget)s: opkg leaves the certificate check of the feeds to wget, and "
+"this wget may not do it (GNU Wget does)"
+msgstr ""
+"%(wget)s: opkg залишає перевірку сертифіката джерел програмі wget, а "
+"цей wget може її не виконувати (GNU Wget виконує)"
+
+#: selftest.py:357
+msgid ""
+"the scan is on, but no tuner has a satellite set, so every scan stops "
+"at once: set up the tuners in Menu > Setup > Service searching > "
+"Tuner configuration, or choose the source \"No scan: the box's channel "
+"list\""
+msgstr ""
+"сканування увімкнено, але для жодного тюнера не задано супутник, тому "
+"кожне сканування одразу зупиняється: налаштуйте тюнери в Меню > "
+"Налаштування > Пошук каналів > Конфігурація тюнера або виберіть "
+"джерело «Без сканування: список каналів приймача»"
+
+#: selftest.py:381
+#, python-format
+msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
+msgstr "%(repo)s: satellites.xml завантажено, %(size)d КБ"
+
+#: selftest.py:386
+#, python-format
+msgid ""
+"the download passes the checks: %(satellites)d satellites, "
+"%(transponders)d transponders"
+msgstr ""
+"завантаження пройшло перевірки: супутників: %(satellites)d, "
+"транспондерів: %(transponders)d"
+
+#: selftest.py:451
+msgid "satellites.xml update"
+msgstr "оновлення satellites.xml"
+
+#: selftest.py:457
+#, python-format
+msgid "in the next window (%(chance)s)"
+msgstr "у наступному вікні (%(chance)s)"
+
+#: selftest.py:458
+msgid "as soon as the receiver allows it"
+msgstr "щойно ресивер дозволить"
+
+#: selftest.py:471
+msgid ""
+"OpenWebif has no password while an access token is set: anyone on "
+"your network can control this receiver, change its settings and "
+"answer its questions on the TV; switch on authentication in OpenWebif "
+"(Settings, Enable HTTP Authentication) and set a root password "
+"(passwd)"
+msgstr ""
+"OpenWebif не має пароля, хоча задано токен доступу: будь-хто у вашій "
+"мережі може керувати цим ресивером, змінювати його налаштування й "
+"відповідати на його запитання на телевізорі; увімкніть автентифікацію "
+"в OpenWebif (Налаштування, Увімкнути HTTP-автентифікацію) і задайте "
+"пароль root (passwd)"
+
+#: selftest.py:138
+#, python-format
+msgid "model unknown (no %(path)s)"
+msgstr "модель невідома (немає %(path)s)"
+
+#: selftest.py:139
+msgid "image unknown"
+msgstr "образ невідомий"
+
+#: selftest.py:142
+#, python-format
+msgid "%(version)s (%(minimum)s or newer is needed)"
+msgstr "%(version)s (потрібна %(minimum)s або новіша)"
+
+#: selftest.py:154
+#, python-format
+msgid "neither %(ours)s nor %(image)s exists"
+msgstr "не існує ні %(ours)s, ні %(image)s"
+
+#: selftest.py:221
+#, python-format
+msgid "%(path)s: %(free)d MB free"
+msgstr "%(path)s: вільно %(free)d МБ"
+
+#: selftest.py:228
+#, python-format
+msgid ""
+"%(path)s missing: plugin updates do not come with the image's "
+"software update"
+msgstr "немає %(path)s: оновлення плагіна не надходять з оновленням ПЗ образу"
+
+#: selftest.py:230
+#, python-format
+msgid "%(path)s has no src line"
+msgstr "у %(path)s немає рядка src"
+
+#: selftest.py:355
+#, python-format
+msgid ""
+"\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
+"stops at once: set up the tuners in Menu > Setup > Service searching "
+"> Tuner configuration"
+msgstr ""
+"«%(setting)s» увімкнено, але для жодного тюнера не задано супутник, "
+"тому кожне сканування одразу зупиняється: налаштуйте тюнери в Меню > "
+"Налаштування > Пошук каналів > Конфігурація тюнера"
+
+#: selftest.py:379
+msgid " (without a token only a public repository can be read)"
+msgstr " (без токена можна читати лише публічний репозиторій)"
+
+#: selftest.py:394
+#, python-format
+msgid "the download differs a lot from the file on the box: %(reason)s"
+msgstr "завантаження сильно відрізняється від файлу на ресивері: %(reason)s"
+
+#: selftest.py:428
+msgid "connection test"
+msgstr "перевірка з'єднання"
+
+#: selftest.py:453
+msgid "scan"
+msgstr "сканування"
+
+#: selftest.py:459
+#, python-format
+msgid ""
+"a new satellites.xml is installed but not active yet: the GUI "
+"restarts in standby %(when)s, or restart it yourself"
+msgstr ""
+"новий satellites.xml встановлено, але ще не активний: інтерфейс "
+"перезапуститься в режимі очікування %(when)s, або перезапустіть його "
+"самі"
+
+#: selftest.py:470
+msgid "OpenWebif asks for a password"
+msgstr "OpenWebif запитує пароль"
+
+#: selftest.py:556
+msgid "contributing scans is off: no account needed"
+msgstr "надсилання сканувань вимкнено: обліковий запис не потрібен"
+
+#: selftest.py:188
+#, python-format
+msgid "neither %(ours)s nor %(image)s can be read"
+msgstr "неможливо прочитати ні %(ours)s, ні %(image)s"
+
+#: selftest.py:289
+#, python-format
+msgid "%(label)s: never"
+msgstr "%(label)s: ніколи"
+
+#: selftest.py:298
+#, python-format
+msgid ""
+"little margin in the last scan (dB above the SNR needed): "
+"%(transponders)s%(more)s"
+msgstr ""
+"малий запас під час останнього сканування (дБ понад потрібний SNR): "
+"%(transponders)s%(more)s"
+
+#: selftest.py:420
+#, python-format
+msgid ""
+"%(file)s: the download differs a lot from the file on the box: "
+"%(reason)s"
+msgstr ""
+"%(file)s: завантаження сильно відрізняється від файлу на ресивері: "
+"%(reason)s"
+
+#: selftest.py:385
+#, python-format
+msgid "the download would be refused: %(error)s"
+msgstr "завантаження було б відхилено: %(error)s"
+
+#: selftest.py:299
+#, python-format
+msgid " and %(count)d more"
+msgstr " і ще %(count)d"
+
+#: languagepack.py:22
+msgid ""
+"Most of this plugin is still in English: the language pack for your "
+"language is not installed.\n"
+"\n"
+"Install it now? The receiver needs an internet connection for this."
+msgstr ""
+"Більша частина цього плагіна ще англійською: мовний пакет для вашої "
+"мови не встановлено.\n"
+"\n"
+"Встановити його зараз? Для цього ресиверу потрібне з'єднання з "
+"інтернетом."
+
+#: languagepack.py:24
+msgid "Install the language pack"
+msgstr "Встановити мовний пакет"
+
+#: languagepack.py:25
+msgid ""
+"The plugin is mostly in English until you install the language pack "
+"for your language."
+msgstr ""
+"Плагін переважно англійською, доки ви не встановите мовний пакет для "
+"своєї мови."
+
+#: languagepack.py:26
+msgid "Installing the language pack..."
+msgstr "Встановлення мовного пакета..."
+
+#: languagepack.py:27
+msgid "The language pack is installed. The plugin is now in your language."
+msgstr "Мовний пакет встановлено. Плагін тепер вашою мовою."
+
+#: languagepack.py:28
+#, python-format
+msgid ""
+"The language pack could not be installed. Check the internet "
+"connection of the receiver and try again later with \"%(line)s\"."
+msgstr ""
+"Не вдалося встановити мовний пакет. Перевірте з'єднання ресивера з "
+"інтернетом і спробуйте пізніше через «%(line)s»."
+
+#: channel_lists_update.py:1020
+msgid "Share cable or terrestrial data?"
+msgstr "Ділитися даними кабельного або ефірного ТБ?"
+
+#: channel_lists_update.py:1021
+msgid ""
+"This becomes public on GitHub: your account, your country and your "
+"cable provider or transmitter region. From that, others can see "
+"roughly where you live. It stays in the history, also when you stop "
+"later."
+msgstr ""
+"Це стане публічним на GitHub: ваш обліковий запис, ваша країна та ваш "
+"кабельний оператор або зона мовлення. З цього інші можуть приблизно "
+"зрозуміти, де ви живете. Це залишиться в історії, навіть якщо ви "
+"згодом припините."
+
+#: channel_lists_update.py:1918
+#, python-format
+msgid ""
+"fork %(upstream)s on github.com first (the Fork button), give the "
+"token access to that fork (fine-grained token: Contents and Pull "
+"requests read and write on that repository only) and try again"
+msgstr ""
+"спершу зробіть форк %(upstream)s на github.com (кнопка Fork), надайте "
+"токену доступ до цього форку (fine-grained токен: Contents і Pull "
+"requests на читання й запис, лише для цього репозиторію) і спробуйте "
+"ще раз"
+
+#: channel_lists_update.py:111
+msgid "a two-letter ISO 3166-1 country code, for example NL"
+msgstr "двобуквений код країни ISO 3166-1, наприклад NL"
+
+#: channel_lists_update.py:150
+msgid ""
+"classic token: scope workflow; fine-grained token: Workflows read and "
+"write; Sign in with GitHub: sign in again after switching it on"
+msgstr ""
+"класичний токен: scope workflow; fine-grained токен: Workflows на "
+"читання й запис; Увійти через GitHub: увійдіть знову після увімкнення"
+
+#: channel_lists_update.py:359
+msgid ""
+"the access token is not valid (it holds a space, a line break or "
+"another character a token never has): enter it again"
+msgstr ""
+"токен доступу недійсний (у ньому пробіл, розрив рядка або інший "
+"символ, якого в токені не буває): введіть його знову"
+
+#: channel_lists_update.py:1037
+msgid ""
+"1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
+"letter or digit"
+msgstr ""
+"1-40 літер, цифр, пробілів і . & + ' ( ) -, починаючи з літери або "
+"цифри"
+
+#: channel_lists_update.py:2049
+msgid ""
+"no GitHub client_id is set: the OAuth App for the device flow has not "
+"been registered yet (set github_client_id in the settings, see the "
+"README)"
+msgstr ""
+"client_id GitHub не задано: OAuth-застосунок для device flow ще не "
+"зареєстровано (задайте github_client_id у налаштуваннях, див. README)"
+
+#: channel_lists_update.py:375 channel_lists_update.py:379
+msgid "the upstream repository (owner/repo) is needed"
+msgstr "потрібен upstream-репозиторій (власник/репозиторій)"
+
+#: channel_lists_update.py:377 channel_lists_update.py:393
+msgid "owner and repository must not contain slashes or spaces"
+msgstr "власник і репозиторій не повинні містити скісних рисок чи пробілів"
+
+#: channel_lists_update.py:388
+msgid "mode must be pr or direct"
+msgstr "режим має бути pr або direct"
+
+#: channel_lists_update.py:402
+msgid ""
+"the receiver name must be 2 to 32 lower-case letters, digits or '-', "
+"starting with a letter or digit"
+msgstr ""
+"ім'я ресивера має складатися з 2-32 малих літер, цифр або '-' і "
+"починатися з літери або цифри"
+
+#: channel_lists_update.py:404
+#, python-format
+msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
+msgstr "країну ресивера не вибрано: виберіть її (%(hint)s)"
+
+#: channel_lists_update.py:409
+msgid "the dish must be a size such as 80cm or 1.2m"
+msgstr "розмір антени має бути на кшталт 80cm або 1.2m"
+
+#: channel_lists_update.py:411
+msgid "the size of a dish is not chosen: choose it in Contribute scans"
+msgstr ""
+"розмір однієї антени не вибрано: виберіть його в розділі Ділитися "
+"сканами"
+
+#: channel_lists_update.py:415
+msgid "the access token is missing"
+msgstr "бракує токена доступу"
+
+#: channel_lists_update.py:1603
+#, python-format
+msgid ""
+"the server did not accept the access token (401)%(more)s. Check the "
+"token in the settings."
+msgstr ""
+"сервер не прийняв токен доступу (401)%(more)s. Перевірте токен у "
+"налаштуваннях."
+
+#: channel_lists_update.py:1605
+#, python-format
+msgid ""
+"access denied (403)%(more)s: the token needs write access to %(repo)s "
+"(a fine-grained token with Contents (and Pull requests) read and "
+"write)."
+msgstr ""
+"доступ заборонено (403)%(more)s: токену потрібен доступ на запис до "
+"%(repo)s (fine-grained токен з Contents (і Pull requests) на читання "
+"й запис)."
+
+#: channel_lists_update.py:1608
+#, python-format
+msgid ""
+"not found (404)%(more)s: check the owner and repository, and that the "
+"token can see %(repo)s."
+msgstr ""
+"не знайдено (404)%(more)s: перевірте власника й репозиторій, а також "
+"чи бачить токен %(repo)s."
+
+#: channel_lists_update.py:1610
+#, python-format
+msgid ""
+"conflict (409)%(more)s: the file or branch changed during the upload, "
+"try again."
+msgstr ""
+"конфлікт (409)%(more)s: файл або гілка змінилися під час "
+"завантаження, спробуйте ще раз."
+
+#: channel_lists_update.py:1614
+#, python-format
+msgid "the server refused the request (422)%(more)s."
+msgstr "сервер відхилив запит (422)%(more)s."
+
+#: channel_lists_update.py:2819
+#, python-format
+msgid "could not reach %(host)s: %(error)s"
+msgstr "не вдалося з'єднатися з %(host)s: %(error)s"
+
+#: channel_lists_update.py:398
+msgid "the branch is missing"
+msgstr "бракує гілки"
+
+#: channel_lists_update.py:400
+msgid "the branch name is not valid"
+msgstr "неприпустима назва гілки"
+
+#: channel_lists_update.py:414
+#, python-format
+msgid "the access token is missing (set token or put it in %(file)s)"
+msgstr "бракує токена доступу (введіть токен або покладіть його в %(file)s)"
+
+#: channel_lists_update.py:1882
+msgid "could not read the user name of the token; set fork_owner"
+msgstr "не вдалося прочитати ім'я користувача токена; задайте fork_owner"
+
+#: channel_lists_update.py:2030
+msgid "fine-grained token"
+msgstr "fine-grained токен"
+
+#: channel_lists_update.py:2030
+msgid "token"
+msgstr "токен"
+
+#: channel_lists_update.py:2045
+msgid ""
+"the token has no workflow permission: updating your fork "
+"automatically is not possible; when your fork is behind, the plugin "
+"asks you once to press Sync fork on github.com"
+msgstr ""
+"токен не має права workflow: автоматичне оновлення форку неможливе; "
+"коли ваш форк відстає, плагін один раз попросить натиснути Sync fork "
+"на github.com"
+
+#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#, python-format
+msgid "GitHub refused the sign-in: %(reason)s"
+msgstr "GitHub відхилив вхід: %(reason)s"
+
+#: channel_lists_update.py:2081
+#, python-format
+msgid "GitHub did not start the sign-in (HTTP %(status)s)"
+msgstr "GitHub не розпочав вхід (HTTP %(status)s)"
+
+#: channel_lists_update.py:2125
+#, python-format
+msgid "unexpected answer from GitHub (HTTP %(status)s)"
+msgstr "неочікувана відповідь GitHub (HTTP %(status)s)"
+
+#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#, python-format
+msgid "settings not complete: %(problem)s"
+msgstr "налаштування неповні: %(problem)s"
+
+#: channel_lists_update.py:2034
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is off: when your "
+"fork is behind, the plugin asks you once to press Sync fork on "
+"github.com"
+msgstr ""
+"%(kind)s: невідомо, чи може він змінювати файли workflow (GitHub "
+"цього не повідомляє); Оновлювати мій форк автоматично вимкнено: коли "
+"ваш форк відстає, плагін один раз попросить натиснути Sync fork на "
+"github.com"
+
+#: channel_lists_update.py:2039
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself (Update my fork automatically is off, so it does "
+"not)"
+msgstr ""
+"токен має право workflow: плагін може сам оновлювати ваш форк "
+"(Оновлювати мій форк автоматично вимкнено, тож він цього не робить)"
+
+#: channel_lists_update.py:2042
+#, python-format
+msgid ""
+"Update my fork automatically is on, but the token has no workflow "
+"permission: GitHub refuses to bring your fork up to date after "
+"workflow files changed upstream. Give the token that permission "
+"(%(hint)s), or switch the setting off and press Sync fork on "
+"github.com when asked"
+msgstr ""
+"Оновлювати мій форк автоматично увімкнено, але токен не має права "
+"workflow: GitHub відмовляється оновлювати ваш форк після змін файлів "
+"workflow в upstream. Надайте токену це право (%(hint)s) або вимкніть "
+"налаштування й натисніть Sync fork на github.com, коли вас попросять"
+
+#: channel_lists_update.py:2076
+msgid ""
+"the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
+"Device Flow\" in its settings)"
+msgstr ""
+"device flow не ввімкнено для OAuth-застосунку GitHub (позначте "
+"\"Enable Device Flow\" в його налаштуваннях)"
+
+#: channel_lists_update.py:2080
+#, python-format
+msgid ""
+"GitHub did not start the sign-in (HTTP %(status)s) - check "
+"github_client_id"
+msgstr "GitHub не розпочав вхід (HTTP %(status)s) - перевірте github_client_id"
+
+#: channel_lists_update.py:2098
+msgid "sign-in cancelled"
+msgstr "вхід скасовано"
+
+#: channel_lists_update.py:2100 channel_lists_update.py:2118
+msgid "the code has expired; start the sign-in again"
+msgstr "термін дії коду минув; почніть вхід знову"
+
+#: channel_lists_update.py:2120
+msgid "the sign-in was denied on GitHub"
+msgstr "вхід відхилено на GitHub"
+
+#: channel_lists_update.py:2122
+msgid "the device flow is not enabled for the GitHub OAuth App"
+msgstr "device flow не ввімкнено для OAuth-застосунку GitHub"
+
+#: channel_lists_update.py:2234
+#, python-format
+msgid "token accepted (user %(user)s, written as contributor)"
+msgstr "токен прийнято (користувач %(user)s, зазначається як учасник)"
+
+#: channel_lists_update.py:2244
+#, python-format
+msgid "upstream %(repo)s found (default branch %(branch)s)"
+msgstr "upstream %(repo)s знайдено (типова гілка %(branch)s)"
+
+#: channel_lists_update.py:2245
+#, python-format
+msgid "upstream %(repo)s found (default branch unknown)"
+msgstr "upstream %(repo)s знайдено (типова гілка невідома)"
+
+#: channel_lists_update.py:2032
+#, python-format
+msgid ""
+"%(kind)s: whether it may change workflow files is unknown (GitHub "
+"does not report it); Update my fork automatically is on: the plugin "
+"tries it, and asks for Sync fork on github.com when GitHub refuses"
+msgstr ""
+"%(kind)s: невідомо, чи може він змінювати файли workflow (GitHub "
+"цього не повідомляє); Оновлювати мій форк автоматично увімкнено: "
+"плагін пробує і просить Sync fork на github.com, якщо GitHub відмовляє"
+
+#: channel_lists_update.py:2038
+msgid ""
+"the token has the workflow permission: the plugin can bring your fork "
+"up to date itself"
+msgstr "токен має право workflow: плагін може сам оновлювати ваш форк"
+
+#: channel_lists_update.py:2268
+#, python-format
+msgid ""
+"uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
+"%(base)s"
+msgstr ""
+"завантаження йдуть у %(branch)s форку, з pull request до %(repo)s "
+"%(base)s"
+
+#: channel_lists_update.py:2257
+#, python-format
+msgid "no fork %(fork)s yet; the first upload creates it"
+msgstr "форку %(fork)s ще немає; перше завантаження створить його"
+
+#: channel_lists_update.py:2272
+msgid ""
+"fine-grained token: GitHub does not let it open the pull request in "
+"the upstream repository; after the first upload the result gives the "
+"link to open it once on GitHub, later uploads update it"
+msgstr ""
+"fine-grained токен: GitHub не дозволяє йому відкрити pull request в "
+"upstream-репозиторії; після першого завантаження результат дасть "
+"посилання, щоб один раз відкрити його на GitHub, наступні "
+"завантаження його оновлюють"
+
+#: channel_lists_update.py:2278
+msgid "write access"
+msgstr "доступ на запис"
+
+#: channel_lists_update.py:2278
+msgid "write access could not be checked; the first upload will tell"
+msgstr "не вдалося перевірити доступ на запис; перше завантаження покаже"
+
+#: channel_lists_update.py:2280
+#, python-format
+msgid "branch %(branch)s exists"
+msgstr "гілка %(branch)s існує"
+
+#: channel_lists_update.py:2281
+#, python-format
+msgid ""
+"branch %(branch)s does not exist yet; the first upload creates it "
+"from %(base)s"
+msgstr "гілки %(branch)s ще немає; перше завантаження створить її з %(base)s"
+
+#: channel_lists_update.py:2236
+#, python-format
+msgid "%(error)s (the user of the token is needed as contributor)"
+msgstr "%(error)s (користувач токена потрібен як учасник)"
+
+#: channel_lists_update.py:2251
+#, python-format
+msgid "the token belongs to the owner of %(repo)s: use mode direct"
+msgstr "токен належить власнику %(repo)s: використовуйте режим direct"
+
+#: channel_lists_update.py:2254
+#, python-format
+msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
+msgstr "немає форку %(fork)s (або токен не має до нього доступу): %(advice)s"
+
+#: channel_lists_update.py:2264
+#, python-format
+msgid "fork %(fork)s found"
+msgstr "форк %(fork)s знайдено"
+
+#: channel_lists_update.py:2277
+#, python-format
+msgid ""
+"the token can read %(repo)s but not write to it (mode direct is for "
+"the maintainer; use mode pr)"
+msgstr ""
+"токен може читати %(repo)s, але не може писати до нього (режим direct "
+"для супровідника; використовуйте режим pr)"
+
+#: channel_lists_update.py:2259
+#, python-format
+msgid "%(fork)s exists but is not a fork of %(repo)s"
+msgstr "%(fork)s існує, але не є форком %(repo)s"
+
+#: channel_lists_update.py:2266
+#, python-format
+msgid "branch %(branch)s exists in the fork"
+msgstr "гілка %(branch)s існує у форку"
+
+#: channel_lists_update.py:2267
+#, python-format
+msgid "branch %(branch)s does not exist yet in the fork"
+msgstr "гілки %(branch)s ще немає у форку"
+
+#: channel_lists_update.py:2282
+msgid "the default branch"
+msgstr "типова гілка"
+
+#: channel_lists_update.py:2261
+#, python-format
+msgid ""
+"the token cannot write to the fork %(fork)s (it needs Contents read "
+"and write on it)"
+msgstr ""
+"токен не може писати до форку %(fork)s (йому потрібен доступ Contents "
+"на читання й запис)"

@@ -1,0 +1,82 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-region-list-v1",
+	"title": "The regions or providers with their stable IDs: metadata/<cables|terrestrial>-regions.json",
+	"description": "The cable providers or terrestrial regions of a list, in the order of the list (dvbgen/region_ids.py). An ID stays when the name changes.",
+	"x-published": [
+		"metadata/*-regions.json"
+	],
+	"type": "object",
+	"required": [
+		"format",
+		"about",
+		"regions"
+	],
+	"additionalProperties": false,
+	"properties": {
+		"format": {
+			"const": 1,
+			"description": "The version of this format. It only goes up when a field changes its meaning or goes away."
+		},
+		"about": {
+			"type": "string",
+			"description": "What the file is, for people who open it.",
+			"minLength": 1
+		},
+		"regions": {
+			"type": "array",
+			"description": "The regions or providers.",
+			"items": {
+				"type": "object",
+				"description": "A region or provider.",
+				"required": [
+					"id",
+					"key",
+					"name",
+					"countrycode"
+				],
+				"additionalProperties": false,
+				"properties": {
+					"id": {
+						"type": "string",
+						"description": "The stable ID.",
+						"pattern": "^[a-z]{2}(:[A-Za-z0-9-]+){1,2}$"
+					},
+					"key": {
+						"type": "string",
+						"description": "The network key, as in the changes files and provenance/.",
+						"pattern": "^[A-Z]{2}-\\S+$"
+					},
+					"name": {
+						"type": "string",
+						"description": "The name in the list.",
+						"minLength": 1
+					},
+					"countrycode": {
+						"type": "string",
+						"description": "ISO 3166-1 alpha-3, as in the list; empty: no country.",
+						"pattern": "^([A-Z]{3})?$"
+					},
+					"sites": {
+						"type": "array",
+						"description": "A list of a country or area: the keys of the transmitter sites and regions in it.",
+						"items": {
+							"type": "string",
+							"pattern": "^[A-Z]{2}-\\S+$"
+						},
+						"uniqueItems": true
+					},
+					"kept": {
+						"const": true,
+						"description": "The region is leaving: it is there only until its last lines go."
+					},
+					"goes_to": {
+						"type": "string",
+						"description": "The ID of the region it goes to, when that is known.",
+						"pattern": "^[a-z]{2}(:[A-Za-z0-9-]+){1,2}$"
+					}
+				}
+			}
+		}
+	}
+}

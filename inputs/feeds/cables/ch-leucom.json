@@ -1,0 +1,5 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "ch-leucom", "generated": "2026-12-27", "weight_hint": 1.5, "schema_version": 3, "source_fetched": "2026-12-26T21:30:50Z", "delivery": "cable", "attribution": "Source: Leucom", "terms": "© Leucom; only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "CH-leucomeschlikon", "name": "Leucom, Eschlikon (start frequency)", "frequency": 426000, "symbol_rate": 6900000, "modulation": 3, "nid": 43051},
+  {"delivery": "cable", "network": "CH-leucomstafag", "name": "Leucom, Stafag (start frequency)", "frequency": 458000, "symbol_rate": 6900000, "modulation": 3, "nid": 200}
+ ]}
