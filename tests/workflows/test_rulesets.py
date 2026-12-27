@@ -3,8 +3,8 @@ docs/maintainers/when-public.md "When the repository becomes public"): main only
 unit and lint of tests.yml as required status checks (not strict; not receiver-uploads, which runs on pull_request_target and
 hangs its check on main, not on the pull request; no code analysis), admins bypass only through a pull request (no
 direct pushes, also not by the maintainers), the deploy key of the feeds pushes straight to main; no signed commits
-required; release tags only for admins (not the deploy key); the data branches results, results-dev, history and cache only for
-the workflows (GitHub Actions) and admins."""
+required; release tags only for admins (not the deploy key); only an admin deletes the data branches results, results-dev,
+history and cache."""
 import json
 import re
 from pathlib import Path
@@ -18,7 +18,6 @@ ADMIN = [{"actor_id": 5, "actor_type": "RepositoryRole", "bypass_mode": "always"
 # never with a direct push.
 ADMIN_THROUGH_PULL_REQUEST = [{"actor_id": 5, "actor_type": "RepositoryRole", "bypass_mode": "pull_request"}]
 DEPLOY_KEY = [{"actor_id": None, "actor_type": "DeployKey", "bypass_mode": "always"}]  # every deploy key with write access
-GITHUB_ACTIONS = [{"actor_id": 15368, "actor_type": "Integration", "bypass_mode": "always"}]  # the GitHub Actions app
 DATA_BRANCHES = ["results", "results-dev", "history", "cache"]
 WORKFLOWS = sorted((ROOT / ".github" / "workflows").glob("*.yml"))
 
@@ -123,14 +122,14 @@ def test_when_public_records_the_residual_risk_of_the_deploy_key():
 		assert needed in text, needed
 
 
-def test_data_branches_only_for_the_workflows_and_admins():
+def test_nobody_but_an_admin_deletes_a_data_branch():
+	"""GitHub Actions can be no bypass actor in a repository of a personal account, so a rule on creating or pushing would stop
+	the workflows that publish. Only deleting is refused."""
 	r = load("data-branches.json")
 	assert (r["target"], r["enforcement"]) == ("branch", "active")
 	assert r["conditions"]["ref_name"]["include"] == [f"refs/heads/{b}" for b in DATA_BRANCHES]
-	assert r["bypass_actors"] == GITHUB_ACTIONS + ADMIN  # no deploy key, no other role (a contributor account has write access)
-	rules = {rule["type"]: rule.get("parameters") for rule in r["rules"]}
-	assert set(rules) == {"creation", "update", "deletion"}  # nobody else may create, push to or delete them
-	assert rules["update"] == {"update_allows_fetch_and_merge": False}
+	assert r["bypass_actors"] == ADMIN
+	assert [rule["type"] for rule in r["rules"]] == ["deletion"]
 
 
 def _jobs():
@@ -141,9 +140,8 @@ def _jobs():
 
 
 def test_the_data_branches_are_written_only_with_the_workflow_token():
-	"""The ruleset lets only GitHub Actions (and admins) write the data branches: every job that writes one must push with
-	the workflow token (no token: input, no secret), so publish_branch.sh and save_cache.sh (force push with lease) keep
-	working once the ruleset is applied. The checkout keeps no credentials in .git/config: the token reaches git only
+	"""Every job that writes a data branch must push with the workflow token (no token: input, no secret), so no other
+	credential is ever needed for publish_branch.sh and save_cache.sh (force push with lease). The checkout keeps no credentials in .git/config: the token reaches git only
 	in the steps that push, through scripts/common/git_read_auth.sh (GH_TOKEN of the step)."""
 	writers = []
 	for workflow, name, job, text in _jobs():

@@ -208,7 +208,7 @@ keep the tag protection and two-factor authentication on, and never give the rel
 | Token | Owner | Rights | Expires | Rotate |
 |---|---|---|---|---|
 | The token of each workflow run (`github.token`) | GitHub | Per job, as declared in the workflow | End of the run | Nothing to do |
-| The deploy key of the feeds | The maintainers | An SSH deploy key of this repository with write access (Settings > Deploy keys). The `main` ruleset lets deploy keys push to `main`; the release tags `v*` and the data branches `results`, `history` and `cache` stay closed to it | Never | Once a year, and at once after a suspected leak: [how](#rotating-the-deploy-key-of-the-feeds) |
+| The deploy key of the feeds | The maintainers | An SSH deploy key of this repository with write access (Settings > Deploy keys). The `main` ruleset lets deploy keys push to `main`; the release tags `v*` stay closed to it | Never | Once a year, and at once after a suspected leak: [how](#rotating-the-deploy-key-of-the-feeds) |
 | The maintainers' own receivers | Each maintainer | Fine-grained, own fork only ([../users/tokens.md](../users/tokens.md)) | As chosen | As for any contributor |
 | OAuth App "Channel Lists Update" | The repository owner | Client ID only, no client secret | Never | Only when the app is replaced: new client ID in `GITHUB_CLIENT_ID` and a plugin release |
 | `SEC_USER_AGENT` (secret) | The maintainers | No token: a name and contact address | Never | When the contact changes |
