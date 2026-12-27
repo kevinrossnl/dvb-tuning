@@ -2,5 +2,6 @@
 
 The last 100 runs that changed something, newest first. Every run, month by month: [changelog/](changelog/).
 
+- [2026-12-27 22:26 UTC](changelog/2026-12.md#2026-12-27-2226-utc): terrestrial 1 changed
 - [2026-12-27 22:22 UTC](changelog/2026-12.md#2026-12-27-2222-utc): satellites 16 new, 4 changed
 - [2026-12-27 21:41 UTC](changelog/2026-12.md#2026-12-27-2141-utc): satellites first version; cables first version; terrestrial first version; atsc first version
