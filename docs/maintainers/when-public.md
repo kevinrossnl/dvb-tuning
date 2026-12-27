@@ -41,11 +41,11 @@ Work through the checklist from top to bottom. The sections below it explain the
 ## The history starts empty
 
 The commits on `history` name commits of `main`. In a repository that begins with one new commit those do not exist. So `history` starts empty,
-and the first public run is its first version. `results` goes along as it is: the next run compares with it.
+and the first public run is its first version.
 
-1. **A new repository:** push `main`, `results` and `cache`, and not `history`.
+1. **A new repository:** push `main` and `cache` (when each source was last asked), and not `results` and `history`.
    **The same repository:** delete the branch `history`. Do this before the rulesets are applied: they refuse it.
-2. Start `results` by hand. It makes the branch again.
+2. Start `results` by hand, with `force` when there is no `results` branch yet. It makes the branches again.
 3. Look at `history`: one commit, with the four lists, `metadata/run.json`, `CHANGELOG.md` and `changelog/`.
 
 The charts of the website begin on that day.
@@ -169,17 +169,18 @@ beyond that. The tags `lists-*` of the weekly releases are made by the results w
 and are not in this ruleset; protecting them as well needs the GitHub Actions app as an extra bypass actor.
 
 `.github/rulesets/data-branches.json`, on the branches `results`, `results-dev`, `history` and `cache` (the boxes download
-`satellites.xml` and `SHA256SUMS` from `results`): nobody may create, push to or delete them, except the bypass
-actors **GitHub Actions** (the integration with app ID 15368: the workflows, which push with the workflow token;
-`scripts/common/publish_branch.sh` rebuilds `results`, `results-dev` and `cache` with a force push, which the bypass allows) and
-**Repository admin**. A collaborator with write access, a leaked token of such an account or the deploy key of the
-feeds can not change the published files. `tests/workflows/test_rulesets.py` checks that every job that writes these branches
-pushes with the workflow token only.
+`satellites.xml` and `SHA256SUMS` from `results`): nobody may delete them, except the role **Repository admin**. Creating and pushing
+stay open for everybody with write access. The workflows push there with the workflow token
+(`scripts/common/publish_branch.sh` rebuilds `results`, `results-dev` and `cache` with a force push), and a repository of a
+personal account can not name GitHub Actions as a bypass actor: the API answers "Actor GitHub Actions integration must be part of the
+ruleset source or owner organization". So give write access to maintainers only: a collaborator, a leaked token of such an account or
+the deploy key of the feeds can change the published files. `tests/workflows/test_rulesets.py` checks that every job that writes these
+branches pushes with the workflow token only.
 
 **Residual risk of the deploy key (accepted).** The deploy key may push to `main` without a pull request. Who has the
-key can therefore change code and workflows on `main`, and through them still reach what the rulesets protect:
-a workflow on `main` runs with the workflow token, which may write `results`, `history` and `cache`, and the next
-release tag an admin makes on `main` publishes that code. The rulesets stop the key itself, not code it brings in.
+key can therefore change code and workflows on `main`, and through them reach the next release:
+the next release tag an admin makes on `main` publishes that code. The key, and any workflow on `main`, can also write `results`,
+`history` and `cache`. The rulesets keep the key from the release tags, not the code it brings in.
 This is accepted: the key is used for the push of the feeds only, and only the maintainers can reach it.
 
 Feed commits only change files under `inputs/feeds/`. Before making a release tag, look at what changed on `main`
@@ -190,7 +191,7 @@ committer `GitHub`), and check that every other commit is a feed commit that onl
 ([Tokens](runbook.md#tokens)) if anything else turns up.
 
 The role ID 5 in `bypass_actors` is Repository admin (2 is Maintain, 4 is Write); check it in the settings page after
-applying. `DeployKey` has no ID (`null`); 15368 is the GitHub Actions app.
+applying. `DeployKey` has no ID (`null`); 15368, in the required checks of `main`, is the GitHub Actions app.
 
 Then turn "Run workflows from fork pull requests" for private repositories off again; public repositories do not need it.
 Delete the repository variables `RUNNER` and `PUBLISH_RUNNER` and remove the self-hosted runner of this repository
