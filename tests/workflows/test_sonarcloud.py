@@ -69,8 +69,10 @@ NO_FORK = ("(github.event_name == 'pull_request' && github.event.pull_request.he
 def test_the_unit_job_hands_over_a_relative_coverage_report():
 	assert properties()["sonar.python.coverage.reportPaths"] == ["coverage.xml"]
 	steps = jobs()["unit"]["steps"]
-	pytest_step = next(s for s in steps if "pytest" in s.get("run", ""))
+	pytest_step = next(s for s in jobs()["part"]["steps"] if "pytest" in s.get("run", ""))
 	assert "--cov " in pytest_step["env"]["PYTEST_ADDOPTS"] and pytest_step["env"]["COVERAGE_DIR"] == "${{ github.workspace }}"
+	combine = next(s for s in steps if "coverage combine" in s.get("run", ""))
+	assert combine["env"]["COVERAGE_DIR"] == "${{ github.workspace }}"
 	rewrite = next(s for s in steps if "coverage.xml" in s.get("run", ""))
 	# paths relative to the root, not to each source folder of .coveragerc (ambiguous names), and the source "."
 	assert "coverage xml --rcfile=/dev/null --data-file=.coverage -o coverage.xml" in rewrite["run"]
@@ -78,9 +80,9 @@ def test_the_unit_job_hands_over_a_relative_coverage_report():
 	upload = next(s for s in steps if (s.get("with") or {}).get("name") == "coverage-xml")
 	assert upload["with"]["path"] == "coverage.xml"
 	# only for the runs the job sonar analyses (never a fork), and the upload only after the report was written
-	assert rewrite["if"] == "matrix.python == '3.12' && (" + NO_FORK + ")"
+	assert rewrite["if"] == "steps.coverage.outcome == 'success' && (" + NO_FORK + ")"
 	assert upload["if"] == "steps.%s.outcome == 'success'" % rewrite["id"]
-	assert steps.index(pytest_step) < steps.index(rewrite) < steps.index(upload)
+	assert steps.index(combine) < steps.index(rewrite) < steps.index(upload)
 
 
 def test_the_coverage_handover_never_fails_the_required_job_nor_skips_the_baseline():

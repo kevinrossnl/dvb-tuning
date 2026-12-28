@@ -1,4 +1,4 @@
-# Code coverage of the unit tests (tests.yml, job unit with Python 3.12; tests/README.md "Coverage").
+# Code coverage of the unit tests (tests.yml, jobs part with Python 3.14, reports in unit; tests/README.md "Coverage").
 # Information only: no lower bound fails the run. Measured: the generator, the shared client code, the plugin logic
 # that runs without enigma2 and the scripts, also when a test starts them as a Python subprocess (patch = subprocess;
 # the data of every process goes to COVERAGE_DIR, the checkout, whatever folder the test runs in).

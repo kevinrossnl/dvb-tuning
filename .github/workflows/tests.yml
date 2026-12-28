@@ -21,26 +21,33 @@ jobs:
   # The self-hosted runner only when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md). A
   # pull_request run tests the code of a fork: on the self-hosted runner only while the repository is private
   # (github.event.repository.private), so a public repository runs it on GitHub's runners whatever the variable says.
-  unit:
+  #
+  # part: all tests, per Python version divided over a few jobs at the same time (tests/split_tests.py). The check names of
+  # the main ruleset are those of the job unit below, so the number of parts can change without a change of the ruleset.
+  part:
     runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
-    timeout-minutes: 45  # 20 to 25 on a runner of GitHub, with the code coverage
-    # actions: read for the artifact coverage-total of main (the comparison of the code coverage)
+    timeout-minutes: 30
     permissions:
       contents: read
-      actions: read
     strategy:
       fail-fast: false
       matrix:
         # The version of the other workflows, the oldest version the generator and the plugin support (setup-python
         # has no 3.9 for ubuntu-latest, 26.04, so that one runs on 24.04) and the newest Python release (3.14: a
-        # change of the language shows before an image has it). The same pinned packages.
+        # change of the language shows before an image has it). The same pinned packages. Two parts more for 3.14, which
+        # also measures the code coverage. More parts: longer queues, an account has a limit of jobs at the same time.
         include:
-          - python: "3.12"
-            os: ubuntu-latest
-          - python: "3.9"
-            os: ubuntu-24.04
-          - python: "3.14"
-            os: ubuntu-latest
+          - {python: "3.12", os: ubuntu-latest, part: 1, parts: 3}
+          - {python: "3.12", os: ubuntu-latest, part: 2, parts: 3}
+          - {python: "3.12", os: ubuntu-latest, part: 3, parts: 3}
+          - {python: "3.9", os: ubuntu-24.04, part: 1, parts: 3}
+          - {python: "3.9", os: ubuntu-24.04, part: 2, parts: 3}
+          - {python: "3.9", os: ubuntu-24.04, part: 3, parts: 3}
+          - {python: "3.14", os: ubuntu-latest, part: 1, parts: 5}
+          - {python: "3.14", os: ubuntu-latest, part: 2, parts: 5}
+          - {python: "3.14", os: ubuntu-latest, part: 3, parts: 5}
+          - {python: "3.14", os: ubuntu-latest, part: 4, parts: 5}
+          - {python: "3.14", os: ubuntu-latest, part: 5, parts: 5}
     steps:
       # The full history: scripts/docs/testing_matrix.py --check works out the 🕓 cells of the test overview from it.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -51,7 +58,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
-      # A real twisted and a real QR reader for the two kinds of tests that need them, only in the Python 3.12 job.
+      # A real twisted and a real QR reader for the two kinds of tests that need them, only with Python 3.12.
       # NEEDS_EXTRA_MODULES below makes those tests fail instead of skip when a module is missing.
       - name: twisted and opencv for the tests that need them
         if: matrix.python == '3.12'
@@ -62,31 +69,129 @@ jobs:
         run: command -v lua5.2 >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q lua5.2; }
       # One pytest-xdist worker per core, at most TEST_WORKERS (default 6: up to four self-hosted runners share
       # a host of 24 cores; GitHub's runners have fewer cores and get one worker each). The serial command still works.
-      # Code coverage, only in the Python 3.12 job (coverage 7.18 needs 3.11+): .coveragerc, also of the Python
+      # Code coverage, only with Python 3.14: from that version coverage.py measures branches with sys.monitoring
+      # (COVERAGE_CORE), which costs far less time than the tracing of older versions. .coveragerc, also of the Python
       # scripts the tests start as subprocesses (their data goes to COVERAGE_DIR). Information only, no lower bound.
       - name: generator, receiver tool and checks (also the slow tests)
         env:
           TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}
-          PYTEST_ADDOPTS: ${{ matrix.python == '3.12' && '--cov --cov-config=.coveragerc --cov-report=json:coverage.json --cov-report=html' || '' }}
+          PYTEST_ADDOPTS: ${{ matrix.python == '3.14' && '--cov --cov-config=.coveragerc --cov-report=' || '' }}
+          COVERAGE_CORE: ${{ matrix.python == '3.14' && 'sysmon' || '' }}
           COVERAGE_DIR: ${{ github.workspace }}
           NEEDS_EXTRA_MODULES: ${{ matrix.python == '3.12' && '1' || '' }}
-        run: python3 -m pytest -q tests -n auto --maxprocesses "$TEST_WORKERS"
+          PART: ${{ matrix.part }}/${{ matrix.parts }}
+        run: python3 -m pytest -q tests -n auto --maxprocesses "$TEST_WORKERS" --part "$PART" --part-report tests-part.json
+      # Which tests this part found and ran, for the job unit
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: tests-${{ matrix.python }}-${{ matrix.part }}
+          path: tests-part.json
+          if-no-files-found: error
+          overwrite: true  # a part that is started again
+          retention-days: 1
+      - name: The coverage data of this part under a name that is not hidden (upload-artifact leaves those out)
+        if: matrix.python == '3.14'
+        continue-on-error: true
+        env:
+          PART: ${{ matrix.part }}
+        run: mv .coverage "coverage-part-$PART.data"
+      - name: The coverage data of this part, for the job unit
+        if: matrix.python == '3.14'
+        continue-on-error: true
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: coverage-data-${{ matrix.part }}
+          path: coverage-part-${{ matrix.part }}.data
+          overwrite: true
+          retention-days: 1
+  # The required checks of the main ruleset, one per Python version: green only when every part passed and the parts of
+  # this version together ran every test once. always(): without it a failed part would skip this job, and a skipped job
+  # counts as a passed check. With Python 3.14 also the reports of the code coverage, from the data of all parts;
+  # information only, so none of those steps fails this required job (continue-on-error).
+  unit:
+    needs: part
+    if: always()
+    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
+    timeout-minutes: 10
+    # actions: read for the artifact coverage-total of main (the comparison of the code coverage)
+    permissions:
+      contents: read
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - python: "3.12"
+            os: ubuntu-latest
+          - python: "3.9"
+            os: ubuntu-24.04
+          - python: "3.14"
+            os: ubuntu-latest
+    steps:
+      # First: the reports of a part can be there from an earlier attempt of this run
+      - name: Every part passed
+        env:
+          RESULT: ${{ needs.part.result }}
+        run: |
+          if [ "$RESULT" != success ]; then
+            echo "::error::the jobs part ended with: $RESULT. The failed test is in the log of the red job part."
+            exit 1
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: ${{ matrix.python }}
+      - name: What every part of this Python version ran
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          pattern: tests-${{ matrix.python }}-*
+          path: ${{ runner.temp }}/parts
+      - name: The parts together ran every test once
+        run: python3 scripts/checks/parts_complete.py "$RUNNER_TEMP/parts"
+      - name: coverage.py for the reports
+        if: matrix.python == '3.14'
+        continue-on-error: true
+        run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
+      - name: The coverage data of the parts
+        if: matrix.python == '3.14'
+        continue-on-error: true
+        uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
+        with:
+          pattern: coverage-data-*
+          path: ${{ runner.temp }}/coverage-data
+          merge-multiple: true
+      - name: One coverage report of all parts
+        id: coverage
+        if: matrix.python == '3.14'
+        continue-on-error: true
+        env:
+          COVERAGE_DIR: ${{ github.workspace }}
+        run: |
+          set -- "$RUNNER_TEMP"/coverage-data/coverage-part-*.data
+          [ "$#" = 5 ] || { echo "::warning::the coverage data of $# parts, not of 5: no report"; exit 1; }
+          python3 -m coverage combine "$@"
+          python3 -m coverage json -q -o coverage.json
+          python3 -m coverage html -q
       # The total of the newest passed main run (artifact coverage-total): a drop of more than 0.5 percentage point is a
       # warning in the job summary, never a failure. Without it: no comparison.
       - name: The code coverage of main (to compare with)
-        if: always() && matrix.python == '3.12'
+        if: steps.coverage.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/checks/coverage_baseline.py "$RUNNER_TEMP/coverage-main.json" || true
       - name: Code coverage in the job summary (information only)
-        if: always() && matrix.python == '3.12'
+        if: steps.coverage.outcome == 'success'
         run: python3 scripts/checks/coverage_summary.py coverage.json --baseline "$RUNNER_TEMP/coverage-main.json" >> "$GITHUB_STEP_SUMMARY" || true
       # Only a main run whose tests passed sets the baseline of the next runs.
       - name: The total of the code coverage of main
-        if: success() && matrix.python == '3.12' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: steps.coverage.outcome == 'success' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
         run: python3 scripts/checks/coverage_summary.py coverage.json --save-total coverage-total.json
       - name: The total of the code coverage as the baseline of the next runs
-        if: success() && matrix.python == '3.12' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: steps.coverage.outcome == 'success' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: coverage-total
@@ -101,7 +206,7 @@ jobs:
       # secret in a required job; the job sonar skips the analysis without it.
       - name: The coverage report for SonarQube Cloud
         id: sonar-coverage
-        if: matrix.python == '3.12' && ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main'))
+        if: steps.coverage.outcome == 'success' && ((github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main'))
         continue-on-error: true
         run: |
           python3 -m coverage xml --rcfile=/dev/null --data-file=.coverage -o coverage.xml
@@ -115,7 +220,8 @@ jobs:
           path: coverage.xml
           retention-days: 1
       - name: The HTML report of the code coverage
-        if: always() && matrix.python == '3.12'
+        if: steps.coverage.outcome == 'success'
+        continue-on-error: true
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: coverage-html

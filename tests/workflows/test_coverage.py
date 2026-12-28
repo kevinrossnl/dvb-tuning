@@ -1,4 +1,4 @@
-"""The code coverage of the unit tests: measured in the Python 3.12 job of tests.yml with .coveragerc, the
+"""The code coverage of the unit tests: measured with Python 3.14 in tests.yml with .coveragerc, the
 summary in the job summary (scripts/checks/coverage_summary.py), the HTML report as an artifact; information only."""
 import configparser
 import importlib.util
@@ -41,21 +41,31 @@ def test_the_command_line_never_fails_on_the_numbers(tmp_path, capsys):
 	assert summary.main([]) == 2
 
 
-def test_the_unit_job_measures_on_312_and_publishes_the_report():
-	data = yaml.safe_load((ROOT / ".github" / "workflows" / "tests.yml").read_text())
-	unit = data["jobs"]["unit"]
-	step = next(s for s in unit["steps"] if "pytest" in s.get("run", ""))
-	assert step["env"]["PYTEST_ADDOPTS"].startswith("${{ matrix.python == '3.12' && '--cov --cov-config=.coveragerc")
-	assert "--cov-report=json:coverage.json" in step["env"]["PYTEST_ADDOPTS"] and "--cov-report=html" in step["env"]["PYTEST_ADDOPTS"]
+def test_the_parts_measure_on_314_and_the_unit_job_publishes_one_report():
+	jobs = yaml.safe_load((ROOT / ".github" / "workflows" / "tests.yml").read_text())["jobs"]
+	part, unit = jobs["part"], jobs["unit"]
+	step = next(s for s in part["steps"] if "pytest" in s.get("run", ""))
+	assert step["env"]["PYTEST_ADDOPTS"] == "${{ matrix.python == '3.14' && '--cov --cov-config=.coveragerc --cov-report=' || '' }}"
+	# from Python 3.14 coverage.py measures branches with sys.monitoring; on an older version it would trace, twice as slow
+	assert step["env"]["COVERAGE_CORE"] == "${{ matrix.python == '3.14' && 'sysmon' || '' }}"
 	assert step["env"]["COVERAGE_DIR"] == "${{ github.workspace }}"
+	parts = [x for x in part["strategy"]["matrix"]["include"] if x["python"] == "3.14"]
+	rename = next(s for s in part["steps"] if "mv .coverage " in s.get("run", ""))
+	data = next(s for s in part["steps"] if (s.get("with") or {}).get("name", "").startswith("coverage-data-"))
+	assert rename["run"] == 'mv .coverage "coverage-part-$PART.data"' and data["with"]["path"] == "coverage-part-${{ matrix.part }}.data"
+	combine = next(s for s in unit["steps"] if "coverage combine" in s.get("run", ""))
+	assert f'[ "$#" = {len(parts)} ]' in combine["run"] and "coverage html" in combine["run"] and "json -q -o coverage.json" in combine["run"]
 	names = [s.get("name", "") for s in unit["steps"]]
 	summ = next(s for s in unit["steps"] if "coverage_summary.py" in s.get("run", "") and "--save-total" not in s["run"])
-	assert summ["if"] == "always() && matrix.python == '3.12'" and '>> "$GITHUB_STEP_SUMMARY"' in summ["run"]
+	assert summ["if"] == "steps.coverage.outcome == 'success'" and '>> "$GITHUB_STEP_SUMMARY"' in summ["run"]
 	upload = next(s for s in unit["steps"] if str(s.get("uses", "")).startswith("actions/upload-artifact")
 		and s["with"]["name"] == "coverage-html")
-	assert upload["with"]["name"] == "coverage-html" and upload["with"]["path"] == "coverage-html/"
-	assert upload["if"] == "always() && matrix.python == '3.12'"
-	assert names.index(summ["name"]) > names.index(step["name"])
+	assert upload["with"]["path"] == "coverage-html/" and upload["if"] == "steps.coverage.outcome == 'success'"
+	assert names.index(summ["name"]) > names.index(combine["name"])
+	# information only: after the check of the parts no step of the coverage makes the required job red
+	check = next(i for i, s in enumerate(unit["steps"]) if "parts_complete.py" in s.get("run", ""))
+	for s in unit["steps"][check + 1:]:
+		assert s.get("continue-on-error") is True or s["run"].endswith("|| true"), s["name"]
 	# no lower bound: no --cov-fail-under anywhere
 	assert "fail-under" not in (ROOT / ".github" / "workflows" / "tests.yml").read_text()
 	assert "fail_under" not in (ROOT / ".coveragerc").read_text()
@@ -146,6 +156,6 @@ def test_the_unit_job_compares_with_main_and_saves_the_total_of_main():
 	assert "|| true" in summ["run"]
 	save = next(s for s in unit["steps"] if str(s.get("uses", "")).startswith("actions/upload-artifact")
 		and s["with"]["name"] == "coverage-total")
-	assert save["if"] == "success() && matrix.python == '3.12' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'"
+	assert save["if"] == "steps.coverage.outcome == 'success' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'"
 	assert save["with"]["path"] == "coverage-total.json" and int(save["with"]["retention-days"]) >= 30
 	assert "fail-under" not in (ROOT / ".github" / "workflows" / "tests.yml").read_text()

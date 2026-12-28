@@ -314,7 +314,7 @@ rpds-py==0.27.1 \
     --hash=sha256:fecc80cb2a90e28af8a9b366edacf33d7a91cbfe4c2c4544ea1246e949cfebeb \
     --hash=sha256:fed467af29776f6556250c9ed85ea5a4dd121ab56a5f8b206e3e7a4c551e48ec \
     --hash=sha256:ffce0481cc6e95e5b3f0a47ee17ffbd234399e6d532f394c8dce320c3b089c21
-# Code coverage of the unit tests (only the Python 3.12 job measures it; coverage 7.18 needs 3.11 or newer)
+# Code coverage of the unit tests (only the Python 3.14 jobs measure it; coverage 7.18 needs 3.11 or newer)
 pytest-cov==7.1.0; python_version >= "3.11" \
     --hash=sha256:30674f2b5f6351aa09702a9c8c364f6a01c27aae0c1366ae8016160d1efc56b2 \
     --hash=sha256:a0461110b7865f9a271aa1b51e516c9a95de9d696734a2f71e3e78f46e1d4678

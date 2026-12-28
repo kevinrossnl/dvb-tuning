@@ -428,11 +428,16 @@ jobs:
   fast-tests:
     # The tests without the slow ones (`-m "not slow"`), when the code differs from the code published last
     # (scripts/checks/push_touches_code.py); otherwise the job passes at once. Runs the code of main with read rights only and
-    # without credentials or secrets; "publish" waits for it.
+    # without credentials or secrets; "publish" waits for it. Divided over three jobs at the same time (tests/split_tests.py):
+    # a red one makes the result of the job red. That the parts together have every test is checked in tests.yml.
     runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
-    timeout-minutes: 45  # as the unit job of tests.yml
+    timeout-minutes: 30  # as the job part of tests.yml
     permissions:
       contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
     steps:
       # The full history: tests/workflows/test_testing_matrix.py works out the 🕓 cells of the test overview from it, and
       # origin/results names the commit that was published last.
@@ -451,8 +456,9 @@ jobs:
       - name: The fast tests (a red test stops the publication)
         if: steps.code.outputs.code == 'true'
         env:
-          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the unit job of tests.yml
-        run: python3 -m pytest -q tests -m "not slow" -n auto --maxprocesses "$TEST_WORKERS"
+          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the job part of tests.yml
+          PART: ${{ matrix.part }}
+        run: python3 -m pytest -q tests -m "not slow" -n auto --maxprocesses "$TEST_WORKERS" --part "$PART/3"
   save-cache:
     # Writes the new position reference (derived lists and download dates, no downloaded file) to the cache branch,
     # also when the comparison failed later on (so ITU and CelesTrak are not asked again within their cache time, even

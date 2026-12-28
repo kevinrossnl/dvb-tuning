@@ -1,4 +1,4 @@
-# Two tests need a real twisted (the web server of enigma2) and a real QR reader (opencv): the Python 3.12 job of
+# Two tests need a real twisted (the web server of enigma2) and a real QR reader (opencv): the Python 3.12 jobs of
 # tests.yml installs these on top of requirements-dev.txt and fails when those tests can not run. Every version
 # pinned, with the SHA-256 of its wheels for Python 3.12 on Linux x86-64 only (pip refuses anything else). Not needed
 # for the generator, the plugin or the other tests. Update: https://pypi.org/pypi/<name>/<version>/json
