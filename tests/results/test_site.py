@@ -212,13 +212,79 @@ def test_a_failed_download_by_hand_does_not_empty_the_list(built, tmp_path):
 		assert (tmp_path / "init").exists() == (code == "0")
 
 
-def test_a_receiver_named_after_a_word_in_a_guide_does_not_stop_the_site(tmp_path):
-	(tmp_path / "meters").mkdir()
-	(tmp_path / "meters" / "satlink.html").write_text("<p>Make a backup</p>")
-	site.check(str(tmp_path), {"backup"})
-	(tmp_path / "index.html").write_text("<p>backup</p>")
-	with pytest.raises(ValueError, match="index.html"):
-		site.check(str(tmp_path), {"backup"})
+def _with_receiver(folder, account, box):
+	"""The fixture with another receiver."""
+	results = make_results(folder)
+	for path in (results / "provenance").rglob("*.json"):
+		path.write_text(path.read_text().replace(f"{ACCOUNT}/{BOX}", f"{account}/{box}").replace(ACCOUNT, account))
+	assert f"{account}/{box}" in site.receiver_names(str(results))
+	return results
+
+
+# Words of the texts, of a guide for a meter, of the lists, a source, a link ("cables/index.html"), an ID and a frequency
+ORDINARY = (("satellite", "receiver"), ("anna-scans", "backup"), ("hotbird", "crystal-palace"), ("lyngsat", "transponders"),
+	("cables", "index"), ("kabelnetz", "10744000"))
+
+
+@pytest.mark.parametrize("account, box", ORDINARY)
+def test_a_receiver_with_an_ordinary_word_as_name_does_not_stop_the_site(tmp_path, account, box):
+	results = _with_receiver(tmp_path / "results", account, box)
+	repo = make_history(tmp_path / "history")
+	site.build(str(results), str(tmp_path / "out"), repo="owner/name", history_git=str(repo))
+	assert "receiver scans (2)" in (tmp_path / "out" / "satellites" / "19.2e-ku.html").read_text()
+
+
+@pytest.mark.parametrize("account, box", ((ACCOUNT, BOX),) + ORDINARY)
+def test_a_receiver_that_leaks_stops_the_site_also_with_an_ordinary_word_as_name(tmp_path, monkeypatch, account, box):
+	"""The word is on the page once more than without the scans."""
+	results = _with_receiver(tmp_path / "results", account, box)
+	monkeypatch.setattr(site, "_sources_text", lambda entry: ", ".join((entry or {}).get("sources") or []))
+	with pytest.raises(ValueError, match="satellites/19.2e-ku.html"):
+		site.build(str(results), str(tmp_path / "out"), repo="owner/name")
+
+
+@pytest.mark.parametrize("account, change", (
+	("anna-scans", {"lines": ["New: 10788 V (DVB-S2, 22000), seen by anna-scans"]}),
+	("satellite", {"lines": ["New: 10788 V (DVB-S2, 22000)"], "sources": ["lyngsat", "satellite"]})))
+def test_a_receiver_name_in_the_data_stops_the_site(tmp_path, monkeypatch, account, change):
+	"""The name of an account alone, that an earlier step left in the changes: any name in a text, an ordinary word as a source."""
+	results = _with_receiver(tmp_path / "results", account, BOX)
+	path = Path(layout.find(str(results), "satellites-changes-full.json"))
+	data = json.loads(path.read_text())
+	data["satellites"][0].update(change)
+	path.write_text(json.dumps(data))
+	page = site.Builder.how_to
+	monkeypatch.setattr(site.Builder, "how_to", lambda self: (page(self), self.write("changes.html",
+		site.esc(json.dumps(self.data.changes["satellite"]["satellites"])))))
+	with pytest.raises(ValueError, match="changes.html"):
+		site.build(str(results), str(tmp_path / "out"), repo="owner/name")
+
+
+def test_a_site_of_receivers_with_other_names_is_the_same(built, tmp_path):
+	"""What the check compares with: only a leak makes a difference."""
+	results, repo, out, _ = built
+	folder, runs = site._Without(str(results), history.collect(str(repo), "history"), {ACCOUNT, BOX}, str(tmp_path)).make()
+	before, after = ({n for n in site.receiver_names(r) if "/" in n} for r in (str(results), folder))
+	assert len(before) == len(after) and not site._Names(site.receiver_names(str(results))).count(" ".join(after))
+	assert not site.service_names(folder) & set(SERVICE_NAMES)
+	b = site.Builder(site.Data(folder), runs, str(tmp_path / "out"), "owner/name", site.default_base("owner/name"))
+	b.run()
+	files = _files(tmp_path / "out", *site.TEXT_FILES)
+	assert len(files) > 30
+	for path in files:
+		assert path.read_bytes() == (out / path.relative_to(tmp_path / "out")).read_bytes(), path
+
+
+def test_channels_named_after_texts_of_the_site_do_not_stop_it(tmp_path):
+	"""Three names in a scan would otherwise be enough."""
+	results = make_results(tmp_path / "results")
+	names = ("Orbital Positions", "Latest Changes", "Satellite Transponders")
+	path = results / "services" / "satellites" / "19.2e" / "services.json"
+	text = path.read_text()
+	for old, new in zip(SERVICE_NAMES, names):
+		text = text.replace(old, new)
+	path.write_text(text)
+	site.build(str(results), str(tmp_path / "out"), repo="owner/name")
 
 
 def test_the_site_builds_offline_from_the_fixtures(built):
@@ -369,8 +435,9 @@ def test_the_build_stops_when_a_page_lists_services(built, tmp_path, monkeypatch
 	"""Not only this test: the build itself. One name that is on a page by chance does not stop it."""
 	results, _, _, _ = built
 	page = site.Builder.how_to
-	for names, stops in ((SERVICE_NAMES, True), (SERVICE_NAMES[:1], False)):
-		monkeypatch.setattr(site.Builder, "how_to", lambda self, names=names: (page(self), self.write("services.html", site.esc(" ".join(names)))))
+	for shown, stops in ((3, True), (1, False)):
+		monkeypatch.setattr(site.Builder, "how_to", lambda self, shown=shown: (page(self),
+			self.write("services.html", site.esc(" ".join(sorted(site.service_names(self.data.results))[:shown])))))
 		if stops:
 			with pytest.raises(ValueError, match="services.html"):
 				site.build(str(results), str(tmp_path / "out"), repo="owner/name")

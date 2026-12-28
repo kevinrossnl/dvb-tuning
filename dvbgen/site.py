@@ -15,17 +15,21 @@ local web server and a sub-path of GitHub Pages. Only the feeds hold absolute UR
 --base-url, by default https://<owner>.github.io/<name>/.
 
 What the site never shows: service names (services only as counts), receiver accounts or boxes (receiver scans only as
-"receiver scans (n)"; check() stops the build if a name of one turns up), reception cells of fewer than 3 accounts.
+"receiver scans (n)"; check() stops the build if a name of one turns up; a name that is also an ordinary word counts
+when it is there more often than on the same site made without the receivers), reception cells of fewer than 3 accounts.
 """
 import html
 import json
 import os
 import posixpath
 import re
+import secrets
 import shutil
 import sys
+import tempfile
 import time
 from collections import Counter, defaultdict
+from dataclasses import replace
 from datetime import datetime, timezone
 from urllib.parse import quote
 
@@ -33,7 +37,7 @@ from . import atom, changes, deliveries, history, markdown_html, provenance
 from .formats import satxml
 from .checks import degrees
 from .countries import NO_COUNTRY
-from .dataset import independent
+from .dataset import JOINT, independent
 from .countries import plugin as _countries
 from .gate import real_tenths
 from .model import POL_LETTERS, SATELLITE, band
@@ -713,6 +717,7 @@ class Builder:
 
 SERVICES_IN_A_FILE = 3  # different service names in one file of the site: a list of services
 
+
 def receiver_names(results):
 	"""The receiver accounts and boxes of the provenance: "account/box", and the account and the box alone when they have 6
 	characters or more (shorter ones such as "box" are ordinary words)."""
@@ -750,60 +755,190 @@ def _texts(path):
 	"""The texts of a file of the site to look for names in: the file itself, or every text in a table of a database."""
 	if not path.endswith(DATABASES):
 		with open(path, encoding="utf-8", errors="replace") as f:
-			return [f.read()]
+			return Counter([f.read()])
 	import sqlite3
 	from contextlib import closing
-	from urllib.parse import quote
 	with closing(sqlite3.connect(f"file:{quote(os.path.abspath(path))}?mode=ro&immutable=1", uri=True)) as db:
 		tables = [t for (t,) in db.execute("SELECT name FROM sqlite_master WHERE type = 'table'")]
-		return sorted({v for t in tables for row in db.execute('SELECT * FROM "{}"'.format(t.replace('"', '""')))
-			for v in row if isinstance(v, str)})
+		return Counter(v for t in tables for row in db.execute('SELECT * FROM "{}"'.format(t.replace('"', '""')))
+			for v in row if isinstance(v, str))
 
 
-def leaks(out, names):
-	"""[(file, name)] of the names found in the text files and the SQLite file of the built site (as written or HTML-escaped, any case, as
-	whole words; punctuation between the words is not compared, a name without letters or digits is no name). The text
-	is cut into words once and compared as runs of words, so thousands of names take a moment."""
-	wanted = {}
-	for n in names:
-		w = _words(n)
-		if w:
-			wanted.setdefault(w, n)
-	lengths = sorted({len(w) for w in wanted})
-	found = []
-	for base, dirs, files in os.walk(out):
-		for name in sorted(files):
+class _Names:
+	"""Names to look for in texts: any case, as whole words; punctuation between the words is not compared, a name without letters
+	or digits is no name. A text is cut into words once and compared as runs of words, so thousands of names take a moment."""
+
+	def __init__(self, names):
+		self.wanted = {}
+		for n in sorted(names):
+			w = _words(n)
+			if w:
+				self.wanted.setdefault(w, n)
+		self.lengths = sorted({len(w) for w in self.wanted})
+
+	def count(self, text):
+		words, out = _words(text), Counter()
+		for k in self.lengths:
+			for i in range(len(words) - k + 1):
+				n = self.wanted.get(words[i:i + k])
+				if n is not None:
+					out[n] += 1
+		return out
+
+
+def times(out, names):
+	"""{(file, name): how often} of the names found in the text files and the SQLite file of the built site, as written and
+	HTML-escaped."""
+	look, found = _Names(names), Counter()
+	for base, _, files in os.walk(out):
+		for name in files:
 			if not name.endswith(TEXT_FILES + DATABASES):
 				continue
 			path = os.path.join(base, name)
-			hits = set()
-			for words in {_words(t) for text in _texts(path) for t in (text, html.unescape(text))}:
-				for k in lengths:
-					for i in range(len(words) - k + 1):
-						n = wanted.get(words[i:i + k])
-						if n is not None:
-							hits.add(n)
-			found += [(os.path.relpath(path, out).replace(os.sep, "/"), n) for n in sorted(hits)]
+			rel = os.path.relpath(path, out).replace(os.sep, "/")
+			for text, n in _texts(path).items():
+				plain = html.unescape(text)
+				here = look.count(text)
+				for hits in (here, here if plain == text else look.count(plain)):
+					for hit, m in hits.items():
+						found[(rel, hit)] += n * m
 	return found
 
 
-def check(out, names):
-	"""ValueError when a name is in a file of the site. Not in meters/: those pages have only the text of docs/users/ and nothing of
-	the results, so a receiver that is called after a word in a guide does not stop the site."""
-	hits = [(file, name) for file, name in leaks(out, names) if not file.startswith("meters/")]
+def leaks(out, names, without=None):
+	"""[(file, name)] of the names that are in a file of the built site. without: a function that gives the folder of the same site
+	made without the names it gets (_Without). A name that is a word of the site itself (receiver, satellite) is there just as
+	often, so only a file that has it more often counts. It is only called when a name was found."""
+	found = times(out, names)
+	if found and without is not None:
+		found -= times(without({n for _, n in found}), names)
+	return sorted(found)
+
+
+def check(out, names, without=None):
+	"""ValueError when a name is in a file of the site for another reason than the texts and the lists (see leaks())."""
+	hits = leaks(out, names, without)
 	if hits:
 		raise ValueError("names that must not be on the site: " + "; ".join(f"{f}: {n!r}" for f, n in hits[:20]))
 
 
-def check_services(out, names):
+def check_services(out, names, without=None):
 	"""ValueError when a file of the site lists services: SERVICES_IN_A_FILE or more of the telling names. Fewer can be chance: anyone who
 	uploads a scan could otherwise stop the site with the name of a channel."""
 	found = defaultdict(list)
-	for file, name in leaks(out, telling(names)):
+	for file, name in leaks(out, telling(names), without):
 		found[file].append(name)
 	listed = {file: hits for file, hits in found.items() if len(hits) >= SERVICES_IN_A_FILE}
 	if listed:
 		raise ValueError("service names must not be on the site: " + "; ".join(f"{f}: {len(h)}, such as {h[0]!r}" for f, h in sorted(listed.items())[:20]))
+
+
+SOURCE_KEYS = ("source", "sources", "last_sources", "changed")  # in the JSON files: what is below them names sources
+NAME_KEYS = ("name", "renamed_from", "site_names", "id", "key", "keys", "network", "line")  # names and IDs of satellites, providers and regions, and their lines
+
+
+class _Without:
+	"""The results and the history without the receivers and the names of services, to make the same site of. Another word stands for:
+
+	- a receiver where the data name a source, and the name of a service in services/: always;
+	- one of names anywhere else in the data: only when it is no ordinary word, one of the program, the guides or the lists. Those
+	  are on the site without any scan, and a receiver with such a name must not stop the site.
+
+	The other word is new in every build: nobody can choose it as a name."""
+	FOLDERS = ("metadata", "provenance", "services")
+
+	def __init__(self, results, runs, names, folder):
+		self.results, self.runs, self.names, self.folder = results, runs, names, folder
+		self.rare = None
+		self.other = defaultdict(lambda: "x" + secrets.token_hex(8))
+		self.wanted = {_words(n) for n in names} - {_words(s) for s in _plain_sources(results)}
+
+	def make(self):
+		"""-> (the folder with the results, the runs of the history)."""
+		data = {rel: _load(os.path.join(self.results, rel)) for rel in self._json_files()}
+		runs = [[r.sat_changes_json, r.networks] for r in self.runs]
+		look = _Names(self.names)
+		ordinary = Counter()
+		for text in (*_own_texts(), *_list_texts(self.results), *_named([data, runs])):
+			ordinary += look.count(text)
+		rare = sorted((n for n in look.wanted.values() if n not in ordinary), key=len, reverse=True)
+		if rare:
+			self.rare = re.compile("|".join(r"(?<!\w)" + r"[\W_]+".join(map(re.escape, _words(n))) + r"(?!\w)" for n in rare), re.I)
+		out = os.path.join(self.folder, "results")
+		os.makedirs(out)
+		for name in os.listdir(self.results):
+			if name not in self.FOLDERS:
+				os.symlink(os.path.abspath(os.path.join(self.results, name)), os.path.join(out, name))
+		for rel, content in data.items():
+			path = os.path.join(out, rel)
+			os.makedirs(os.path.dirname(path), exist_ok=True)
+			with open(path, "w", encoding="utf-8") as f:
+				json.dump(self._change(content), f)
+		return out, [replace(r, sat_changes_json=self._change(sat), networks=self._change(nets)) for r, (sat, nets) in zip(self.runs, runs)]
+
+	def _json_files(self):
+		return [os.path.relpath(os.path.join(base, name), self.results) for folder in self.FOLDERS
+			for base, _, files in os.walk(os.path.join(self.results, folder)) for name in files if name.endswith(".json")]
+
+	def _change(self, value, source=False, service=False):
+		if isinstance(value, dict):
+			return {self._change(k, source): self.other[v] if service and k == "name" else self._change(v, k in SOURCE_KEYS, k == "services")
+				for k, v in value.items()}
+		if isinstance(value, list):
+			return [self._change(v, source, service) for v in value]
+		if not isinstance(value, str):
+			return value
+		if source:
+			value = ", ".join(map(self._source, value.split(", ")))
+		return self.rare.sub(lambda m: self.other[m.group(0).lower()], value) if self.rare else value
+
+	def _source(self, name):
+		"""A receiver ("account/box", or one of the two alone) as another one; any other source as it is."""
+		if is_receiver(name):
+			return "/".join(self.other[part] for part in name.split("/"))
+		return self.other[name] if _words(name) in self.wanted else name
+
+
+def _plain_sources(results):
+	"""The names of the sources that are no receiver."""
+	from .official import registry
+	from .per_source import SOURCES
+	folder = os.path.join(results, "sources")
+	files = [name[:-4] for _, _, names in os.walk(folder) for name in names if name.endswith(".xml")]
+	return {*files, *SOURCES, *registry.BY_NAME, *JOINT}
+
+
+def _own_texts():
+	"""The texts of this program and of the guides the site shows."""
+	for folder, kinds in ((os.path.dirname(CSS), (".py", ".css", ".js", ".json", ".template")), (DOCS, (".md",))):
+		for base, _, files in os.walk(folder):
+			for name in files:
+				if name.endswith(kinds):
+					with open(os.path.join(base, name), encoding="utf-8", errors="replace") as f:
+						yield f.read()
+
+
+def _list_texts(results):
+	for d in deliveries.DELIVERIES:
+		path = _file(results, d.filename)
+		if os.path.exists(path):
+			with open(path, encoding="utf-8", errors="replace") as f:
+				yield f.read()
+
+
+def _named(value, named=False):
+	"""The texts below NAME_KEYS in JSON data."""
+	if isinstance(value, dict):
+		for k, v in value.items():
+			if named:
+				yield k
+			if k != "services":  # the names below it are of channels
+				yield from _named(v, named or k in NAME_KEYS)
+	elif isinstance(value, list):
+		for v in value:
+			yield from _named(v, named)
+	elif named and isinstance(value, str):
+		yield value
 
 
 def default_base(repo):
@@ -818,15 +953,23 @@ def build(results, out, repo, history_git=None, history_ref="history", base_url=
 	from . import site_data
 	start = time.monotonic()
 	base = (base_url or default_base(repo)).rstrip("/") + "/"
-	data = Data(results)
 	runs = history.collect(history_git, history_ref) if history_git else []
-	b = Builder(data, runs, out, repo, base)
-	b.run()
-	more = site_data.add(results, out, library, runs)
-	check(out, receiver_names(results))
-	check_services(out, service_names(results))
+
+	def make(results, runs, out):
+		b = Builder(Data(results), runs, out, repo, base)
+		b.run()
+		return b.pages + site_data.add(results, out, library, runs)["pages"]
+	pages = make(results, runs, out)
+	with tempfile.TemporaryDirectory() as folder:
+		def without(names):
+			here = tempfile.mkdtemp(dir=folder)
+			plain = os.path.join(here, "site")
+			make(*_Without(results, runs, names, here).make(), plain)
+			return plain
+		check(out, receiver_names(results), without)
+		check_services(out, service_names(results), without)
 	files = [os.path.join(dp, f) for dp, _, fs in os.walk(out) for f in fs]
-	return {"pages": b.pages + more["pages"], "files": len(files), "bytes": sum(os.path.getsize(f) for f in files),
+	return {"pages": pages, "files": len(files), "bytes": sum(os.path.getsize(f) for f in files),
 		"seconds": round(time.monotonic() - start, 1), "runs": len(runs)}
 
 
