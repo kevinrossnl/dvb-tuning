@@ -1,4 +1,4 @@
-{"format": "dvb-tuning-network-feed", "version": 1, "source": "us-fcctvq", "generated": "2026-12-26", "weight_hint": 2.0, "schema_version": 4, "source_fetched": "2026-12-26T18:18:56Z", "delivery": "atsc", "attribution": "Source: Federal Communications Commission, TV Query (fcc.gov)", "terms": "station data of a US federal agency; no licence stated on the page",
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "us-fcctvq", "generated": "2026-12-28", "weight_hint": 2.0, "schema_version": 4, "source_fetched": "2026-12-28T01:33:24Z", "delivery": "atsc", "attribution": "Source: Federal Communications Commission, TV Query (fcc.gov)", "terms": "station data of a US federal agency; no licence stated on the page",
  "observations": [
   {"delivery": "atsc", "network": "US-alabamastations", "name": "United States: Alabama, stations", "frequency_hz": 57000000, "modulation": 6, "system": 0},
   {"delivery": "atsc", "network": "US-alabamastations", "name": "United States: Alabama, stations", "frequency_hz": 63000000, "modulation": 6, "system": 0},
