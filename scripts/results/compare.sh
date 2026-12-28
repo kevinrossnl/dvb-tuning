@@ -179,6 +179,8 @@ case ${RESULTS_CABLE_TERRESTRIAL:-auto} in
 		[ ! -f "curated/$f/corrections.json" ] || set -- "$@" --corrections "curated/$f/corrections.json"
 		# Terrestrial lines above the broadcasting band of their country (dvbgen/bandlimits.py)
 		[ ! -f "curated/$f/band-limits.json" ] || set -- "$@" --band-limits "curated/$f/band-limits.json"
+		# Networks that went into another one (dvbgen/joined_networks.py)
+		[ ! -f "curated/$f/joined-networks.json" ] || set -- "$@" --joined "curated/$f/joined-networks.json"
 		# Country list, area lists and main stations for the countries with an official feed (dvbgen/regions.py)
 		[ ! -f "curated/$f/regions.json" ] || set -- "$@" --regions "curated/$f/regions.json"
 		case ${RESULTS_SERVICES:-auto} in

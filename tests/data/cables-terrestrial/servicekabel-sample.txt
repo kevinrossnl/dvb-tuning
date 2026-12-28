@@ -1,0 +1,145 @@
+                        digitaler TV-Empfang
+                    DVB-C (Modulation QAM/Symbolrate 6900)
+                            DVB-C
+121 MHz       Kanal: S 03 / Modulation: QAM 64
+              Sender 0 HD                      Sender 0 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 0 Sport HD
+
+262 MHz       Modulation: QAM 256
+              Sender 1 HD                      Sender 1 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 1 Sport HD
+
+270 MHz       Modulation: QAM 256
+              Sender 2 HD                      Sender 2 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 2 Sport HD
+
+306 MHz       Kanal: S 21 / Modulation: QAM 256
+              Sender 3 HD                      Sender 3 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 3 Sport HD
+
+314 MHz       Kanal: S 22 / Modulation: QAM 256
+              Sender 4 HD                      Sender 4 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 4 Sport HD
+
+322 MHz       Kanal: S 23 / Modulation: QAM 256
+              Sender 5 HD                      Sender 5 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 5 Sport HD
+
+330 MHz       Kanal: S 24 / Modulation: QAM 256
+              Sender 6 HD                      Sender 6 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 6 Sport HD
+
+338 MHz       Kanal: S 25 / Modulation: QAM 256
+              Sender 7 HD                      Sender 7 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 7 Sport HD
+
+346 MHz       Kanal: S 26 / Modulation: QAM 256
+              Sender 8 HD                      Sender 8 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 8 Sport HD
+
+354 MHz       Kanal: S 27 / Modulation: QAM 256
+              Sender 9 HD                      Sender 9 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 9 Sport HD
+
+362 MHz       Kanal: S 28 / Modulation: QAM 256
+              Sender 10 HD                      Sender 10 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 10 Sport HD
+
+370 MHz       Kanal: S 29 / Modulation: QAM 256
+              Sender 11 HD                      Sender 11 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 11 Sport HD
+
+✳ Radioprogramme (digitaler Hörfunk) unter Service im Downloadbereich
+  Änderungen der Programminhalte vorbehalten                   Stand 06.2026
+                        digitaler TV-Empfang
+                    DVB-C (Modulation QAM/Symbolrate 6900)
+                            DVB-C
+378 MHz       Kanal: S 30 / Modulation: QAM 256
+              Sender 12 HD                      Sender 12 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 12 Sport HD
+
+386 MHz       Kanal: S 31 / Modulation: QAM 256
+              zur Zeit nicht belegt
+
+394 MHz       Kanal: S 32 / Modulation: QAM 256
+              Sender 14 HD                      Sender 14 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 14 Sport HD
+
+402 MHz       Kanal: S 33 / Modulation: QAM 256
+              Sender 15 HD                      Sender 15 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 15 Sport HD
+
+410 MHz       Kanal: S 34 / Modulation: QAM 256
+              Sender 16 HD                      Sender 16 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 16 Sport HD
+
+418 MHz       Kanal: S 35 / Modulation: QAM 256
+              Sender 17 HD                      Sender 17 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 17 Sport HD
+
+426 MHz       Kanal: S 36 / Modulation: QAM 256
+              Sender 18 HD                      Sender 18 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 18 Sport HD
+
+434 MHz       Kanal: S 37 / Modulation: QAM 256
+              Sender 19 HD                      Sender 19 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 19 Sport HD
+
+442 MHz       Kanal: S 38 / Modulation: QAM 256
+              zur Zeit nicht belegt
+
+450 MHz       Kanal: S 39 / Modulation: QAM 256
+              Sender 21 HD                      Sender 21 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 21 Sport HD
+
+458 MHz       Kanal: S 40 / Modulation: QAM 256
+              Sender 22 HD                      Sender 22 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 22 Sport HD
+
+466 MHz       Kanal: S 41 / Modulation: QAM 256
+              Sender 23 HD                      Sender 23 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 23 Sport HD
+
+✳ Radioprogramme (digitaler Hörfunk) unter Service im Downloadbereich
+  Änderungen der Programminhalte vorbehalten                   Stand 06.2026
+                        digitaler TV-Empfang
+                    DVB-C (Modulation QAM/Symbolrate 6900)
+                            DVB-C
+490 MHz       Kanal: D 23 / Modulation: QAM 256
+              Sender 24 HD                      Sender 24 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 24 Sport HD
+
+498 MHz       Kanal: D 24 / Modulation: QAM 256
+              Sender 25 HD                      Sender 25 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 25 Sport HD
+
+506 MHz       Kanal: D 25 / Modulation: QAM 256
+              Sender 26 HD                      Sender 26 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 26 Sport HD
+
+514 MHz       Kanal: D 26 / Modulation: QAM 256
+              Sender 27 HD                      Sender 27 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 27 Sport HD
+
+522 MHz       Kanal: D 27 / Modulation: QAM 256
+              Sender 28 HD                      Sender 28 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 28 Sport HD
+
+530 MHz       Kanal: D 28 / Modulation: QAM 256
+              Sender 29 HD                      Sender 29 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 29 Sport HD
+
+538 MHz       Kanal: D 29 / Modulation: QAM 256
+              Sender 30 HD                      Sender 30 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 30 Sport HD
+
+546 MHz       Kanal: D 30 / Modulation: QAM 256
+              Sender 31 HD                      Sender 31 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 31 Sport HD
+
+850MHz        Kanal: D 68 / Modulation: QAM 64
+              Sender 32 HD                      Sender 32 Plus                   ✳ digitaler Hörfunk
+     M7       Sender 32 Sport HD
+
+✳ Radioprogramme (digitaler Hörfunk) unter Service im Downloadbereich
+  Änderungen der Programminhalte vorbehalten                   Stand 06.2026

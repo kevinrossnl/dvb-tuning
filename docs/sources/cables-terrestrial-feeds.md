@@ -38,9 +38,14 @@ One list per provider, unless the second column says something else. No cable fe
 | `de-wilhelmtel` | every frequency | the open lists have it as WTNET, on another raster |
 | `de-mdcc` | every television frequency, one list per channel raster (new and old) | not in the open lists; radio has a list of its own, which is not read |
 | `de-rkom` | every channel in use, one list for each of three areas | not in the open lists |
+| `de-burgstaedt` | every channel with programmes, only of Lunzenau | not in the open lists; Burgstädt has a list of its own |
+| `de-herzo`, `de-hohenmoelsen`, `de-servicekabel` | every frequency in use | not in the open lists |
+| `de-satkabel` | every channel with programmes, one list for each of seven places | not in the open lists |
 | `ch-quickline` | every frequency, one list for each of 22 partner networks | the open lists have three of them: first a sample of the lines that would leave |
 | `de-netcologne` | every frequency | the symbol rate is from oe-alliance |
 | `de-komro` | the frequencies of the listed programmes | the open lists have an older raster; candidate |
+| `de-telekom` | every frequency, one list for each of five regions | the symbol rate of four regions is from the list of the fifth |
+| `de-vodafone` | every television channel after the change of 2025/2026 | a page of volunteers, and the symbol rate is from another page of theirs |
 | `de-pyur`, `ee-elisa`, `li-dorfnetz` | every frequency (PŸUR: of its backbone network) | candidate, without effect: the open lists have no other line |
 | `de-rftkabel`, `fi-elisa`, `fi-telia` | every frequency | candidate: first a sample of the lines that would leave |
 | `mk-telekabel` | every frequency, one list per town | candidate, as the row above it |
@@ -139,7 +144,7 @@ same as for the other feeds.
 | monthly | `au-acma`, `md-idc` | the site breaks off the connection |
 | monthly | `tn-ont` | robots.txt itself answers with HTTP 403 |
 | monthly | `nl-ziggo` | robots.txt disallows automated requests |
-| monthly | `ch-bakom`, `de-oschatz`, `de-rkom`, `fi-kaisanet` | every edition has another address |
+| monthly | `ch-bakom`, `de-oschatz`, `de-rkom`, `de-vodafone`, `fi-kaisanet` | every edition has another address |
 | monthly | `at-karrernet` | robots.txt answers with an error page |
 | monthly | `be-telenetcompact`, `ch-leucom`, `cy-cybc`, `de-barmstedt`, `de-komro`, `hu-one`, `no-ntv`, `ro-digi`, `si-telemach` | a page, a map or a document that the maintainers read |
 | monthly, a comparison with the overview of OIV | `hr-hakom` | no list a program may read |

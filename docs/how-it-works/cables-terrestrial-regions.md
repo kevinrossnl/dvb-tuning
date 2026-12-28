@@ -110,4 +110,18 @@ or from `curated/<kind>/region-map.json` when there is none.
 <country>" goes to the country list or scan list. `curated/terrestrial/region-overrides.json` corrects a row by hand.
 
 **Cable:** a provider goes to the provider with the same key. A provider that is gone goes to the [scan list](scan-lists.md)
-of its country.
+of its country, and one that [went into another one](#joined-providers) goes there.
+
+## Joined providers
+
+A provider can be taken over and get the channels of the new network, while the open lists keep its old list.
+`curated/cables/joined-networks.json` names such networks, each with a reason and evidence (`dvbgen/joined_networks.py`). In
+Germany eleven old names, such as Unitymedia and Kabel BW, are "Vodafone Deutschland" now.
+
+- **An entry counts only while an official feed gives the new network** and votes. Without that feed the old lists stay, or come back in the
+  next run. So a box never loses its list.
+- **The old lists** are no longer made. Their lines do not count for the new network either, whatever source gives them.
+- **They leave through the [retention](retention.md):** whole, by default in the run of the third day. In `cables-regions.json` they then have `kept`,
+  and `goes_to` with the ID of the new network.
+- **The old names** go to the new network in the [table of names](#old-and-new-names), as soon as the old list is out. The plugin then changes the tuner by itself.
+- **The IDs stay.** The ID of an old network stays recorded and no other network gets it. If the old list comes back, it has the same ID.

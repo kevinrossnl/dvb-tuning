@@ -1,0 +1,78 @@
+AVH Frequenz   Transponder   Modulation   Symbolrate
+   [MHz]       ASTRA 19,2°   QAM             SR
+                                                                        AVH – Digitale Fernsehprogramme (DVB-C)                                  Stand 10 - 2025       Seite 1 von 2
+
+    114             0              256      6.900      Sender 0 HD, Sender 0 Plus HD+
+
+    122             1               64      6.900      Sender 1 HD, Sender 1 Plus HD+
+
+    130             2              256      6.900      Sender 2 HD, Sender 2 Plus HD+
+
+    138             3              256      6.900      Sender 3 HD, Sender 3 Plus HD+
+
+    146             4              256      6.900      Sender 4 HD, Sender 4 Plus HD+
+
+                                                       Sender 1, Sender 2, Sender 3
+    154           113               64      6.900      (HbbTV)
+
+    162             6              256      6.900      Sender 6 HD, Sender 6 Plus HD+
+
+    170             7              256      6900       Sender 7 HD, Sender 7 Plus HD+
+
+    178             8              256      6.900      Sender 8 HD, Sender 8 Plus HD+
+
+    186             9               64      6.900      Sender 9 HD, Sender 9 Plus HD+
+
+    194            10              256      6.900      Sender 10 HD, Sender 10 Plus HD+
+
+    202                            64       6.900      Diese AVH-Frequenz ist reserviert für ein Programm, das später kommt.
+
+    210            12              256      6.900      Sender 12 HD, Sender 12 Plus HD+
+
+    218            13               64      6.900      Sender 13 HD, Sender 13 Plus HD+
+
+    226            14              256      6.900      Sender 14 HD, Sender 14 Plus HD+
+
+    234            15              256      6.900      Sender 15 HD, Sender 15 Plus HD+
+
+    242            16              256      6.900      Sender 16 HD, Sender 16 Plus HD+
+
+    250            17               64      6.900      Sender 17 HD, Sender 17 Plus HD+
+
+    258            18              256      6.900      Sender 18 HD, Sender 18 Plus HD+
+
+    266            19              256      6.900      Sender 19 HD, Sender 19 Plus HD+
+
+AVH Frequenz   Transponder   Modulation   Symbolrate
+   [MHz]       ASTRA 19,2°   QAM             SR
+                                                                        AVH - Digitale Fernsehprogramme (DVB-C)                                 Stand:: 05 - 2024         Seite 2 von 2
+
+    274            20              256      6.900      Sender 20 HD, Sender 20 Plus HD+
+
+    282            21               64      6.900      Sender 21 HD, Sender 21 Plus HD+
+
+    290            22              256      6.900      Sender 22 HD, Sender 22 Plus HD+
+
+    298            23              256      6.900      Sender 23 HD, Sender 23 Plus HD+
+
+    306            24              256      6.900      Sender 24 HD, Sender 24 Plus HD+
+
+    314            25               64      6.900      Sender 25 HD, Sender 25 Plus HD+
+
+    322            26              256      6.900      Sender 26 HD, Sender 26 Plus HD+
+
+    330            27              256      6.900      Sender 27 HD, Sender 27 Plus HD+
+
+    338            28              256      6.900      Sender 28 HD, Sender 28 Plus HD+
+
+    346            29               64      6.900      Sender 29 HD, Sender 29 Plus HD+
+
+    354            30              256      6.900      Sender 30 HD, Sender 30 Plus HD+
+
+    362            31              256      6.900      Sender 31 HD, Sender 31 Plus HD+
+
+                                                       Sender 7, Sender 8
+    370            81              256      6.900
+
+    378            33               64      6.900      Sender 33 HD, Sender 33 Plus HD+
+

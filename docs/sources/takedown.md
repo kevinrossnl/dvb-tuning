@@ -94,13 +94,19 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Vivacom | `cables_bg_vivacomcable.py` | `cables/bg-vivacomcable.json` (maintainers) and `curated/cables/start-values.json` | the contact page of vivacom.bg |
 | ImproWare AG (breitband.ch) | `cables_ch_breitband.py` | `cables/ch-breitband.json` (maintainers) and `curated/cables/start-values.json` | the contact page of breitband.ch |
 | Quickline | `cables_ch_quickline.py` | `cables/ch-quickline.json` | the imprint of quickline.ch (Quickline AG) |
+| GAG Burgstädt | `cables_de_burgstaedt.py` | `cables/de-burgstaedt.json` | the imprint of gag-burgstaedt.de |
 | Dachau CityCom | `cables_de_dachau.py` | `cables/de-dachau.json` | the imprint of dachau-citycom.de |
 | Antennengemeinschaft Dittersdorf | `cables_de_dittersdorf.py` | `cables/de-dittersdorf.json` (maintainers) and `curated/cables/de-dittersdorf.json` | the imprint of antennengemeinschaft-dittersdorf.de |
 | Stadtwerke Engen | `cables_de_engen.py` | `cables/de-engen.json` | the imprint of stadtwerke-engen.de |
+| Herzo Media | `cables_de_herzo.py` | `cables/de-herzo.json` | the imprint of herzomedia.de |
+| Antenne Hohenmölsen | `cables_de_hohenmoelsen.py` | `cables/de-hohenmoelsen.json` | the imprint of antenne-hohenmoelsen.de |
 | MDCC | `cables_de_mdcc.py` | `cables/de-mdcc.json` | the imprint of mdcc.de |
 | NetCologne | `cables_de_netcologne.py` | `cables/de-netcologne.json` | the imprint of netcologne.de (NetCologne GmbH) |
 | PŸUR | `cables_de_pyur.py` | `cables/de-pyur.json` | the imprint of pyur.com (Tele Columbus AG) |
 | RFT kabel | `cables_de_rftkabel.py` | `cables/de-rftkabel.json` | the imprint of rftkabel.de |
+| SAT-Kabel | `cables_de_satkabel.py` | `cables/de-satkabel.json` | the imprint of sat-kabel.de |
+| S+K ServiceKabel | `cables_de_servicekabel.py` | `cables/de-servicekabel.json` | the imprint of servicekabel.de |
+| Telekom Zuhause Kabel | `cables_de_telekom.py` | `cables/de-telekom.json` | the imprint of telekom.de |
 | wilhelm.tel | `cables_de_wilhelmtel.py` | `cables/de-wilhelmtel.json` | the imprint of wilhelm-tel.de |
 | RSM | `terrestrial_nz_rsm.py` | `terrestrial/nz-rsm.json` | RSM (rsm.govt.nz/about/contact-us) |
 | Ofcom | `terrestrial_gb_ofcom.py` | `terrestrial/gb-ofcom.json` (maintainers), check GB | Ofcom (ofcom.org.uk/about-ofcom/contact-us) |
@@ -168,6 +174,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Oschatzer Wohnstätten | `cables_de_oschatz.py` | `cables/de-oschatz.json` (maintainers) | the imprint of oschatz-wohnen.de |
 | R-KOM | `cables_de_rkom.py` | `cables/de-rkom.json` (maintainers) | the imprint of r-kom.de |
 | KarrerNet | `cables_at_karrernet.py` | `cables/at-karrernet.json` (maintainers) | the imprint of karrernet.at |
+| Vodafone-Kabel-Helpdesk | `cables_de_vodafone.py` | `cables/de-vodafone.json` (maintainers) | the imprint of helpdesk.vodafonekabelforum.de |
 | Kaisanet | `cables_fi_kaisanet.py` | `cables/fi-kaisanet.json` (maintainers) | Kaisanet customer service (kaisanet.fi) |
 | One | `cables_hu_one.py` | `cables/hu-one.json` (maintainers) | One customer service (one.hu) |
 | Digi | `cables_ro_digi.py` | `cables/ro-digi.json` (maintainers) | Digi customer service (digi.ro) |

@@ -1,0 +1,113 @@
+                                                  ®
+
+Servicetelefon:      0000                              Modulation 64 / 256 QAM - Symbolrate 6900
+                                                            Network Name: TEST Network ID: 0001
+                                    Lunzenau - Stadtgebiet
+mit DVB-C empfangbare Programme:                                                  gültig ab 17.12.2026
+
+D 122                 Sender 0 HD              Sender 0 Plus HD*
+122 MHz/ 256 QAM      Regional 0 TV
+
+D 130                 Sender 1 HD              Sender 1 Plus HD*
+130 MHz/ 256 QAM      
+*nur mit Abonnement zu empfangen
+
+D 138                 Sender 2 HD              Sender 2 Plus HD*
+138 MHz/ 256 QAM      
+
+D 146                 Sender 3 HD              Sender 3 Plus HD*
+146 MHz/ 256 QAM      Regional 3 TV
+Radio                 Welle 1                   Welle 2
+
+D 154                 Sender 4 HD              Sender 4 Plus HD*
+154 MHz/ 256 QAM      
+
+D 162                 Sender 5 HD              Sender 5 Plus HD*
+162 MHz/ 256 QAM      
+*nur mit Abonnement zu empfangen                Sender 5 Sport
+
+D 170                 Sender 6 HD              Sender 6 Plus HD*
+170 MHz/ 256 QAM      Regional 6 TV
+
+S 22                  Sender 7 HD              Sender 7 Plus HD*
+314 MHz/ 256 QAM      
+
+S 23                  Sender 8 HD              Sender 8 Plus HD*
+322 MHz/ 256 QAM      
+
+S 24                  Sender 9 HD              Sender 9 Plus HD*
+330 MHz/ 256 QAM      Regional 9 TV
+*nur mit Abonnement zu empfangen
+
+S 25                  Sender 10 HD              Sender 10 Plus HD*
+338 MHz/ 256 QAM      
+
+S 26                  Sender 11 HD              Sender 11 Plus HD*
+346 MHz/ 256 QAM      
+
+S 27                  Sender 12 HD              Sender 12 Plus HD*
+354 MHz/ 256 QAM      Regional 12 TV
+
+S 28                  Sender 13 HD              Sender 13 Plus HD*
+362 MHz/ 256 QAM      
+*nur mit Abonnement zu empfangen
+
+S 29                  Sender 14 HD              Sender 14 Plus HD*
+370 MHz/ 256 QAM      
+
+S 30                  Sender 15 HD              Sender 15 Plus HD*
+378 MHz/ 256 QAM      Regional 15 TV
+
+S 31                  Sender 16 HD              Sender 16 Plus HD*
+386 MHz/ 256 QAM      
+
+S 32                  Sender 17 HD              Sender 17 Plus HD*
+394 MHz/ 64 QAM       
+*nur mit Abonnement zu empfangen
+
+S 33                  Sender 18 HD              Sender 18 Plus HD*
+402 MHz/ 256 QAM      Regional 18 TV
+
+S 34                  Sender 19 HD              Sender 19 Plus HD*
+410 MHz/ 256 QAM      
+
+S 35                  Sender 20 HD              Sender 20 Plus HD*
+418 MHz/ 256 QAM      
+
+K 29                  Sender 21 HD              Sender 21 Plus HD*
+538 MHz/ 256 QAM      Regional 21 TV
+*nur mit Abonnement zu empfangen
+
+K 30                  Sender 22 HD              Sender 22 Plus HD*
+546 MHz/ 256 QAM      
+
+K 31                  Sender 23 HD              Sender 23 Plus HD*
+554 MHz/ 256 QAM      
+
+K 32                  Sender 24 HD              Sender 24 Plus HD*
+562 MHz/ 256 QAM      Regional 24 TV
+
+K 33                  Sender 25 HD              Sender 25 Plus HD*
+570 MHz/ 256 QAM      
+*nur mit Abonnement zu empfangen
+
+K 34                  Sender 26 HD              Sender 26 Plus HD*
+578 MHz/ 256 QAM      
+
+K 35                  Sender 27 HD              Sender 27 Plus HD*
+586 MHz/ 256 QAM      Regional 27 TV
+
+K 36                  Sender 28 HD              Sender 28 Plus HD*
+594 MHz/ 256 QAM      
+
+K 37                  Sender 29 HD              Sender 29 Plus HD*
+602 MHz/ 256 QAM      
+*nur mit Abonnement zu empfangen
+
+K 38                  Sender 30 HD              Sender 30 Plus HD*
+610 MHz/ 256 QAM      Regional 30 TV
+
+K 62                  Sender 31 HD              Sender 31 Plus HD*
+802 MHz/ 256 QAM      
+Testkanal - Empfang nur bedingt möglich / ohne Gewähr
+

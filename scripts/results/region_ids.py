@@ -10,11 +10,11 @@ terrestrial.xml and the providers of cables.xml. The kind (terrestrial or cables
 		the days of the retention, is not added and is reported: run it again when it is gone
 	region_ids.py map LIST.XML <KIND>-REGIONS.JSON OUT [--old NAME=FILE ...] [--ids IDS]
 			[--regions curated/terrestrial/regions.json] [--overrides curated/terrestrial/region-overrides.json]
-			[--band-limits curated/terrestrial/band-limits.json] [--previous-regions FILE] [--previous-map FILE]
+			[--joined curated/cables/joined-networks.json] [--band-limits curated/terrestrial/band-limits.json] [--previous-regions FILE] [--previous-map FILE]
 		writes the table old name -> new region(s) by ID (compare.sh: <kind>-region-map.json; curated/<kind>/region-map.json
 		is a copy). The rows of --previous-map stay, with the names of the lists of the images; --old: such a list, read again. A table that can not be made is an error (exit code 1), with OUT as a copy of --previous-map:
 		the former names of this project are only in that table and must reach the next run.
-		Terrestrial: the countries of the regions settings; --band-limits: the names of a country with another television system stay as gone. --ids, --previous-regions and --previous-map (of the run
+		Cables: --joined: the names of a provider that went into another one go there. Terrestrial: the countries of the regions settings; --band-limits: the names of a country with another television system stay as gone. --ids, --previous-regions and --previous-map (of the run
 		before): the former names of this project
 	region_ids.py annotate LIST.XML <KIND>-REGIONS.JSON <KIND>-REGION-MAP.JSON
 		adds the ID, the old names and the channel plan to every region or provider of LIST.XML
@@ -25,7 +25,7 @@ import sys
 from dataclasses import replace
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-from dvbgen import bandlimits, deliveries, region_ids, region_map, regions  # noqa: E402
+from dvbgen import bandlimits, deliveries, joined_networks, region_ids, region_map, regions  # noqa: E402
 from dvbgen.formats import networkxml  # noqa: E402
 from dvbgen.official import channelplan  # noqa: E402
 
@@ -94,6 +94,7 @@ def make_map(argv, found):
 	live = [r for r in run if not r.get("kept")]  # a region that is leaving is no target
 	ids = {r["key"]: r["id"] for r in live}
 	key_of = {(r["countrycode"], r["name"]): r["key"] for r in live}
+	name_of = {r["id"]: r["name"] for r in live}
 	lists, absent, gone = {}, set(), ()
 	for text in found.get("--old", ()):
 		name, _, path = text.partition("=")
@@ -105,7 +106,10 @@ def make_map(argv, found):
 	# the keys of the run (a name made unique, "(2)", has the key of its region, not one computed from the name)
 	new = [replace(n, key=key_of[(n.countrycode, n.name)], name=channelplan.plain(n.name)) for n in networkxml.read(list_path, DELIVERY[kind])
 		if (n.countrycode, n.name) in key_of]
+	into = {}
 	if kind == "cables":
+		joined = joined_networks.read(first("--joined", os.path.join(CURATED, "cables", "joined-networks.json")))
+		into = {k: v for k, v in joined.items() if v in ids and k not in ids}
 		data = region_map.build_cables(old, new, ids)
 	elif kind == "terrestrial":
 		settings = first("--regions", os.path.join(CURATED, "terrestrial", "regions.json"))
@@ -117,7 +121,6 @@ def make_map(argv, found):
 			print(f"note: overrides to regions this run does not have, not used: {', '.join(unknown)}")
 		data = region_map.build(old, new, ids, set((regions.read(settings) or {}).get("countries", ())),
 			members={r["key"]: r["sites"] for r in live if r.get("sites")}, overrides=overrides, gone=gone)
-		name_of = {r["id"]: r["name"] for r in live}
 		for rows in data["countries"].values():  # the names as the list has them
 			for r in rows:
 				r["names"] = [name_of.get(i, i) for i in r["new"]]
@@ -125,14 +128,16 @@ def make_map(argv, found):
 		raise deliveries.unknown(kind)
 	region_map.add_sources(data, sources)
 	before = region_map.of_before(load(first("--previous-map"), {}).get("countries", {}))
+	data["countries"], before = (region_map.join(rows, into, ids, name_of) for rows in (data["countries"], before))
 	absent |= {s for rows in before.values() for r in rows for s in r["sources"]} - {region_map.OWN} - set(lists)
-	region_map.rows_of_absent_lists(data, before, absent, {r["id"]: r["name"] for r in live}, gone)
+	region_map.rows_of_absent_lists(data, before, absent, name_of, gone)
 	# a region under a former key (region-ids.json) is the same region, also when it got another country and ID with it
 	previous = region_ids.with_current_keys(region_ids.read_run(first("--previous-regions")),
 		region_ids.current_keys(region_ids.read_former(first("--ids")), set(ids)))
 	previous = [dict(r, id=ids.get(r["key"], r["id"])) for r in previous]
-	region_map.own_rows(data, run, previous, before.items(),
-		region_ids.former_names(load(first("--ids"))), gone)
+	previous, former_names = region_map.join_former(previous, region_ids.former_names(load(first("--ids"))), into, ids,
+		region_ids.read(first("--ids")))
+	region_map.own_rows(data, run, previous, before.items(), former_names, gone)
 	with open(out, "w", encoding="utf-8") as f:
 		f.write(region_map.dumps(region_map.check(data)))
 	kinds, own = {}, 0
@@ -170,7 +175,7 @@ def keep_previous_map(path, out):
 
 
 def main(argv):
-	rest, found = options(argv[1:], ("--old", "--ids", "--regions", "--overrides", "--band-limits", "--previous-regions", "--previous-map"))
+	rest, found = options(argv[1:], ("--old", "--ids", "--regions", "--overrides", "--joined", "--band-limits", "--previous-regions", "--previous-map"))
 	if argv and argv[0] == "record" and len(rest) in (1, 2):
 		return record(rest)
 	if argv and argv[0] == "former" and len(rest) in (2, 3):

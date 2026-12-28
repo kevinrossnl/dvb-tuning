@@ -6,6 +6,7 @@ How the workflow `cables-terrestrial-sources` reads an official source, how ofte
 ## What may be read
 
 - **Official only:** the regulator, the network operator's own project site, or the provider's own support document.
+  One exception: Vodafone in Germany, from [a site of volunteers](cables-notes.md#germany).
 - **robots.txt first** (`dvbgen/official/fetch.py`). A URL it disallows is not fetched. A robots.txt that can not be read (other than 404)
   stops that host for the run. Crawl-delay is respected; a host that asks for more than 60 seconds is not fetched.
 - **A refusal is respected.** A 403, 429, 503 or bot check is reported and never worked around: no other User-Agent and no second try. The

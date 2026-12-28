@@ -19,7 +19,9 @@ channels. curated/terrestrial/region-overrides.json corrects a row by hand: {old
 
 Cable (cables-region-map.json, build_cables()): the providers of the image lists keep their network key, so a row is
 1:1 with the provider of that key, whatever its name is now. A provider that is gone is "dropped" to the scan list of its
-country; a country without one gives "<cc>:in-use", an ID no list has, so a client changes nothing.
+country; a country without one gives "<cc>:in-use", an ID no list has, so a client changes nothing. A provider of
+curated/cables/joined-networks.json goes to the network it is part of now (n:1), in every row and also as a former name of this
+project (join(), join_former()), but only while that network is in the list and the old one is not.
 
 "sources" of a row: the lists that have the old name: "oe-alliance", "openpli" (merge()) and "own", a name the lists of
 this project had before (own_rows()): only once the name is out of the list, because until then a box needs no
@@ -75,6 +77,23 @@ def build_cables(old_nets, new_nets, ids):
 		rows.setdefault(cc, []).append({"old": old.name, "key": old.key, "kind": "1:1" if found else "dropped", "new": [target],
 			"likely": target, "names": [at.name if at else target]})
 	return _data(rows, "oe-alliance", "provider", "cables.xml")
+
+
+def join(countries, into, ids, names):
+	"""The rows of before ({cc: [row]}) with those of the providers that went into another one sent there. into: {old key: new key} of
+	this run; ids: {key: ID}; names: {ID: name}."""
+	def sent(r):
+		new = ids[into[r["key"]]]
+		return dict(r, kind="n:1", new=[new], likely=new, names=[names[new]])
+	return {cc: [sent(r) if r.get("key") in into else r for r in rows] for cc, rows in countries.items()}
+
+
+def join_former(previous, former, into, ids, recorded):
+	"""The same for own_rows(): the regions of the run before with where they went, and the former names with the ID of now.
+	recorded: {key: ID} of region-ids.json."""
+	now_id = {recorded[old]: ids[new] for old, new in into.items() if old in recorded}
+	return ([dict(r, goes_to=ids[into[r["key"]]]) if r["key"] in into else r for r in previous],
+		[(name, now_id.get(ident, ident)) for name, ident in former])
 
 
 def whole_country(cc, live):
