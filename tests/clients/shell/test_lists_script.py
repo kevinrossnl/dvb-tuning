@@ -711,3 +711,12 @@ def test_a_choice_that_does_not_fit_on_the_flash_leaves_the_settings_file(box):
 		assert r.returncode == 1 and "ERROR: could not write" in r.stdout, r.stdout + r.stderr
 		assert conf.read_text() == text
 		assert not list(box["tmp"].glob("conf.new*"))
+
+
+@pytest.mark.parametrize("stale", ["Universal", "UTC", "Etc/UTC"])
+def test_the_time_zone_of_the_link_when_etc_timezone_names_no_place(box, tmp_path, stale):
+	"""enigma2 of OpenPLi up to 7.2 sets only the link /etc/localtime; /etc/timezone keeps the Universal of the image."""
+	(box["root"] / "etc" / "timezone").write_text(stale + "\n")
+	(box["root"] / "etc" / "localtime").symlink_to("/usr/share/zoneinfo/Europe/Amsterdam")
+	r = run(box, "-l", "terrestrial", "-s", str(results(tmp_path)))
+	assert r.returncode == 0 and "_common nl (the time zone of the box)" in r.stdout, r.stdout + r.stderr

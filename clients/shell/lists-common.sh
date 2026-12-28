@@ -381,11 +381,15 @@ tuner_word() {
 }
 
 # box_zone: the time zone of the system (Europe/Amsterdam): /etc/timezone, else where /etc/localtime points
-# to.
+# to. Also when /etc/timezone names no place (Universal): older enigma2 (OpenPLi up to 7.2) sets only the link.
 box_zone() {
 	bz=$(sed -n 1p "$ROOT/etc/timezone" 2>/dev/null | tr -d ' \r')
-	[ -n "$bz" ] || bz=$(readlink "$ROOT/etc/localtime" 2>/dev/null | sed -n 's|.*zoneinfo/||p')
-	echo "$bz"
+	case $bz in
+		Etc/*) ;;
+		*/*) echo "$bz"; return ;;
+	esac
+	bz_link=$(readlink "$ROOT/etc/localtime" 2>/dev/null | sed -n 's|.*zoneinfo/||p')
+	echo "${bz_link:-$bz}"
 }
 
 # country_of_zone ZONE: its country (small letters) in the zone.tab of the system; empty when unknown.

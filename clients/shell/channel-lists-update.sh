@@ -688,10 +688,9 @@ tuner_names() {
 	fi | tr -d '\r' | awk 'NF && !seen[$0]++'
 }
 
-# The time zone of the box: /etc/timezone, the link /etc/localtime, enigma2's setting.
+# The time zone of the box: that of the system (box_zone), else enigma2's setting.
 box_timezone() {
-	tz=$(head -n 1 "$ROOT/etc/timezone" 2>/dev/null | tr -d ' \r')
-	[ -n "$tz" ] || tz=$(readlink "$ROOT/etc/localtime" 2>/dev/null | sed -n 's|.*zoneinfo/||p')
+	tz=$(box_zone)
 	[ -n "$tz" ] || tz=$(sed -n 's/^config\.timezone\.val=//p' "$SETTINGS" 2>/dev/null | tr -d '\r' | tail -n 1)
 	echo "$tz"
 }
