@@ -46,7 +46,8 @@ Each entry is the text of its release. Write a first line, and then one indented
   - **New versions** of the plugin come with the software update of the image.
   - **Languages**: English and 45 translations. German and Dutch are included; for the others the plugin offers a language
     pack. All except English and Dutch are machine translations.
-  - **Other images**: for Python 2 there are a small menu plugin (Lite) and a script. There is also a client for Neutrino.
+  - **Other images**: for Python 2 there are a small menu plugin (Lite) and a script. On OpenPLi and the original Vu+ image
+    Lite needs `opkg install curl` first. There is also a client for Neutrino.
   - **Not tested yet**: reception with a cable, DVB-T, DVB-T2 or ATSC tuner, Unicable, motor dishes, multistream, T2MI, and
-    enigma2 boxes of other brands than Vu+.
+    enigma2 boxes of other brands. The boxes in the tests were Vu+ and, without reception, a DM800se.
   - **Experimental**: the lists for the satellite meters Satlink ST-6986 and Satlook Micro+, G2 and HD.

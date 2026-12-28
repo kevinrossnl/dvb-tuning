@@ -14,6 +14,9 @@ copy it to `/tmp` of the box and install it:
 opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk
 ```
 
+On OpenPLi and the original Vu+ image, first run `opkg install curl`: the `wget` of these images can not check the
+certificate of GitHub, so the update stops without it.
+
 Restart the GUI, open the plugin menu, choose **Channel Lists Update Lite** and then **Update the lists now**.
 
 To remove it, first choose **Restore the lists** if you want the lists of the image back: removing the plugin leaves the
