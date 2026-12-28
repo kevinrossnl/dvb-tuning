@@ -397,9 +397,10 @@ def lists_context(temporary_all=False):
 
 def fallback_index():
 	"""An index without parts files, for the screens before the first update with the lists per country: the
-	countries of Europe (time zones and neighbours of countries.py), without alpha-3 codes."""
-	codes = sorted({c.lower() for c in list(countries.TIMEZONES.values()) + list(countries.NEIGHBOURS)})
-	parts = [{"kind": kind, "group": "country", "code": c, "alpha3": ""} for kind in ("cables", "terrestrial") for c in codes]
+	countries of Europe (time zones and neighbours of countries.py), each with the alpha-3 code that names the country of a
+	region or provider in the lists of the image: a region set in a tuner goes before the time zone, as in the update."""
+	parts = [{"kind": kind, "group": "country", "code": c.lower(), "alpha3": alpha3}
+		for kind in ("cables", "terrestrial") for c, alpha3 in sorted(countries.ALPHA3.items())]
 	return {"parts": parts, "zones": {}, "neighbours": {c.lower(): [n.lower() for n in v] for c, v in countries.NEIGHBOURS.items()}}
 
 
@@ -415,7 +416,7 @@ def lists_info(tuners):
 	if sat["mode"] == "range" and sat["value"]:
 		info["arc"] = uploader.format_selection("satellites", "range", sat["value"])
 	for kind, delivery, _file in layout.COUNTRY_KINDS:
-		p = webconfig.network_proposal(kind, ctx if delivery in tuners else dict(ctx, settings={}), index)
+		p = webconfig.network_proposal(kind, ctx if delivery in tuners else dict(ctx, settings={}), index, WORKDIR)
 		available = [x["code"] for x in index["parts"] if x.get("kind") == kind and x.get("group") == "country"]
 		info["kinds"][kind] = {"proposal": p["codes"], "neighbours": p["neighbours"], "available": available,
 			"why": p["why"], "names": dict((c, layout.country_label(c)) for c in available)}
