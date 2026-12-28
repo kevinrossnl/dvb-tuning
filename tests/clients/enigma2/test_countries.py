@@ -473,3 +473,24 @@ def test_own_names_come_before_the_images_translation(tmp_path, monkeypatch):
 	i18n.set_language("de")
 	monkeypatch.setattr(gettext, "dgettext", lambda domain, text: {"Germany": "Deutschland"}.get(text, text) if domain == "enigma2" else text)
 	assert i18n.country_name("Germany") == "Deutschland"
+
+
+@pytest.mark.parametrize("text, link, zone", [
+	("Europe/Berlin\n", "Europe/Amsterdam", "Europe/Berlin"),
+	("Universal\n", "Europe/Amsterdam", "Europe/Amsterdam"),  # OpenPLi up to 7.2 sets only the link
+	("Etc/UTC\n", "Europe/Amsterdam", "Europe/Amsterdam"),
+	("UTC\n", None, "UTC"),
+	(None, "Europe/Amsterdam", "Europe/Amsterdam"),
+	(None, None, ""),
+])
+def test_the_time_zone_of_the_system(tmp_path, text, link, zone):
+	(tmp_path / "etc").mkdir()
+	if text is not None:
+		(tmp_path / "etc" / "timezone").write_text(text)
+	if link is not None:
+		(tmp_path / "etc" / "localtime").symlink_to("/usr/share/zoneinfo/" + link)
+	assert countries.system_timezone(str(tmp_path)) == zone
+	# the scripts find the same one
+	common = ROOT / "clients" / "shell" / "lists-common.sh"
+	run = subprocess.run(["sh", "-c", '. "$1"; ROOT="$2"; box_zone', "sh", str(common), str(tmp_path)], capture_output=True, text=True)
+	assert run.stdout.strip() == zone, run.stderr

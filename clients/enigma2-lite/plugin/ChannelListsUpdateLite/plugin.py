@@ -393,6 +393,7 @@ class LiteMenu(object):
 
 
 def main(session, **kwargs):
+	save_tuners()  # the tuner setup may have changed since the start
 	LiteMenu(session).open()
 
 

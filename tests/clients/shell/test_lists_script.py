@@ -693,3 +693,30 @@ def test_the_index_of_the_default_source_is_always_there(box, tmp_path):
 	assert run(box, "-l", "cables", more=env).returncode == 1 and not target(box, "cables.xml").exists()
 	assert run(box, "-l", "terrestrial", "-c", "all", more=env).returncode == 0, box["log"].read_text()
 	assert b"NLD region 3" in target(box, "terrestrial.xml").read_bytes()
+
+
+def test_a_choice_that_does_not_fit_on_the_flash_leaves_the_settings_file(box):
+	"""Back to the default (KEY=) on a full flash: the new settings file stayed empty, was taken for "nothing left", and
+	every setting was gone while the script said it was saved."""
+	conf = box["tmp"] / "conf"
+	text = "URL=https://example.org/x\nCOUNTRIES=nl\nPOSITIONS=all\n"
+	conf.write_text(text)
+	box["log"] = "/dev/null"
+	full = "import os, resource, signal, sys; signal.signal(signal.SIGXFSZ, signal.SIG_IGN); " \
+		"resource.setrlimit(resource.RLIMIT_FSIZE, (0, 0)); os.execvp(sys.argv[1], sys.argv[1:])"  # no file can grow
+	cmd = ["busybox", "sh"] if box["shell"] == "busybox" else [box["shell"]]
+	for pair in ("COUNTRIES=", "COUNTRIES=de"):
+		r = subprocess.run([sys.executable, "-c", full] + cmd + [str(SCRIPT), "set", pair], capture_output=True, text=True,
+			env=dict(os.environ, SATUPD_ROOT=str(box["root"]), SATUPD_CONF=str(conf), SATUPD_LOG="/dev/null"))
+		assert r.returncode == 1 and "ERROR: could not write" in r.stdout, r.stdout + r.stderr
+		assert conf.read_text() == text
+		assert not list(box["tmp"].glob("conf.new*"))
+
+
+@pytest.mark.parametrize("stale", ["Universal", "UTC", "Etc/UTC"])
+def test_the_time_zone_of_the_link_when_etc_timezone_names_no_place(box, tmp_path, stale):
+	"""enigma2 of OpenPLi up to 7.2 sets only the link /etc/localtime; /etc/timezone keeps the Universal of the image."""
+	(box["root"] / "etc" / "timezone").write_text(stale + "\n")
+	(box["root"] / "etc" / "localtime").symlink_to("/usr/share/zoneinfo/Europe/Amsterdam")
+	r = run(box, "-l", "terrestrial", "-s", str(results(tmp_path)))
+	assert r.returncode == 0 and "_common nl (the time zone of the box)" in r.stdout, r.stdout + r.stderr

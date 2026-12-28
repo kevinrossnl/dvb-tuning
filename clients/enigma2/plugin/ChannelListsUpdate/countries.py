@@ -392,20 +392,20 @@ def from_timezone(zone, zone_tab=ZONE_TAB):
 
 def system_timezone(root=""):
 	"""The time zone of the system: /etc/timezone, else where /etc/localtime points to (.../zoneinfo/Europe/Amsterdam);
-	"" when unknown."""
+	"" when unknown. Also the link when /etc/timezone names no place (Universal): older enigma2 (OpenPLi up to 7.2) sets
+	only the link. box_zone of lists-common.sh does the same."""
 	try:
 		with open(root + "/etc/timezone", encoding="utf-8") as f:
 			zone = f.readline().strip()
-		if zone:
-			return zone
 	except (OSError, UnicodeDecodeError):
-		pass
+		zone = ""
+	if "/" in zone and not zone.startswith("Etc/"):
+		return zone
 	try:
 		target = os.readlink(root + "/etc/localtime")
 	except OSError:
-		return ""
-	_before, sep, zone = target.partition("zoneinfo/")
-	return zone if sep else ""
+		return zone
+	return target.partition("zoneinfo/")[2] or zone
 
 
 def neighbours(code_):

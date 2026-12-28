@@ -543,3 +543,27 @@ def test_a_link_stays_a_link(tmp_path, shell):
 	assert real.read_text() == (EXPECTED / "dvb-c" / "be-Telenet.conf").read_text()
 	assert run(tmp_path, *args, "restore", shell=shell).returncode == 0
 	assert link.is_symlink() and real.read_text() == OLD
+
+
+@pytest.mark.parametrize("shell", SHELLS)
+def test_a_clock_that_went_back_keeps_the_order_of_the_backups(tmp_path, shell):
+	"""A box without a clock of its own starts in 1970: the backup of that run was the oldest by its name, so it was thrown
+	away at once, and restore gave an older channels.conf."""
+	if shell == "busybox":
+		pytest.skip("busybox sh runs its own date, not the fake one in PATH")
+	conf = tmp_path / "channels.conf"
+	conf.write_text(OLD)
+	(tmp_path / "channels.conf.orig").write_text(OLD)
+	for day in range(1, 6):
+		(tmp_path / f"channels.conf.2026120{day}-120000.bak").write_text(OLD.replace("My channel", f"Day {day}"))
+	bin_dir = tmp_path / "bin"
+	bin_dir.mkdir()
+	(bin_dir / "date").write_text('#!/bin/sh\ncase $1 in *H%M%S) echo 19700101-000010 ;; *) echo "1970-01-01 00:00:10" ;; esac\n')
+	(bin_dir / "date").chmod(0o755)
+	src = results(tmp_path / "results")
+	r = run(tmp_path, "-s", str(src), "-c", str(conf), "install", "Astra-1N-1P", shell=shell,
+		env_extra={"PATH": f"{bin_dir}:/usr/bin:/bin"})
+	assert r.returncode == 0, r.stdout + r.stderr
+	assert len(list(tmp_path.glob("channels.conf.*.bak"))) == 5
+	r = run(tmp_path, "-c", str(conf), "restore", shell=shell)
+	assert r.returncode == 0 and conf.read_text() == OLD, r.stdout

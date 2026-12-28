@@ -1750,3 +1750,18 @@ def test_cron_on_an_image_with_crontab_but_without_its_folder_says_cron_is_not_a
 	fake.write_text("#!/bin/sh\nif [ \"$1\" = -l ]; then exit 0; fi\ncat > /dev/null\necho 'crontab: disk full' >&2\nexit 1\n")
 	r = run(box, "cron")
 	assert r.returncode == 1 and "could not write the crontab" in r.stdout and "disk full" in r.stdout, r.stdout
+
+
+def test_the_weekly_job_of_a_script_that_is_not_executable_runs_it_with_sh(box):
+	"""Saved without chmod 755 and started with "sh": cron could not run it, every week again, without a word."""
+	store = fake_crontab(box)
+	script = copy_as(box, "clu.sh")
+	script.chmod(0o644)
+	assert run(box, "cron", script=script).returncode == 0
+	job = store.read_text().splitlines()
+	assert len(job) == 1 and f" * * {job[0].split()[4]} /bin/sh {script} -q " in job[0], job
+	script.chmod(0o755)
+	assert run(box, "cron", script=script).returncode == 0
+	job = store.read_text().splitlines()
+	assert len(job) == 1 and f" * * {job[0].split()[4]} {script} -q " in job[0], job
+	assert run(box, "uncron", script=script).returncode == 0 and store.read_text().strip() == ""

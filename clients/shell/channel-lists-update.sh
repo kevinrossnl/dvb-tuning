@@ -260,9 +260,14 @@ if [ "$CMD" = set ]; then
 	esac
 	[ -z "$kind" ] || [ -z "$value" ] || valid_choice "$kind" "$value" || usage_error "set: '$value' is no valid value for $key"
 	new="$CONF.new.$$"
+	settings_with() {
+		[ ! -f "$CONF" ] || LC_ALL=C grep -v "^$key=" "$CONF"
+		[ -z "$value" ] || echo "$key=$value"
+	}
+	# compared after it is written: BusyBox grep does not say that the flash is full
 	if [ -z "$value" ] && [ ! -f "$CONF" ]; then
 		:  # the default already: no settings file is made for it
-	elif ! { { [ -f "$CONF" ] && LC_ALL=C grep -v "^$key=" "$CONF"; [ -z "$value" ] || echo "$key=$value"; } > "$new" 2>/dev/null; }; then
+	elif ! { settings_with > "$new"; } 2>/dev/null || ! settings_with | cmp -s - "$new"; then
 		rm -f "$new"
 		echo "ERROR: could not write $CONF"
 		exit 1
@@ -683,10 +688,9 @@ tuner_names() {
 	fi | tr -d '\r' | awk 'NF && !seen[$0]++'
 }
 
-# The time zone of the box: /etc/timezone, the link /etc/localtime, enigma2's setting.
+# The time zone of the box: that of the system (box_zone), else enigma2's setting.
 box_timezone() {
-	tz=$(head -n 1 "$ROOT/etc/timezone" 2>/dev/null | tr -d ' \r')
-	[ -n "$tz" ] || tz=$(readlink "$ROOT/etc/localtime" 2>/dev/null | sed -n 's|.*zoneinfo/||p')
+	tz=$(box_zone)
 	[ -n "$tz" ] || tz=$(sed -n 's/^config\.timezone\.val=//p' "$SETTINGS" 2>/dev/null | tr -d '\r' | tail -n 1)
 	echo "$tz"
 }
@@ -1101,7 +1105,7 @@ if [ "$CMD" = cron ] || [ "$CMD" = uncron ]; then
 	[ -n "$OPT_X" ] && opts="$opts -e"
 	[ "$INSECURE" = 1 ] && opts="$opts -k"
 	[ "$FORCE" = 1 ] && log "note: -f is not put in the cron job (a large change waits for a run by hand)"
-	job="$1 $2 * * $3 $self $opts # $CRON_MARK"
+	job="$1 $2 * * $3 $(cron_command "$self") $opts # $CRON_MARK"
 	{ printf '%s\n' "$current" | grep -v '^$'; echo "$job"; } | crontab_write || exit 1  # crontab_write runs in the subshell of the pipe: its fail ends only that
 	log "weekly job installed: $job"
 	exit 0
@@ -1728,35 +1732,13 @@ if [ "$CMD" = update ] && [ -n "$CHOSEN" ]; then
 	fi
 fi
 
-# dead_lock: the lock folder is of a run that was killed (kill -9, too little memory): the process in its file pid is gone.
-# It is moved away first, so only one of two runs takes it over; without the file the owner is unknown, so it stays.
-dead_lock() {
-	owner=$(cat "$LOCK_DIR/pid" 2>/dev/null)
-	case $owner in ''|*[!0-9]*) return 1 ;; esac
-	[ -d "/proc/$$" ] && [ ! -d "/proc/$owner" ] || return 1
-	mv "$LOCK_DIR" "$LOCK_DIR.$$" 2>/dev/null || return 1
-	if [ "$(cat "$LOCK_DIR.$$/pid" 2>/dev/null)" != "$owner" ]; then
-		mv "$LOCK_DIR.$$" "$LOCK_DIR"  # another run took it over in between: it is that one's
-		return 1
-	fi
-	rm -f "$LOCK_DIR.$$/pid"
-	rmdir "$LOCK_DIR.$$" 2>/dev/null
-	return 0
-}
-
-take_lock() {
-	(unbroken mkdir "$LOCK_DIR") 2>/dev/null || return 1
-	LOCK=$LOCK_DIR
-	echo $$ > "$LOCK/pid"
-}
-
 # One run at a time (a cron job and a run by hand): a lock folder in /tmp (RAM), so a power cut leaves none behind.
 # BusyBox ash runs the EXIT trap only when the shell exits itself: every signal that can end a run (a pipe that closes
 # early, an ssh session that drops) exits through it, or the lock stays until the box restarts. LOCK is set only once
 # the lock is ours (never the lock of another run); a signal waits until then.
 LOCK=""
 LOCK_DIR="$TMPFS/channel-lists-update.lock"
-trap '[ -z "$LOCK" ] || { rm -f "$LOCK/pid"; rmdir "$LOCK" 2>/dev/null; }; [ -z "$IDX" ] || rm -f "$IDX"' EXIT
+trap 'free_lock; [ -z "$IDX" ] || rm -f "$IDX"' EXIT
 hold_signals
 take_lock || { dead_lock && take_lock; }
 release_signals

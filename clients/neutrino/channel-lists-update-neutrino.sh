@@ -111,7 +111,7 @@ usage() {
 cleanup() {
 	[ -n "$STAGED" ] && undo_lists
 	[ -n "$WORK" ] && rm -rf "$WORK"
-	[ -n "$LOCK" ] && rmdir "$LOCK" 2>/dev/null
+	free_lock
 }
 
 conf_get() {
@@ -259,12 +259,12 @@ start_work() {
 	# are set once they exist (never the lock of another run); a signal waits until then.
 	trap cleanup EXIT
 	hold_signals
-	if (unbroken mkdir "$TMPFS/$CRON_TAG.lock") 2>/dev/null; then
-		LOCK="$TMPFS/$CRON_TAG.lock"
+	LOCK_DIR="$TMPFS/$CRON_TAG.lock"
+	if take_lock || { dead_lock && take_lock; }; then
 		WORK=$(unbroken mktemp -d "$TMPFS/$CRON_TAG.XXXXXX" 2>/dev/null) || { (unbroken mkdir "$TMPFS/$CRON_TAG.$$") && WORK="$TMPFS/$CRON_TAG.$$"; }
 	fi
 	release_signals
-	[ -n "$LOCK" ] || fail "another run is busy (or remove $TMPFS/$CRON_TAG.lock)"
+	[ -n "$LOCK" ] || fail "another run is busy (or remove $LOCK_DIR)"
 	[ -n "$WORK" ] || fail "cannot create a work folder in $TMPFS"
 	SUMS="$WORK/SHA256SUMS"
 	INDEX="$WORK/index"
@@ -920,7 +920,7 @@ cmd_cron() {
 	# shellcheck disable=SC2086 # three numbers, split on purpose
 	set -- $moment
 	case "$1:$2:$3" in *[!0-9:]*|::*|*::*|:*) set -- 17 4 0 ;; esac
-	job="$1 $2 * * $3 $self -q # $CRON_MARK"
+	job="$1 $2 * * $3 $(cron_command "$self") -q # $CRON_MARK"
 	{ printf '%s\n' "$current" | grep -v '^$'; echo "$job"; } | crontab_write || exit 1  # crontab_write runs in the subshell of the pipe: its fail ends only that
 	log "weekly job installed: $job (busybox crond must run for it)"
 }
@@ -1095,6 +1095,16 @@ cmd_original() {
 	return "$failed"
 }
 
+# other_satellites NAME NEW: NAME is a satellites.xml of chosen satellites (filter_satellites) and NEW has others than the
+# installed list $target: the setup of Neutrino changed.
+other_satellites() {
+	case $1 in "satellites.xml ("*) ;; *) return 1 ;; esac
+	for os_file in "$2" "$target"; do
+		sed -n 's/.*<sat .*position="\([^"]*\)".*/\1/p' "$os_file" | sort > "$WORK/satellites.$([ "$os_file" = "$target" ] && echo old || echo new)"
+	done
+	! cmp -s "$WORK/satellites.old" "$WORK/satellites.new"
+}
+
 cmd_update() {
 	trim_log
 	[ -d "$CONFIGDIR" ] || fail "$CONFIGDIR does not exist (is this a Neutrino image? -d chooses another folder)"
@@ -1136,7 +1146,7 @@ cmd_update() {
 		fi
 		# The size checks compare with a list this script installed before (the image's own lists differ a lot from
 		# these, and another country or choice of satellites is another list).
-		if [ -f "$target" ] && [ "$FORCE" != 1 ] && { [ -f "$orig" ] || [ -f "$mark" ]; } &&
+		if [ -f "$target" ] && [ "$FORCE" != 1 ] && { [ -f "$orig" ] || [ -f "$mark" ]; } && ! other_satellites "$rname" "$WORK/$l.xml" &&
 			{ [ "$(cat "$src" 2>/dev/null)" = "$rname" ] || { [ "$l" != terrestrial ] && [ ! -f "$src" ]; }; }; then
 			old=$(grep -c '<transponder' "$target")
 			if [ "$old" -gt 0 ] && [ $((tps * 4)) -lt $((old * 3)) ]; then
