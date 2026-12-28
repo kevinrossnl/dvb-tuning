@@ -71,4 +71,4 @@ def test_the_source():
 	assert feed in registry.MAINTAINERS and feed.feed == "terrestrial/no-ntv.json" and not feed.complete and feed.feed in guard.read_baseline(guard.BASELINE)
 	ids = {r["id"] for r in json.loads((CURATED / "region-ids.json").read_text(encoding="utf-8"))["regions"] if r["id"].startswith("no:")}
 	assert {i for i in ids if i.startswith("no:area:")} == {f"no:area:{region_ids.area_code('NO', county)}" for county in COUNTIES.values()}
-	assert "no:in-use" in ids and "no:ntv:bergenulriken" in ids and len(ids) == 15 + 1 + len(MAIN) + 1  # and the region of the open list
+	assert "no:in-use" in ids and "no:ntv:bergenulriken" in ids and len(ids) == 15 + 1 + len(MAIN) + 2  # and the region of the open list and "all possible channels"
