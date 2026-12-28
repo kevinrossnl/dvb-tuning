@@ -22,8 +22,9 @@ flowchart LR
 1. **Sources.** The `results` workflow downloads the open and official lists. That job can only read, has no stored
    credentials, and has limits on size, time and redirects. The feeds arrive as commits of the maintainers. Receiver scans
    arrive as pull requests, which are checked before the merge.
-2. **The vote.** The generator combines all sources by a [weighted vote](../how-it-works/voting.md). No single contribution
-   decides. See [the trust model](../../SECURITY.md#the-trust-model-in-short).
+2. **The vote.** The generator combines all sources by a [weighted vote](../how-it-works/voting.md). No single receiver
+   scan decides. LyngSat is enough alone for a satellite line, and most of those lines have no other source. See
+   [the trust model](../../SECURITY.md#the-trust-model-in-short).
 3. **Checks before publishing.** Every file is read back as enigma2 reads it. The values must be in range. A file that
    differs too much from the previous version is stopped. See [Checks before
    publishing](../how-it-works/checks.md).
