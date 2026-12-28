@@ -1095,6 +1095,16 @@ cmd_original() {
 	return "$failed"
 }
 
+# other_satellites NAME NEW: NAME is a satellites.xml of chosen satellites (filter_satellites) and NEW has others than the
+# installed list $target: the setup of Neutrino changed.
+other_satellites() {
+	case $1 in "satellites.xml ("*) ;; *) return 1 ;; esac
+	for os_file in "$2" "$target"; do
+		sed -n 's/.*<sat .*position="\([^"]*\)".*/\1/p' "$os_file" | sort > "$WORK/satellites.$([ "$os_file" = "$target" ] && echo old || echo new)"
+	done
+	! cmp -s "$WORK/satellites.old" "$WORK/satellites.new"
+}
+
 cmd_update() {
 	trim_log
 	[ -d "$CONFIGDIR" ] || fail "$CONFIGDIR does not exist (is this a Neutrino image? -d chooses another folder)"
@@ -1136,7 +1146,7 @@ cmd_update() {
 		fi
 		# The size checks compare with a list this script installed before (the image's own lists differ a lot from
 		# these, and another country or choice of satellites is another list).
-		if [ -f "$target" ] && [ "$FORCE" != 1 ] && { [ -f "$orig" ] || [ -f "$mark" ]; } &&
+		if [ -f "$target" ] && [ "$FORCE" != 1 ] && { [ -f "$orig" ] || [ -f "$mark" ]; } && ! other_satellites "$rname" "$WORK/$l.xml" &&
 			{ [ "$(cat "$src" 2>/dev/null)" = "$rname" ] || { [ "$l" != terrestrial ] && [ ! -f "$src" ]; }; }; then
 			old=$(grep -c '<transponder' "$target")
 			if [ "$old" -gt 0 ] && [ $((tps * 4)) -lt $((old * 3)) ]; then
