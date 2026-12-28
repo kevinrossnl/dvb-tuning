@@ -4,7 +4,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-35 countries, 89 providers.
+35 countries, 94 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
@@ -19,7 +19,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Estonia](#estonia) | Elisa; STV | 2026‑12‑23 |
 | [Finland](#finland) | DNA; Elisa; Kaisanet; Lounea; Telia; MPY | 2026‑12‑24 |
 | [France](#france) | SFR | 2026‑12‑14 |
-| [Germany](#germany) | Antennengemeinschaft Dittersdorf; Dachau CityCom; KEVAG Telekom; KKS Mittweida; komro; MDCC Magdeburg; NetAachen; NetCologne; neu.sw; Oschatzer Wohnstätten; PŸUR; R-KOM; RFT kabel; Stadtwerke Barmstedt; Stadtwerke Engen; SYNVIA; Telekom Zuhause Kabel; Vodafone; wilhelm.tel | 2026‑12‑28 |
+| [Germany](#germany) | Antenne Hohenmölsen; Antennengemeinschaft Dittersdorf; Dachau CityCom; GAG Burgstädt; Herzo Media; KEVAG Telekom; KKS Mittweida; komro; MDCC Magdeburg; NetAachen; NetCologne; neu.sw; Oschatzer Wohnstätten; PŸUR; R-KOM; RFT kabel; S+K ServiceKabel; SAT-Kabel; Stadtwerke Barmstedt; Stadtwerke Engen; SYNVIA; Telekom Zuhause Kabel; Vodafone; wilhelm.tel | 2026‑12‑28 |
 | [Hungary](#hungary) | One; Tarr | 2026‑12‑26 |
 | [Ireland](#ireland) | Virgin Media | 2026‑12‑14 |
 | [Liechtenstein](#liechtenstein) | Dorfnetz | 2026‑12‑17 |
@@ -183,8 +183,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
+| Antenne Hohenmölsen | [www.antenne-hohenmoelsen.de](https://www.antenne-hohenmoelsen.de/) | ok | unknown | 2026‑12‑28 |
 | Antennengemeinschaft Dittersdorf | [www.antennengemeinschaft-dittersdorf.de](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm) | ok | unknown | 2026‑12‑23 |
 | Dachau CityCom | [www.dachau-citycom.de](https://www.dachau-citycom.de/service-hilfe/downloadcenter) | ok | unknown | 2026‑12‑23 |
+| GAG Burgstädt | [gag-burgstaedt.de](https://gag-burgstaedt.de/programm.html) | ok | unknown | 2026‑12‑28 |
+| Herzo Media | [www.herzomedia.de](https://www.herzomedia.de/files/user_upload/herzomedia/download/HERZOkabel%20Programmbelegung/Programmbelegung%20Herzo%20Media.pdf) | ok | unknown | 2026‑12‑28 |
 | KEVAG Telekom | [www.kevag-telekom.de](https://www.kevag-telekom.de/fileadmin/user_upload/Website_Inhalt/Downloads/PK/KTK_ON/Programmtabelle_Brey.pdf) | ok | unknown | 2026‑12‑14 |
 | KKS Mittweida | [www.kks-mittweida.de](https://www.kks-mittweida.de/fernsehen) | ok | unknown | 2026‑12‑14 |
 | komro | [www.komro.net](https://www.komro.net/sites/default/files/downloads/komro_senderliste_rosenheim.pdf) | ok | unknown | 2026‑12‑23 |
@@ -196,6 +199,8 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | PŸUR | [www.pyur.com](https://www.pyur.com/privat/fernsehen/senderliste) | ok | unknown | 2026‑12‑23 |
 | R-KOM | [www.r-kom.de](https://www.r-kom.de/downloads) | ok | unknown | 2026‑12‑26 |
 | RFT kabel | [www.rftkabel.de](https://www.rftkabel.de/files/content/Downloads%20NEU/Senderliste/Senderliste-BRB.pdf) | ok | unknown | 2026‑12‑23 |
+| S+K ServiceKabel | [www.servicekabel.de](https://www.servicekabel.de/service) | ok | unknown | 2026‑12‑28 |
+| SAT-Kabel | [sat-kabel.de](https://sat-kabel.de/support/kanalbelegungen/) | ok | unknown | 2026‑12‑28 |
 | Stadtwerke Barmstedt | [www.stadtwerke-barmstedt.de](https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf) | ok | unknown | 2026‑12‑26 |
 | Stadtwerke Engen | [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/) | ok | unknown | 2026‑12‑23 |
 | SYNVIA | [synvia.de](https://synvia.de/kabel-tv/) | ok | unknown | 2026‑12‑14 |
@@ -206,8 +211,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Vodafone | [helpdesk.vodafonekabelforum.de](https://helpdesk.vodafonekabelforum.de/wiki/DVB-C/2026_%28nach_der_Umbelegung%29) | ok | unknown | 2026‑12‑28 |
 | wilhelm.tel | [www.wilhelm-tel.de](https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf) | ok | unknown | 2026‑12‑23 |
 
+- **Antenne Hohenmölsen**: community antenna network in Hohenmölsen, Saxony-Anhalt. [www.antenne-hohenmoelsen.de](https://www.antenne-hohenmoelsen.de/): links the table of the digital programmes: MHz, 64- or 256-QAM, symbol rate 6900 (PDF, dated). Terms: imprint: copies only for private, non-commercial use, other use of its works with written consent (© Antenne Hohenmölsen); only facts are taken. Key: `DE-antennehohenmolsen`.
 - **Antennengemeinschaft Dittersdorf**: community antenna network in Amtsberg, Saxony. [www.antennengemeinschaft-dittersdorf.de](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm): links the channel table: channel, MHz, symbol rate 6875, 64- or 256-QAM (PDF, dated). Terms: not stated. Key: `DE-antennengemeinschaftdittersdorf`.
 - **Dachau CityCom**: subsidiary of Stadtwerke Dachau. [www.dachau-citycom.de](https://www.dachau-citycom.de/service-hilfe/downloadcenter): links the channel list with the frequency per programme; symbol rate 6900, 256-QAM, network ID 11111 (PDF, dated). Terms: no copying for commercial purposes (imprint); only facts are taken. Key: `DE-dachaucitycom`.
+- **GAG Burgstädt**: Großantennengemeinschaft Burgstädt, Saxony. [gag-burgstaedt.de](https://gag-burgstaedt.de/programm.html): links the channel lists of Burgstädt and Lunzenau; Lunzenau: channel, MHz, 64- or 256-QAM, symbol rate 6900, network ID 1 (PDF, dated). Terms: imprint: downloads and copies only for private, non-commercial use (© GAG Burgstädt); only facts are taken. Note: the list of Burgstädt is not read yet. Key: `DE-gagburgstadt`.
+- **Herzo Media**: Herzogenaurach, Bavaria. [www.herzomedia.de](https://www.herzomedia.de/files/user_upload/herzomedia/download/HERZOkabel%20Programmbelegung/Programmbelegung%20Herzo%20Media.pdf): channel list: channel, MHz, symbol rate 6900, 256-QAM (PDF, dated). Terms: terms not read: the imprint did not answer (© Herzo Media GmbH &amp; Co. KG); only facts are taken. Key: `DE-herzomedia`.
 - **KEVAG Telekom**: [www.kevag-telekom.de](https://www.kevag-telekom.de/fileadmin/user_upload/Website_Inhalt/Downloads/PK/KTK_ON/Programmtabelle_Brey.pdf): programme table with frequency per channel for one network area (Brey) (PDF); no table for Koblenz/Neuwied or the Westerwald found. Terms: not checked. Key: `DE-kevagtelekom`, also `DE-kevagtelekomgmbhneuwiedkoblenz`, `DE-kevagtelekomgmbhwesterwaldkreis`.
 - **KKS Mittweida**: KKS Kabel-Kommunikations-Service GmbH, Mittweida. [www.kks-mittweida.de](https://www.kks-mittweida.de/fernsehen): frequency list for a manual scan (channel, MHz), 64-QAM SD and 256-QAM HD, symbol rate 6900 (dated). Terms: not checked. Key: `DE-kksmittweida`, also `DE-kksmoecklmittweida`.
 - **komro**: [www.komro.net](https://www.komro.net/sites/default/files/downloads/komro_senderliste_rosenheim.pdf): channel list for Rosenheim, Penzberg and Engelsberg with SD/HD frequency in MHz, symbol rate 6900, 256-QAM (PDF). Terms: no use in other publications without consent (imprint); only facts are taken. Key: `DE-komro`, also `DE-komrorosenheim`.
@@ -219,6 +227,8 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 - **PŸUR**: Tele Columbus became PŸUR in 2017; primacom was bought by Tele Columbus in 2015. [www.pyur.com](https://www.pyur.com/privat/fernsehen/senderliste): channel lists and frequency lists per network (Backbone, Berlin, ...): channel, MHz, TSID, ONID, 256-QAM, symbol rate 6900 (PDF downloads, dated). Terms: no licence stated (© Tele Columbus AG); only facts are taken. Key: `DE-pyur`, also `DE-primacom`, `DE-telecolumbusberlin`, `DE-telecolumbusplauen`.
 - **R-KOM**: Regensburg, Straubing, Deggendorf and Plattling. [www.r-kom.de](https://www.r-kom.de/downloads): links the channel plan of each area: channel, MHz, 256-QAM, symbol rate 6900 (three PDFs, dated). Terms: © R-KOM; only facts are taken. Key: `DE-rkom`, also `DE-rkomdeggendorf`, `DE-rkomregensburg`, `DE-rkomstraubing`.
 - **RFT kabel**: [www.rftkabel.de](https://www.rftkabel.de/files/content/Downloads%20NEU/Senderliste/Senderliste-BRB.pdf): channel list for Brandenburg an der Havel, Potsdam and other towns: frequency, symbol rate 6900, 256-QAM (PDF, dated). Terms: no licence stated (© RFT Kabel Brandenburg GmbH); only facts are taken. Key: `DE-rftkabel`, also `DE-rftkabelbrandenburg`.
+- **S+K ServiceKabel**: Halle (Saale). [www.servicekabel.de](https://www.servicekabel.de/service): links the programme overview: MHz, 64- or 256-QAM, symbol rate 6900 (PDF, dated). Terms: imprint: no use of its texts and graphics in other publications without consent (© S+K ServiceKabel GmbH); only facts are taken. Key: `DE-skservicekabel`.
+- **SAT-Kabel**: Burgstädt, Saxony; not the same as S+K ServiceKabel in Halle. [sat-kabel.de](https://sat-kabel.de/support/kanalbelegungen/): links the channel list of ten places: channel, MHz, symbol rate, 64- or 256-QAM (PDF, dated). Terms: imprint: copies only for private, non-commercial use, other use of its works with written consent (© SAT-Kabel); only facts are taken. Note: the lists of Göritzhain, Laußnitz and Ottendorf-Okrilla are not read yet. Key: `DE-satkabel`.
 - **Stadtwerke Barmstedt**: [www.stadtwerke-barmstedt.de](https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf): channel list: channel, MHz, symbol rate 6900 and 256-QAM per programme (PDF, dated). Terms: © Stadtwerke Barmstedt; only facts are taken. Key: `DE-stadtwerkebarmstedt`.
 - **Stadtwerke Engen**: Engen (Hegau). [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/): links the technical programme list: MHz, symbol rate 6900, 64- or 256-QAM, channel (PDF, dated). Terms: no copying for commercial purposes (imprint); only facts are taken. Key: `DE-stadtwerkeengen`.
 - **SYNVIA**: Hanau. [synvia.de](https://synvia.de/kabel-tv/): cable TV offer; says the channels are received with the DVB-C tuner of the TV; no frequencies (HTML). Terms: not checked. [synvia.de](https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf): programme table for Hanau with the frequency (MHz) per channel, e.g. Das Erste 322, ZDF 314, RTL 282; no symbol rate or modulation (PDF, dated 2020‑01‑31). Terms: not checked. Note: not linked from the current site; the table names the fibre connection, so the TV signal is the RF overlay of the fibre network. Key: `DE-synvia`, also `DE-hanausynvia`.

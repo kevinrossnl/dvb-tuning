@@ -1,0 +1,84 @@
+        HERZOkabel
+        Programmbelegung TV
+        Programmbelegung HERZOkabel Digital
+           frei empfangbare Sender
+S29 - 370 MHz - 6.900 - Qam 256                S30 - 378 MHz - 6.900 - Qam 256
+
+            Sender 0 HD                                    Sender 1 HD
+
+S31 - 386 MHz - 6.900 - Qam 256                S32 - 394 MHz - 6.900 - Qam 256
+
+            Sender 2 HD                                    Sender 3 HD
+
+S33 - 402 MHz - 6.900 - Qam 256                S34 - 410 MHz - 6.900 - Qam 256
+
+            Sender 4 HD                                    Sender 5 HD
+
+S35 - 418 MHz - 6.900 - Qam 256                S36 - 426 MHz - 6.900 - Qam 256
+
+            Sender 6 HD                                    Sender 7 HD
+
+S37 - 434 MHz - 6.900 - Qam 256                S38 - 442 MHz - 6.900 - Qam 256
+
+            Sender 8 HD                                    Sender 9 HD
+
+S39- 450 MHz - 6.900 - Qam 256                 S40 - 458 MHz - 6.900 - Qam 256
+
+            Sender 10 HD                                    Sender 11 HD
+
+S41 - 466 MHz - 6.900 - Qam 256                K21- 474 MHz - 6.900 - Qam 256
+
+            Sender 12 HD                                    Sender 13 HD
+
+K22 - 482 MHz - 6.900 - Qam 256                K23 - 490 MHz - 6.900 - Qam 256
+
+            Sender 14 HD                                    Sender 15 HD
+
+K24 - 498 MHz - 6.900 - Qam 256                K25 - 506 MHz - 6.900 - Qam 256
+
+            Sender 16 HD                                    Sender 17 HD
+
+K39 - 618 MHz - 6.900 - Qam 256                K40 - 626 MHz - 6.900 - Qam 256
+
+            Sender 18 HD                                    Sender 19 HD
+
+K41 - 634 MHz - 6.900 - Qam 256                K42 - 642 MHz - 6.900 - Qam 256
+
+            Sender 20 HD                                    Sender 21 HD
+
+K43 - 650 MHz - 6.900 - Qam 256                K44 - 658 MHz - 6.900 - Qam 256
+
+            Sender 22 HD                                    Sender 23 HD
+
+K45 - 666 MHz - 6.900 - Qam 256                K46 - 674 MHz - 6.900 - Qam 256
+
+            Sender 24 HD                                    Sender 25 HD
+
+K47 - 682 MHz - 6.900 - Qam 256                K48 - 690 MHz - 6.900 - Qam 256
+
+            Sender 26 HD                                    Sender 27 HD
+
+K49 - 698 MHz - 6.900 - Qam 256                K50 - 706 MHz - 6.900 - Qam 256
+
+            Sender 28 HD                                    Sender 29 HD
+
+K51 - 714 MHz - 6.900 - Qam 256                K52 - 722 MHz - 6.900 - Qam 256
+
+            Sender 30 HD                                    Sender 31 HD
+
+                                         -2-
+                                                                                   13.10.2026
+        Programmbelegung HERZOkabel Digital
+           HD Plus Sender (verschlüsselt)
+S30 - 378 MHz - 6.900 - Qam 256                K61 - 794 MHz - 6.900 - Qam 256
+
+            Sender 90 HD                                   Sender 91 UHD
+                                         -7-
+                                                                                   13.10.2026
+       Programmbelegung HERZOkabel Digital
+             Änderungen in der Übersicht
+Datum        Sender                          Änderung
+13.10.2026   Änderung der Modulation         Bei den Frequenzen 426, 458 und 466 MHz wurde die
+                                             Modulation von 64 Qam auf 256 Qam geändert
+18.11.2025   Abschaltung                     Abschaltung der Frequenz 362 MHz
+                                                                                   13.10.2026

@@ -87,6 +87,14 @@ lines the symbol rate confirms nothing; the frequencies do.
   television, the test cameras and radio. The address has the month of the edition: look for a newer one on the page
   [Kanäle](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm). Then
   [write the feed](cables-terrestrial-by-hand.md#writing-a-feed).
+- **GAG Burgstädt** (`de-burgstaedt`): only the list for Lunzenau. That of the town of Burgstädt is not read yet. Two channels are marked
+  "Testkanal": they have programmes, but the provider does not promise their reception. They are in the list. The
+  [imprint](https://gag-burgstaedt.de/impressum) allows copies only for private, non-commercial use.
+- **Herzo Media** (`de-herzo`): a frequency with free and encrypted programmes is there twice, with the same values. The imprint did not
+  answer, so the terms are not known.
+- **Hohenmölsen** (`de-hohenmoelsen`): the reader was made with the edition of October 2025. The front page now links that of September 2026. A
+  frequency that is "reserviert" is left out. The [imprint](https://www.antenne-hohenmoelsen.de/index.php/impressum) allows copies only for
+  private use, and other use of its works only with consent.
 - **komro** (`de-komro`): the document gives one set of values for the whole network (Rosenheim, Penzberg and Engelsberg). The network keeps
   the name of the open lists, komro Rosenheim, whose lines are of an older raster.
 - **MDCC** (`de-mdcc`): the network is changing to another channel raster. The download page links the list of the new one; that of the old
@@ -99,6 +107,11 @@ lines the symbol rate confirms nothing; the frequencies do.
 - **RFT kabel** (`de-rftkabel`): Brandenburg an der Havel, Potsdam and the other towns the document names.
 - **R-KOM** (`de-rkom`): Regensburg, Straubing, and Deggendorf with Plattling. A channel marked "frei" is left out, also where it still has a
   modulation.
+- **SAT-Kabel** (`de-satkabel`): seven places, each with its own frequencies. Some channels have the symbol rate 6111 or 6875. The channels
+  marked "Testkanal" are in the lists, as those of GAG Burgstädt. The lists of Göritzhain, Laußnitz and Ottendorf-Okrilla are not read yet. The
+  [imprint](https://sat-kabel.de/impressum/) allows copies only for private use, and other use of its works only with consent.
+- **S+K ServiceKabel** (`de-servicekabel`), Halle: not the same company as SAT-Kabel. The frequencies are on more than one raster. The
+  [imprint](https://www.servicekabel.de/impressum) forbids the use of its texts and graphics in other publications without consent.
 - **Telekom Zuhause Kabel** (`de-telekom`): five networks, because 370 and 386 MHz, with local programmes, are not in every region. The lists of
   December 2026 are of June 2025 (Nord, Süd) and August 2026.
 - **Vodafone** (`de-vodafone`): **not from Vodafone.** The Vodafone-Kabel-Helpdesk is a site of volunteers without a connection with the

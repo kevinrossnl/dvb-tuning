@@ -476,6 +476,21 @@
 		],
 		"DE": [
 			{
+				"name": "Antenne Hohenmölsen",
+				"key": "DE-antennehohenmolsen",
+				"pages": [
+					{
+						"url": "https://www.antenne-hohenmoelsen.de/",
+						"content": "links the table of the digital programmes: MHz, 64- or 256-QAM, symbol rate 6900 (PDF, dated)",
+						"terms": "imprint: copies only for private, non-commercial use, other use of its works with written consent (© Antenne Hohenmölsen); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
+					}
+				],
+				"note": "community antenna network in Hohenmölsen, Saxony-Anhalt"
+			},
+			{
 				"name": "Antennengemeinschaft Dittersdorf",
 				"key": "DE-antennengemeinschaftdittersdorf",
 				"pages": [
@@ -504,6 +519,37 @@
 					}
 				],
 				"note": "subsidiary of Stadtwerke Dachau"
+			},
+			{
+				"name": "GAG Burgstädt",
+				"key": "DE-gagburgstadt",
+				"pages": [
+					{
+						"url": "https://gag-burgstaedt.de/programm.html",
+						"content": "links the channel lists of Burgstädt and Lunzenau; Lunzenau: channel, MHz, 64- or 256-QAM, symbol rate 6900, network ID 1 (PDF, dated)",
+						"terms": "imprint: downloads and copies only for private, non-commercial use (© GAG Burgstädt); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28",
+						"note": "the list of Burgstädt is not read yet"
+					}
+				],
+				"note": "Großantennengemeinschaft Burgstädt, Saxony"
+			},
+			{
+				"name": "Herzo Media",
+				"key": "DE-herzomedia",
+				"pages": [
+					{
+						"url": "https://www.herzomedia.de/files/user_upload/herzomedia/download/HERZOkabel%20Programmbelegung/Programmbelegung%20Herzo%20Media.pdf",
+						"content": "channel list: channel, MHz, symbol rate 6900, 256-QAM (PDF, dated)",
+						"terms": "terms not read: the imprint did not answer (© Herzo Media GmbH & Co. KG); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
+					}
+				],
+				"note": "Herzogenaurach, Bavaria"
 			},
 			{
 				"name": "KEVAG Telekom",
@@ -691,6 +737,37 @@
 						"checked": "2026-12-23"
 					}
 				]
+			},
+			{
+				"name": "S+K ServiceKabel",
+				"key": "DE-skservicekabel",
+				"pages": [
+					{
+						"url": "https://www.servicekabel.de/service",
+						"content": "links the programme overview: MHz, 64- or 256-QAM, symbol rate 6900 (PDF, dated)",
+						"terms": "imprint: no use of its texts and graphics in other publications without consent (© S+K ServiceKabel GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
+					}
+				],
+				"note": "Halle (Saale)"
+			},
+			{
+				"name": "SAT-Kabel",
+				"key": "DE-satkabel",
+				"pages": [
+					{
+						"url": "https://sat-kabel.de/support/kanalbelegungen/",
+						"content": "links the channel list of ten places: channel, MHz, symbol rate, 64- or 256-QAM (PDF, dated)",
+						"terms": "imprint: copies only for private, non-commercial use, other use of its works with written consent (© SAT-Kabel); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28",
+						"note": "the lists of Göritzhain, Laußnitz and Ottendorf-Okrilla are not read yet"
+					}
+				],
+				"note": "Burgstädt, Saxony; not the same as S+K ServiceKabel in Halle"
 			},
 			{
 				"name": "Stadtwerke Barmstedt",
