@@ -23,13 +23,9 @@ from . import deliveries, list_ages, report_pages
 from .checks import PAGE_COLUMNS, band_of, position_label
 from .markdown_text import cell, escape as _esc
 from .combine import DEFAULT_T2MI_PID, _units
-from .model import FEC, MODULATIONS, OPTIONAL, POL_LETTERS, SYSTEMS, Transponder, band, main_band
+from .line_text import FIELD_NAMES, full_line, value_text
+from .model import Transponder, band, main_band
 
-NAMES = {
-	"fec_inner": {v: k for k, v in FEC.items()},
-	"system": {v: k for k, v in SYSTEMS.items()},
-	"modulation": {v: k for k, v in MODULATIONS.items()},
-}
 
 
 def _places(result):
@@ -38,18 +34,6 @@ def _places(result):
 	for c in result.clusters:
 		lines[c.position].append(c.transponder or c.observations[0].transponder)
 	return {p: position_label(p, main_band(tps)) for p, tps in lines.items()}
-
-
-def _value(name, value):
-	if value is None:
-		return "-"
-	if name in NAMES:
-		return NAMES[name].get(value, str(value))
-	if name == "symbol_rate":
-		return f"{value // 1000}"
-	if name == "frequency":
-		return f"{value // 1000}"
-	return str(value)
 
 
 def _tp(c):
@@ -208,20 +192,6 @@ def proposals_intro(result):
 	return text
 
 
-def _line(t):
-	return (f"{_value('frequency', t.frequency)} {POL_LETTERS[t.polarization]} {_value('symbol_rate', t.symbol_rate)} "
-		f"{_value('system', t.system)} {_value('modulation', t.modulation)} {_value('fec_inner', t.fec_inner)}")
-
-
-FIELD_NAMES = {"fec_inner": "FEC", "symbol_rate": "symbol rate", "is_id": "MIS", "pls_mode": "PLS mode", "pls_code": "PLS code",
-	"t2mi_plp_id": "T2MI PLP", "t2mi_pid": "T2MI PID"}
-
-
-def full_line(t):
-	"""A transponder with every value: 12399 H 30000 DVB-S2 8PSK 3/4, then its stream and scrambling values."""
-	return _line(t) + "".join(f" {FIELD_NAMES[k]} {getattr(t, k)}" for k in OPTIONAL if getattr(t, k) is not None)
-
-
 def proposal_rows(result):
 	"""Rows of "Proposals from receivers": per transponder the fields one account that is not trusted reports otherwise,
 	and transponders receivers would add."""
@@ -231,8 +201,8 @@ def proposal_rows(result):
 		fields = {k: v for k, v in c.proposals.items() if k != "included"}
 		sources = sorted({s for votes in c.proposals.values() for v in votes for s in v.sources})
 		if fields:
-			said = "; ".join(f"{name} {_value(name, v.value)}" for name, votes in fields.items() for v in votes)
-			out = "; ".join(f"{name} {_value(name, getattr(c.transponder, name))}" for name in fields)
+			said = "; ".join(f"{name} {value_text(name, v.value)}" for name, votes in fields.items() for v in votes)
+			out = "; ".join(f"{name} {value_text(name, getattr(c.transponder, name))}" for name in fields)
 		else:
 			said, out = "this transponder", ("not in it" if not c.included else "in it")
 		if "included" in c.proposals and not c.included:
@@ -506,7 +476,7 @@ def numbers():
 def pages_markdown(n):
 	"""The section "Per position" of the summary, from numbers()."""
 	return [f"## Per position ({n['pages']})", "",
-		f"satellites.xml has {n['lines']} lines on {n['positions']} positions; {n['waiting']} of them wait to be removed. Every "
+		f"satellites.xml has {n['lines']} lines of {n['positions']} satellites; {n['waiting']} of them wait to be removed. Every "
 		"row is on the page of its position in reports/satellites/. ", "", "| On the pages | Rows |", "|---|---|",
 		*(f"| {report_pages.PARTS[part]} | {n[part]} |" for part in ("disagree", "left_out", "check")), "",
 		"| Not in the list, because | Lines |", "|---|---|", *(f"| {_esc(k)} | {v} |" for k, v in n["left_out_why"].items()), ""]
@@ -520,7 +490,7 @@ def origins(sources):
 def _field_value(name, value):
 	if name == "t2mi_pid" and value is None:
 		return f"{DEFAULT_T2MI_PID} (default)"
-	return _value(name, value)
+	return value_text(name, value)
 
 
 def _anchor(heading):

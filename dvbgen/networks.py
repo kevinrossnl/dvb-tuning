@@ -23,7 +23,7 @@ from .formats import networkxml
 from .combine import (DELIVERY_RULES, Config, _inclusion, _vote, apply_removals, cluster, correction_effects,
 	expired, first_line, merge_identical, name_key, rules_for)
 from .model import ATSC, CABLE, FREQUENCY_LIMITS, SYMBOL_RATE_LIMITS, TERRESTRIAL, Network, within
-from .official.common import compact
+from .official.common import compact, latin
 
 SINGLE_SOURCE_WEIGHT = 1.0
 DEFAULT_FLAGS = deliveries.values("default_flags", networks=True)  # the value most networks of the oe-alliance files have
@@ -116,7 +116,6 @@ def network_key(country, name):
 	# then the system notes: "Monaco Telecom" is MC-monacotelecom, "DVB-T2 HD" DE-dvbt2hd.
 	part = compact(text)
 	if part == compact(AREA_SUFFIX):  # an area without Latin letters (Russia): its Latin form, so two areas never get the same key
-		from .official.parsers.terrestrial_ru_rtrs import latin
 		part = compact(latin(text))
 	if _weak(part):
 		part = compact(cleaned)

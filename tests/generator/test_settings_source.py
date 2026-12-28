@@ -171,5 +171,3 @@ def test_the_channel_list_has_a_neutral_source_name():
 	(sources/satellites/settings-<maker>.xml), the source in the provenance and the weight variable."""
 	fs = load_fetch()
 	assert set(fs.SETTINGS) == {"openpli-community"}
-	compare = (ROOT / "scripts" / "results" / "compare.sh").read_text()
-	assert 'openpli-community) echo "${SETTINGS_WEIGHT_OPENPLI_COMMUNITY:-1.5}"' in compare

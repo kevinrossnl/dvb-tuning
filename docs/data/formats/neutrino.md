@@ -101,14 +101,21 @@ Inversion is not written: zapit always tunes with INVERSION_AUTO.
 
 ## Limits: positions of cable and terrestrial entries
 
-Neutrino gives every cable and terrestrial entry a made-up position and later tells the delivery system from that
-position alone (`SAT_POSITION_TERR`, `SAT_POSITION_CABLE` in [satconfig.h](https://github.com/tuxbox-neutrino/gui-neutrino/blob/a5a6d2b308dd0455d71cc1506c4846a15ec6d622/src/zapit/satconfig.h#L49-L50): the
-middle hex digit E for terrestrial, F for cable; it picks the frontend with it). gui-neutrino and neutrino-tangos count
-terrestrial from 0xE11 and cable from 0xF01 ([getservices.cpp](https://github.com/tuxbox-neutrino/gui-neutrino/blob/a5a6d2b308dd0455d71cc1506c4846a15ec6d622/src/zapit/getservices.cpp#L968-L972)), so a file can
-hold **239** terrestrial entries (0xE11 ... 0xEFF) or **255** cable entries (0xF01 ... 0xFFF); later entries would be
-taken for cable or satellite. That is why terrestrial is one file per country and a country or a cable list above the
-limit is split into parts of nearly equal size, in the order of enigma2's list. An entry of the channel list
-(`services.xml`) whose name is not in the lists is numbered after them, so it takes a place too.
+| File | Positions | At most |
+|---|---|---|
+| terrestrial | 0xE11 ... 0xEFF | **239** entries |
+| cable | 0xF01 ... 0xFFF | **255** entries |
+
+Neutrino gives every cable and terrestrial entry a made-up position. Later it tells the delivery system from that position alone, and picks the
+frontend with it: the middle hex digit is E for terrestrial and F for cable (`SAT_POSITION_TERR`, `SAT_POSITION_CABLE` in
+[satconfig.h](https://github.com/tuxbox-neutrino/gui-neutrino/blob/a5a6d2b308dd0455d71cc1506c4846a15ec6d622/src/zapit/satconfig.h#L49-L50)).
+gui-neutrino and neutrino-tangos count terrestrial from 0xE11 and cable from 0xF01
+([getservices.cpp](https://github.com/tuxbox-neutrino/gui-neutrino/blob/a5a6d2b308dd0455d71cc1506c4846a15ec6d622/src/zapit/getservices.cpp#L968-L972)).
+Entries above the limit would be taken for cable or satellite.
+
+- **So the lists are split.** Terrestrial is one file per country. A country or a cable list above the limit is split into parts of nearly equal size,
+  in the order of enigma2's list.
+- **An entry of the channel list** (`services.xml`) whose name is not in the lists is numbered after them, so it takes a place too.
 
 Entries are also found back by name (CServiceManager::GetSatellitePosition, over satellites, cable and terrestrial),
 so names are made unique among the satellites, the cable providers and the terrestrial file they are in (" (2)" is

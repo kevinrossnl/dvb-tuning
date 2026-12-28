@@ -16,6 +16,8 @@ transponder (clusters); per included cluster this module
   4. against the previous services.json: first_seen is kept, last_seen is the day the service was last confirmed, and
      a service that is missing stays until it has been missing on REMOVE_AFTER_DAYS different days in a row (like
      dvbgen/retention.py for transponders).
+Multistream: a source that does not name the stream of a channel can confirm a channel of a stream that another source names,
+when the IDs fit exactly one stream (confirmed_streams).
 The key of a service is (namespace, TSID, ONID, SID) within its group.
 """
 import json
@@ -30,7 +32,7 @@ from datetime import date
 from . import deliveries
 from . import namespace as ns
 from .checks import degrees
-from .combine import _inclusion, _vote, account, silent
+from .combine import SatelliteRules, _inclusion, _vote, account, silent
 from .gate import real_tenths
 from .model import CABLE, FEC, FOLDERS, MODULATIONS, OPTIONAL, POL_LETTERS, SATELLITE, SYSTEMS, TERRESTRIAL
 
@@ -40,6 +42,7 @@ DEFAULT_REMOVE_AFTER_DAYS = 3
 NAME_MAX = 100  # characters; keeps every lamedb5 line far below enigma2's 1023 bytes
 NAMES = {"fec": {v: k for k, v in FEC.items()}, "system": {v: k for k, v in SYSTEMS.items()},
 	"modulation": {v: k for k, v in MODULATIONS.items()}}
+STREAM_LISTS = ("lyngsat",)  # the sources whose stream numbers count in confirmed_streams()
 FILES = ("services.json", "lamedb5", "channels.dvbv5", "channels.conf")
 
 
@@ -139,9 +142,39 @@ class _Seen:
 		self.source, self.updated, self._service = o.source, o.updated, service
 
 
-def entries(result, config):
-	"""The transponders with services of a combine() result. -> list of Entry, in output order per group."""
+def confirmed_streams(result, config, lines):
+	"""lines: observations with the status "stream" (dvbgen/status.py), the channels of a multistream transponder whose source
+	does not name the stream. Such a line belongs to the one line of STREAM_LISTS on the same carrier with the same TSID and
+	ONID; with two of them, or with T2MI, it says nothing. Only the channels that line has are kept: this confirms, it never
+	adds. -> {id(cluster): [observation]}, at most one per source."""
+	named = defaultdict(list)
+	for c in result.clusters if lines else ():
+		for o in c.observations:
+			if o.source in STREAM_LISTS and o.tsid is not None:
+				named[(c.position, o.tsid, o.onid)].append((c, o))
+	out = defaultdict(dict)
+	for line in lines:
+		tp = line.transponder
+		position = result.moved.get((line.source, line.position), line.position)
+		fits = [(c, o) for c, o in named[(position, line.tsid, line.onid)] if o.transponder.polarization == tp.polarization
+			and SatelliteRules.distance(o.transponder, tp, config) is not None]
+		if len(fits) != 1:
+			continue
+		c, o = fits[0]
+		if o.source == line.source or o.transponder.is_id is None or o.transponder.t2mi_plp_id is not None:
+			continue
+		sids = {s.sid for s in o.services}
+		kept = out[id(c)].setdefault(line.source, line.copy(services=[]))
+		have = {s.sid for s in kept.services}
+		kept.services += [s for s in line.services if s.sid in sids - have]
+	return {key: list(sources.values()) for key, sources in out.items()}
+
+
+def entries(result, config, streams=()):
+	"""The transponders with services of a combine() result. streams: see confirmed_streams(). -> list of Entry, in output
+	order per group."""
 	out = []
+	confirming = confirmed_streams(result, config, streams)
 	for c in result.clusters:
 		if not c.included or c.transponder is None:
 			continue
@@ -159,7 +192,7 @@ def entries(result, config):
 		e = Entry(delivery, group_name(delivery, obs[0], c.transponder), c.position, c.transponder, tsid, onid, same,
 			stored=[o.namespace for o in same if o.namespace is not None and config.groups.get(o.source)])
 		by_sid = defaultdict(list)
-		for o in same:
+		for o in same + [o for o in confirming.get(id(c), ()) if (o.tsid, o.onid) == ids]:
 			for s in o.services:
 				by_sid[s.sid].append(_Seen(o, s))
 		for sid in sorted(by_sid):
@@ -182,8 +215,9 @@ def _order(e):
 
 def _namespaces(items):
 	"""Set Entry.namespace. Satellite: per group, the transponders that the receivers stored with the short namespace
-	first, then in output order (position, frequency, polarization), through namespace.assign (OpenATV's collision
-	rule). A transponder enigma2 would take for the same channel as an earlier one ("same") is dropped."""
+	first, then those without a stream, then in output order (position, frequency, polarization), through namespace.assign
+	(OpenATV's collision rule). A transponder enigma2 would take for the same channel as an earlier one ("same") is
+	dropped, and a stream whose namespace and IDs an earlier transponder has already."""
 	by_group = defaultdict(list)
 	for e in items:
 		by_group[(e.delivery, e.group)].append(e)
@@ -203,12 +237,15 @@ def _namespaces(items):
 		def short_stored(e):
 			short = ns.satellite(e.position, e.transponder.frequency, e.transponder.polarization, e.onid, e.tsid)
 			return sum(1 for s in e.stored if s == short)
-		group.sort(key=lambda e: (-short_stored(e), _order(e)))
+		group.sort(key=lambda e: (-short_stored(e), e.transponder.is_id is not None, _order(e)))
 		assigned = ns.assign([(e.position, e.transponder, e.onid, e.tsid) for e in group])
+		taken = set()
 		for e, (value, state) in zip(group, assigned):
 			e.namespace = value
-			if state == "same":
+			key = (value, e.tsid, e.onid)
+			if state == "same" or (key in taken and e.transponder.is_id is not None):
 				drop.add(id(e))
+			taken.add(key)
 	items[:] = [e for e in items if id(e) not in drop]
 	items.sort(key=lambda e: (e.delivery, e.group, _order(e)))
 
@@ -217,14 +254,15 @@ def _key(tp, s):
 	return (tp["namespace"], tp["tsid"], tp["onid"], s["sid"])
 
 
-def build(result, config, previous=None, today=None, remove_after_days=DEFAULT_REMOVE_AFTER_DAYS, deliveries=None):
+def build(result, config, previous=None, today=None, remove_after_days=DEFAULT_REMOVE_AFTER_DAYS, deliveries=None, streams=()):
 	"""-> {(delivery, group): services.json dict}. previous: {(delivery, group): services.json dict} of the previous run.
 	deliveries: the delivery systems this run decides (satellite in the command combine, cable or terrestrial in the
-	command networks); the previous groups of other delivery systems are left alone (None: all)."""
+	command networks); the previous groups of other delivery systems are left alone (None: all). streams: see
+	confirmed_streams()."""
 	today = (today or date.today()).isoformat()
 	previous = {k: v for k, v in (previous or {}).items() if deliveries is None or k[0] in deliveries}
 	current = defaultdict(list)
-	for e in entries(result, config):
+	for e in entries(result, config, streams):
 		tp = {"namespace": ns.text(e.namespace), "tsid": e.tsid, "onid": e.onid}
 		tp.update(transponder_record(e.delivery, e.position, e.transponder))
 		tp["services"] = e.services

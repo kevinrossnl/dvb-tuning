@@ -32,6 +32,9 @@ characters; control characters are removed. The generator computes the namespace
 "source_changed" (optional, schema_version 3): the day the source itself gives as the last change of the transponder,
 YYYY-MM-DD; it can be a change of a channel on it. Only for the reports: it is no "updated", so it has no weight in the vote.
 
+A line with the status "stream" (schema_version 4) has the channels of one stream of a multistream transponder when the source
+does not say which stream: with tsid, onid and services, without is_id. It only confirms channels (dvbgen/services.py).
+
 Lines that are not normal (optional, schema_version 2): "status", "note" and the fields that no list uses yet, see
 dvbgen/status.py. A feed holds everything its source gives; loads() and read() return only the normal lines unless
 statuses asks for more.
@@ -44,8 +47,9 @@ from .model import (DELIVERY_SYSTEMS, FEC, MODULATIONS, OPTIONAL, POL_LETTERS, P
 
 FORMAT = "dvb-tuning-satellite-feed"
 VERSION = 1
-SCHEMA_VERSION = 3  # the agreement about the optional header keys and fields below; see the top of this file
-FEATURES = frozenset({"services", "tsid", "onid", "updated", "source_fetched", "schema_version", "status", "source_changed"})
+SCHEMA_VERSION = 4  # the agreement about the optional header keys and fields below; see the top of this file
+STREAM_VERSION = 4  # the first version with status.STREAM: a reader of version 3 takes it from a newer version only
+FEATURES = frozenset({"services", "tsid", "onid", "updated", "source_fetched", "schema_version", "status", "source_changed", "stream"})
 STALE_DAYS = 14  # a source read longer ago is named in the report (the maintainers' upload is due)
 NAMES = {"fec": {v: k for k, v in FEC.items()}, "system": {v: k for k, v in SYSTEMS.items()},
 	"modulation": {v: k for k, v in MODULATIONS.items()}}
@@ -224,6 +228,17 @@ def _services(r, n):
 	return out
 
 
+def _stream_problem(r, version):
+	"""What is wrong with a line with the status "stream", or None."""
+	if version < STREAM_VERSION:
+		return f"status {status.STREAM!r} needs schema_version {STREAM_VERSION}"
+	if not r.get("services"):
+		return f"status {status.STREAM!r} needs services"
+	if "is_id" in r or "t2mi_plp_id" in r:
+		return f"status {status.STREAM!r} is for a line that does not name its stream"
+	return None
+
+
 def loads(text, name=None, statuses=status.LISTS):
 	"""Observations from feed text; name overrides the source name. Raises FeedError on anything unexpected, also in the
 	lines that are not returned. statuses: which lines (dvbgen/status.py): the normal ones, None for every line."""
@@ -240,7 +255,8 @@ def loads(text, name=None, statuses=status.LISTS):
 		raise FeedError("observations must be a list")
 	if len(items) > MAX_OBSERVATIONS:
 		raise FeedError(f"{len(items)} observations, more than {MAX_OBSERVATIONS}")
-	newer = (_header(data)["schema_version"] or 1) > SCHEMA_VERSION  # unknown fields of a newer version are ignored
+	version = _header(data)["schema_version"] or 1
+	newer = version > SCHEMA_VERSION  # unknown fields of a newer version are ignored
 	source = name or data.get("source")
 	if not isinstance(source, str) or not source:
 		raise FeedError("the feed has no source name")
@@ -254,7 +270,7 @@ def loads(text, name=None, statuses=status.LISTS):
 		extra = set(r) - ALLOWED
 		if extra and not newer:
 			raise FeedError(f"observation {n}: unknown {', '.join(sorted(extra))}")
-		wrong = status.problem(r, newer)
+		wrong = status.problem(r, newer) or (_stream_problem(r, version) if r.get("status") == status.STREAM else None)
 		if wrong:
 			raise FeedError(f"observation {n}: {wrong}")
 		if not isinstance(r["satellite"], str) or len(r["satellite"]) > 100:

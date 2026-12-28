@@ -24,14 +24,23 @@ Nothing it builds is committed to a branch. Standard library only; the reference
 - `meters/index.html` and one page per satellite meter (`meters/satlook.html`, `meters/satlink.html`): the text of the page in
   `docs/users/`, so change it there. Another meter: a line in `METERS` of `dvbgen/site.py`;
 - `how-to-use.html`: the plugin, the files by hand, the feeds and the data;
-- `feeds/all.atom` (every change), `feeds/satellites/<position>.atom` and `feeds/countries/<country>.atom` (cable and
-  terrestrial of one country): Atom 1.0, at most the newest 100 entries each.
+- `feeds/all.atom` (every change), `feeds/satellites/<position>.atom` and `feeds/countries/<country>.atom` (cable,
+  terrestrial and ATSC of one country): Atom 1.0, at most the newest 100 entries each.
 
 Never on it: service names (services only as a count), receiver accounts or boxes (receiver scans only as
 "receiver scans (n)"; the build stops when a receiver name turns up in a file, or three or more service names of at least two words, the SQLite file
 included) and reception cells of fewer than 3
 accounts. `tests/results/test_site.py` builds the site from a fixture and fails on a service name or a receiver name in any
 file.
+
+A contributor chooses the name of an account and a receiver, and it can be an ordinary word (`satellite`, `lyngsat`). So when a
+name is found, the site is made a second time in a temporary folder, from the same results with other names for the receivers and
+the services. The build only stops when a file has the name more often than that second site.
+
+A word of the texts, the guides or the lists is on both sites as often; a name that comes from a scan is not. So an
+ordinary word as a name does not stop the site, and is still found when it leaks. Two limits, both about the free texts of the data
+(why a line is not listed): a word that is only there does stop the site, and a leaked ordinary word is not found there. Where the
+data name a source, every name is checked.
 
 ## Where the data come from
 

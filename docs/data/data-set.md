@@ -37,10 +37,20 @@ python3 -m dvbgen explain --results results --history . --history-ref origin/his
 | table `change` | changed line, the newest first and at most 5000 per kind of list: `delivery`, `changed_at`, `place`, `name`, `status`, `mhz`, `line` |
 | table `info` | `format`, `generated` (the time of the run), `licence` |
 
-The first four views also have `sources`, `source_count`, `independent` (how many of them do not rest on each other; all receiver scans are
-one), `disputed` (fields the sources disagree on) and `kept` (1: no source lists it any more). `receivers` of a satellite line is `seen` or
-`not seen`, only at a position with a receiver scan. Not seen is no proof that it is off. `NULL` is "not known", as a missing field in the [JSON files](tuning-list.md). `channel` is the UHF channel of the
-8 MHz raster (474 MHz is 21), and for ATSC the television channel. VHF and other rasters have none, because countries number them differently.
+**The first four views also have:**
+
+| Column | What |
+|---|---|
+| `sources`, `source_count` | the sources of the line, and how many |
+| `independent` | how many of them do not rest on each other; all receiver scans are one |
+| `disputed` | the fields the sources disagree on |
+| `kept` | 1: no source lists it any more |
+
+- **`receivers`** of a satellite line is `seen` or `not seen`, only at a position with a receiver scan. Not seen is no proof that it is off.
+- **`channel`** is the UHF channel of the 8 MHz raster (474 MHz is 21), and for ATSC the television channel. VHF and other rasters have none, because
+  countries number them differently.
+- **`NULL`** is "not known", as a missing field in the [JSON files](tuning-list.md).
+
 The tables behind the views are not a contract. No services, no receiver names.
 
 ```sh

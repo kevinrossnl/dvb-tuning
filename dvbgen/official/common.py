@@ -14,6 +14,7 @@ import zipfile
 from collections import Counter
 from dataclasses import dataclass
 from html.parser import HTMLParser
+from urllib.parse import urljoin
 from xml.etree import ElementTree as ET
 
 from .. import deliveries, download
@@ -117,6 +118,17 @@ TRANSLIT = str.maketrans({"ß": "ss", "ẞ": "ss", "æ": "ae", "Æ": "ae", "ø":
 def ascii_text(text):
 	"""text in ASCII: the letters of TRANSLIT written out, then the accents taken off (NFKD), anything else dropped."""
 	return unicodedata.normalize("NFKD", str(text or "").translate(TRANSLIT)).encode("ascii", "ignore").decode()
+
+
+# Cyrillic -> Latin for the network key only (the name stays as the source writes it): the generator's keys are ASCII
+# and drop letters without an ASCII form, so a Cyrillic name would have no key of its own.
+CYRILLIC = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя", ["a", "b", "v", "g", "d", "e", "e", "zh", "z", "i", "y", "k", "l", "m",
+	"n", "o", "p", "r", "s", "t", "u", "f", "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya"]))
+
+
+def latin(text):
+	"""'Богатищево' -> 'bogatishchevo' (lower case; other letters unchanged)."""
+	return "".join(CYRILLIC.get(ch, ch) for ch in str(text).lower())
 
 
 def compact(text):
@@ -329,6 +341,7 @@ def file_name(url, kind):
 	"""The name a linked file of a source of several files gets: the last part of its path; a page address that ends
 	in "/" or has no extension of its own gets ".<kind>", so the parser finds it."""
 	base = url.split("?", 1)[0].split("#", 1)[0].rstrip("/").rsplit("/", 1)[-1]
+	base = re.sub(r"[^A-Za-z0-9._-]", "-", base)  # "F%C3%B6lz.pdf": the name of a file here has plain letters only
 	return base if base.endswith("." + kind) else f"{base}.{kind}"
 
 
@@ -371,6 +384,9 @@ class FeedSource:
 	pattern: str = None  # a link on the page url: the file is the first link that matches
 	multi: bool = False  # with pattern: every link that matches is a file of the source (all of them, or none)
 	files: tuple = ()  # with multi: (file name, URL) of files that are always part of the source (next to pattern, or alone)
+	# With multi: (page URL, pattern, prefix) of other pages that link one more file of the source each: the first link that
+	# matches, with prefix before what the pattern takes of it.
+	linked: tuple = ()
 	start_values: bool = False  # only start values for a network scan (a provider's scan instructions), not a full list
 	# Delivered by the maintainers (inputs/feeds/<folder>/<name>.json of this repository),
 	# never fetched by the workflow: a page GitHub Actions can not read or robots.txt refuses.
@@ -423,11 +439,9 @@ class FeedSource:
 		"""The path of the feed in the feeds folder and zip: cables/<name>.json or terrestrial/<name>.json."""
 		return f"{FOLDERS[self.delivery]}/{self.name}.json"
 
-	def _absolute(self, link):
-		if link.startswith("//"):  # another host, with the scheme of the page
-			link = "https:" + link
-		elif link.startswith("/"):
-			link = re.match(r"https://[^/]+", self.url).group(0) + link
+	def _absolute(self, link, page=None):
+		"""The address of a link on a page (without one: self.url)."""
+		link = urljoin(page or self.url, link.replace("&amp;", "&"))
 		if not link.startswith("https://"):
 			raise ValueError("the link to the file is not https")
 		return link
@@ -447,6 +461,14 @@ class FeedSource:
 		if len(links) > self.max_files:
 			raise ValueError(f"{len(links)} file links on the page, more than {self.max_files}")
 		return links
+
+	def linked_entry(self, page, pattern, prefix, page_html):
+		"""(file name, URL) of the file another page links (linked)."""
+		m = re.search(pattern, page_html)
+		if not m:
+			raise ValueError(f"no link to the file on {page}")
+		url = self._absolute(prefix + m.group(1), page)
+		return file_name(url, self.kind), url
 
 	def file_entries(self, page_html=None):
 		"""[(file name, URL)] of a source of several files (multi): the links of the page that match pattern (named

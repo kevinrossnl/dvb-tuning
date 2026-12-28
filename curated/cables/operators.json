@@ -11,11 +11,11 @@
 				"pages": [
 					{
 						"url": "https://www.ainet.at/download",
-						"content": "download centre with the cable TV frequency list (PDF)",
-						"terms": "not checked",
+						"content": "download centre with the cable TV frequency list: channel and frequency per programme, start frequency 474 MHz, symbol rate 6900, 256-QAM, network ID 1 (PDF, dated)",
+						"terms": "no terms of use stated (© AiNet); only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"checked": "2026-12-28"
 					}
 				]
 			},
@@ -47,11 +47,11 @@
 				"pages": [
 					{
 						"url": "https://www.hiway.at/programmlisten.html",
-						"content": "programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF)",
-						"terms": "not checked",
+						"content": "programme lists per network (Kapfenberg, Frohnleiten, Fölz, Vordernberg) with frequencies; Kapfenberg and Frohnleiten: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF)",
+						"terms": "the imprint calls the content free to use (\"frei nutzbar\"), without a licence; only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"checked": "2026-12-28"
 					}
 				],
 				"note": "the cable network of Stadtwerke Kapfenberg"
@@ -79,12 +79,13 @@
 				"key": "AT-karrernet",
 				"pages": [
 					{
-						"url": "https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf",
-						"content": "digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated)",
-						"terms": "not checked",
+						"url": "https://www.karrernet.at/service/downloadmenue/kabel-tv",
+						"content": "digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF \"Digitalkabelfernsehkanäle\", version January 2025)",
+						"terms": "the imprint asks for written consent before the texts and works are reused; only facts are taken",
 						"access": "ok",
-						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"reachable_from_actions": "no",
+						"checked": "2026-12-28",
+						"note": "robots.txt answers with an error page (HTTP 404/500) instead of rules"
 					}
 				]
 			},
@@ -427,7 +428,15 @@
 						"terms": "no terms of use on the site (© Quickline); only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-23"
+						"checked": "2026-12-28"
+					},
+					{
+						"url": "https://www.quickline.ch/hilfe/tv/tv-ohne-box",
+						"content": "television without a box, with the parameters of 23 partner networks: start frequency, symbol rate 6900, 256-QAM and network ID (PDF, March 2022)",
+						"terms": "no terms of use on the site (© Quickline); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
 					}
 				],
 				"note": "Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon"

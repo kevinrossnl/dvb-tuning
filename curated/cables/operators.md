@@ -8,7 +8,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Country | Providers | Last checked |
 |---|---|---|
-| [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑23 |
+| [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑28 |
 | [Belgium](#belgium) | Telenet; VOO | 2026‑12‑26 |
 | [Bosnia and Herzegovina](#bosnia-and-herzegovina) | Supernova | 2026‑12‑14 |
 | [Brazil](#brazil) | Claro | 2026‑12‑14 |
@@ -38,7 +38,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Slovenia](#slovenia) | Telemach | 2026‑12‑26 |
 | [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑14 |
 | [Sweden](#sweden) | Köpings Kabel-TV | 2026‑12‑23 |
-| [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑23 |
+| [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑28 |
 | [Ukraine](#ukraine) | Briz; Maxnet | 2026‑12‑23 |
 | [United Kingdom](#united-kingdom) | Virgin Media | 2026‑12‑14 |
 | [Vietnam](#vietnam) | SCTV | 2026‑12‑14 |
@@ -48,11 +48,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
-| AiNet | [www.ainet.at](https://www.ainet.at/download) | ok | unknown | 2026‑12‑14 |
+| AiNet | [www.ainet.at](https://www.ainet.at/download) | ok | unknown | 2026‑12‑28 |
 | Cable-Net Imst | [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/) | script page | unknown | not yet |
-| HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑14 |
+| HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑28 |
 | kabelplus | [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf) | ok | unknown | 2026‑12‑23 |
-| KarrerNet | [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf) | ok | unknown | 2026‑12‑14 |
+| KarrerNet | [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv) | ok | no | 2026‑12‑28 |
 | Kaufmann Kabel-TV | [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf) | ok | unknown | 2026‑12‑14 |
 | KufNet | [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/) | ok | unknown | 2026‑12‑23 |
 | LIWEST | [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung) | ok | unknown | 2026‑12‑23 |
@@ -62,11 +62,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Salzburg AG | [www.salzburg-ag.at](https://www.salzburg-ag.at/internet-tv-telefon/fuer-privat/tv/senderliste.html) | ok | unknown | 2026‑12‑23 |
 | Stadtwerke Judenburg | [stadtwerke.co.at](https://stadtwerke.co.at/tv-internet/) | ok | unknown | 2026‑12‑14 |
 
-- **AiNet**: [www.ainet.at](https://www.ainet.at/download): download centre with the cable TV frequency list (PDF). Terms: not checked. Key: `AT-ainet`, also `AT-ainettelekommunikationsnetzwerk`.
+- **AiNet**: [www.ainet.at](https://www.ainet.at/download): download centre with the cable TV frequency list: channel and frequency per programme, start frequency 474 MHz, symbol rate 6900, 256-QAM, network ID 1 (PDF, dated). Terms: no terms of use stated (© AiNet); only facts are taken. Key: `AT-ainet`, also `AT-ainettelekommunikationsnetzwerk`.
 - **Cable-Net Imst**: Stadtwerke Imst. [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/): downloads with the cable TV programme list (PDF). Terms: not checked. Note: a script answers with a cookie page only; read by hand. Key: `AT-cablenetimst`, also `AT-cni`.
-- **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: not checked. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
+- **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, Fölz, Vordernberg) with frequencies; Kapfenberg and Frohnleiten: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: the imprint calls the content free to use ("frei nutzbar"), without a licence; only facts are taken. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
 - **kabelplus**: Kabelsignal AG became kabelplus. [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf): digital programme list with frequency per channel; 256-QAM, symbol rate 6900, network ID 222 (PDF, dated). Terms: no licence stated (© kabelplus GmbH); only facts are taken. Key: `AT-kabelplus`, also `AT-kabelsignal`.
-- **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated). Terms: not checked. Key: `AT-karrernet`.
+- **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF "Digitalkabelfernsehkanäle", version January 2025). Terms: the imprint asks for written consent before the texts and works are reused; only facts are taken. Note: robots.txt answers with an error page (HTTP 404/500) instead of rules. Key: `AT-karrernet`.
 - **Kaufmann Kabel-TV**: KTV Krems. [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf): programme list (PDF; images, frequencies not readable as text). Terms: not checked. Key: `AT-kaufmannkabeltv`, also `AT-ktvkrems`.
 - **KufNet**: [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/): start frequency 402 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: no licence stated (© Stadtwerke Kufstein); only facts are taken. Key: `AT-kufnet`.
 - **LIWEST**: [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung): scan settings: home channel 530 MHz, network ID 222, no symbol rate or modulation. Terms: not checked. Key: `AT-liwest`.
@@ -397,14 +397,15 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | GGA Pratteln | [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/) | ok | unknown | 2026‑12‑14 |
 | interGGA | [intergga.ch](https://intergga.ch/hilfe-support/downloads) | ok | unknown | 2026‑12‑14 |
 | Leucom | [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/) | ok | unknown | 2026‑12‑23 |
-| Quickline | [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten) | ok | unknown | 2026‑12‑23 |
+| Quickline | [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten) | ok | unknown | 2026‑12‑28 |
+| Quickline | [www.quickline.ch](https://www.quickline.ch/hilfe/tv/tv-ohne-box) | ok | unknown | 2026‑12‑28 |
 | Rega Sense | [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels) | ok | unknown | 2026‑12‑14 |
 
 - **breitband.ch**: [www.breitband.ch](https://www.breitband.ch/sendersuchlauf): start frequency 266 MHz, symbol rate 6900, 256-QAM, network ID 186. Terms: no licence stated (© ImproWare AG (breitband.ch)); only facts are taken. Key: `CH-breitband`.
 - **GGA Pratteln**: [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/sendersuchlauf/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 266 MHz. Terms: no passing on of data without consent (imprint). [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/tv-anschluss-einrichten/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 306 MHz, end frequency 842 MHz (HTML). Terms: not checked. Note: the channel search page gives 266-650 MHz, this page 306-842 MHz. [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/): channel list with frequency (MHz) per channel. Terms: not checked. Key: `CH-ggapratteln`.
 - **interGGA**: a Quickline partner. [intergga.ch](https://intergga.ch/hilfe-support/downloads): downloads with the digital TV channel list (PDF, dated); the frequency list is on the Quickline page (feed ch-quickline). Terms: not checked. Key: `CH-intergga`.
 - **Leucom**: [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/): scan settings for the Stafag area and for Eschlikon: start frequency, network ID, symbol rate, 64-QAM. Terms: no copying of files without written consent (imprint); only facts are taken. Key: `CH-leucom`, also `CH-leucomeschlikon`, `CH-leucomstafag`.
-- **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
+- **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. [www.quickline.ch](https://www.quickline.ch/hilfe/tv/tv-ohne-box): television without a box, with the parameters of 23 partner networks: start frequency, symbol rate 6900, 256-QAM and network ID (PDF, March 2022). Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
 - **Rega Sense**: sold as senseLAN. [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels): channel list with frequency per channel; scan: 290 MHz, network ID 1, symbol rate 6900, 256-QAM. Terms: not checked. Key: `CH-regasense`.
 
 ## Ukraine

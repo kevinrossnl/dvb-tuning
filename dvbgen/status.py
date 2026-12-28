@@ -30,7 +30,9 @@ STATUSES = {
 	"implausible": "values that can not be right, or that differ from the signal on the air",
 	"unsupported": "a system or modulation satellites.xml has no value for; the line has the nearest one, extra the real one",
 	"unlisted": "the source shows it, but leaves it out of the list it publishes",
+	"stream": "the channels of one stream of a multistream transponder; the source does not say which stream",
 }
+STREAM = "stream"  # satellite only: the transponder has a normal line too, this one confirms channels (dvbgen/services.py)
 NEWER = ("planned",)  # the statuses the first version with a status did not have (network_feed.PLANNED_VERSION)
 LISTS = (NORMAL,)  # what the lists are made from
 TEXT = ("rolloff", "pilot", "beam")

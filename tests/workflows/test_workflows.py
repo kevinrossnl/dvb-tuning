@@ -520,17 +520,6 @@ def test_the_generator_check_gets_the_official_feeds_and_the_state_of_the_result
 	assert 'sources.py unpack "$FEEDS" "$W/open/network-feeds" --maintainers inputs/feeds' in script
 
 
-def test_a_merge_refused_because_main_moved_is_tried_again():
-	"""A merge refused with "Base branch was modified" / HTTP 405 is tried again up to 3 times with a growing
-	wait; only a real conflict (mergeable_state "dirty") sets the output for the comment to the contributor."""
-	merge = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "receiver-uploads.yml").read_text())["jobs"]["merge"]
-	run = next(s for s in merge["steps"] if s.get("id") == "merge")["run"]
-	assert "until base_is_main && gh pr merge" in run and "base branch was modified|HTTP 405" in run
-	assert '[ "$tries" -gt 3 ]' in run and "sleep $((tries * 20))" in run
-	assert '--jq .mergeable_state)" = dirty' in run and 'echo "conflict=true" >> "$GITHUB_OUTPUT"' in run
-	assert merge["timeout-minutes"] * 60 >= 120 + 300  # 20 + 40 + 60 s of retries; it does not wait for the tests
-
-
 def requirement_names(name):
 	"""The pinned requirements of a requirements file: every entry has an exact version and at least one hash."""
 	text = (Path(__file__).resolve().parents[2] / name).read_text()

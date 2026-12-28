@@ -36,7 +36,7 @@ All on the first line:
 | `source` | the short name |
 | `generated` | the day the feed was written |
 | `source_fetched` | optional: when the source was read, in UTC. The report warns after 14 days (`STALE_DAYS`) |
-| `schema_version` | optional: the version of the optional fields; the newest is `SCHEMA_VERSION` in `dvbgen/feed.py` (3) |
+| `schema_version` | optional: the version of the optional fields; the newest is `SCHEMA_VERSION` in `dvbgen/feed.py` (4) |
 | `weight_hint` | information only; the weight is set in `scripts/results/compare.sh` |
 
 A feed with a newer `schema_version` is still read; fields the reader does not know are ignored.
@@ -91,8 +91,12 @@ terrestrial feeds (5 for `planned`).
 | `implausible` | values that can not be right, or that differ from the signal on the air |
 | `unsupported` | a system or modulation `satellites.xml` has no value for; the line has the nearest one, `extra` the real one |
 | `unlisted` | the source shows it, but leaves it out of the list it publishes |
+| `stream` | the channels of one stream of a multistream transponder, when the source does not say which stream. Only in satellite feeds, from `schema_version` 4 |
 
 A line with a status the reader does not know stays out of the lists.
+
+A `stream` line has `tsid`, `onid` and `services`, and no `is_id`: one line per TSID and ONID. The transponder has its normal line too.
+It only confirms channels: [Channels on multistream transponders](../data/services.md#channels-on-multistream-transponders).
 
 Other optional fields, not used by a list yet: `rolloff`, `pilot`, `beam`, `first_seen`, `last_seen`, and `extra` for what else the
 source knows.

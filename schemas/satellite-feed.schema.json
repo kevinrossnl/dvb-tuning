@@ -19,7 +19,7 @@
 			"pattern": "^\\d{4}-\\d{2}-\\d{2}(T[\\d:.]+(Z|[+-]\\d{2}:\\d{2}))?$"
 		},
 		"weight_hint": {"type": "number", "exclusiveMinimum": 0, "description": "The weight the source has in the vote."},
-		"schema_version": {"enum": [1, 2, 3], "description": "The version of the optional fields."},
+		"schema_version": {"enum": [1, 2, 3, 4], "description": "The version of the optional fields."},
 		"observations": {
 			"type": "array",
 			"description": "The transponders, one per line.",
@@ -70,8 +70,8 @@
 						"maxItems": 2000
 					},
 					"status": {
-						"enum": ["normal", "test", "data", "feed", "analogue", "regional", "inactive", "planned", "implausible", "unsupported", "unlisted"],
-						"description": "What the line is; left out for a normal one. Only normal lines are in the lists. normal: in use; test: a test signal; data: data only, no television or radio for the public; feed: temporary use (news and sports links); analogue: analogue television; regional: a local or regional multiplex of another broadcaster than the source describes; inactive: not on the air, stopped, or not licensed; planned: still to come: planned, but not assigned or not built yet; implausible: values that can not be right, or that differ from the signal on the air; unsupported: a system or modulation satellites.xml has no value for; the line has the nearest one, extra the real one; unlisted: the source shows it, but leaves it out of the list it publishes."
+						"enum": ["normal", "test", "data", "feed", "analogue", "regional", "inactive", "planned", "implausible", "unsupported", "unlisted", "stream"],
+						"description": "What the line is; left out for a normal one. Only normal lines are in the lists. normal: in use; test: a test signal; data: data only, no television or radio for the public; feed: temporary use (news and sports links); analogue: analogue television; regional: a local or regional multiplex of another broadcaster than the source describes; inactive: not on the air, stopped, or not licensed; planned: still to come: planned, but not assigned or not built yet; implausible: values that can not be right, or that differ from the signal on the air; unsupported: a system or modulation satellites.xml has no value for; the line has the nearest one, extra the real one; unlisted: the source shows it, but leaves it out of the list it publishes; stream: the channels of one stream of a multistream transponder; the source does not say which stream (satellite only)."
 					},
 					"note": {"type": "string", "minLength": 1, "description": "Why it has that status, in our own words.", "maxLength": 200},
 					"rolloff": {"type": "string", "minLength": 1, "description": "The roll-off as the source gives it.", "maxLength": 100},

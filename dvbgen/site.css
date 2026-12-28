@@ -29,7 +29,7 @@ ul.changes { padding-left: 1.1rem; }
 ul.changes time { color: var(--ink-2); font-size: .875rem; margin-right: .4rem; }
 figure { margin: 1.5rem 0; background: var(--surface); border: 1px solid var(--rule); padding: .75rem; }
 figcaption { font-weight: 600; margin-bottom: .25rem; }
-figure svg { width: 100%; height: auto; display: block; }
+figure svg { width: 100%; min-width: 34rem; height: auto; display: block; } /* on a phone the chart scrolls: smaller, its text can not be read */
 .empty, .legend { color: var(--ink-2); font-size: .9rem; }
 .key { display: inline-block; width: .8rem; height: .8rem; border-radius: 2px; margin: 0 .3rem 0 .8rem; vertical-align: -1px; }
 .key.s1 { background: var(--s1); } .key.s2 { background: var(--s2); } .key.s3 { background: var(--s3); }

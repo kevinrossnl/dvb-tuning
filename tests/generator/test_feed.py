@@ -147,10 +147,10 @@ def test_the_header_carries_source_fetched_and_schema_version():
 		schema_version=feed.SCHEMA_VERSION)
 	first = text.split("\n", 1)[0]
 	assert first == ('{"format": "dvb-tuning-satellite-feed", "version": 1, "source": "lyngsat", "generated": "2026-12-14", '
-		'"source_fetched": "2026-12-13T13:41:19Z", "schema_version": 3, "weight_hint": 1.5,')
+		'"source_fetched": "2026-12-13T13:41:19Z", "schema_version": 4, "weight_hint": 1.5,')
 	meta = feed.meta(text)
 	assert meta == {"source": "lyngsat", "generated": "2026-12-14", "source_fetched": "2026-12-13T13:41:19Z",
-		"schema_version": 3}
+		"schema_version": 4}
 	(o,) = feed.loads(text)
 	assert (o.tsid, o.onid) == (1011, 1) and o.services[0].name == "Das Erste HD"  # services: an optional field
 	assert feed.meta(feed.dumps([], "kingofsat", "2026-12-14")) == {"source": "kingofsat", "generated": "2026-12-14",

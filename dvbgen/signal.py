@@ -32,6 +32,7 @@ from collections import defaultdict
 from dataclasses import dataclass, field
 
 from . import tuners
+from .checks import position_label
 from .model import POL_LETTERS, band
 
 # The sizes the plugin offers (the value stored in the description) and the size in cm used to compare dishes.
@@ -373,7 +374,6 @@ def reception(clusters, config, generated):
 
 def reception_markdown(data):
 	"""The short satellites-reception.md next to the file."""
-	from .report_pages import position_name
 	cells = data["cells"]
 	lines = ["# Reception per country and dish size", "",
 		"Made from the signal values of receiver scans (docs/how-it-works/signal-values.md, \"Signal values\"): per transponder of "
@@ -388,7 +388,7 @@ def reception_markdown(data):
 	for cell in cells:
 		key = (cell["country"], cell["dish"])
 		per[key][0] += 1
-		per[key][1].add((cell["position"], position_name(cell["position"], cell["frequency"] * 1000)))
+		per[key][1].add((cell["position"], position_label(cell["position"], band(cell["frequency"] * 1000))))
 	lines += ["| Country | Dish | Transponders | Positions |", "|---|---|---|---|"]
 	for (country, dish_band), (count, positions) in sorted(per.items()):
 		shown = ", ".join(name for _, name in sorted(positions))

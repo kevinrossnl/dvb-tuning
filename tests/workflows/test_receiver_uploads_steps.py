@@ -163,6 +163,32 @@ def test_a_merge_without_a_checked_name_or_base_is_refused(work):
 	assert not (work / "merged").exists() and "pr merge" not in calls(work)
 
 
+MOVED = ("Base branch was modified. Review and try the merge again.", "failed to merge: HTTP 405")
+
+
+@pytest.mark.parametrize("refusal, times, merged, waits", [
+	(MOVED[0], 1, True, ["20"]), (MOVED[1], 3, True, ["20", "40", "60"]), (MOVED[0], 4, False, ["20", "40", "60"]),
+	("Resource not accessible", 1, False, [])], ids=["once", "three times", "four times", "another reason"])
+def test_a_merge_refused_because_main_moved_is_tried_again(work, refusal, times, merged, waits):
+	"""Merges at the same moment: GitHub refuses one although nothing conflicts. A few more tries with a growing wait, and no
+	word to the contributor, who can not do anything about it. Any other refusal is final."""
+	gh = work / "bin" / "gh"
+	gh.rename(work / "bin" / "gh-that-merges")
+	script(gh, f"""#!/bin/sh
+if [ "$1 $2" = "pr merge" ]; then
+	echo x >> refused
+	[ "$(wc -l < refused)" -gt {times} ] || {{ echo "{refusal}" >&2; exit 1; }}
+fi
+exec gh-that-merges "$@"
+""")
+	script(work / "bin" / "sleep", '#!/bin/sh\necho "$1" >> waits\n')
+	r = merge(work)
+	assert ((work / "merged").exists(), r.returncode == 0) == (merged, merged), r.stdout + r.stderr
+	assert ((work / "waits").read_text().split() if (work / "waits").exists() else []) == waits
+	assert "conflict" not in outputs(work)
+	assert job(WORKFLOW, "merge")["timeout-minutes"] * 60 >= 120 + 300  # the waits and the tries fit in the job
+
+
 def test_a_conflict_is_told_once(work):
 	r = merge(work, head_now="def", state="dirty")
 	assert r.returncode != 0 and outputs(work) == {"conflict": "true"}

@@ -22,13 +22,8 @@ and local multiplexes of other operators are not on these pages): FEED.complete 
 import re
 from urllib.parse import urlsplit
 
-from ..common import any_values, left_out, MB, SYSTEM_DVB_T2, TERRESTRIAL, FeedSource, terrestrial_values
+from ..common import any_values, latin, left_out, MB, SYSTEM_DVB_T2, TERRESTRIAL, FeedSource, terrestrial_values
 from ..network_feed import Line, clean_name
-
-# Cyrillic -> Latin for the network key only (the name stays as the source writes it): the generator's keys are ASCII
-# and drop letters without an ASCII form, so a Cyrillic name would have no key of its own.
-_LATIN = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя", ["a", "b", "v", "g", "d", "e", "e", "zh", "z", "i", "y", "k", "l", "m",
-	"n", "o", "p", "r", "s", "t", "u", "f", "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya"]))
 
 COUNTRY = "RU"
 PAGE = "https://moscow.rtrs.ru/tv/efirnoe-televeshchanie/"
@@ -84,11 +79,6 @@ def cell_frequency(text):
 		return None, None
 	mhz = round(float(m.group(2).replace(",", "."))) if m.group(2) else None
 	return int(m.group(1)), mhz
-
-
-def latin(text):
-	"""'Богатищево' -> 'bogatishchevo' (lower case; other letters unchanged)."""
-	return "".join(_LATIN.get(ch, ch) for ch in str(text).lower())
 
 
 def site_line(name, values, area):

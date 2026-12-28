@@ -22,6 +22,7 @@ from dataclasses import dataclass
 from . import report_pages
 from .checks import PAGE_COLUMNS
 from .deliveries import by_file, unknown
+from .line_text import full_line
 from .markdown_text import escape as esc
 from .model import (ATSC, CABLE, FEC, FREQUENCY_LIMITS, MODULATIONS, POL_LETTERS, POLARIZATIONS, SATELLITE, SYMBOL_RATE_LIMITS,
 	SYSTEMS, TERRESTRIAL, stream_out_of_range, within)
@@ -105,7 +106,6 @@ def bandwidth_khz(tp):
 
 def satellites(sats):
 	"""[Finding] of satellites.xml (a list of model.Satellite)."""
-	from .report import full_line  # dvbgen.report reads combine; only needed here
 	out = []
 	for sat in sats:
 		groups = defaultdict(list)

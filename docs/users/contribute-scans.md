@@ -41,7 +41,7 @@ RED, **Cancel**, leaves contributing off. Without a link to GitHub it also stays
 To use your own token at step 3, press BLUE, **Token via phone**. Or press YELLOW, **Token on the TV**, and type it with
 the number keys or a USB keyboard. The TV shows only dots.
 
-![The token on the TV: only dots](images/token-on-tv.png)
+![The screen for the token on the TV, still empty](images/token-on-tv.png)
 
 ## When it is on
 

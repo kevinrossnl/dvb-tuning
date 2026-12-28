@@ -1,12 +1,16 @@
 """The position gate (dvbgen/gate.py): backing by active objects, ITU filings and approved positions, alignment of new
 positions and holding back new positions without backing in combine."""
 import json
+import shutil
 from pathlib import Path
 
-from dvbgen import gate, report
+import pytest
+
+from dvbgen import feed, gate, positions, report
 from dvbgen.__main__ import main
 from dvbgen.combine import Config, combine
-from dvbgen.model import Observation, Transponder
+from dvbgen.formats import satxml
+from dvbgen.model import Observation, Satellite, Transponder
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "tests" / "data" / "positions"
@@ -149,7 +153,33 @@ def test_combine_command_with_gate(tmp_path):
 	assert "Position gate: off" in rep.read_text() and 'position="450"' in out.read_text()
 
 
-def test_compare_script_aligns_to_the_previous_output_and_uses_the_gate():
-	text = (ROOT / "scripts" / "results" / "compare.sh").read_text()
-	assert text.count("--align-to") == 1 and '--align-to file:"$S/previous.xml"' in text
-	assert "--celestrak" in text and "--approved curated/satellites/positions-allowlist.json" in text
+@pytest.mark.parametrize("kind", ["downloaded", "derived"])
+def test_the_results_run_uses_the_gate_and_keeps_the_positions_of_the_previous_output(tmp_path, kind):
+	"""scripts/results/compare.sh with the position lists as they were downloaded, and with only the derived lists of the cache
+	branch: a new position without an object, a filing or an approval is held back, and one of the previous output stays."""
+	from test_compare import run, workdir
+	from test_raw_caches import ITU_ROWS
+	from test_positions import write_xlsx
+	work = workdir(tmp_path)
+	# 19.2E: an object; 5.0W: only a filing; 45.0E: approved; 30.0W: in the previous output; 60.0E: nothing.
+	# 19.3E: a tenth next to the position of the previous output
+	lines = [o("lyngsat", p) for p in (193, -50, 450, -300, 600)]
+	feed.write(str(work / "inputs" / "feeds" / "lyngsat.json"), lines, "lyngsat", "2026-12-12")
+	(work / "open" / "previous.xml").write_text(satxml.format([Satellite(l.position, l.satellite, 1, [l.transponder]) for l in
+		(o("x", -300), o("x", 192))]))
+	approved = work / "curated" / "satellites" / "positions-allowlist.json"
+	approved.parent.mkdir(parents=True)
+	approved.write_text(json.dumps({"about": "", "positions": [{"position": 45.0, "approved": "2026-12-01", "note": "test"}]}))
+	folder = work / "open" / "positions"
+	folder.mkdir()
+	write_xlsx(tmp_path / "itu.xlsx", ITU_ROWS)
+	if kind == "downloaded":
+		shutil.copy(DATA / "celestrak-geo.json", folder)
+		shutil.copy(tmp_path / "itu.xlsx", folder)
+	else:
+		reference = positions.derive_reference(str(tmp_path / "itu.xlsx"), str(DATA / "celestrak-geo.json"), {})
+		(folder / "geo-objects.json").write_text(json.dumps(reference["celestrak"]))
+		(folder / "itu-filings.json").write_text(json.dumps(reference["itu"]))
+	report = run(work)
+	assert "Position gate: on" in report
+	assert sorted(s.position for s in satxml.read(str(work / "out" / "satellites.xml"))) == [-300, -50, 192, 450]

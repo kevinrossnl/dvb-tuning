@@ -1,0 +1,17 @@
+ Stand: September 2026
+NR.   Programm              Kanal Freq/MHz   NR.   Programm              Kanal Freq/MHz
+1     ORF1 HD                 C21   474      48    ANIXE HD                C35   586
+5     ATV HD                  C23   490      52    ORF Sport+ HD           C38   522
+24    PULS 24 HD              C27   586      71    HSE Extra HD            C38   610
+25    ORF III HD              C27   522      72    HSE Trend SD            C37   602
+31    ZDFinfo HD              C29   538      78    HITRADIO OE3            C35   610
+95    CNBC HD                  C42   642      div.     Sky Transponder 95        C58      770
+108   RTS Svet HD              C44   658                Zum Einstellen Ihres TV-Gerätes:
+113   TVR International HB     C45   666                    Technische Parameter:
+114   *                        C46   674                      Symbolrate: 6900
+116   DUNA HD (Europa)         C46   674                         Netzwerk ID: 1
+117   M2 HD (Europa)           C46   674                    Startfrequenz: 474 MHz
+115   TVE Internacional        C46   674                     Modulation: 256 QAM
+Ab 500 Radioprogramme         C50    706
+                                                                                 Kinowelt TV               S37                  434
+          TELE 5 HD                          C56         754                     auto motor und sport channelS39                450

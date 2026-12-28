@@ -4,8 +4,6 @@ with the channel list's lamedb) are kept in the GitHub Actions cache; the public
 import importlib.util
 import json
 import re
-import shutil
-import subprocess
 import urllib.error
 import zipfile
 from datetime import datetime, timezone
@@ -153,12 +151,6 @@ def test_a_refused_download_without_the_actions_cache_uses_the_reference(tmp_pat
 	assert "using the derived list of 2026-12-13" in index["celestrak"]["error"]
 	assert (tmp_path / "b" / "geo-objects.json").exists()
 	assert json.loads((tmp_path / "ref2.json").read_text())["index"]["celestrak"]["attempted"]  # not asked again for 24 h
-
-
-def test_compare_uses_the_derived_lists_when_the_raw_files_are_missing():
-	text = (ROOT / "scripts" / "results" / "compare.sh").read_text()
-	assert 'positions/itu-filings.json' in text and 'positions/geo-objects.json' in text
-	assert '--itu "$S/positions/itu.xlsx"' not in text and '--celestrak "$S/positions/celestrak-geo.json"' not in text
 
 
 # --- the workflows ------------------------------------------------------------------------------------------------

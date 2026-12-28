@@ -11,7 +11,8 @@ lines, so that the data can be searched and nobody has to guess why a transponde
 
 One line per transponder, as the feed has it, sorted by source; the values of a satellite line as in the satellite feeds,
 those of cable and terrestrial as in theirs. It holds only the lines a feed gives with a status: a transponder that the vote
-leaves out is on the page of its position or country, not here. Nothing reads this file to make a list.
+leaves out is on the page of its position or country, not here. A line with the status "stream" is not here either: its
+transponder has a normal line, and its channels are used (dvbgen/services.py). Nothing reads this file to make a list.
 
 	python3 -m dvbgen.left_out OUT    scripts/results/compare.sh, when the lists are finished and every other row is added
 
@@ -26,6 +27,7 @@ import sys
 from collections import Counter, defaultdict
 
 from . import deliveries, feed, report_pages, status
+from .line_text import full_line
 from .model import FEC, MODULATIONS, POL_LETTERS, SATELLITE, SYSTEMS, Transponder, band, normalize_pls
 
 NAME = "left-out.json"
@@ -43,7 +45,7 @@ def collect(satellite_feeds, network_feeds=None, out=print):
 		except (OSError, ValueError) as e:
 			out(f"{os.path.basename(path)}: not readable ({type(e).__name__})")
 			continue
-		lines += [{"source": o.source, "delivery": SATELLITE, **feed.record(o)} for o in found if o.status]
+		lines += [{"source": o.source, "delivery": SATELLITE, **feed.record(o)} for o in found if o.status not in (None, status.STREAM)]
 	for _, header, found in feeds.read_folder(network_feeds, out=out, statuses=other):
 		lines += [{"source": header.get("source"), **network_feed.record(line)} for line in found]
 	return lines
@@ -54,7 +56,7 @@ def dumps(lines):
 	count = {}
 	for line in lines:
 		count.setdefault(line["source"], Counter())[line["status"]] += 1
-	head = {"format": 1, "statuses": {k: v for k, v in status.STATUSES.items() if k != status.NORMAL},
+	head = {"format": 1, "statuses": {k: v for k, v in status.STATUSES.items() if k not in (status.NORMAL, status.STREAM)},
 		"count": {source: dict(sorted(c.items())) for source, c in sorted(count.items())}}
 	rows = [json.dumps(line, ensure_ascii=False) for line in sorted(lines, key=lambda line: line["source"])]
 	return json.dumps(head, ensure_ascii=False)[:-1] + ',\n "lines": [\n' + ",\n".join("  " + r for r in rows) + ("\n" if rows else "") + " ]}\n"
@@ -120,7 +122,6 @@ def transponder(line):
 def satellite_rows(lines, satellites, shown):
 	"""[(code of the page, row, status)] of the satellite lines. satellites: the finished list; shown: [(position, Transponder)] with a
 	row in "Not in the list" already. A position the list writes a little differently is the one of the list."""
-	from . import report
 	from .retention import distance
 	there, places = defaultdict(list), defaultdict(set)  # position -> its transponders; band -> the positions
 	for position, tp in [(s.position, t) for s in satellites for t in s.transponders] + list(shown):
@@ -138,7 +139,7 @@ def satellite_rows(lines, satellites, shown):
 	out = []
 	for position, tp, found in sorted(_merge(rows, same), key=lambda e: (e[0], e[1].frequency, e[1].polarization)):
 		why, sources = _cells(found)
-		out.append((report_pages.satellite_code(position, tp.frequency), (report_pages.position_name(position, tp.frequency), report.full_line(tp),
+		out.append((report_pages.satellite_code(position, tp.frequency), (report_pages.position_name(position, tp.frequency), full_line(tp),
 			why, sources), found[0]["status"]))
 	return out
 
