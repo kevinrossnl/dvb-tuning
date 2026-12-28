@@ -499,7 +499,7 @@ class TestLogic(unittest.TestCase):
 		with open(SCRIPT) as f:
 			text = f.read()
 		self.assertIn('CRON_MARK="channel-lists-update.sh"', text)
-		self.assertIn('job="$1 $2 * * $3 $self $opts # $CRON_MARK"', text)
+		self.assertIn('job="$1 $2 * * $3 $(cron_command "$self") $opts # $CRON_MARK"', text)
 		self.assertIn('log "%s: $RESTART"' % logic.RESTART_LINE, text)
 		accepted = re.search(r"\t(update\|[a-z|]+)\) ;;", text).group(1).split("|")
 		for command in logic.COMMANDS:

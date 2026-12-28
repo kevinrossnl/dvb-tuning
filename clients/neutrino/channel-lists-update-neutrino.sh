@@ -920,7 +920,7 @@ cmd_cron() {
 	# shellcheck disable=SC2086 # three numbers, split on purpose
 	set -- $moment
 	case "$1:$2:$3" in *[!0-9:]*|::*|*::*|:*) set -- 17 4 0 ;; esac
-	job="$1 $2 * * $3 $self -q # $CRON_MARK"
+	job="$1 $2 * * $3 $(cron_command "$self") -q # $CRON_MARK"
 	{ printf '%s\n' "$current" | grep -v '^$'; echo "$job"; } | crontab_write || exit 1  # crontab_write runs in the subshell of the pipe: its fail ends only that
 	log "weekly job installed: $job (busybox crond must run for it)"
 }

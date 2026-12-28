@@ -1332,3 +1332,19 @@ def test_the_lua_plugin_offers_the_proposal(tmp_path):
 		'for _, i in ipairs(menus[#menus].items) do if i.id then print(i.action .. "|" .. i.id) end end')
 	assert "set_country|auto" in out and "set_country|nl" in out
 	assert "args: -R zapit-bg -o terrestrial -c auto update" in out and "terrestrial.xml of nl installed." in out
+
+
+def test_the_weekly_job_of_a_script_that_is_not_executable_runs_it_with_sh(box, tmp_path):
+	"""The menu starts the script with sh, so it works without chmod 755; cron could not run it."""
+	folder = tmp_path / "plugins"
+	folder.mkdir()
+	script = shutil.copy(SCRIPT, folder / "channel-lists-update-neutrino.sh")
+	shutil.copy(LIB, folder / "lists-common.sh")
+	os.chmod(script, 0o644)
+	store = tmp_path / "crontab.txt"
+	store.write_text("")
+	fake(box, "crontab", f'if [ "$1" = -l ]; then cat "{store}"; else cat > "{store}"; fi\n')
+	r = subprocess.run(shell_cmd(box["shell"]) + [str(script), "cron"], capture_output=True, text=True,
+		env=env_of(box, SATUPD_CRONTAB=box["bin"] / "crontab"))
+	assert r.returncode == 0, r.stdout + r.stderr
+	assert f" /bin/sh {script} -q # channel-lists-update-neutrino.sh" in store.read_text(), store.read_text()

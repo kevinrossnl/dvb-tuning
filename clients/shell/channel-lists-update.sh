@@ -1105,7 +1105,7 @@ if [ "$CMD" = cron ] || [ "$CMD" = uncron ]; then
 	[ -n "$OPT_X" ] && opts="$opts -e"
 	[ "$INSECURE" = 1 ] && opts="$opts -k"
 	[ "$FORCE" = 1 ] && log "note: -f is not put in the cron job (a large change waits for a run by hand)"
-	job="$1 $2 * * $3 $self $opts # $CRON_MARK"
+	job="$1 $2 * * $3 $(cron_command "$self") $opts # $CRON_MARK"
 	{ printf '%s\n' "$current" | grep -v '^$'; echo "$job"; } | crontab_write || exit 1  # crontab_write runs in the subshell of the pipe: its fail ends only that
 	log "weekly job installed: $job"
 	exit 0

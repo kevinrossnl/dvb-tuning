@@ -441,6 +441,12 @@ crontab_write() {
 	fi
 }
 
+# cron_command PATH: the script as the command of the weekly job; with sh when the file is not executable (started as
+# "sh script", or from the menu of Neutrino): cron could not run it then.
+cron_command() {
+	if [ -x "$1" ]; then echo "$1"; else echo "/bin/sh $1"; fi
+}
+
 cron_lines() {
 	"$CRONTAB" -l 2>/dev/null | awk -v want="$1" -v mark="# $CRON_MARK" -v path="$2" '
 		{
