@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 08:31 UTC",
+ "generated": "2026-12-28 08:50 UTC",
  "commit": "63250d9dfe03d54b94347d03396d28063132ae1a",
  "code": "63250d9dfe03d54b94347d03396d28063132ae1a",
- "run": "52257277411",
+ "run": "52260136935",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "6c880b8d39fee2cc8e16a56132adaaf16e9826bb38e025da5c3be45c38fc11ed"
+   "sha256": "f45be3d89913bd5f6a6b14410def0d353d61e3ca99623a1e75b9c8edb33b0f96"
   },
   "cables": {
    "entries": 174,
    "lines": 10999,
-   "sha256": "ccb875ad33c9cd2c1d50c5610a1012b0a461df065ae9d80b6a14bdd7924e752a"
+   "sha256": "3755d40d181c5b8838889e496a4e3db97a88b543b8595f9a5e54ef632987cdff"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "92fd097bf34358c50ad076331067415a745a644866adf55db833a7f665b2490d"
+   "sha256": "9fbb84f8a12f52f3fbdf4fba73a85057ad3db8801e3214deceb7b5118211adcd"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "5bf571893153138d7c877219899ee19f9126352ea5595ac0ffac1ad5f671fd61"
+   "sha256": "c84a2fc4dfc7ae9e0b067f84f2aa672fd4979e837d490542e663c8465c18216e"
   }
  },
  "sources": [
