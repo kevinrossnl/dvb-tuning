@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Monday, 28th of December 2026 10:34:00 [UTC], commit 03ffdfbdeab28de9f0a2bf8719f9bbd4f0618e16
+	File created on Monday, 28th of December 2026 11:28:00 [UTC], commit 3b119cbce81e18bf9392a576b2f18c208996adff
 -->
 <cables>
 	<cable name="CableBruteforce All" flags="9" id="xx:cable:cablebruteforceall">
