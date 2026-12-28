@@ -187,7 +187,7 @@ def test_only_a_path_in_backticks_counts():
 
 MAX_PARAGRAPH = 100
 # Pages with longer paragraphs. A page that is not here has none: take a page out when it is rewritten, add none.
-LONG = {f"docs/{p}.md" for p in ("how-it-works/atsc", "how-it-works/lists-per-country",
+LONG = {f"docs/{p}.md" for p in ("how-it-works/atsc",
 	"maintainers/adding-a-format", "maintainers/names", "maintainers/privacy",
 	"maintainers/runbook", "maintainers/repository-settings",
 	"sources/attribution")}
