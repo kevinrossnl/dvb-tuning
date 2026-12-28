@@ -235,6 +235,7 @@ class Server(http.server.ThreadingHTTPServer):
 
 def main():
 	context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+	context.minimum_version = ssl.TLSVersion.TLSv1_2
 	context.load_cert_chain(os.path.join(FOLDER, "server.pem"))
 	server = Server(("127.0.0.1", 443), Handler)
 	server.socket = context.wrap_socket(server.socket, server_side=True, do_handshake_on_connect=False)

@@ -40,5 +40,6 @@ def test_the_feed_is_of_the_maintainers_and_has_a_lower_limit():
 
 
 def test_the_feed_says_that_the_symbol_rate_is_not_of_the_provider():
-	assert "not confirmed by Kaisanet" in kaisanet.FEED.terms and "darkball.net" in kaisanet.FEED.attribution
+	assert "not confirmed by Kaisanet" in kaisanet.FEED.terms \
+		and kaisanet.FEED.attribution == "Source: Kaisanet (symbol rate: darkball.net, not confirmed by Kaisanet)"
 	assert kaisanet.RATE_PAGE.startswith("https://darkball.net/")

@@ -95,6 +95,7 @@ class Page(Files):
 def tls_server(d, leaf):
 	"""A local https server that sends only the certificate leaf (no intermediate)."""
 	ctx = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
+	ctx.minimum_version = ssl.TLSVersion.TLSv1_2
 	ctx.load_cert_chain(str(d / f"{leaf}.pem"), str(d / f"{leaf}.key"))
 	server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Page)
 	server.socket = ctx.wrap_socket(server.socket, server_side=True)
