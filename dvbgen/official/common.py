@@ -119,6 +119,17 @@ def ascii_text(text):
 	return unicodedata.normalize("NFKD", str(text or "").translate(TRANSLIT)).encode("ascii", "ignore").decode()
 
 
+# Cyrillic -> Latin for the network key only (the name stays as the source writes it): the generator's keys are ASCII
+# and drop letters without an ASCII form, so a Cyrillic name would have no key of its own.
+CYRILLIC = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюя", ["a", "b", "v", "g", "d", "e", "e", "zh", "z", "i", "y", "k", "l", "m",
+	"n", "o", "p", "r", "s", "t", "u", "f", "kh", "ts", "ch", "sh", "shch", "", "y", "", "e", "yu", "ya"]))
+
+
+def latin(text):
+	"""'Богатищево' -> 'bogatishchevo' (lower case; other letters unchanged)."""
+	return "".join(CYRILLIC.get(ch, ch) for ch in str(text).lower())
+
+
 def compact(text):
 	"""Lower-case ASCII letters and digits only: how site names are matched to the regions of terrestrial.xml."""
 	return re.sub(r"[^a-z0-9]", "", ascii_text(text).lower())
