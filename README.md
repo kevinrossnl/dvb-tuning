@@ -5,11 +5,15 @@
 A channel search only finds what is in the list on your box. This project builds a new list from receiver scans, open
 lists and official frequency lists, and shows where they disagree.
 
+**[Open the website](https://kevinrossnl.github.io/dvb-tuning/)** to look up a satellite or a country, search the
+transponders and see what changed.
+
 - **You have an enigma2 box:** [install the plugin](docs/users/install.md) "Channel Lists Update". It keeps the lists up
   to date. You need no account.
 - **You make images or channel lists, or use another program:** [get the files](docs/data/README.md) for enigma2,
   dvbv5, Neutrino, VDR, DVBViewer/TransEdit and Kaffeine. Experimental: the satellite meter
-  [Satlink ST-6986](docs/users/satlink.md) and [updating a Satlook Micro+, G2 or HD](docs/users/satlook.md).
+  [Satlink ST-6986](docs/users/satlink.md) and [updating a Satlook Micro+, G2 or HD](docs/users/satlook.md), also
+  [on the website](https://kevinrossnl.github.io/dvb-tuning/meters/index.html).
 - **You want to help:** [send a scan, a correction or code](CONTRIBUTING.md).
 
 ## What the plugin does
