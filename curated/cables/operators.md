@@ -38,7 +38,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Slovenia](#slovenia) | Telemach | 2026‑12‑26 |
 | [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑14 |
 | [Sweden](#sweden) | Köpings Kabel-TV | 2026‑12‑23 |
-| [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑23 |
+| [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑28 |
 | [Ukraine](#ukraine) | Briz; Maxnet | 2026‑12‑23 |
 | [United Kingdom](#united-kingdom) | Virgin Media | 2026‑12‑14 |
 | [Vietnam](#vietnam) | SCTV | 2026‑12‑14 |
@@ -397,14 +397,15 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | GGA Pratteln | [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/) | ok | unknown | 2026‑12‑14 |
 | interGGA | [intergga.ch](https://intergga.ch/hilfe-support/downloads) | ok | unknown | 2026‑12‑14 |
 | Leucom | [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/) | ok | unknown | 2026‑12‑23 |
-| Quickline | [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten) | ok | unknown | 2026‑12‑23 |
+| Quickline | [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten) | ok | unknown | 2026‑12‑28 |
+| Quickline | [www.quickline.ch](https://www.quickline.ch/hilfe/tv/tv-ohne-box) | ok | unknown | 2026‑12‑28 |
 | Rega Sense | [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels) | ok | unknown | 2026‑12‑14 |
 
 - **breitband.ch**: [www.breitband.ch](https://www.breitband.ch/sendersuchlauf): start frequency 266 MHz, symbol rate 6900, 256-QAM, network ID 186. Terms: no licence stated (© ImproWare AG (breitband.ch)); only facts are taken. Key: `CH-breitband`.
 - **GGA Pratteln**: [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/sendersuchlauf/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 266 MHz. Terms: no passing on of data without consent (imprint). [www.gga-pratteln.ch](https://www.gga-pratteln.ch/angebote/radio-tv/digitales-fernsehen/tv-anschluss-einrichten/): scan settings: network ID 186, 256-QAM, symbol rate 6900, start frequency 306 MHz, end frequency 842 MHz (HTML). Terms: not checked. Note: the channel search page gives 266-650 MHz, this page 306-842 MHz. [senderliste.gga-pratteln.ch](https://senderliste.gga-pratteln.ch/): channel list with frequency (MHz) per channel. Terms: not checked. Key: `CH-ggapratteln`.
 - **interGGA**: a Quickline partner. [intergga.ch](https://intergga.ch/hilfe-support/downloads): downloads with the digital TV channel list (PDF, dated); the frequency list is on the Quickline page (feed ch-quickline). Terms: not checked. Key: `CH-intergga`.
 - **Leucom**: [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/): scan settings for the Stafag area and for Eschlikon: start frequency, network ID, symbol rate, 64-QAM. Terms: no copying of files without written consent (imprint); only facts are taken. Key: `CH-leucom`, also `CH-leucomeschlikon`, `CH-leucomstafag`.
-- **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
+- **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. [www.quickline.ch](https://www.quickline.ch/hilfe/tv/tv-ohne-box): television without a box, with the parameters of 23 partner networks: start frequency, symbol rate 6900, 256-QAM and network ID (PDF, March 2022). Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
 - **Rega Sense**: sold as senseLAN. [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels): channel list with frequency per channel; scan: 290 MHz, network ID 1, symbol rate 6900, 256-QAM. Terms: not checked. Key: `CH-regasense`.
 
 ## Ukraine

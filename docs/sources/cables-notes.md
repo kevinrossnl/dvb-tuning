@@ -48,9 +48,6 @@ for name in sys.argv[1:] or days:
 A cable tuner needs a symbol rate, and these providers publish none. The terms and attribution of the feed say where it is from. For these
 lines the symbol rate confirms nothing; the frequencies do.
 
-- **Quickline** (`ch-quickline`): only the three partner networks that an open list has too, where every line has the same symbol rate:
-  Quickline GGSNet (from oe-alliance), Quickline EW Aarberg and interGGA (from dtv-scan-tables). The site has no terms of use; the general
-  terms are about its services.
 - **NetCologne** (`de-netcologne`): from oe-alliance. No modulation. The document has one slip (K30 with 564 instead of 546 MHz); such a row
   stays in the feed with a status, not in the list. The imprint says nothing about re-use.
 - **Kaisanet** (`fi-kaisanet`): 6875, from [a post on darkball.net](https://darkball.net/plex-fritzbox-6490-cable-ja-kaisanetin-kaapeli-tv) of
@@ -101,6 +98,11 @@ lines the symbol rate confirms nothing; the frequencies do.
 
 ## Other countries
 
+- **Quickline** (Switzerland, `ch-quickline`): two documents. The lists of the partner networks have every frequency but no symbol rate. The
+  [page about television without a box](https://www.quickline.ch/hilfe/tv/tv-ohne-box) links the parameters of every network: start
+  frequency, symbol rate and network ID, in an edition of March 2022. The two are joined by the
+  network ID and the name, because several networks share the IDs 555 and 556. Energie Seeland is now Evolon Region Lyss, and GA Buchsi is
+  GA Herzogenbuchsee. The site has no terms of use; the general terms are about its services.
 - **IDC** (Moldova, `md-idc`): the table for a television with its own tuner, partly in MHz and partly in kHz. **An old document:** the PDF
   is of January 2015. The provider still links it, for homes on its fibre network.
 - **Dorfnetz** (Liechtenstein, `li-dorfnetz`): the frequency of every channel; the network ID, modulation and symbol rate are given once.
@@ -120,8 +122,7 @@ Looked at in December 2026, and not read.
 |---|---|---|
 | AT | LIWEST | no symbol rate |
 | CH | GGA Pratteln | terms: no passing on of data without consent |
-| CH | WWZ (Zug) | no official page with the scan settings found |
-| CH | Quickline, the other 19 partner networks | no symbol rate, and no open list has these networks |
+| CH | WWZ (Zug) | only a start frequency, in the parameters of Quickline of 2022, and no list of its frequencies |
 | DE | Vodafone | no start frequency, symbol rate or network ID published |
 | FR | Vialis (Colmar, Rosace, Val d'Argent) | no official page with the scan settings found |
 | HU | Vonyarcabel (Vonyarcvashegy) | the page with its scan settings is gone (HTTP 404) |

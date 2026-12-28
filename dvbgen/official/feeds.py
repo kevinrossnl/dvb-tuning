@@ -134,6 +134,8 @@ def parser_mark(s):
 		code = FEED_BLOCK.sub("", f.read().replace("\r\n", "\n"))
 	lines = [line.rstrip() for line in code.split("\n") if line.strip() and not line.strip().startswith("#")]
 	where = [s.url, s.kind, s.pattern, s.multi, [list(f) for f in s.files], s.max_files, s.robots]
+	if s.linked:
+		where.append([list(page) for page in s.linked])
 	return hashlib.sha256((json.dumps(where) + "\n" + "\n".join(lines)).encode("utf-8")).hexdigest()
 
 
@@ -284,11 +286,14 @@ def _store(s, out, entry, data, out_print):
 
 
 def _fetch_multi(s, fetcher, out, entry, out_print):
-	"""A source of several files (every link of the page that matches): all of them (but for s.may_miss) into out/<name>/, or
-	none (an exception: a part of the files would look like a collapse to the guard)."""
+	"""A source of several files (every link of the page that matches, and one of every page of s.linked): all of them (but
+	for s.may_miss) into out/<name>/, or none (an exception: a part of the files would look like a collapse to the guard)."""
 	page = fetcher.get(s.url, PAGE_LIMIT).decode("utf-8", "replace") if s.pattern else None
 	got = {}
-	for base, url in s.file_entries(page):
+	entries = s.file_entries(page)
+	for other, pattern in s.linked:
+		entries.append(s.linked_entry(other, pattern, fetcher.get(other, PAGE_LIMIT).decode("utf-8", "replace")))
+	for base, url in entries:
 		if not re.fullmatch(r"[A-Za-z0-9._-]{1,100}", base) or base.startswith(".") or base in got:
 			raise ValueError(f"unexpected file name {base[:100]!r}")
 		try:

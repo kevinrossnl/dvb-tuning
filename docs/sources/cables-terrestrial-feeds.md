@@ -35,7 +35,7 @@ One list per provider, unless the second column says something else. No cable fe
 | `de-wilhelmtel` | every frequency | the open lists have it as WTNET, on another raster |
 | `de-mdcc` | every television frequency, one list per channel raster (new and old) | not in the open lists; radio has a list of its own, which is not read |
 | `de-rkom` | every channel in use, one list for each of three areas | not in the open lists |
-| `ch-quickline` | every frequency of three partner networks | the symbol rate is from the open lists |
+| `ch-quickline` | every frequency, one list for each of 22 partner networks | the open lists have three of them: first a sample of the lines that would leave |
 | `de-netcologne` | every frequency | the symbol rate is from oe-alliance |
 | `de-komro` | the frequencies of the listed programmes | the open lists have an older raster; candidate |
 | `de-pyur`, `ee-elisa`, `li-dorfnetz` | every frequency (PŸUR: of its backbone network) | candidate, without effect: the open lists have no other line |

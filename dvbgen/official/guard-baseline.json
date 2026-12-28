@@ -20,7 +20,7 @@
 		"cables/bg-vivacomcable.json": {"transponders": 1, "networks": 1},
 		"cables/ch-breitband.json": {"transponders": 1, "networks": 1},
 		"cables/ch-leucom.json": {"transponders": 2, "networks": 2},
-		"cables/ch-quickline.json": {"transponders": 114, "networks": 3},
+		"cables/ch-quickline.json": {"transponders": 838, "networks": 22},
 		"cables/de-barmstedt.json": {"transponders": 30, "networks": 1},
 		"cables/de-dachau.json": {"transponders": 25, "networks": 1},
 		"cables/de-dittersdorf.json": {"transponders": 49, "networks": 1},

@@ -428,7 +428,15 @@
 						"terms": "no terms of use on the site (© Quickline); only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-23"
+						"checked": "2026-12-28"
+					},
+					{
+						"url": "https://www.quickline.ch/hilfe/tv/tv-ohne-box",
+						"content": "television without a box, with the parameters of 23 partner networks: start frequency, symbol rate 6900, 256-QAM and network ID (PDF, March 2022)",
+						"terms": "no terms of use on the site (© Quickline); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
 					}
 				],
 				"note": "Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon"
