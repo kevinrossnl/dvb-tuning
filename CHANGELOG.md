@@ -2,6 +2,7 @@
 
 The last 100 runs that changed something, newest first. Every run, month by month: [changelog/](changelog/).
 
+- [2026-12-28 16:47 UTC](changelog/2026-12.md#2026-12-28-1647-utc): satellites other names
 - [2026-12-28 11:30 UTC](changelog/2026-12.md#2026-12-28-1130-utc): satellites 2 changed
 - [2026-12-27 22:26 UTC](changelog/2026-12.md#2026-12-27-2226-utc): terrestrial 1 changed
 - [2026-12-27 22:22 UTC](changelog/2026-12.md#2026-12-27-2222-utc): satellites 16 new, 4 changed

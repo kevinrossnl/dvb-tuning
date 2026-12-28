@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Monday, 28th of December 2026 16:26:00 [UTC], commit ab8b9fd8d6aac706872b62d6e29ac3dc9f27f9a9
+	File created on Monday, 28th of December 2026 16:44:00 [UTC], commit 45fc611d91e8517c126eec8e0d492c3e9ddc5c24
 -->
 <satellites>
 	<sat name="177.0W C-band NSS 9" flags="1" position="-1771">
@@ -2683,7 +2683,7 @@
 		<transponder frequency="4015000" symbol_rate="30000000" polarization="1" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="4024000" symbol_rate="14400000" polarization="0" fec_inner="2" system="1" modulation="2" />
 	</sat>
-	<sat name="68.5E Ku-band Intelsat 20/36" flags="1" position="685">
+	<sat name="68.5E Ku-band Intelsat 20" flags="1" position="685">
 		<transponder frequency="10970000" symbol_rate="30000000" polarization="0" fec_inner="3" system="1" modulation="1" />
 		<transponder frequency="10970000" symbol_rate="30000000" polarization="1" fec_inner="3" system="1" modulation="1" />
 		<transponder frequency="11010000" symbol_rate="30000000" polarization="0" fec_inner="2" system="1" modulation="2" />
@@ -2719,7 +2719,7 @@
 		<transponder frequency="12722000" symbol_rate="30000000" polarization="0" fec_inner="3" system="1" modulation="1" />
 		<transponder frequency="12722000" symbol_rate="30000000" polarization="1" fec_inner="3" system="1" modulation="1" />
 	</sat>
-	<sat name="68.5E C-band Intelsat 20/36" flags="1" position="686">
+	<sat name="68.5E C-band Intelsat 20" flags="1" position="686">
 		<transponder frequency="3739000" symbol_rate="30000000" polarization="0" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="3769000" symbol_rate="3600000" polarization="1" fec_inner="3" system="1" modulation="2" />
 		<transponder frequency="3774000" symbol_rate="2944000" polarization="1" fec_inner="3" system="0" modulation="1" />

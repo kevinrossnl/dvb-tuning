@@ -1,39 +1,46 @@
 {
  "format": 1,
- "generated": "2026-12-28 11:28 UTC",
- "old_created": "Monday, 28th of December 2026 10:34:00 [UTC]",
- "new_created": "Monday, 28th of December 2026 11:28:00 [UTC]",
- "summary": "1 satellite changed: 2 changed transponders on Badr 7/8 & Es'hail 2 26.0E (Ku-band).",
+ "generated": "2026-12-28 16:44 UTC",
+ "old_created": "Monday, 28th of December 2026 16:26:00 [UTC]",
+ "new_created": "Monday, 28th of December 2026 16:44:00 [UTC]",
+ "summary": "2 satellites changed: Intelsat 20 68.5E (Ku-band) renamed (was Intelsat 20/36 68.5E (Ku-band)), Intelsat 20 68.5E (C-band) renamed (was Intelsat 20/36 68.5E (C-band)).",
  "first_version": false,
  "counts": {
-  "satellites": 1,
+  "satellites": 2,
   "new_transponders": 0,
   "removed_transponders": 0,
-  "changed_transponders": 2,
+  "changed_transponders": 0,
   "new_satellites": 0,
   "removed_satellites": 0,
-  "renamed_satellites": 0
+  "renamed_satellites": 2
  },
  "satellites": [
   {
-   "position": 260,
-   "name": "Badr 7/8 & Es'hail 2 26.0E (Ku-band)",
+   "position": 685,
+   "name": "Intelsat 20 68.5E (Ku-band)",
    "status": "changed",
    "new": 0,
    "removed": 0,
-   "changed": 2,
+   "changed": 0,
    "lines": [
-    "Changed: 11881 H FEC 2/3 → 3/4",
-    "Changed: 12265 H system DVB-S2 → DVB-S"
+    "Renamed (was Intelsat 20/36 68.5E (Ku-band))."
    ],
-   "sources": [
-    "kingofsat",
-    "lyngsat",
-    "settings-openpli-community"
-   ]
+   "renamed_from": "Intelsat 20/36 68.5E (Ku-band)"
+  },
+  {
+   "position": 686,
+   "name": "Intelsat 20 68.5E (C-band)",
+   "status": "changed",
+   "new": 0,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "Renamed (was Intelsat 20/36 68.5E (C-band))."
+   ],
+   "renamed_from": "Intelsat 20/36 68.5E (C-band)"
   }
  ],
  "kept": 6,
  "remove_after_days": 3,
- "checked": "2026-12-28 16:26 UTC"
+ "checked": "2026-12-28 16:44 UTC"
 }
