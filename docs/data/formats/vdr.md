@@ -118,10 +118,15 @@ multistream transponder) and no PLS. `RID % 100` other than 0 selects a frontend
 
 ## The check
 
-`dvbgen/formats/vdr.py` validate reads every line as VDR does (`cChannel::Parse`, `cDvbTransponderParameters::Parse`):
-13 fields, a name, a source VDR knows, the parameter keys and values of VDR's tables (an unknown key or value makes VDR
-stop parsing), a polarization for satellite channels only, the keys in VDR's order and only those VDR writes for the
-source, DVB-S2 with O and P and DVB-T2 with P, Q and X, SID 1-65535 (an ID with SID 0 is invalid), RID 0, frequency
-and symbol rate in their range, and no two channels with one channel ID (VDR keeps only the first). The test compares
-every parameter field with an independent copy of VDR's ToString. The 10% limit of the results run applies to the
-enigma2 lists, from which these files are made.
+`dvbgen/formats/vdr.py` validate reads every line as VDR does (`cChannel::Parse`, `cDvbTransponderParameters::Parse`). It checks:
+
+- 13 fields, a name, and a source VDR knows;
+- the parameter keys and values of VDR's tables: an unknown key or value makes VDR stop parsing;
+- a polarization for satellite channels only;
+- the keys in VDR's order, and only those VDR writes for the source: DVB-S2 with O and P, DVB-T2 with P, Q and X;
+- SID 1-65535 (an ID with SID 0 is invalid) and RID 0;
+- the frequency and symbol rate in their range;
+- no two channels with one channel ID: VDR keeps only the first.
+
+The test compares every parameter field with an independent copy of VDR's ToString. The 10% limit of the results run applies to the enigma2 lists, from
+which these files are made.
