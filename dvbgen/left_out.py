@@ -11,7 +11,8 @@ lines, so that the data can be searched and nobody has to guess why a transponde
 
 One line per transponder, as the feed has it, sorted by source; the values of a satellite line as in the satellite feeds,
 those of cable and terrestrial as in theirs. It holds only the lines a feed gives with a status: a transponder that the vote
-leaves out is on the page of its position or country, not here. Nothing reads this file to make a list.
+leaves out is on the page of its position or country, not here. A line with the status "stream" is not here either: its
+transponder has a normal line, and its channels are used (dvbgen/services.py). Nothing reads this file to make a list.
 
 	python3 -m dvbgen.left_out OUT    scripts/results/compare.sh, when the lists are finished and every other row is added
 
@@ -44,7 +45,7 @@ def collect(satellite_feeds, network_feeds=None, out=print):
 		except (OSError, ValueError) as e:
 			out(f"{os.path.basename(path)}: not readable ({type(e).__name__})")
 			continue
-		lines += [{"source": o.source, "delivery": SATELLITE, **feed.record(o)} for o in found if o.status]
+		lines += [{"source": o.source, "delivery": SATELLITE, **feed.record(o)} for o in found if o.status not in (None, status.STREAM)]
 	for _, header, found in feeds.read_folder(network_feeds, out=out, statuses=other):
 		lines += [{"source": header.get("source"), **network_feed.record(line)} for line in found]
 	return lines
@@ -55,7 +56,7 @@ def dumps(lines):
 	count = {}
 	for line in lines:
 		count.setdefault(line["source"], Counter())[line["status"]] += 1
-	head = {"format": 1, "statuses": {k: v for k, v in status.STATUSES.items() if k != status.NORMAL},
+	head = {"format": 1, "statuses": {k: v for k, v in status.STATUSES.items() if k not in (status.NORMAL, status.STREAM)},
 		"count": {source: dict(sorted(c.items())) for source, c in sorted(count.items())}}
 	rows = [json.dumps(line, ensure_ascii=False) for line in sorted(lines, key=lambda line: line["source"])]
 	return json.dumps(head, ensure_ascii=False)[:-1] + ',\n "lines": [\n' + ",\n".join("  " + r for r in rows) + ("\n" if rows else "") + " ]}\n"

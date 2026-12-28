@@ -82,6 +82,21 @@ First the transponders are combined, as for the lists. Then, for every transpond
 4. **Leaving.** A channel that is missing stays until it was missing on 3 days in a row. This is `REMOVE_AFTER_DAYS`, the
    same as for transponders.
 
+### Channels on multistream transponders
+
+A multistream transponder (MIS) has several streams on one frequency, each with its own channels. LyngSat says which stream a
+channel is in; KingOfSat does not. So KingOfSat only confirms here:
+
+- Position, frequency, polarization, TSID, ONID and service ID must be those of a channel of LyngSat.
+- Exactly one stream of LyngSat on that frequency may have this TSID and ONID. With two, the channel stays out.
+- KingOfSat adds no channel, stream or transponder.
+- Channels in T2-MI are not confirmed this way.
+
+These transponders have `is_id`, and `pls_mode` and `pls_code` with physical layer scrambling. You need a tuner that
+can do multistream. VDR has no setting for PLS, so `channels.conf` leaves those out.
+
+### Channels that are left out
+
 Channels without a name are skipped. A channel list in the old format (lamedb v4) gives no channels.
 
 Before publishing, every `lamedb5` is read as enigma2 reads it and must give exactly the content of its `services.json`
@@ -99,8 +114,9 @@ value `off` switches the services off.
 This is what a receiver gets with the default setting "subnetwork" on.
 
 **Two transponders with the same IDs.** OpenATV then gives the one that is scanned later the full value with the frequency.
-The generator does the same. The transponder that the receivers stored with the short value keeps it. A receiver that
-scanned them in another order can have the two values the other way round.
+The generator does the same. The transponder that the receivers stored with the short value keeps it. After that a transponder
+without multistream goes before a stream. A receiver that scanned them in another order can have the two values the other way
+round.
 
 Tested against the `lamedb5` of a real receiver with OpenATV 8.0.1: all 396 namespaces are explained
 (`tests/formats/test_namespace.py`).

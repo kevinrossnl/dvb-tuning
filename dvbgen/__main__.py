@@ -20,7 +20,7 @@ import os
 import sys
 from datetime import date, datetime, timezone
 
-from . import changes, deliveries, feed, gate, list_ages, outputs, per_source as persource, positions, provenance, receiver_si, removals, report, services, signal
+from . import changes, deliveries, feed, gate, list_ages, outputs, per_source as persource, positions, provenance, receiver_si, removals, report, services, signal, status
 from .formats import satxml
 from . import names as names_file
 from .combine import Config, combine, scan_counts
@@ -384,7 +384,7 @@ def main(argv=None):
 	if args.command == "positions":
 		return run_positions(args)
 
-	found, weights, kinds, groups, scanned, accounts = [], {}, {}, {}, {}, {}
+	found, streams, weights, kinds, groups, scanned, accounts = [], [], {}, {}, {}, {}, {}
 	for text in args.source:
 		kind, name, path, weight = parse_source(text)
 		weights[name] = weight
@@ -403,6 +403,8 @@ def main(argv=None):
 			about = lamedb.description(path)
 			signal.attach(loaded, signal.read(about), about.get("tuner") if isinstance(about, dict) else None)
 		found += loaded
+		if kind == "observations" and args.services:  # they only confirm channels, no list sees them
+			streams += feed.read(path, name, statuses=(status.STREAM,))
 	if args.receiver_si:
 		texts = receiver_texts(args.source, args.trusted)
 		if texts:
@@ -448,7 +450,7 @@ def main(argv=None):
 	text = report.markdown(result)
 	if args.services:
 		found_services = services.build(result, config, services.read_all(args.previous_services),
-			remove_after_days=args.remove_after_days, deliveries={SATELLITE})
+			remove_after_days=args.remove_after_days, deliveries={SATELLITE}, streams=streams)
 		if found_services:
 			services.write_all(found_services, args.services)
 			text += "\n\n" + "\n".join(services.markdown(found_services))
