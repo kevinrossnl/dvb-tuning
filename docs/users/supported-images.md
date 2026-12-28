@@ -80,10 +80,8 @@ update is not available on VTi. Like the script, it does not scan or contribute.
 1. Download [the package](https://github.com/kevinrossnl/dvb-tuning/releases/latest/download/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk)
    on a PC and copy it to `/tmp` on the box. Many old images can not download from GitHub themselves.
 2. Run `opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk` on the box.
-3. On OpenPLi and the original Vu+ image: run `opkg install curl` too, or the update can not download.
+3. Version 1.0 on OpenPLi and the original Vu+ image: run `opkg install curl` too, or the update can not download. Newer
+   versions ask at the first update whether they may install it.
 4. Restart the GUI.
-
-Does the image have only BusyBox `wget`, as OpenPLi and the original Vu+ image? Then the menu asks at the first update whether it may
-install `curl`.
 
 More: [Channel Lists Update Lite](../../clients/enigma2-lite/README.md).

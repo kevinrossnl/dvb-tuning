@@ -14,8 +14,8 @@ copy it to `/tmp` of the box and install it:
 opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk
 ```
 
-On OpenPLi and the original Vu+ image, first run `opkg install curl`: the `wget` of these images can not check the
-certificate of GitHub, so the update stops without it.
+Version 1.0 on OpenPLi and the original Vu+ image: first run `opkg install curl`, or the update stops. Newer versions
+[ask whether they may install it](#an-image-with-only-busybox-wget).
 
 Restart the GUI, open the plugin menu, choose **Channel Lists Update Lite** and then **Update the lists now**.
 
@@ -60,7 +60,7 @@ the same job as `channel-lists-update.sh cron` by hand.
 ## An image with only BusyBox wget
 
 OpenPLi and the original Vu+ image have no `curl`, only BusyBox `wget`. That can not check that a download really comes from the
-project, so the script refuses it. After such an update the menu asks whether it may install `curl`. **Yes** runs
+project, so the script refuses it. After such an update the menu (newer than version 1.0) asks whether it may install `curl`. **Yes** runs
 `opkg update; opkg install curl`, with the feed of the image itself, and then the same update again. **No** changes nothing.
 
 - The menu never uses `-k`, which skips the check.
