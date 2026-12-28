@@ -37,10 +37,11 @@ REJECTED=75  # exit status of attempt when only the push was rejected (someone p
 # Runs in a subshell with its own set -e (see the loop at the end): every failing command stops the attempt.
 attempt() {
 	LIST=""
+	NAMED=""
 	W=$(mktemp -d)
 	REF=""
 	trap 'cd "$START"; [ -z "$REF" ] || git update-ref -d "$REF" 2>/dev/null || true
-		git worktree remove --force "$W" 2>/dev/null || rm -rf "$W"; rm -f "$LIST" "$LIST.files" "$LIST.old" "$LIST.log" "$LIST.stream"' EXIT
+		git worktree remove --force "$W" 2>/dev/null || rm -rf "$W"; rm -f "$LIST" "$LIST.files" "$LIST.old" "$LIST.log" "$LIST.stream" "$NAMED" "$NAMED.paths" "$NAMED.sources" "$NAMED.hashes" "$NAMED.tree"' EXIT
 	git config --global --add safe.directory "$W" 2>/dev/null || true
 	OLD=""
 	# The whole branch: in latest mode one commit per file (a few thousand in results), no older versions. A fetch that fails is treated as a new branch;
@@ -57,17 +58,31 @@ attempt() {
 		(cd "$W" && git rm -rq --cached --ignore-unmatch -- "$D" >/dev/null && rm -rf -- "./$D")
 		NEW="$NEW $D/"
 	done
+	# The named files that exist: their paths on the branch and the files they come from, one per line. git gets each list
+	# in one go: a git process per file took most of the time of a publication (thousands of files in results).
+	NAMED=$(mktemp)
+	: > "$NAMED.paths"
+	: > "$NAMED.sources"
+	MADE=""
 	for pair in "$@"; do
 		P=${pair%%=*}
 		F=${pair#*=}
 		case $P in *"$TAB"*|*"$NL"*) echo "$P: a tab or new line in a path is not supported" >&2; exit 1 ;; esac
+		case $F in *"$NL"*) echo "$F: a new line in a path is not supported" >&2; exit 1 ;; esac
 		[ -f "$F" ] || { echo "skip $P: $F does not exist"; continue; }
-		mkdir -p "$W/$(dirname "$P")"
+		case $P in */*) D=${P%/*} ;; *) D=. ;; esac
+		[ "$D" = "$MADE" ] || { mkdir -p "$W/$D"; MADE=$D; }
 		cp "$F" "$W/$P"
-		(cd "$W" && git add -f -- "$P")  # -f: main's .gitignore may ignore paths of the branch
-		NEW="$NEW $P"
+		case $F in /*) ;; *) F=$START/$F ;; esac
+		printf '%s\n' "$P" >> "$NAMED.paths"
+		printf '%s\n' "$F" >> "$NAMED.sources"
 	done
 	cd "$W"
+	if [ -s "$NAMED.paths" ]; then
+		NEW="$NEW named"
+		tr '\n' '\0' < "$NAMED.paths" > "$NAMED"
+		git add -f --pathspec-from-file="$NAMED" --pathspec-file-nul  # -f: main's .gitignore may ignore paths of the branch
+	fi
 	TREE=$(git write-tree)
 	if [ -z "$NEW" ] || { [ -n "$OLD" ] && git diff --cached --quiet "$OLD"; }; then
 		echo "$B unchanged"
@@ -75,7 +90,7 @@ attempt() {
 	fi
 	if [ "$MODE" = history ]; then
 		C=$(git -c user.name="$NAME" -c user.email="$MAIL" commit-tree "$TREE" ${OLD:+-p "$OLD"} -m "$M")
-		verify "$C" "$@"
+		verify "$C"
 		git push -q origin "$C:refs/heads/$B" || return $REJECTED
 		echo "$B: new commit"
 		return 0
@@ -145,27 +160,28 @@ attempt() {
 		echo "$B: the rebuilt branch differs from the files that were built; nothing pushed" >&2
 		exit 1
 	fi
-	verify "$PARENT" "$@"
+	verify "$PARENT"
 	git push -q --force-with-lease="refs/heads/$B:$OLD" origin "$PARENT:refs/heads/$B" || return $REJECTED
 	echo "$B: newest version of every file only ($(git rev-list --count "$PARENT") commits)"
 }
 
-# Every named file that exists is in COMMIT with the same content.
+# Every named file that exists is in COMMIT with the same content (hashed again from the file it comes from).
 verify() {
-	COMMIT=$1
-	shift
-	for pair in "$@"; do
-		P=${pair%%=*}
-		F=${pair#*=}
-		case $F in /*) ;; *) F=$START/$F ;; esac
-		[ -f "$F" ] || continue
-		WANT=$(git hash-object --path="$P" -- "$F")
-		GOT=$(git rev-parse -q --verify "$COMMIT:$P" 2>/dev/null) || GOT=""
-		if [ "$WANT" != "$GOT" ]; then
-			echo "$B: $P is not in the new branch as built from $F; nothing pushed" >&2
-			exit 1
-		fi
-	done
+	git hash-object --stdin-paths < "$NAMED.sources" > "$NAMED.hashes"
+	git ls-tree -r -z --full-tree "$1" > "$NAMED"  # <mode> <type> <hash>TAB<path>, no path quoted
+	tr '\0' '\n' < "$NAMED" > "$NAMED.tree"
+	LC_ALL=C awk -F "$TAB" -v B="$B" -v TREEF="$NAMED.tree" -v HASHF="$NAMED.hashes" '
+		FILENAME == TREEF { split($1, a, " "); got[substr($0, index($0, "\t") + 1)] = a[3]; next }
+		FILENAME == HASHF { want[++hashes] = $0; next }
+		{
+			paths++
+			if (want[paths] == "" || got[$0] != want[paths]) {
+				print B ": " $0 " is not in the new branch as built from its file; nothing pushed" > "/dev/stderr"
+				bad = 1
+				exit
+			}
+		}
+		END { if (bad || paths != hashes) exit 1 }' "$NAMED.tree" "$NAMED.hashes" "$NAMED.paths"
 }
 
 # attempt runs as a plain command in a subshell: inside an && or || list (or an if) set -e would be off for all of it.
