@@ -63,6 +63,8 @@ lines the symbol rate confirms nothing; the frequencies do.
   frequencies and no symbol rate or network ID, so they are not used. The [imprint](https://www.hiway.at/impressum-2.html) calls the
   content free to use.
 - **kabelplus** (`at-kabelplus`): the television table. The network keeps the name of the open lists, Kabelsignal Austria.
+- **KarrerNet** (`at-karrernet`): the document of January 2025. 554 MHz is reserved, without programmes, so it stays in the feed with a
+  status. The imprint asks for written consent before texts and works are reused; only facts are taken.
 - **RKM Mölltal** (`at-rkm`): the PDF leaves the programmes of Sky out, so a frequency with only those is not in it. The imprint says nothing
   about re-use.
 - **Salzburg AG** (`at-salzburgag`): valid for Tennengau and the city of Salzburg, as the page says.

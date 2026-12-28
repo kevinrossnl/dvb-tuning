@@ -11,6 +11,7 @@
 		"cables/at-ainet.json": {"transponders": 51, "networks": 1},
 		"cables/at-hiway.json": {"transponders": 22, "networks": 1},
 		"cables/at-kabelplus.json": {"transponders": 23, "networks": 1},
+		"cables/at-karrernet.json": {"transponders": 27, "networks": 1},
 		"cables/at-kufnet.json": {"transponders": 1, "networks": 1},
 		"cables/at-magenta.json": {"transponders": 9, "networks": 9},
 		"cables/at-rkm.json": {"transponders": 26, "networks": 1},
