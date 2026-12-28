@@ -70,7 +70,7 @@ channel-lists-update.sh restore   # back to the lists of before the first update
 ```
 
 The download needs `curl` or GNU `wget`, because they check the certificate of the server. BusyBox `wget` can not do
-that. All options, and what is safe on which image: [the script](../../clients/shell/README.md).
+that: run `opkg update; opkg install curl` first. All options, and what is safe on which image: [the script](../../clients/shell/README.md).
 
 ### Channel Lists Update Lite: a menu for Python 2 images
 
@@ -82,5 +82,8 @@ update is not available on VTi. Like the script, it does not scan or contribute.
 2. Run `opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk` on the box.
 3. On OpenPLi and the original Vu+ image: run `opkg install curl` too, or the update can not download.
 4. Restart the GUI.
+
+Does the image have only BusyBox `wget`, as OpenPLi and the original Vu+ image? Then the menu asks at the first update whether it may
+install `curl`.
 
 More: [Channel Lists Update Lite](../../clients/enigma2-lite/README.md).

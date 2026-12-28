@@ -57,6 +57,16 @@ Without a `crontab` command (VTi) the last entry reads "Weekly update: not avail
 why. The job is on when `crontab -l` has a line that ends in `# channel-lists-update.sh`, whatever the path of the script:
 the same job as `channel-lists-update.sh cron` by hand.
 
+## An image with only BusyBox wget
+
+OpenPLi and the original Vu+ image have no `curl`, only BusyBox `wget`. That can not check that a download really comes from the
+project, so the script refuses it. After such an update the menu asks whether it may install `curl`. **Yes** runs
+`opkg update; opkg install curl`, with the feed of the image itself, and then the same update again. **No** changes nothing.
+
+- The menu never uses `-k`, which skips the check.
+- `curl` comes in the way of every other package of the image, so it is as safe as the updates of that image.
+- When the feed has no `curl`, the menu says so and the lists stay as they are. Without `opkg` (DreamOS) it does not ask.
+
 ## Which lists
 
 This line sets the [lists per country and position](../../docs/how-it-works/lists-per-country.md):
