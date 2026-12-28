@@ -10,7 +10,7 @@ and worked, the last one on that day, and that the code changed after those test
 wrote down which version ran. "In a container" means the software of the image on a PC: no screens, no tuner.
 
 <!-- BEGIN generated: python3 scripts/docs/testing_matrix.py -->
-Of the 908 combinations of a function with an image, tuner, receiver or program, 392 ran on a real receiver or in a real run: 293 with the code of today, 80 with older code, 14 with a version that was not written down and 5 with a known problem. Another 151 ran only in a container of the image (5 with older or unknown code), 192 only in automated tests, and 173 not at all.
+Of the 908 combinations of a function with an image, tuner, receiver or program, 392 ran on a real receiver or in a real run: 292 with the code of today, 81 with older code, 14 with a version that was not written down and 5 with a known problem. Another 151 ran only in a container of the image (5 with older or unknown code), 192 only in automated tests, and 173 not at all.
 
 | Image | Plugin | Script | Lite plugin |
 |---|---|---|---|
