@@ -444,10 +444,11 @@ class Builder:
 		trend = line_chart("Satellite transponders per day",
 			[("Transponders", "s1", [(r["date"], r["transponders"]) for r in self.series["transponders"]])])
 		body = (f"<h1>Frequency lists for enigma2 receivers</h1>\n"
-			"<p>One <code>satellites.xml</code>, <code>cables.xml</code> and <code>terrestrial.xml</code> for enigma2 "
+			"<p><code>satellites.xml</code>, <code>cables.xml</code>, <code>terrestrial.xml</code> and <code>atsc.xml</code> for enigma2 "
 			"receivers, combined every day from several open frequency lists, official data and the scans of "
-			"receivers. A line is only in a file when enough sources agree on it; this site shows per orbital position "
-			"and per country which sources support each line and where they disagree.</p>\n"
+			"receivers. Many satellite lines have only one source, LyngSat. This site shows per orbital position "
+			f'and per country which sources support each line and where they disagree. <a href="https://github.com/{esc(self.repo)}'
+			'/blob/main/docs/how-it-works/voting.md">When a line is in a list</a>.</p>\n'
 			f"<h2>In the files now</h2>\n{facts(rows)}\n"
 			f'<h2 id="latest">Latest changes</h2>\n{change_list(self.newest(), "")}\n'
 			f'<p><a href="feeds/all.atom">Atom feed of all changes</a> · <a href="history.html">History</a></p>\n'
@@ -612,9 +613,10 @@ class Builder:
 			'<h2 id="by-hand">By hand</h2>\n<p>Copy a file to <code>/etc/enigma2/</code> on the receiver and restart the '
 			"user interface. enigma2 reads <code>/etc/enigma2/</code> before <code>/etc/tuxbox/</code>, so the file of the "
 			"image stays as it is.</p>\n"
-			f"<pre>wget -O /etc/enigma2/satellites.xml {esc(raw)}formats/enigma2/satellites.xml\n"
-			"init 4 &amp;&amp; sleep 5 &amp;&amp; init 3</pre>\n"
-			"<p>The same for <code>cables.xml</code> and <code>terrestrial.xml</code>.</p>\n"
+			f"<pre>wget -O /tmp/satellites.xml {esc(raw)}formats/enigma2/satellites.xml &amp;&amp; \\\n"
+			"mv /tmp/satellites.xml /etc/enigma2/ &amp;&amp; init 4 &amp;&amp; sleep 5 &amp;&amp; init 3</pre>\n"
+			"<p>A download that fails changes nothing. The same for <code>cables.xml</code>, <code>terrestrial.xml</code> and "
+			"<code>atsc.xml</code>.</p>\n"
 			'<h2 id="formats">For other programs</h2>\n<p>The same lines in the format of other programs, one archive per '
 			f"format with a README; ProgDVB reads <code>satellites.xml</code> itself.</p>\n<ul>{downloads}</ul>\n"
 			'<p>For satellite meters: <a href="meters/index.html">how to load the list in a Satlook Micro or a Satlink ST-6986</a>.</p>\n'

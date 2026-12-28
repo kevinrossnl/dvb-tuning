@@ -194,6 +194,24 @@ def test_the_meters_have_a_page_that_can_be_found(built):
 	assert 'href="meters/index.html"' in (out / "how-to-use.html").read_text()
 
 
+def test_a_failed_download_by_hand_does_not_empty_the_list(built, tmp_path):
+	"""The commands of "By hand", with stand-ins: the list of the receiver only changes after a download that worked."""
+	import html
+	text = html.unescape(re.search(r"<pre>(wget .*?)</pre>", (built[2] / "how-to-use.html").read_text(), re.S).group(1))
+	etc, tmp, bin_ = (tmp_path / n for n in ("etc", "tmp", "bin"))
+	for folder in (etc, tmp, bin_):
+		folder.mkdir()
+	script = text.replace("/tmp/", f"{tmp}/").replace("/etc/enigma2/", f"{etc}/")
+	for name, body in (("wget", 'printf "%s" "$NEW" > "$2"; exit "$CODE"'), ("init", f'echo "$1" >> {tmp_path}/init'), ("sleep", ":")):
+		(bin_ / name).write_text(f"#!/bin/sh\n{body}\n")
+		(bin_ / name).chmod(0o755)
+	for code, new, wanted in (("8", "", "old"), ("0", "new", "new")):
+		(etc / "satellites.xml").write_text("old")
+		subprocess.run(["sh", "-c", script], env={**os.environ, "PATH": f"{bin_}:{os.environ['PATH']}", "NEW": new, "CODE": code}, check=False)
+		assert (etc / "satellites.xml").read_text() == wanted
+		assert (tmp_path / "init").exists() == (code == "0")
+
+
 def test_a_receiver_named_after_a_word_in_a_guide_does_not_stop_the_site(tmp_path):
 	(tmp_path / "meters").mkdir()
 	(tmp_path / "meters" / "satlink.html").write_text("<p>Make a backup</p>")
