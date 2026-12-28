@@ -300,6 +300,37 @@ def test_proposal_for_the_lite_plugin_from_the_kept_index(box, tmp_path):
 	assert ("it", "Italy") in p["terrestrial"]["have"] and p["cables"]["have"] == [("de", "Germany"), ("nl", "Netherlands")]
 
 
+def test_the_proposal_before_the_first_update(box):
+	"""Without an index of an update: the country of the region or provider set in a tuner, which the image's own list names,
+	then that of the time zone. The menu showed no country at all on an image without zone.tab, and on one with it the
+	country of the time zone where a tuner had the region of another."""
+	def countries_now():
+		rows = [x.split("\t") for x in run(box, "proposal").stdout.splitlines()]
+		assert not [r for r in rows if r[0] != "search" and (r[3] or r[4])]  # no border area, no countries to tick
+		return {r[0]: r[2] for r in rows if r[0] in ("cables", "terrestrial")}
+	(box["root"] / "etc" / "timezone").write_text("Europe/Berlin\n")
+	assert countries_now() == {"cables": "de", "terrestrial": "de"}
+	(box["root"] / "etc" / "tuxbox" / "terrestrial.xml").write_text(terrestrial(), encoding="utf-8")
+	settings(box, "config.Nims.2.terrestrial=NLD region 4")
+	assert countries_now() == {"cables": "de", "terrestrial": "nl"}
+	(box["root"] / "usr" / "share" / "zoneinfo").mkdir(parents=True)
+	(box["root"] / "usr" / "share" / "zoneinfo" / "zone.tab").write_text("DE\t+5230+01322\tEurope/Berlin\n")
+	assert countries_now() == {"cables": "de", "terrestrial": "nl"}
+	assert not list((box["tmp"] / "tmpfs").iterdir())
+	assert not (box["root"] / "etc" / "enigma2" / "channellistsupdate" / "index.json").exists()
+
+
+def test_the_countries_known_before_the_first_update_are_those_of_the_plugin():
+	from dvbgen.countries import ALPHA3_OF
+	text = SCRIPT.read_text(encoding="utf-8")
+	def table(name):
+		return dict(pair.split("=") for pair in text.split("\n" + name + '="', 1)[1].split('"', 1)[0].split())
+	zones = up.countries.TIMEZONES
+	assert table("FIRST_ZONES") == {zone: code.lower() for zone, code in zones.items()}
+	codes = set(zones.values()) | set(up.countries.NEIGHBOURS)
+	assert table("FIRST_COUNTRIES") == {ALPHA3_OF[code]: code.lower() for code in codes}
+
+
 def test_proposal_says_which_search_lists_are_chosen(box):
 	"""The lite plugin opens its screen of the search lists on this choice; short is the default."""
 	sys.path.insert(0, str(ROOT / "clients" / "enigma2-lite" / "plugin" / "ChannelListsUpdateLite"))
