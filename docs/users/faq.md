@@ -19,7 +19,7 @@ because you start it yourself.
 Most enigma2 receivers with a recent image. See [Supported images](supported-images.md).
 
 **In which languages is the plugin?**
-In 45 languages; it follows the language of your box. All except English, German and Dutch need a small [language
+In English and 45 other languages; it follows the language of your box. All except English, German and Dutch need a small [language
 pack](install.md#your-language). Dutch was checked by hand. The other languages are a machine translation. Corrections
 are [welcome](../plugin/languages.md).
 

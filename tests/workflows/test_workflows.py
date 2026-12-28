@@ -505,6 +505,20 @@ def test_the_generator_runs_with_the_scan_before_the_merge():
 	assert "previous-$f.xml" in steps[inputs]["run"] and "state/satellites-retention.json results" in steps[inputs]["run"]
 
 
+def test_the_generator_check_gets_the_official_feeds_and_the_state_of_the_results_run():
+	"""The feeds of the official sources vote in the results run. The check of a scan did not have them: its terrestrial.xml had
+	other regions than the published one, so every scan went to review."""
+	steps = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "receiver-uploads.yml").read_text())["jobs"]["check"]["steps"]
+	run = next(s["run"] for s in steps if s.get("name", "").startswith("Inputs of the generator check"))
+	script = (Path(__file__).resolve().parents[2] / "scripts" / "checks" / "receiver_generate.sh").read_text()
+	for source, name in (("cables-terrestrial/cables-terrestrial-feeds.zip cache", "cables-terrestrial-feeds.zip"),
+			("cables-terrestrial/list-dates.json cache", "list-dates.json")):
+		assert f"get {source} /tmp/gen/{name}\n" in run and f'"$W/{name}"' in script, name
+	assert 'get "state/$f-retention.json" results "/tmp/gen/$f-retention.json"' in run
+	assert 'get "metadata/$f-$n.json" results "/tmp/gen/previous-$f-$n.json"' in run and "for n in regions region-map" in run
+	assert 'sources.py unpack "$FEEDS" "$W/open/network-feeds" --maintainers inputs/feeds' in script
+
+
 def test_a_merge_refused_because_main_moved_is_tried_again():
 	"""A merge refused with "Base branch was modified" / HTTP 405 is tried again up to 3 times with a growing
 	wait; only a real conflict (mergeable_state "dirty") sets the output for the comment to the contributor."""

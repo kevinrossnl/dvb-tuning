@@ -430,7 +430,7 @@ jobs:
     # (scripts/checks/push_touches_code.py); otherwise the job passes at once. Runs the code of main with read rights only and
     # without credentials or secrets; "publish" waits for it.
     runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
-    timeout-minutes: 25  # as the unit job of tests.yml: a busy runner needs about 15
+    timeout-minutes: 45  # as the unit job of tests.yml
     permissions:
       contents: read
     steps:

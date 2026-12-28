@@ -59,7 +59,8 @@ After the merge one comment says that the next run uses the scan, and whether th
 ### The generator runs with the scan
 
 This happens before a pass or review (`scripts/checks/receiver_generate.sh`). It uses the code and data
-of `main` and the cached open lists. Without the cached lists the pull request goes to review. When the generator also stops without the
+of `main`, the cached open lists and the feeds of the official sources, as a results run does. Without the cached open lists the pull
+request goes to review. When the generator also stops without the
 scan, the problem is on `main` and the pull request goes to review. When the scan is the cause, the comment has the last error line and the
 link to the run.
 
