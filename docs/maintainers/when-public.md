@@ -140,7 +140,9 @@ To change one later: `gh api -X PUT repos/<owner>/<repo>/rulesets/<id> --input <
   pull request, from a fork or from a branch of this repository, needs no secret, and skips none of its jobs on a pull
   request (a skipped job counts as a passed check). A push runs `tests.yml` on `main` only, so a branch with a pull
   request is tested once. `tests/workflows/test_rulesets.py` checks that the names in the ruleset are those of the
-  matrix: when the matrix changes, change `main.json` and the applied ruleset with it, or the old name waits forever;
+  matrix: when the matrix changes, change `main.json` and the applied ruleset with it, or the old name waits forever.
+  The tests themselves run in the jobs `part`, which are not required: `unit` always runs after them and is red when a
+  part is red or missing, so the number of parts can change without a change of the ruleset;
 - no force pushes and no deletion of `main`;
 - **signed commits are not required** (no `required_signatures`): a contributor's commit, the squash merge of a
   receiver scan by the workflow and a feed commit must all get in. The maintainers still sign their commits where

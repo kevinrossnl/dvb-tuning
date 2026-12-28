@@ -17,6 +17,7 @@ You need Python 3.9 or newer. What is tested on real receivers, and what is not 
 | one file | `python3 -m pytest -q tests/generator/test_checks.py` |
 | without the slow git tests | `python3 -m pytest -q tests -m "not slow"` |
 | in parallel | `python3 -m pytest -q tests -n auto` (or `-n 4`) |
+| one part of three, as in GitHub Actions | `python3 -m pytest -q tests --part 1/3` |
 | what a test file is for | read the text at its top |
 
 A test that needs a program or package you do not have is skipped: OpenCV, `openssl`, `jq`, shellcheck, BusyBox or Lua.
@@ -58,18 +59,23 @@ not of CI. Start it with `tests/dvb-testfarm/run.sh`.
 
 | Job | Does |
 |---|---|
-| `unit` | all tests on Python 3.9, 3.12 and 3.14 |
+| `part` | all tests on Python 3.9, 3.12 and 3.14, per version divided over three or five jobs |
+| `unit` | per version: green when every part passed and the parts together ran every test once |
 | `py2` | the lite plugin on Python 2.7 |
 | `lint` | pyflakes, actionlint and shellcheck |
 | `sonar` | [code analysis](../docs/maintainers/code-analysis.md), advice only |
 
 The [results run](../docs/how-it-works/results-and-branches.md#when-it-runs) runs the tests without `slow` when the code differs from that
 of the last publication.
-The release runs all tests. The number of parallel workers is the repository variable `TEST_WORKERS` (default 6).
+The release runs all tests in one job. The number of parallel workers is the repository variable `TEST_WORKERS` (default 6).
+
+**Parts.** The id of a test decides its part (`split_tests.py`), so a new test needs nothing. To change the number of parts, change the
+matrix of `part` or `fast-tests`; the required checks are the names of `unit`, and those stay the same.
 
 ## Coverage
 
-The Python 3.12 job measures which code the tests run. The summary is in the job, and the full report is the artifact `coverage-html`.
+The Python 3.14 jobs measure which code the tests run. The summary is in the job `unit`, and the full report is the artifact
+`coverage-html`. A run with a red test has no report.
 Coverage never makes a run red. A drop of more than 0.5 percentage point compared with `main` gives a warning.
 
 `.coveragerc` says what is measured: the generator, the scripts and the Python of the clients. The shell clients are not.

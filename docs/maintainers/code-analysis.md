@@ -22,7 +22,7 @@ The job has read rights only and uses the runner of `PUBLISH_RUNNER` ([Configura
 - **Sources:** `dvbgen/`, `scripts/`, `clients/` and `.github/workflows/`.
 - **Tests:** `tests/`, without `tests/data/`.
 - **Never:** `inputs/` and `docs/`.
-- **Coverage:** `coverage.xml` of the Python 3.12 unit job. `.coveragerc` says which code is measured. The shell clients and the
+- **Coverage:** `coverage.xml` of the job `unit` with Python 3.14. `.coveragerc` says which code is measured. The shell clients and the
   Python 2.7 run are not.
 
 The coverage steps in the unit job never make that job fail. Without the report the analysis runs without coverage.

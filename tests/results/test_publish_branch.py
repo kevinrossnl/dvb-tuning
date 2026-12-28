@@ -1,5 +1,6 @@
 """scripts/common/publish_branch.sh against a local bare repository."""
 import os
+import shutil
 import subprocess
 import time
 from pathlib import Path
@@ -244,3 +245,43 @@ def test_latest_time_grows_linearly_with_the_number_of_files(repo, monkeypatch):
 	assert _log(origin, "results", "%s", "services/s00002.json") == "one"
 	assert second < 2 * first + 30, (first, second)
 	assert second < float(os.environ.get("PUBLISH_PERF_LIMIT", "300")), (first, second)
+
+
+@pytest.mark.parametrize("mode", ["latest", "history"])
+def test_the_number_of_git_processes_does_not_grow_with_the_files(repo, mode):
+	"""A git process per file took most of the time of a publication (thousands of files in results)."""
+	origin, work, tmp = repo
+	real, calls = shutil.which("git"), tmp / "calls"
+	(tmp / "bin").mkdir()
+	(tmp / "bin" / "git").write_text(f'#!/bin/sh\necho x >> "{calls}"\nexec "{real}" "$@"\n')
+	(tmp / "bin" / "git").chmod(0o755)
+	env = dict(os.environ, PATH=f"{tmp / 'bin'}:{os.environ['PATH']}")
+	counted = []
+	for n in (2, 40):
+		args = []
+		for i in range(n):
+			(tmp / f"{n}-{i}").write_text(f"{n} {i}")
+			args.append(f"d{i % 3}/f{i}={tmp / f'{n}-{i}'}")
+		calls.write_text("")
+		r = _run(work, mode, f"b{n}", "m", *args, env=env)
+		assert r.returncode == 0, r.stdout + r.stderr
+		assert len(files(origin, f"b{n}")) == n
+		counted.append(len(calls.read_text().split()))
+	assert counted[0] == counted[1], counted
+
+
+@pytest.mark.parametrize("mode", ["latest", "history"])
+def test_a_file_that_is_not_in_the_new_branch_as_it_was_built_stops_the_push(repo, mode):
+	"""The check before the push hashes every named file again: one that changed after it was copied is noticed."""
+	origin, work, tmp = repo
+	a, b = tmp / "a.xml", tmp / "b.xml"
+	a.write_text("a")
+	b.write_text("b")
+	(tmp / "bin").mkdir()
+	(tmp / "bin" / "cp").write_text('#!/bin/sh\n/bin/cp "$@"\ncase "$1" in *b.xml) echo other > "$1" ;; esac\n')
+	(tmp / "bin" / "cp").chmod(0o755)
+	env = dict(os.environ, PATH=f"{tmp / 'bin'}:{os.environ['PATH']}")
+	r = _run(work, mode, "results", "one", "x/a.xml=" + str(a), "x/b é.xml=" + str(b), env=env)
+	assert r.returncode != 0 and "x/b é.xml is not in the new branch" in r.stderr, r.stdout + r.stderr
+	with pytest.raises(subprocess.CalledProcessError):
+		git(origin, "rev-parse", "--verify", "results")

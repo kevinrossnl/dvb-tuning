@@ -8,6 +8,8 @@ import tempfile
 
 import pytest
 
+import split_tests
+
 # A series of its own, with a conftest.py that needs dvb-testfarm (its README.md): not part of `pytest tests`. pytest loads the
 # conftest.py of folders called test* before it reads this, so that folder has another name.
 collect_ignore = ["dvb-testfarm"]
@@ -48,7 +50,12 @@ for _client in ("common", "enigma2"):
 MAX_NODEID = 200
 
 
+def pytest_addoption(parser):
+	split_tests.options(parser)
+
+
 def pytest_configure(config):
+	config.pluginmanager.register(split_tests.SplitTests(config), "split-tests")
 	config.addinivalue_line("markers", "slow: a test that builds git repositories (minutes); every CI run and release "
 		"runs it, locally `-m \"not slow\"` leaves it out")
 	config.addinivalue_line("markers", "long: one test that takes far longer than any other; with pytest-xdist it starts "

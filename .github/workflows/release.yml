@@ -22,7 +22,7 @@ jobs:
   # that can write or holds a credential follows PUBLISH_RUNNER instead.
   release:
     runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
-    timeout-minutes: 60  # every test (tests.yml, unit: 45), then the packages
+    timeout-minutes: 60  # every test in one job (tests.yml divides them, part: 30), then the packages
     permissions:
       contents: write
     steps:
@@ -42,7 +42,7 @@ jobs:
       - run: pip install -q --require-hashes -r requirements-dev.txt --only-binary ':all:'
       - name: Tests (all, also the slow check and publish tests)
         env:
-          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the unit job of tests.yml
+          TEST_WORKERS: ${{ vars.TEST_WORKERS || '6' }}  # In parallel, as the job part of tests.yml
         run: python3 -m pytest -q tests -n auto --maxprocesses "$TEST_WORKERS"
       - name: Version of the tag and of the plugin
         env:

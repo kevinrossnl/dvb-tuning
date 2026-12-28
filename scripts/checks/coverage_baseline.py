@@ -4,7 +4,7 @@
 	coverage_baseline.py OUT.json
 
 Writes the total of the newest successful run of tests.yml on main (the artifact coverage-total, saved by the Python
-3.12 job of every main run that passed, 90 days) to OUT.json. Uses GITHUB_TOKEN (actions: read), GITHUB_REPOSITORY,
+3.14 job of every main run that passed, 90 days) to OUT.json. Uses GITHUB_TOKEN (actions: read), GITHUB_REPOSITORY,
 GITHUB_API_URL and GITHUB_RUN_ID (the run itself is skipped). Never fails a run: without a token, without such an
 artifact or when GitHub can not be reached it writes nothing, says why on stderr and exits 0; coverage_summary.py
 --baseline then says there is nothing to compare with.

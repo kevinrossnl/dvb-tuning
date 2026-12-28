@@ -15,7 +15,7 @@ ask only for the labels `self-hosted`, `linux` and `x64`, so register no other r
   cache, not the runner's own files).
 - **Never set `RUNNER` or `PUBLISH_RUNNER` in a public repository.** The move to a new public repository does not
   copy them, so all its jobs stay on GitHub's runners.
-- The test jobs (`unit` of tests.yml, `fast-tests` of results.yml) run pytest with one worker per core, at most the
+- The test jobs (`part` of tests.yml, `fast-tests` of results.yml) run pytest with one worker per core, at most the
   repository variable `TEST_WORKERS` (default 6). Set it to the number of cores divided by the number of runners when the host or the runners change.
 - The runner is not ephemeral; it cleans its work folder, `/tmp` and the tool cache before every job, so each job starts
   from a clean state like on a GitHub runner.

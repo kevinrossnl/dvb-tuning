@@ -419,7 +419,7 @@ def test_receiver_tests_have_a_version_field_and_every_box_cell_sources():
 	assert "box needs sources" in found and "unknown status 'stale'" in found
 
 
-@pytest.mark.parametrize("workflow, job", [("tests.yml", "unit"), ("results.yml", "fast-tests"), ("release.yml", "release")])
+@pytest.mark.parametrize("workflow, job", [("tests.yml", "part"), ("results.yml", "fast-tests"), ("release.yml", "release")])
 def test_the_jobs_that_run_all_tests_check_out_the_full_history(workflow, job):
 	"""--check needs the history for the 🕓 cells: no shallow clone in a job that runs the whole of tests/."""
 	import yaml

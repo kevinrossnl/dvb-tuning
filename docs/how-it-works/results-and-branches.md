@@ -40,7 +40,7 @@ terrestrial or cable source.
 | Job | Does | Rights |
 |---|---|---|
 | `compare` | downloads, combines, checks | read only, no stored credentials |
-| `fast-tests` | runs the fast tests | read only |
+| `fast-tests` | runs the fast tests, divided over three jobs at the same time | read only |
 | `save-cache` | writes the new position reference to `cache` | write |
 | `publish` | writes `results` and `history`, opens and closes issues | write; reads no data of third parties |
 | `publish-dev` | writes `results-dev` and the `results-approval` issue, only when lists wait | write; reads no data of third parties |
