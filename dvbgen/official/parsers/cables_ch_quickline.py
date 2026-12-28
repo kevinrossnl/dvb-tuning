@@ -1,6 +1,7 @@
 """Switzerland, cable: Quickline, "Frequenzliste" of its partner networks (PDF), linked from one page (the address has the
 date of the edition, so the links are taken from the page at every run), and "Parameter der einzelnen Kabelnetze" (PDF), linked
-from the page about television without a box.
+from the page about television without a box. That page links the file at the host of its content system, which has no robots.txt
+that can be read; the site has the same file under /download/, as it links the lists, so it is read there.
 
 A list has one row per programme: service ID, name, TSID, frequency (kHz), "QAM256", and at the top "NID=566, ggsnet". One line per
 frequency with its TSID and network ID: a full list. It has no symbol rate, and a cable tuner needs one. The parameters have it: one row
@@ -137,4 +138,4 @@ def parse(files, stats):
 FEED = FeedSource("ch-quickline", COUNTRY, CABLE, "Quickline, Frequenzlisten and parameters of its partner networks (PDF)", PAGE, PAGE, "pdf",
 	10 * MB, parse, "no terms of use stated (© Quickline); only facts are taken", "Source: Quickline",
 	pattern=r'href="(/download/f/[\w/]{1,100}/\d{8}-frequenzliste_[a-z0-9-]{1,60}\.pdf)"', multi=True, max_files=30, linked=((PARAMETER_PAGE,
-	r'href="((?:https://a\.storyblok\.com|/download)/f/[\w/]{1,100}/frequenzliste_parameter\w{0,40}\.pdf)"'),), basis="operator")
+	r'href="(?:https://a\.storyblok\.com|/download)(/f/[\w/]{1,100}/frequenzliste_parameter\w{0,40}\.pdf)"', "/download"),), basis="operator")

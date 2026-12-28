@@ -93,12 +93,12 @@ def test_of_two_editions_the_newest_counts(tmp_path):
 
 
 def test_the_lists_of_one_page_and_the_parameters_of_another(tmp_path):
-	"""The parameters are at another host, so its robots.txt is read too. Without them nothing is written."""
+	"""The parameters are linked at another host and read from the site itself. Without them nothing is written."""
 	s = quickline.FEED
 	names = sorted(n for n in folder_files("quickline") if n != PARAMETERS)
-	at = "https://a.storyblok.com/f/1/x/b/" + PARAMETERS
+	linked, at = (f"https://{host}/f/1/x/b/{PARAMETERS}" for host in ("a.storyblok.com", "www.quickline.ch/download"))
 	pages = {s.url: "".join(f'<a href="/download/f/1/x/a/{n}">x</a>' for n in names).encode(),
-		quickline.PARAMETER_PAGE: f'<a href="https://a.storyblok.com/f/1/x/c/other.pdf">x</a><a href="{at}">Frequenzliste</a>'.encode(),
+		quickline.PARAMETER_PAGE: f'<a href="https://a.storyblok.com/f/1/x/c/other.pdf">x</a><a href="{linked}">Frequenzliste</a>'.encode(),
 		at: b"p", **{f"https://www.quickline.ch/download/f/1/x/a/{n}": b"x" for n in names}}
 
 	def run(folder):
@@ -106,7 +106,7 @@ def test_the_lists_of_one_page_and_the_parameters_of_another(tmp_path):
 		index = feeds.fetch(str(folder), fetcher=fetch.Fetcher(open_url=open_url, sleep=lambda s: None), only={s.name}, out_print=lambda text: None)
 		return index["sources"][s.name], [u for u, _ in asked]
 	entry, asked = run(tmp_path / "ok")
-	assert set(entry["files"]) == {*names, PARAMETERS} and "https://a.storyblok.com/robots.txt" in asked
+	assert set(entry["files"]) == {*names, PARAMETERS} and at in asked and not [u for u in asked if "storyblok" in u]
 	pages[quickline.PARAMETER_PAGE] = b"<html></html>"
 	entry, _ = run(tmp_path / "none")
 	assert "no link to the file on " + quickline.PARAMETER_PAGE in entry["error"] and not (tmp_path / "none" / s.name).exists()

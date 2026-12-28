@@ -291,8 +291,8 @@ def _fetch_multi(s, fetcher, out, entry, out_print):
 	page = fetcher.get(s.url, PAGE_LIMIT).decode("utf-8", "replace") if s.pattern else None
 	got = {}
 	entries = s.file_entries(page)
-	for other, pattern in s.linked:
-		entries.append(s.linked_entry(other, pattern, fetcher.get(other, PAGE_LIMIT).decode("utf-8", "replace")))
+	for other, pattern, prefix in s.linked:
+		entries.append(s.linked_entry(other, pattern, prefix, fetcher.get(other, PAGE_LIMIT).decode("utf-8", "replace")))
 	for base, url in entries:
 		if not re.fullmatch(r"[A-Za-z0-9._-]{1,100}", base) or base.startswith(".") or base in got:
 			raise ValueError(f"unexpected file name {base[:100]!r}")

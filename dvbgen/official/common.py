@@ -384,7 +384,8 @@ class FeedSource:
 	pattern: str = None  # a link on the page url: the file is the first link that matches
 	multi: bool = False  # with pattern: every link that matches is a file of the source (all of them, or none)
 	files: tuple = ()  # with multi: (file name, URL) of files that are always part of the source (next to pattern, or alone)
-	# With multi: (page URL, pattern) of other pages that link one more file of the source each, the first link that matches.
+	# With multi: (page URL, pattern, prefix) of other pages that link one more file of the source each: the first link that
+	# matches, with prefix before what the pattern takes of it.
 	linked: tuple = ()
 	start_values: bool = False  # only start values for a network scan (a provider's scan instructions), not a full list
 	# Delivered by the maintainers (inputs/feeds/<folder>/<name>.json of this repository),
@@ -461,12 +462,12 @@ class FeedSource:
 			raise ValueError(f"{len(links)} file links on the page, more than {self.max_files}")
 		return links
 
-	def linked_entry(self, page, pattern, page_html):
+	def linked_entry(self, page, pattern, prefix, page_html):
 		"""(file name, URL) of the file another page links (linked)."""
 		m = re.search(pattern, page_html)
 		if not m:
 			raise ValueError(f"no link to the file on {page}")
-		url = self._absolute(m.group(1), page)
+		url = self._absolute(prefix + m.group(1), page)
 		return file_name(url, self.kind), url
 
 	def file_entries(self, page_html=None):
