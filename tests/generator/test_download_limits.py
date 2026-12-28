@@ -6,7 +6,9 @@ import http.server
 import importlib.util
 import io
 import json
-import re
+import os
+import subprocess
+import tarfile
 import threading
 import urllib.request
 import zipfile
@@ -153,13 +155,44 @@ def test_sec_fleets_refuses_a_gzip_bomb():
 		sf.request("http://www.sec.gov/x", "agent", opener=lambda req, timeout: Answer(b"x"))
 
 
-def test_fetch_open_sources_limits_every_curl_call():
-	text = (ROOT / "scripts" / "results" / "fetch_open_sources.sh").read_text()
-	direct = [line for line in text.splitlines() if re.search(r"\bcurl\b", line) and not line.lstrip().startswith(("#", "CURL="))]
-	assert direct == []  # every download goes through the limited command
-	assert text.count("$CURL ") == 1  # the tarball
-	assert re.search(r"CURL=.*--proto =https.*--proto-redir =https.*--max-time \d+.*--max-filesize \$MAX_FILE", text) and re.search(r"^MAX_FILE=\d+", text, re.M)
-	assert "| tar" not in text  # the tarball is checked (size when unpacked) before it is unpacked
+def fetch_with(tmp_path, tarball):
+	"""scripts/results/fetch_open_sources.sh with a curl that notes how it is called and gives this tarball. -> (what it says, the
+	arguments of every curl, the folder)"""
+	bin_, calls, out = tmp_path / "bin", tmp_path / "calls", tmp_path / "open"
+	bin_.mkdir()
+	(bin_ / "curl").write_text('#!/bin/sh\necho "$*" >> "$CALLS"\nwhile [ "$1" != -o ]; do shift; done\ncp "$TARBALL_OF_TEST" "$2"\n')
+	(bin_ / "curl").chmod(0o755)
+	r = subprocess.run(["sh", str(ROOT / "scripts" / "results" / "fetch_open_sources.sh"), str(out), "dtv-scan-tables"], capture_output=True, text=True,
+		env=dict(os.environ, PATH=f"{bin_}:{os.environ['PATH']}", CALLS=str(calls), TARBALL_OF_TEST=str(tarball)))
+	assert r.returncode == 0, r.stderr
+	return r.stdout, [line.split() for line in calls.read_text().splitlines()], out
+
+
+def tarball_of(tmp_path, size):
+	"""A tarball as GitHub makes it, with a cable list of so many bytes and a folder nobody asks for (dvb-s)."""
+	path = tmp_path / "t.tar.gz"
+	with tarfile.open(path, "w:gz", compresslevel=1) as tar:
+		for name, count in (("dvb-c/x", size), ("dvb-t/x", 1), ("atsc/x", 1), ("dvb-s/x", 1)):
+			info = tarfile.TarInfo(f"dtv-scan-tables-tvheadend/{name}")
+			info.size = count
+			tar.addfile(info, io.BytesIO(bytes(count)))
+	return path
+
+
+def test_every_download_of_the_open_sources_has_the_limits(tmp_path):
+	_, calls, out = fetch_with(tmp_path, tarball_of(tmp_path, 10))
+	assert {p.relative_to(out / "dtv-scan-tables").as_posix() for p in out.rglob("*") if p.is_file()} == {"dvb-c/x", "dvb-t/x", "atsc/x"}
+	assert len(calls) == 1
+	for call in calls:
+		options = dict(zip(call, call[1:]))
+		assert options["--proto"] == options["--proto-redir"] == "=https" and call[-1].startswith("https://")
+		assert int(options["--max-time"]) <= 300 and int(options["--max-filesize"]) <= 32 * 1024 * 1024
+
+
+def test_a_tarball_that_is_too_large_unpacked_is_not_unpacked(tmp_path):
+	said, _, out = fetch_with(tmp_path, tarball_of(tmp_path, 64 * 1024 * 1024 - 1))  # with the two other lists one too many
+	assert "dtv-scan-tables: not used (67108865 bytes unpacked, more than 67108864)" in said
+	assert list(out.iterdir()) == []
 
 
 # --- open_sources_cached.py: check before use and cache ---------------------------------------------------------------
