@@ -23,7 +23,7 @@ jobs:
   # (github.event.repository.private), so a public repository runs it on GitHub's runners whatever the variable says.
   unit:
     runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
-    timeout-minutes: 25  # about 15 on a busy self-hosted runner, with the code coverage
+    timeout-minutes: 45  # 20 to 25 on a runner of GitHub, with the code coverage
     # actions: read for the artifact coverage-total of main (the comparison of the code coverage)
     permissions:
       contents: read

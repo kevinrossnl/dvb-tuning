@@ -22,7 +22,7 @@ jobs:
   # that can write or holds a credential follows PUBLISH_RUNNER instead.
   release:
     runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
-    timeout-minutes: 40  # every test (tests.yml, unit: 25), then the packages
+    timeout-minutes: 60  # every test (tests.yml, unit: 45), then the packages
     permissions:
       contents: write
     steps:
