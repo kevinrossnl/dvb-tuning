@@ -31,6 +31,7 @@ Work through the checklist from top to bottom. The sections below it explain the
 - [ ] [The texts that say the project is not public yet](#the-texts-of-before-the-launch) are gone, in that same pull request.
 - [ ] The first `results` run after that is started with *approve*, and it publishes: the code of this pull request is new code.
 - [ ] [The rulesets](#rulesets) are applied.
+- [ ] [The Actions policy](#the-actions-policy-for-receiver-uploads) for `receiver-uploads` is active.
 - [ ] The settings at the end of this page (fork workflows, runner variables, website).
 - [ ] A results run by hand publishes, and a pull request from a fork gets its checks.
 - [ ] The links on the [front page of the results](https://github.com/kevinrossnl/dvb-tuning/tree/results) work without signing in: a
@@ -95,6 +96,23 @@ must be checked and forced by hand (`tests/generator/test_checks.py` keeps the f
 
 The same flag lets the lists of new code through without an [approval](../how-it-works/results-and-branches.md#new-code-and-results-dev):
 the comparison runs, and the summary of the run shows what differs. From the launch on such lists wait on `results-dev`.
+
+## The Actions policy for receiver-uploads
+
+GitHub blocks the event `pull_request_target` in public repositories, unless a policy allows it. `receiver-uploads` needs that event to check
+and merge the scans. Without the policy every run of it ends with *Startup failure*, and no scan is checked.
+
+Settings > Actions > Policies > New policy:
+
+| Field | Value |
+|---|---|
+| Name | `receiver-uploads` |
+| Enforcement status | Active |
+| Target workflows | include by pattern: `.github/workflows/receiver-uploads.yml`, and nothing else |
+| Restrict events | only `pull_request_target` and `workflow_run` |
+
+The workflow runs no code of a pull request, so this is safe for this one workflow. Never allow the event for all workflows. **Rename the
+workflow file, or give it another event?** Change the policy too.
 
 ## Rulesets
 
