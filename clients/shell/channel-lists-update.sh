@@ -1732,35 +1732,13 @@ if [ "$CMD" = update ] && [ -n "$CHOSEN" ]; then
 	fi
 fi
 
-# dead_lock: the lock folder is of a run that was killed (kill -9, too little memory): the process in its file pid is gone.
-# It is moved away first, so only one of two runs takes it over; without the file the owner is unknown, so it stays.
-dead_lock() {
-	owner=$(cat "$LOCK_DIR/pid" 2>/dev/null)
-	case $owner in ''|*[!0-9]*) return 1 ;; esac
-	[ -d "/proc/$$" ] && [ ! -d "/proc/$owner" ] || return 1
-	mv "$LOCK_DIR" "$LOCK_DIR.$$" 2>/dev/null || return 1
-	if [ "$(cat "$LOCK_DIR.$$/pid" 2>/dev/null)" != "$owner" ]; then
-		mv "$LOCK_DIR.$$" "$LOCK_DIR"  # another run took it over in between: it is that one's
-		return 1
-	fi
-	rm -f "$LOCK_DIR.$$/pid"
-	rmdir "$LOCK_DIR.$$" 2>/dev/null
-	return 0
-}
-
-take_lock() {
-	(unbroken mkdir "$LOCK_DIR") 2>/dev/null || return 1
-	LOCK=$LOCK_DIR
-	echo $$ > "$LOCK/pid"
-}
-
 # One run at a time (a cron job and a run by hand): a lock folder in /tmp (RAM), so a power cut leaves none behind.
 # BusyBox ash runs the EXIT trap only when the shell exits itself: every signal that can end a run (a pipe that closes
 # early, an ssh session that drops) exits through it, or the lock stays until the box restarts. LOCK is set only once
 # the lock is ours (never the lock of another run); a signal waits until then.
 LOCK=""
 LOCK_DIR="$TMPFS/channel-lists-update.lock"
-trap '[ -z "$LOCK" ] || { rm -f "$LOCK/pid"; rmdir "$LOCK" 2>/dev/null; }; [ -z "$IDX" ] || rm -f "$IDX"' EXIT
+trap 'free_lock; [ -z "$IDX" ] || rm -f "$IDX"' EXIT
 hold_signals
 take_lock || { dead_lock && take_lock; }
 release_signals

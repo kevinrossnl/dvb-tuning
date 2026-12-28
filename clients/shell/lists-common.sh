@@ -57,6 +57,33 @@ unbroken() {
 	exec "$@"
 }
 
+# dead_lock: the lock folder is of a run that was killed (kill -9, too little memory): the process in its file pid is gone.
+# It is moved away first, so only one of two runs takes it over; without the file the owner is unknown, so it stays.
+dead_lock() {
+	owner=$(cat "$LOCK_DIR/pid" 2>/dev/null)
+	case $owner in ''|*[!0-9]*) return 1 ;; esac
+	[ -d "/proc/$$" ] && [ ! -d "/proc/$owner" ] || return 1
+	mv "$LOCK_DIR" "$LOCK_DIR.$$" 2>/dev/null || return 1
+	if [ "$(cat "$LOCK_DIR.$$/pid" 2>/dev/null)" != "$owner" ]; then
+		mv "$LOCK_DIR.$$" "$LOCK_DIR"  # another run took it over in between: it is that one's
+		return 1
+	fi
+	rm -f "$LOCK_DIR.$$/pid"
+	rmdir "$LOCK_DIR.$$" 2>/dev/null
+	return 0
+}
+
+# take_lock: the lock folder $LOCK_DIR for this run (LOCK), with its process number in the file pid; free_lock: gone again.
+take_lock() {
+	(unbroken mkdir "$LOCK_DIR") 2>/dev/null || return 1
+	LOCK=$LOCK_DIR
+	echo $$ > "$LOCK/pid"
+}
+
+free_lock() {
+	[ -z "$LOCK" ] || { rm -f "$LOCK/pid"; rmdir "$LOCK" 2>/dev/null; }
+}
+
 # The output to the terminal without a word of its own on stderr when the reader is gone (`| head -n 1`): the write
 # fails, the PIPE trap of the script ends the run and removes the lock; dash ("echo: I/O error") and BusyBox ash
 # ("write error: Broken pipe") would also say so on stderr.

@@ -1348,3 +1348,17 @@ def test_the_weekly_job_of_a_script_that_is_not_executable_runs_it_with_sh(box, 
 		env=env_of(box, SATUPD_CRONTAB=box["bin"] / "crontab"))
 	assert r.returncode == 0, r.stdout + r.stderr
 	assert f" /bin/sh {script} -q # channel-lists-update-neutrino.sh" in store.read_text(), store.read_text()
+
+
+def test_the_lock_of_a_run_that_was_killed_is_taken_over(box):
+	"""kill -9 or too little memory: the weekly job refused every week until the box restarted."""
+	lock = box["tmp"] / "tmpfs" / "channel-lists-update-neutrino.lock"
+	lock.mkdir()
+	(lock / "pid").write_text("999999999\n")  # no process has this number
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 0 and "installed satellites.xml" in r.stdout, r.stdout + r.stderr
+	assert not list(lock.parent.iterdir())
+	lock.mkdir()
+	(lock / "pid").write_text(f"{os.getpid()}\n")  # a run that is busy
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 1 and "another run is busy" in r.stdout and lock.is_dir(), r.stdout

@@ -111,7 +111,7 @@ usage() {
 cleanup() {
 	[ -n "$STAGED" ] && undo_lists
 	[ -n "$WORK" ] && rm -rf "$WORK"
-	[ -n "$LOCK" ] && rmdir "$LOCK" 2>/dev/null
+	free_lock
 }
 
 conf_get() {
@@ -259,12 +259,12 @@ start_work() {
 	# are set once they exist (never the lock of another run); a signal waits until then.
 	trap cleanup EXIT
 	hold_signals
-	if (unbroken mkdir "$TMPFS/$CRON_TAG.lock") 2>/dev/null; then
-		LOCK="$TMPFS/$CRON_TAG.lock"
+	LOCK_DIR="$TMPFS/$CRON_TAG.lock"
+	if take_lock || { dead_lock && take_lock; }; then
 		WORK=$(unbroken mktemp -d "$TMPFS/$CRON_TAG.XXXXXX" 2>/dev/null) || { (unbroken mkdir "$TMPFS/$CRON_TAG.$$") && WORK="$TMPFS/$CRON_TAG.$$"; }
 	fi
 	release_signals
-	[ -n "$LOCK" ] || fail "another run is busy (or remove $TMPFS/$CRON_TAG.lock)"
+	[ -n "$LOCK" ] || fail "another run is busy (or remove $LOCK_DIR)"
 	[ -n "$WORK" ] || fail "cannot create a work folder in $TMPFS"
 	SUMS="$WORK/SHA256SUMS"
 	INDEX="$WORK/index"
