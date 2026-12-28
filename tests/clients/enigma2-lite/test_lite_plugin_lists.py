@@ -447,6 +447,7 @@ class TestLinesFit(Folder):
 		menu.run_line("update", "true")
 		for command in ("update", "status", "restore", "previous", "cron", "uncron"):
 			menu.run(command)
+		menu.run_line("curl", "true")
 		return [kwargs["title"] if screen is ChoiceBox else args[0] for _callback, screen, args, kwargs in session.opened]
 
 	def in_every_language(self):
@@ -476,7 +477,7 @@ class TestLinesFit(Folder):
 	def test_every_title_fits_next_to_the_clock_in_every_language(self):
 		for lang in self.in_every_language():
 			titles = self.titles()
-			self.assertEqual(len(titles), 15)
+			self.assertEqual(len(titles), 16)
 			self.assertEqual(self.too_long(titles, self.TITLE_LIMIT), [], lang)
 
 	def test_the_menu_line_shows_a_summary(self):
