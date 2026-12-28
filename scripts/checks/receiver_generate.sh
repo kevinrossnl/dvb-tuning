@@ -12,8 +12,10 @@
 #   runs: exit 4), positions-reference.json (optional: the derived lists of the position check,
 #   positions/positions-reference.json of the cache branch),
 #   previous.xml (optional: the satellites.xml of the results branch), previous-cables.xml and
-#   previous-terrestrial.xml (optional: the lists of the results branch), satellites-retention.json (optional: the
-#   retention state of the results branch).
+#   previous-terrestrial.xml (optional: the lists of the results branch), <list>-retention.json, previous-<list>-regions.json
+#   and previous-<list>-region-map.json (optional: the state of the results branch), cables-terrestrial-feeds.zip (the feeds
+#   of the official sources, of the cache branch; without it only those of inputs/feeds/ of BASE) and list-dates.json
+#   (optional, of the cache branch).
 # Nothing from the pull request is executed: the scan is only read by the generator of BASE (git show, no checkout).
 # The trust rules apply as in every run (an account that is not trusted only makes proposals); the report of this
 # run is WORK/out/reports/satellites.md (WORK/out-without/ of the run without the scan). When it stops, WORK/error has the last error
@@ -57,9 +59,21 @@ if os.path.exists(os.path.join(w, "positions-reference.json")):
 PY
 KINDS=$(python3 -m dvbgen.deliveries folders --networks)
 # shellcheck disable=SC2086 # one word per kind
-for f in previous.xml satellites-retention.json $(printf 'previous-%s.xml ' $KINDS); do
+for f in previous.xml satellites-retention.json $(printf 'previous-%s.xml ' $KINDS) $(printf '%s-retention.json ' $KINDS) \
+		$(printf 'previous-%s-regions.json ' $KINDS) $(printf 'previous-%s-region-map.json ' $KINDS); do
 	[ ! -f "$W/$f" ] || cp "$W/$f" "$W/open/$f"
 done
+for t in tree tree-without; do
+	[ ! -f "$W/list-dates.json" ] || { mkdir -p "$W/$t/sources-cache"; cp "$W/list-dates.json" "$W/$t/sources-cache/list-dates.json"; }
+done
+# The feeds of the official sources, as in the results run: they vote there, so without them the lists are others than the
+# published ones and every scan would stop here.
+FEEDS=-
+[ ! -f "$W/cables-terrestrial-feeds.zip" ] || FEEDS=$W/cables-terrestrial-feeds.zip
+if ! (cd "$W/tree-without" && python3 scripts/cables-terrestrial/sources.py unpack "$FEEDS" "$W/open/network-feeds" --maintainers inputs/feeds); then
+	echo "the feeds of the official sources can not be read: a problem of main, not caused by this scan"
+	exit 2
+fi
 
 # part COMMAND...: runs a command, shows its output, and when it fails keeps its last error line in WORK/part-error: the
 # last line marked as an error, else the last line that is more than a count of problems.

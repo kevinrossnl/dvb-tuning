@@ -143,3 +143,23 @@ def test_a_name_that_is_no_receiver_is_refused(repo, tmp_path):
 	r = subprocess.run(["sh", "scripts/checks/receiver_generate.sh", "main", "pr", "../x", str(work(tmp_path))], cwd=repo,
 		capture_output=True, text=True)
 	assert r.returncode == 1
+
+
+def test_the_official_feeds_are_unpacked_as_in_the_results_run(repo, tmp_path):
+	"""The feeds of the cache branch reach the generator; feeds that can not be read are a problem of main, never of the scan."""
+	pull_request(repo, SCAN)
+	w = work(tmp_path)
+	(w / "list-dates.json").write_text("{}")
+	for f in ("cables-retention.json", "previous-cables-regions.json", "previous-terrestrial-region-map.json"):
+		(w / f).write_text("{}")
+	with zipfile.ZipFile(w / "cables-terrestrial-feeds.zip", "w") as z:
+		z.writestr("index.json", "{}")
+	r = run(repo, w)
+	assert r.returncode == 0, r.stdout + r.stderr
+	assert "cable/terrestrial feeds" in r.stdout
+	assert (w / "tree" / "sources-cache" / "list-dates.json").exists()
+	for f in ("cables-retention.json", "previous-cables-regions.json", "previous-terrestrial-region-map.json"):
+		assert (w / "open" / f).exists(), f
+	(w / "cables-terrestrial-feeds.zip").write_text("no zip")
+	r = run(repo, w)
+	assert r.returncode == 2 and "a problem of main, not caused by this scan" in r.stdout, r.stdout + r.stderr

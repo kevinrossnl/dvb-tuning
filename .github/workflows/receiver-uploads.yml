@@ -140,6 +140,14 @@ jobs:
           for f in $kinds; do get "formats/enigma2/$f.xml" results "/tmp/networks/$f.xml"; done
           # the same lists are the previous versions of the deviation check of the generator check
           for f in $kinds; do [ ! -f "/tmp/networks/$f.xml" ] || cp "/tmp/networks/$f.xml" "/tmp/gen/previous-$f.xml"; done
+          # What a line stays for (its days, the stable IDs and the names of before), as in the results run
+          for f in $kinds; do
+            get "state/$f-retention.json" results "/tmp/gen/$f-retention.json"
+            for n in regions region-map; do get "metadata/$f-$n.json" results "/tmp/gen/previous-$f-$n.json"; done
+          done
+          # The feeds of the official sources, which vote in the results run, and since when the open lists have their content
+          get cables-terrestrial/cables-terrestrial-feeds.zip cache /tmp/gen/cables-terrestrial-feeds.zip
+          get cables-terrestrial/list-dates.json cache /tmp/gen/list-dates.json
           [ ! -f /tmp/positions-reference.json ] || cp /tmp/positions-reference.json /tmp/gen/positions-reference.json
       - name: Check the receiver files
         id: check
