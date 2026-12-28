@@ -117,8 +117,9 @@ class Data:
 		self.results = results
 		path = _file(results, "satellites.xml")
 		self.satellites = satxml.read(path) if os.path.exists(path) else []
-		self.sat_prov = {(e.get("position"), e.get("transponder")): e
-			for e in provenance.of_results(results, "satellites")}
+		self.sat_prov = defaultdict(list)  # two lines can have one label: 11727 H with two symbol rates
+		for e in provenance.of_results(results, "satellites"):
+			self.sat_prov[(e.get("position"), e.get("transponder"))].append(e)
 		self.networks, self.net_prov = {}, {}
 		for d in deliveries.NETWORK_KEYS:
 			path = _file(results, FILE[d])
@@ -144,6 +145,14 @@ class Data:
 				slug = f"{slug}-{s.position}"
 			used.add(slug)
 			self.slugs[s.position] = slug
+
+	def entry(self, position, t):
+		"""The provenance entry of a line of satellites.xml: with its values, else with its label; None without."""
+		found = self.sat_prov.get((position, t.label())) or [None]
+		if len(found) > 1:
+			text = provenance.line_text(SATELLITE, t)
+			found = sorted(found, key=lambda e: (e.get("line") != text, e.get("frequency") != t.frequency))
+		return found[0]
 
 	@staticmethod
 	def _reception_lines(cells):
@@ -427,7 +436,7 @@ class Builder:
 		tps = [t for s in d.satellites for t in s.transponders]
 		s2 = sum(t.system == 1 for t in tps)
 		positions = {sat_real(s) for s in d.satellites}
-		sat_sources = grouped({s for e in d.sat_prov.values() for s in e.get("sources") or []})
+		sat_sources = grouped({s for found in d.sat_prov.values() for e in found for s in e.get("sources") or []})
 		rows = [("Last run", esc(self.last_run())),
 			("Orbital positions", _num(len(positions))),
 			("Satellite transponders", f"{_num(len(tps))} ({_num(s2)} DVB-S2)"),
@@ -467,7 +476,7 @@ class Builder:
 		rows = []
 		for s in d.satellites:
 			slug = d.slugs[s.position]
-			disputed = sum(1 for t in s.transponders if (d.sat_prov.get((s.position, t.label())) or {}).get("disputed"))
+			disputed = sum(1 for t in s.transponders if (d.entry(s.position, t) or {}).get("disputed"))
 			rows.append([esc(degrees(sat_real(s))), esc(sat_band(s)), f'<a href="{slug}.html">{esc(s.name)}</a>',
 				_num(len(s.transponders)), _num(sum(t.system == 1 for t in s.transponders)), _num(disputed)])
 		body = (f"<h1>Orbital positions</h1>\n<p>{_num(len(d.satellites))} entries of satellites.xml (one per position "
@@ -486,9 +495,9 @@ class Builder:
 		real = sat_real(s)
 		lines, per_source, disputed = [], Counter(), 0
 		scanned = any(is_receiver(src) or str(src).startswith("receiver scans") for t in s.transponders
-			for src in (d.sat_prov.get((s.position, t.label())) or {}).get("sources") or [])
+			for src in (d.entry(s.position, t) or {}).get("sources") or [])
 		for t in sorted(s.transponders, key=lambda t: (t.frequency, t.polarization, t.is_id or -1, t.t2mi_plp_id or -1)):
-			e = d.sat_prov.get((s.position, t.label()))
+			e = d.entry(s.position, t)
 			for src in grouped((e or {}).get("sources") or []):
 				per_source[re.sub(r" \(\d+\)$", "", src)] += 1
 			dis = _disputed(e)
