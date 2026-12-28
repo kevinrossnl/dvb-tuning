@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 21:30 UTC",
- "commit": "244954ff76bcbc28c03b7ac07f3a0126fef78136",
- "code": "244954ff76bcbc28c03b7ac07f3a0126fef78136",
- "run": "52389632541",
+ "generated": "2026-12-28 22:12 UTC",
+ "commit": "d863cfae03ddd03f79df6ef4d23948ef01ca1b4a",
+ "code": "d863cfae03ddd03f79df6ef4d23948ef01ca1b4a",
+ "run": "52396425181",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "14ca2edbdfd229637bc66cd2a1ce91ec7b9fd28f437744922ba85b6cc139a858"
+   "sha256": "9639f7fc8d9c874003d8dff0fabdcea5d3e0e0048f990b61b54779e8b80d74c4"
   },
   "cables": {
-   "entries": 174,
-   "lines": 10999,
-   "sha256": "94b2252e0c25961e7fb3c245796a204422212cd93849dc8b60cd1687b2fe2545"
+   "entries": 176,
+   "lines": 11072,
+   "sha256": "b9e46c3a6f64e1522d34bc30129939e2b1cd6bb2c770a259bd74e7b37ca44e2c"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "78129194820c89141b2a3558999fe82d685ac9fa35513086d1c3cdbd3f315e58"
+   "sha256": "ed8c167fa563e114d52707763637fde2185601809a894641467565a9f029ae74"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "e09003e3ea60106c6b9c969ec7b0b5a46b604c7e21b9249befa6be1e3f2c31fa"
+   "sha256": "4cc5e591c1c1fc8a9ea9a192b31a00d714f9b37991a7894fdbd408b60253ef70"
   }
  },
  "sources": [
@@ -34,7 +34,7 @@
     "terrestrial",
     "atsc"
    ],
-   "read": "2026-12-27",
+   "read": "2026-12-28",
    "commit": "fdaa8671d55231a7b960a4c0432f1680860e9cd1"
   },
   {
@@ -42,7 +42,7 @@
    "lists": [
     "satellites"
    ],
-   "read": "2026-12-27",
+   "read": "2026-12-28",
    "commit": "f5c0103e"
   },
   {
@@ -306,14 +306,16 @@
    "lists": [
     "cables"
    ],
-   "state": "not delivered"
+   "read": "2026-12-28",
+   "sha256": "bf7e3f3b3405652af4f9cf1306239e2a6743493f55d6ebb477fde684bb59ff9a"
   },
   {
    "name": "at-hiway",
    "lists": [
     "cables"
    ],
-   "state": "not delivered"
+   "read": "2026-12-28",
+   "sha256": "1f30e9c6440e0eeafe99cae9789006a1226de853d5083885a2d25862b7bdc29b"
   },
   {
    "name": "at-kabelplus",
@@ -322,6 +324,13 @@
    ],
    "read": "2026-12-26",
    "sha256": "5250f2ed269171e184ef333d8a6f53b9ff87b6f5556e415d716b98296156bb39"
+  },
+  {
+   "name": "at-karrernet",
+   "lists": [
+    "cables"
+   ],
+   "state": "not delivered"
   },
   {
    "name": "at-kufnet",
@@ -887,8 +896,8 @@
    "lists": [
     "atsc"
    ],
-   "read": "2026-12-22",
-   "sha256": "03dde73a1362b169498c1eaf651bcfb3d1a2c10e384c44f6acacbd41f5392607"
+   "read": "2026-12-28",
+   "sha256": "6ff9045fef8d11c57f68c1635286982109a5bfc473259da4390d02a1ad6897bb"
   },
   {
    "name": "us-fcctvq",
