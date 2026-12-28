@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 01:36 UTC",
- "commit": "8564f84d91d374d148313c5288cb774131601810",
- "code": "8564f84d91d374d148313c5288cb774131601810",
- "run": "52202379086",
+ "generated": "2026-12-28 08:31 UTC",
+ "commit": "63250d9dfe03d54b94347d03396d28063132ae1a",
+ "code": "63250d9dfe03d54b94347d03396d28063132ae1a",
+ "run": "52257277411",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "3a3c4796abaf2c120f889573ea3394c3518b5220fa059f5dec0ea7beb1cb8f3d"
+   "sha256": "6c880b8d39fee2cc8e16a56132adaaf16e9826bb38e025da5c3be45c38fc11ed"
   },
   "cables": {
    "entries": 174,
    "lines": 10999,
-   "sha256": "af53dc44ceaa9c18d19f3ef5a497f3d0c3484dbd7373208ba7ec16f7893d2fc7"
+   "sha256": "ccb875ad33c9cd2c1d50c5610a1012b0a461df065ae9d80b6a14bdd7924e752a"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "ff0b3ca94cfa06c7e228d1f48d503db973f2b2826afdfcb8cd717895389e4f37"
+   "sha256": "92fd097bf34358c50ad076331067415a745a644866adf55db833a7f665b2490d"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "1447a3ce7cad326d1205214e837f67c7351226e3758a460c6374a0e83b7c62b7"
+   "sha256": "5bf571893153138d7c877219899ee19f9126352ea5595ac0ffac1ad5f671fd61"
   }
  },
  "sources": [
@@ -881,8 +881,8 @@
    "lists": [
     "atsc"
    ],
-   "read": "2026-12-26",
-   "sha256": "1efb8b6416bcb8e208dfd28e30a3dc760f1e2ba505cbdcf98a0ab5555b8c5d3d"
+   "read": "2026-12-28",
+   "sha256": "a3485d4c15a3e5e8bc30480a943247a6a3369522731a632a8862ad8776038104"
   },
   {
    "name": "uz-uzdtv",
