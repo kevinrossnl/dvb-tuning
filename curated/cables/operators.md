@@ -8,7 +8,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Country | Providers | Last checked |
 |---|---|---|
-| [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑23 |
+| [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑28 |
 | [Belgium](#belgium) | Telenet; VOO | 2026‑12‑26 |
 | [Bosnia and Herzegovina](#bosnia-and-herzegovina) | Supernova | 2026‑12‑14 |
 | [Brazil](#brazil) | Claro | 2026‑12‑14 |
@@ -52,7 +52,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Cable-Net Imst | [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/) | script page | unknown | not yet |
 | HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑14 |
 | kabelplus | [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf) | ok | unknown | 2026‑12‑23 |
-| KarrerNet | [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf) | ok | unknown | 2026‑12‑14 |
+| KarrerNet | [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv) | ok | no | 2026‑12‑28 |
 | Kaufmann Kabel-TV | [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf) | ok | unknown | 2026‑12‑14 |
 | KufNet | [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/) | ok | unknown | 2026‑12‑23 |
 | LIWEST | [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung) | ok | unknown | 2026‑12‑23 |
@@ -66,7 +66,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 - **Cable-Net Imst**: Stadtwerke Imst. [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/): downloads with the cable TV programme list (PDF). Terms: not checked. Note: a script answers with a cookie page only; read by hand. Key: `AT-cablenetimst`, also `AT-cni`.
 - **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: not checked. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
 - **kabelplus**: Kabelsignal AG became kabelplus. [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf): digital programme list with frequency per channel; 256-QAM, symbol rate 6900, network ID 222 (PDF, dated). Terms: no licence stated (© kabelplus GmbH); only facts are taken. Key: `AT-kabelplus`, also `AT-kabelsignal`.
-- **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated). Terms: not checked. Key: `AT-karrernet`.
+- **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF "Digitalkabelfernsehkanäle", version January 2025). Terms: the imprint asks for written consent before the texts and works are reused; only facts are taken. Note: robots.txt answers with an error page (HTTP 404/500) instead of rules. Key: `AT-karrernet`.
 - **Kaufmann Kabel-TV**: KTV Krems. [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf): programme list (PDF; images, frequencies not readable as text). Terms: not checked. Key: `AT-kaufmannkabeltv`, also `AT-ktvkrems`.
 - **KufNet**: [www.kufnet.at](https://www.kufnet.at/en/faqs/tv-faqs/): start frequency 402 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: no licence stated (© Stadtwerke Kufstein); only facts are taken. Key: `AT-kufnet`.
 - **LIWEST**: [www.liwest.at](https://www.liwest.at/fernsehen/kabel-tv/sender/kanalbelegung): scan settings: home channel 530 MHz, network ID 222, no symbol rate or modulation. Terms: not checked. Key: `AT-liwest`.

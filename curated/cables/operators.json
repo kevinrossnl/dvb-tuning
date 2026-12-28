@@ -79,12 +79,13 @@
 				"key": "AT-karrernet",
 				"pages": [
 					{
-						"url": "https://www.karrernet.at/downloads/pdf/kabeltv/Kabelfernsehkanaele-digital.pdf",
-						"content": "digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF, dated)",
-						"terms": "not checked",
+						"url": "https://www.karrernet.at/service/downloadmenue/kabel-tv",
+						"content": "digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF \"Digitalkabelfernsehkanäle\", version January 2025)",
+						"terms": "the imprint asks for written consent before the texts and works are reused; only facts are taken",
 						"access": "ok",
-						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"reachable_from_actions": "no",
+						"checked": "2026-12-28",
+						"note": "robots.txt answers with an error page (HTTP 404/500) instead of rules"
 					}
 				]
 			},
