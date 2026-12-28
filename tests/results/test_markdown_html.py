@@ -25,6 +25,26 @@ def test_html_in_a_page_is_shown_and_not_used():
 	assert '"><script' not in markdown_html.convert('[a](x"><script>)')
 
 
+@pytest.mark.parametrize("target", ("javascript:alert`1`", "JavaScript:x", "data:text/html,x", "\x01javascript:x", "vbscript:x"))
+def test_a_link_only_goes_to_a_website_or_a_page(target):
+	assert "<a " not in markdown_html.convert(f"[a]({target})")
+	assert "[a](" in markdown_html.convert(f"[a]({target})")
+
+
+@pytest.mark.parametrize("target", ("https://example.org/a?b=c:d", "http://example.org", "#part", "../data/a.md#b", "a.html"))
+def test_a_link_to_a_website_or_a_page_works(target):
+	assert f'<a href="{target}">a</a>' in markdown_html.convert(f"[a]({target})")
+
+
+def test_the_same_heading_twice_gets_two_anchors():
+	made = markdown_html.convert("## Same\n\n## Same\n\n## Same-1\n\n## Same")
+	assert re.findall(r'id="([^"]+)"', made) == ["same", "same-1", "same-1-1", "same-2"]
+
+
+def test_a_numbered_list_keeps_its_first_number():
+	assert markdown_html.convert("3. a\n4. b").startswith('<ol start="3">\n<li>a</li>')
+
+
 @pytest.mark.parametrize("meter", site.METERS)
 def test_nothing_of_a_meter_page_is_lost(meter):
 	"""Every word of the page in docs/users/ is on the page of the site, and no Markdown is left."""

@@ -194,6 +194,15 @@ def test_the_meters_have_a_page_that_can_be_found(built):
 	assert 'href="meters/index.html"' in (out / "how-to-use.html").read_text()
 
 
+def test_a_receiver_named_after_a_word_in_a_guide_does_not_stop_the_site(tmp_path):
+	(tmp_path / "meters").mkdir()
+	(tmp_path / "meters" / "satlink.html").write_text("<p>Make a backup</p>")
+	site.check(str(tmp_path), {"backup"})
+	(tmp_path / "index.html").write_text("<p>backup</p>")
+	with pytest.raises(ValueError, match="index.html"):
+		site.check(str(tmp_path), {"backup"})
+
+
 def test_the_site_builds_offline_from_the_fixtures(built):
 	_, _, out, stats = built
 	for page in ("index.html", "how-to-use.html", "history.html", "satellites/index.html", "satellites/19.2e-ku.html",

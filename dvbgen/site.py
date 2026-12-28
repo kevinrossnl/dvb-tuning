@@ -786,7 +786,9 @@ def leaks(out, names):
 
 
 def check(out, names):
-	hits = leaks(out, names)
+	"""ValueError when a name is in a file of the site. Not in meters/: those pages have only the text of docs/users/ and nothing of
+	the results, so a receiver that is called after a word in a guide does not stop the site."""
+	hits = [(file, name) for file, name in leaks(out, names) if not file.startswith("meters/")]
 	if hits:
 		raise ValueError("names that must not be on the site: " + "; ".join(f"{f}: {n!r}" for f, n in hits[:20]))
 

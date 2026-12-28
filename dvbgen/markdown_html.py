@@ -8,6 +8,7 @@ import re
 
 INLINE = re.compile(r"`([^`]+)`|\*\*(.+?)\*\*|\[((?:`[^`]*`|[^\]`])+)\]\(([^)\s]+)\)")
 ITEM = re.compile(r"(?:[-*]|(\d+)\.)\s+(.*)")
+ADDRESS = re.compile(r"https?://.+|[\w./-]*(?:#.*)?", re.I)  # no other scheme, such as javascript:
 
 
 def esc(text):
@@ -28,8 +29,10 @@ def inline(text, link):
 			out.append(f"<code>{esc(code)}</code>")
 		elif bold is not None:
 			out.append(f"<strong>{inline(bold, link)}</strong>")
+		elif ADDRESS.fullmatch(address := link(target)):
+			out.append(f'<a href="{esc(address)}">{inline(label, link)}</a>')
 		else:
-			out.append(f'<a href="{esc(link(target))}">{inline(label, link)}</a>')
+			out.append(esc(m.group()))  # not an address of a website: shown as it is written
 		at = m.end()
 	return "".join(out) + esc(text[at:])
 
@@ -53,13 +56,15 @@ def _list(lines, link):
 			items.append(m.group(2))
 		else:
 			items[-1] += " " + line.strip()
-	tag = "ol" if lines[0][0].isdigit() else "ul"
-	return f"<{tag}>\n" + "".join(f"<li>{inline(i, link)}</li>\n" for i in items) + f"</{tag}>"
+	first = ITEM.match(lines[0]).group(1)
+	tag = "ol" if first else "ul"
+	start = f' start="{int(first)}"' if first and int(first) != 1 else ""
+	return f"<{tag}{start}>\n" + "".join(f"<li>{inline(i, link)}</li>\n" for i in items) + f"</{tag}>"
 
 
 def convert(text, link=lambda target: target):
 	"""The HTML of a page. link(target) -> the address of a link of the page."""
-	lines, out, i = text.splitlines(), [], 0
+	lines, out, i, ids = text.splitlines(), [], 0, set()
 
 	def block(goes_on):
 		nonlocal i
@@ -81,7 +86,13 @@ def convert(text, link=lambda target: target):
 		elif heading:
 			i += 1
 			n, title = len(heading.group(1)), heading.group(2).strip()
-			out.append(f'<h{n} id="{esc(slug(title))}">{inline(title, link)}</h{n}>')
+			name = first = slug(title)
+			again = 0
+			while name in ids:  # as GitHub: the second "Same" is same-1
+				again += 1
+				name = f"{first}-{again}"
+			ids.add(name)
+			out.append(f'<h{n} id="{esc(name)}">{inline(title, link)}</h{n}>')
 		elif line.startswith("|"):
 			out.append(_table(block(lambda x: x.startswith("|")), link))
 		elif ITEM.match(line):
