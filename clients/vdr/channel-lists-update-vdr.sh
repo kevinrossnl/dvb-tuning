@@ -411,6 +411,11 @@ write_channels() {
 		sleep 1
 		stamp=$(date '+%Y%m%d-%H%M%S')
 	done
+	# The names give the order: with a clock that went back (a box that starts in 1970) one after the newest backup.
+	newest=$(backups_newest_first | head -n 1)
+	newest=${newest#"$CHANNELS."}
+	stamp=$(echo "$stamp ${newest%.bak}" | awk '{ split($1, a, "-"); split($2, b, "-")
+		if (b[1] + 0 > a[1] + 0 || (b[1] + 0 == a[1] + 0 && b[2] + 0 > a[2] + 0)) print b[1] "-" sprintf("%06d", b[2] + 1); else print $1 }')
 	if [ -f "$CHANNELS" ]; then
 		keep_copy "$CHANNELS.$stamp.bak" || fail "no backup of $CHANNELS possible; nothing changed"
 		log "backup: $CHANNELS.$stamp.bak"
