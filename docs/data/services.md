@@ -90,7 +90,7 @@ channel is in; KingOfSat does not. So KingOfSat only confirms here:
 - Position, frequency, polarization, TSID, ONID and service ID must be those of a channel of LyngSat.
 - Exactly one stream of LyngSat on that frequency may have this TSID and ONID. With two, the channel stays out.
 - KingOfSat adds no channel, stream or transponder.
-- Channels in T2-MI are not confirmed this way.
+- Channels in T2MI are not confirmed this way.
 
 These transponders have `is_id`, and `pls_mode` and `pls_code` with physical layer scrambling. You need a tuner that
 can do multistream. VDR has no setting for PLS, so `channels.conf` leaves those out.
