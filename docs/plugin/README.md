@@ -16,6 +16,7 @@ Start with [Architecture](architecture.md): the parts of the plugin and how they
 **Scans and contributions**
 
 - [The automatic scan](automatic-scan.md): the quick scan, the full scan and when they run
+- [New channels after an update](new-channels.md): the search that adds channels, and why nothing else changes
 - [What is uploaded](what-is-uploaded.md): every field of a contribution
 - [GitHub: sign-in, uploads and pull requests](github.md): how a contribution reaches the repository
 

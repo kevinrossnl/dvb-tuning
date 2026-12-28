@@ -19,6 +19,7 @@ In the section `[satellites]` of `channellistsupdate.conf`:
 | `cables`, `terrestrial`, `atsc` | `yes` | Update that list too, on a box with a tuner for it |
 | `whats_new` | `yes` | The short note on the TV after an update |
 | `report_problems` | `no` | The notice of a failed [self-test](self-test-json.md#report-problems) |
+| `new_channels` | `no` | [Search the new transponders](new-channels.md) and add the channels |
 
 No token and no upload settings are needed.
 

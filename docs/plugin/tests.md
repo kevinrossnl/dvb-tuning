@@ -32,6 +32,7 @@ The table has the most important files. Every test file says in its first lines 
 | `tests/receiver_pr/test_receiver_services.py` | The channels in an upload |
 | `tests/receiver_pr/test_receiver_networks.py` | Cable and terrestrial with their opt-in |
 | `tests/clients/enigma2/test_full_scan_run.py` | Whole runs of the scans and the tune test |
+| `tests/clients/enigma2/test_new_channels.py` | The search for new channels, and that every other channel stays |
 | `tests/clients/enigma2/test_network_scan.py` | The quick scan of cable and terrestrial |
 | `tests/clients/enigma2/test_provider_text.py` | What a provider broadcasts about a transponder |
 | `tests/clients/enigma2/test_schedule_window.py` | The time window of the schedules |

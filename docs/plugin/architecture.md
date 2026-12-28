@@ -70,7 +70,8 @@ together.
 | `channellistsupdate/box-salt` | A random salt, never uploaded |
 | `channellistsupdate/scan.lamedb5`, `scan-signal.json` | The last scan |
 | `channellistsupdate/<file>.previous`, `<file>.own` | Backups of the lists |
-| `channellistsupdate/restore/` | The backup of the channel list during a full scan |
+| `channellistsupdate/restore/` | The backup of the channel list during a full scan or a search for new channels |
+| `channellistsupdate/new-channels.json` | The channels the plugin [added](new-channels.md) |
 
 The choice of satellites and countries is in `/etc/channel-lists-update.conf`. The lite plugin and the shell script read
 the same file.

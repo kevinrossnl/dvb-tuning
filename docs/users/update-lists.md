@@ -10,7 +10,8 @@ Update > Update lists**:
 - **To see what changed:** choose **What's new**. This line appears after an update. See [What's new](whats-new.md).
 - **To go back:** choose **Restore**. This line appears once there is a way back. See [Going back](going-back.md).
 
-An update does not change your channels. To find new channels, run a channel search afterwards.
+An update does not change your channels. To find new channels, run a channel search afterwards, or let the plugin [add new
+channels automatically](new-channels.md).
 
 ## When the new list is used
 

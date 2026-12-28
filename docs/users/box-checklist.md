@@ -106,6 +106,51 @@ Use one position with few transponders, the box not recording, no timer in the n
 | Timer | Add a timer that starts within the estimated scan time, start the full scan by hand | The scan does not start and names the timer |
 | Aborted scan (optional, test box only) | Pull the plug during the second of several positions, start the box | At start the log shows `channel list restored`; `md5sum -c /tmp/channels.md5` all OK; `restore/` empty |
 
+## New channels after an update
+
+Only when a version changed this part. **Not tested on a receiver yet**, so use a test box and keep a settings backup. The steps take
+two channels out of the list and let the plugin find them again. Choose a transponder that the box receives, with at least three channels,
+that is in `satellites.xml` and that no recording uses.
+
+Save this as `/tmp/prepare.py`, with the position (west negative), frequency, polarization and symbol rate as in `satellites.xml`:
+
+```
+import json, sys
+sys.path.insert(0, "/usr/lib/enigma2/python/Plugins/Extensions/ChannelListsUpdate")
+import scanlogic
+POSITION, FREQUENCY, POLARIZATION, SYMBOL_RATE = 192, 11229000, 1, 22000000
+gone = None
+for name in ("lamedb", "lamedb5"):
+	path = "/etc/enigma2/" + name
+	data = open(path, "rb").read()
+	f = scanlogic.ServiceFile(data)
+	if gone is None:
+		tps = [t for t in f.transponders if (f.carrier(t) or (0, 0, 9, 0))[0::2] == (POSITION % 3600, POLARIZATION) and abs(f.carrier(t)[1] - FREQUENCY) <= 3000]
+		gone = set([s for s in f.services if s[1:] in tps and f.shown(s) and s not in scanlogic.channels_in_use()][:2])
+		print("taken out:", [f.shown(s) for s in gone])
+	open(path, "wb").write(f.without_services(gone))
+path = "/etc/enigma2/channellistsupdate/state.json"
+state = json.load(open(path))
+state["new_channels"] = {"queue": [[POSITION, FREQUENCY, POLARIZATION, SYMBOL_RATE, -1, -1, 0, 0, -1]]}
+json.dump(state, open(path, "w"))
+```
+
+| What | How to check | Expected |
+|---|---|---|
+| Off | Advanced: **Add new channels automatically** is *Off* after installing. Leave it off for one scheduled update | No line `search for new channels` in the log; `lamedb` the same |
+| Prepare | Switch it on, GREEN. Then `init 4; sleep 5; python3 /tmp/prepare.py; cd /etc/enigma2; cp lamedb /tmp/lamedb.before; md5sum bouquets.* userbouquet.* lcndb 2>/dev/null > /tmp/bouquets.md5; init 3` | Two channels named under "taken out"; they are not in the channel list |
+| Search | Let the GUI run for 10 minutes, then standby for 10 minutes. The TV stays off | The log shows `search for new channels: backup of ...`, `channel list restored` and `search for new channels done: 1 transponders searched, 2 channels added` |
+| Only added | `diff /tmp/lamedb.before /etc/enigma2/lamedb \| grep '^<'` before the GUI restarts | No output |
+| Bouquets | `cd /etc/enigma2 && md5sum -c /tmp/bouquets.md5 \| grep -v ': OK$'; ls userbouquet.LastScanned.* 2>/dev/null` | No output, or only a LastScanned bouquet that was there before |
+| On the TV | Switch the box on | The note "Channels added: 2"; both channels play and are under **New** or the satellite; own channel names and favourites as before; What's new names both |
+| After a restart | Restart the GUI | The two channels are still there |
+| Not again | Standby for 10 minutes | No new search in the log |
+| Take back | Put one of the two in a favourites list. Update lists > Restore > **Remove the channels that were added automatically** > Yes | "Channels removed: 1"; the one in the favourites stays |
+| Stopped by the user | Prepare again; switch the box on during the search | `aborted: the receiver left standby`; live TV plays; `lamedb` as `/tmp/lamedb.before` |
+| Stopped by a recording | Prepare again; start a recording through OpenWebif during the search | The recording runs; the log shows `aborted: a recording started`; `lamedb` as `/tmp/lamedb.before` |
+| Waits for a timer | Prepare again; add a timer that starts within 5 minutes | `search for new channels waits: a timer starts at ...` |
+| Power cut (test box only) | Prepare again; pull the plug during the search, start the box | `channel list restored` and `the search for new channels was interrupted`; `lamedb` as `/tmp/lamedb.before`; no search in the first 15 minutes |
+
 ## 7. Full flash
 
 Only on a test box, and remove the fill file straight after the step. Do not put the box in standby in between.

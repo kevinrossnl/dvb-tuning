@@ -17,4 +17,7 @@ lists**. The region or provider of your tuner gets its earlier name back after t
 a settings package? The plugin kept a copy of it. **Restore > Put your own satellites.xml back** brings it back, also
 after many updates. The same goes for `cables.xml` and `terrestrial.xml`.
 
+**Channels that were added automatically:** choose **Remove the channels that were added automatically**. See [New
+channels](new-channels.md#removing-the-channels).
+
 Did you already remove the plugin? See the [FAQ](faq.md#removing-the-plugin).

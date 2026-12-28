@@ -25,7 +25,8 @@ Changes that are not sensitive are always applied at once. The choice of **Which
   and branch, and `github_client_id`.
 - **Which file is installed:** the source of the lists (branch:path).
 - **Switched on:** contributing, sending right after the scan, and sharing cable or terrestrial.
-- **What a scan does to the box:** the full scan as scan type, and scanning behind a positioner.
+- **What a scan does to the box:** the full scan as scan type, scanning behind a positioner, and adding new channels
+  automatically.
 - **Only while contributing is on:** an automatic scan switched on, the channel list of the box as scan type, and "Send the
   channels too" switched on.
 
