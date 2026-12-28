@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 01:27 UTC",
- "commit": "8a665afc4aec8e23dd7fb0eee4817708c591d78e",
- "code": "8a665afc4aec8e23dd7fb0eee4817708c591d78e",
- "run": "52202353591",
+ "generated": "2026-12-28 01:36 UTC",
+ "commit": "8564f84d91d374d148313c5288cb774131601810",
+ "code": "8564f84d91d374d148313c5288cb774131601810",
+ "run": "52202379086",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "22e6e204b646658e5571938f174e2220b2edc7621cf89cf369d052549a9f850b"
+   "sha256": "3a3c4796abaf2c120f889573ea3394c3518b5220fa059f5dec0ea7beb1cb8f3d"
   },
   "cables": {
    "entries": 174,
    "lines": 10999,
-   "sha256": "e45c5d99fe985eab7a66345921e6cbdef08663570015adf9a4ecc6853c53f428"
+   "sha256": "af53dc44ceaa9c18d19f3ef5a497f3d0c3484dbd7373208ba7ec16f7893d2fc7"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "953f86520b7940877fe5f932548bb4b6da1dbd192003f7f70ab3c62724e67379"
+   "sha256": "ff0b3ca94cfa06c7e228d1f48d503db973f2b2826afdfcb8cd717895389e4f37"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "8ab0f2fd0e4bd4e1a39db2f52c26a679c73849dc854e79f8712eb77f1f96942f"
+   "sha256": "1447a3ce7cad326d1205214e837f67c7351226e3758a460c6374a0e83b7c62b7"
   }
  },
  "sources": [
@@ -74,8 +74,8 @@
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-26",
-   "sha256": "36209d7c3bc66e1ee3f3562f4978e19567576655c185d24a6909042e251fc668"
+   "read": "2026-12-28",
+   "sha256": "028b4eb02bd8357c8daef7864f4f24b69012486e41f8ad401239f5b078e8827d"
   },
   {
    "name": "fi-traficom",
@@ -234,16 +234,16 @@
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-26",
-   "sha256": "c89f72eb0112dcfda1ecb731270428247d44752873760219bb69669b6312ddc6"
+   "read": "2026-12-28",
+   "sha256": "2d9e5912e85621fe229eacd8078841edb3f8efdf9e985e7edf171be2629bd764"
   },
   {
    "name": "nl-ziggo",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-26",
-   "sha256": "17357093a0c51ba40aae088053363b9e814572f8bd781d8f6e2e6023f43dcf47"
+   "read": "2026-12-28",
+   "sha256": "4f3eb837e0d6c94013744efc4e7820e96849637d0b39414f725b5e5fba402e6a"
   },
   {
    "name": "at-rtr",
