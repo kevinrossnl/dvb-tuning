@@ -35,6 +35,8 @@
 		"cables/de-pyur.json": {"transponders": 35, "networks": 1},
 		"cables/de-rftkabel.json": {"transponders": 32, "networks": 1},
 		"cables/de-rkom.json": {"transponders": 120, "networks": 3},
+		"cables/de-telekom.json": {"transponders": 232, "networks": 5},
+		"cables/de-vodafone.json": {"transponders": 27, "networks": 1},
 		"cables/de-wilhelmtel.json": {"transponders": 48, "networks": 1},
 		"cables/dk-aura.json": {"transponders": 1, "networks": 1},
 		"cables/dk-glenten.json": {"transponders": 1, "networks": 1},

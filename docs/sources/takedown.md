@@ -101,6 +101,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | NetCologne | `cables_de_netcologne.py` | `cables/de-netcologne.json` | the imprint of netcologne.de (NetCologne GmbH) |
 | PŸUR | `cables_de_pyur.py` | `cables/de-pyur.json` | the imprint of pyur.com (Tele Columbus AG) |
 | RFT kabel | `cables_de_rftkabel.py` | `cables/de-rftkabel.json` | the imprint of rftkabel.de |
+| Telekom Zuhause Kabel | `cables_de_telekom.py` | `cables/de-telekom.json` | the imprint of telekom.de |
 | wilhelm.tel | `cables_de_wilhelmtel.py` | `cables/de-wilhelmtel.json` | the imprint of wilhelm-tel.de |
 | RSM | `terrestrial_nz_rsm.py` | `terrestrial/nz-rsm.json` | RSM (rsm.govt.nz/about/contact-us) |
 | Ofcom | `terrestrial_gb_ofcom.py` | `terrestrial/gb-ofcom.json` (maintainers), check GB | Ofcom (ofcom.org.uk/about-ofcom/contact-us) |
@@ -168,6 +169,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Oschatzer Wohnstätten | `cables_de_oschatz.py` | `cables/de-oschatz.json` (maintainers) | the imprint of oschatz-wohnen.de |
 | R-KOM | `cables_de_rkom.py` | `cables/de-rkom.json` (maintainers) | the imprint of r-kom.de |
 | KarrerNet | `cables_at_karrernet.py` | `cables/at-karrernet.json` (maintainers) | the imprint of karrernet.at |
+| Vodafone-Kabel-Helpdesk | `cables_de_vodafone.py` | `cables/de-vodafone.json` (maintainers) | the imprint of helpdesk.vodafonekabelforum.de |
 | Kaisanet | `cables_fi_kaisanet.py` | `cables/fi-kaisanet.json` (maintainers) | Kaisanet customer service (kaisanet.fi) |
 | One | `cables_hu_one.py` | `cables/hu-one.json` (maintainers) | One customer service (one.hu) |
 | Digi | `cables_ro_digi.py` | `cables/ro-digi.json` (maintainers) | Digi customer service (digi.ro) |

@@ -53,6 +53,13 @@ lines the symbol rate confirms nothing; the frequencies do.
 - **Kaisanet** (`fi-kaisanet`): 6875, from [a post on darkball.net](https://darkball.net/plex-fritzbox-6490-cable-ja-kaisanetin-kaapeli-tv) of
   10 December 2020 with the settings of this network up to 458 MHz. The post does not say where they come from, and **Kaisanet does not
   confirm them.** Those lines are read, without a modulation. 466 to 490 MHz are left out.
+- **Telekom Zuhause Kabel** (`de-telekom`), the cable television of housing companies: only the list of West has the values, "256QAM sowie 6,9
+  MSymb./s" for all channels. Nord, Ost, Mitte and Süd get 6900 from it, without a modulation, because they are the same signal: of the
+  about 400 programmes that West has too, 98.7 to 100 % are on the same frequency. The parser checks that at every run and refuses the feed
+  below 95 %.
+- **Vodafone** (`de-vodafone`): 6900, from the [page of the town of Waren](https://helpdesk.vodafonekabelforum.de/sendb/belegung-84.html) of 25
+  December 2026, for every television channel. It has the same 27 channels, also with 64-QAM on 610 MHz only. A scan with a
+  receiver in Hesse, in an [issue of oe-alliance](https://github.com/oe-alliance/oe-alliance-tuxbox-common/issues/138) of October 2026, agrees for 610 MHz.
 
 ## Austria and Åland
 
@@ -92,6 +99,14 @@ lines the symbol rate confirms nothing; the frequencies do.
 - **RFT kabel** (`de-rftkabel`): Brandenburg an der Havel, Potsdam and the other towns the document names.
 - **R-KOM** (`de-rkom`): Regensburg, Straubing, and Deggendorf with Plattling. A channel marked "frei" is left out, also where it still has a
   modulation.
+- **Telekom Zuhause Kabel** (`de-telekom`): five networks, because 370 and 386 MHz, with local programmes, are not in every region. The lists of
+  December 2026 are of June 2025 (Nord, Süd) and August 2026.
+- **Vodafone** (`de-vodafone`): **not from Vodafone.** The Vodafone-Kabel-Helpdesk is a site of volunteers without a connection with the
+  company. No page of Vodafone with frequencies was found. The whole network went to one plan from July 2025 to June 2026; this is that plan.
+  The [imprint](https://helpdesk.vodafonekabelforum.de/wiki/Impressum) wants consent for the use of texts and pictures.
+  - Every year has a page of its own: look for that of the new year and change the address in the parser.
+  - The list is called "Vodafone Deutschland", because Czechia has a "Vodafone" too.
+  - Older lists of this network, such as Unitymedia and Kabel Deutschland, have frequencies of before the change.
 - **wilhelm.tel** (`de-wilhelmtel`): says "QAM" without a number, so no modulation. The open lists have the provider under its former name
   WTNET, mostly 1 MHz beside the frequencies of today, so it is a network of its own.
 
@@ -131,7 +146,9 @@ Looked at in December 2026, and not read.
 | AT | LIWEST | no symbol rate |
 | CH | GGA Pratteln | terms: no passing on of data without consent |
 | CH | WWZ (Zug) | only a start frequency, in the parameters of Quickline of 2022, and no list of its frequencies |
-| DE | Vodafone | no start frequency, symbol rate or network ID published |
+| DE | [M-net](https://www.m-net.de/fileadmin/0_Allgemein/9_Hilfe_Service/Dokumente/Aktuell/M-net_Senderliste_Muenchen.pdf) (Munich) | no symbol rate: the fields "QAM" and "Symbol Rate" of the PDF are empty |
+| DE | [Stadtwerke Eutin](https://www.stadtwerke-eutin.de/de/Downloads/Frequenzbelegungstabelle-Fernsehen.pdf) | no symbol rate or modulation |
+| DE | [WOBCOM](https://www.wobcom.de/wp-content/uploads/WOBCOM-Kabel-TV-Senderliste.pdf) (Wolfsburg) | no symbol rate or modulation |
 | FR | Vialis (Colmar, Rosace, Val d'Argent) | no official page with the scan settings found |
 | HU | Vonyarcabel (Vonyarcvashegy) | the page with its scan settings is gone (HTTP 404) |
 | MT | [Melita](https://www.melita.com/help/television/cam-card/cam-card-general-information/) | the only symbol rate it gives is 6857, no usual value and possibly a slip |

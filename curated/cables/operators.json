@@ -749,6 +749,21 @@
 				"note": "Hanau"
 			},
 			{
+				"name": "Telekom Zuhause Kabel",
+				"key": "DE-telekomzuhausekabel",
+				"pages": [
+					{
+						"url": "https://ebs01.telekom.de/resout/senderlisten/",
+						"content": "a channel list per region (Nord, Ost, Mitte, West, Süd) with MHz and channel per programme (PDF, dated); 256-QAM and symbol rate 6900 only in the list of West",
+						"terms": "not stated (© Telekom Deutschland GmbH); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
+					}
+				],
+				"note": "cable television in the flats of housing companies"
+			},
+			{
 				"name": "Vodafone",
 				"key": "DE-vodafone",
 				"other_keys": [
@@ -780,9 +795,17 @@
 						"access": "ok",
 						"reachable_from_actions": "unknown",
 						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://helpdesk.vodafonekabelforum.de/wiki/DVB-C/2026_%28nach_der_Umbelegung%29",
+						"content": "not a page of Vodafone: volunteers keep it. Every channel after the change of 2025/2026 with MHz and QAM; the symbol rate (6900) is on their pages per town",
+						"terms": "texts and pictures of the authors only with their consent; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-28"
 					}
 				],
-				"note": "one nationwide frequency plan since 2022-2023; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone"
+				"note": "one nationwide frequency plan, the same in every area since June 2026; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone"
 			},
 			{
 				"name": "wilhelm.tel",

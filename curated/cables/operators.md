@@ -4,7 +4,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-35 countries, 88 providers.
+35 countries, 89 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
@@ -19,7 +19,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Estonia](#estonia) | Elisa; STV | 2026‑12‑23 |
 | [Finland](#finland) | DNA; Elisa; Kaisanet; Lounea; Telia; MPY | 2026‑12‑24 |
 | [France](#france) | SFR | 2026‑12‑14 |
-| [Germany](#germany) | Antennengemeinschaft Dittersdorf; Dachau CityCom; KEVAG Telekom; KKS Mittweida; komro; MDCC Magdeburg; NetAachen; NetCologne; neu.sw; Oschatzer Wohnstätten; PŸUR; R-KOM; RFT kabel; Stadtwerke Barmstedt; Stadtwerke Engen; SYNVIA; Vodafone; wilhelm.tel | 2026‑12‑26 |
+| [Germany](#germany) | Antennengemeinschaft Dittersdorf; Dachau CityCom; KEVAG Telekom; KKS Mittweida; komro; MDCC Magdeburg; NetAachen; NetCologne; neu.sw; Oschatzer Wohnstätten; PŸUR; R-KOM; RFT kabel; Stadtwerke Barmstedt; Stadtwerke Engen; SYNVIA; Telekom Zuhause Kabel; Vodafone; wilhelm.tel | 2026‑12‑28 |
 | [Hungary](#hungary) | One; Tarr | 2026‑12‑26 |
 | [Ireland](#ireland) | Virgin Media | 2026‑12‑14 |
 | [Liechtenstein](#liechtenstein) | Dorfnetz | 2026‑12‑17 |
@@ -200,8 +200,10 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Stadtwerke Engen | [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/) | ok | unknown | 2026‑12‑23 |
 | SYNVIA | [synvia.de](https://synvia.de/kabel-tv/) | ok | unknown | 2026‑12‑14 |
 | SYNVIA | [synvia.de](https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf) | ok | unknown | 2026‑12‑14 |
+| Telekom Zuhause Kabel | [ebs01.telekom.de](https://ebs01.telekom.de/resout/senderlisten/) | ok | unknown | 2026‑12‑28 |
 | Vodafone | [www.vodafone.de](https://www.vodafone.de/hilfe/frequenzumbelegung.html) | ok | unknown | 2026‑12‑14 |
 | Vodafone | [www.vodafone.de](https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf) | ok | unknown | 2026‑12‑14 |
+| Vodafone | [helpdesk.vodafonekabelforum.de](https://helpdesk.vodafonekabelforum.de/wiki/DVB-C/2026_%28nach_der_Umbelegung%29) | ok | unknown | 2026‑12‑28 |
 | wilhelm.tel | [www.wilhelm-tel.de](https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf) | ok | unknown | 2026‑12‑23 |
 
 - **Antennengemeinschaft Dittersdorf**: community antenna network in Amtsberg, Saxony. [www.antennengemeinschaft-dittersdorf.de](https://www.antennengemeinschaft-dittersdorf.de/kanaele.htm): links the channel table: channel, MHz, symbol rate 6875, 64- or 256-QAM (PDF, dated). Terms: not stated. Key: `DE-antennengemeinschaftdittersdorf`.
@@ -220,7 +222,8 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 - **Stadtwerke Barmstedt**: [www.stadtwerke-barmstedt.de](https://www.stadtwerke-barmstedt.de/fileadmin/user_upload/PDF/Xitylight/Senderliste_digital.pdf): channel list: channel, MHz, symbol rate 6900 and 256-QAM per programme (PDF, dated). Terms: © Stadtwerke Barmstedt; only facts are taken. Key: `DE-stadtwerkebarmstedt`.
 - **Stadtwerke Engen**: Engen (Hegau). [www.stadtwerke-engen.de](https://www.stadtwerke-engen.de/produkte/kabelfernsehen/): links the technical programme list: MHz, symbol rate 6900, 64- or 256-QAM, channel (PDF, dated). Terms: no copying for commercial purposes (imprint); only facts are taken. Key: `DE-stadtwerkeengen`.
 - **SYNVIA**: Hanau. [synvia.de](https://synvia.de/kabel-tv/): cable TV offer; says the channels are received with the DVB-C tuner of the TV; no frequencies (HTML). Terms: not checked. [synvia.de](https://synvia.de/wp-content/uploads/SYNVIA_Programmtabelle_Hanau.pdf): programme table for Hanau with the frequency (MHz) per channel, e.g. Das Erste 322, ZDF 314, RTL 282; no symbol rate or modulation (PDF, dated 2020‑01‑31). Terms: not checked. Note: not linked from the current site; the table names the fibre connection, so the TV signal is the RF overlay of the fibre network. Key: `DE-synvia`, also `DE-hanausynvia`.
-- **Vodafone**: one nationwide frequency plan since 2022-2023; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone. [www.vodafone.de](https://www.vodafone.de/hilfe/frequenzumbelegung.html): frequency re-allocation and scan help; no start frequency, network ID or symbol rate. Terms: not checked. [www.vodafone.de](https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf): channel list in the order of the automatic sorting (PDF, 06/2025). Terms: not checked. Key: `DE-vodafone`, also `DE-hessenunitymedia`, `DE-iesy`, `DE-kabelbw`, `DE-kabelhannover`, `DE-kabelvodafonedresden`, `DE-nrwvodafone`, `DE-regensburgvodafone`, `DE-unitymedia`, `DE-vodafonekd`, `DE-vodafonemuenchen`, `DE-vodafoneold`.
+- **Telekom Zuhause Kabel**: cable television in the flats of housing companies. [ebs01.telekom.de](https://ebs01.telekom.de/resout/senderlisten/): a channel list per region (Nord, Ost, Mitte, West, Süd) with MHz and channel per programme (PDF, dated); 256-QAM and symbol rate 6900 only in the list of West. Terms: not stated (© Telekom Deutschland GmbH); only facts are taken. Key: `DE-telekomzuhausekabel`.
+- **Vodafone**: one nationwide frequency plan, the same in every area since June 2026; Kabel Deutschland (2013) and Unitymedia with Kabel BW (2019) are part of Vodafone. [www.vodafone.de](https://www.vodafone.de/hilfe/frequenzumbelegung.html): frequency re-allocation and scan help; no start frequency, network ID or symbol rate. Terms: not checked. [www.vodafone.de](https://www.vodafone.de/media/downloads/help-services/Senderliste_gemaess_automatischer_Sendersortierung_062025.pdf): channel list in the order of the automatic sorting (PDF, 06/2025). Terms: not checked. [helpdesk.vodafonekabelforum.de](https://helpdesk.vodafonekabelforum.de/wiki/DVB-C/2026_%28nach_der_Umbelegung%29): not a page of Vodafone: volunteers keep it. Every channel after the change of 2025/2026 with MHz and QAM; the symbol rate (6900) is on their pages per town. Terms: texts and pictures of the authors only with their consent; only facts are taken. Key: `DE-vodafone`, also `DE-hessenunitymedia`, `DE-iesy`, `DE-kabelbw`, `DE-kabelhannover`, `DE-kabelvodafonedresden`, `DE-nrwvodafone`, `DE-regensburgvodafone`, `DE-unitymedia`, `DE-vodafonekd`, `DE-vodafonemuenchen`, `DE-vodafoneold`.
 - **wilhelm.tel**: WTNET is wilhelm.tel's former domain and short name. [www.wilhelm-tel.de](https://www.wilhelm-tel.de/fileadmin/user_upload/Documents/Fernsehen/Digitale_Senderliste_mit_Frequenzen.pdf): digital TV channel list with frequency and LCN, symbol rate 6900 (PDF, dated). Terms: no licence stated (© wilhelm.tel GmbH); only facts are taken. Key: `DE-wilhelmtel`, also `DE-wtnet`.
 
 ## Hungary
