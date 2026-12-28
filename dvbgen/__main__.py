@@ -267,6 +267,8 @@ def main(argv=None):
 	n.add_argument("--names-file", metavar="PATH", help="curated/cables|terrestrial/names.json (dvbgen/names.py): name, "
 		"countrycode and flags per network key; a network it does not list keeps the values of the sources and is named "
 		"in the report")
+	n.add_argument("--joined", metavar="PATH", help="curated/cables/joined-networks.json (dvbgen/joined_networks.py): networks that "
+		"went into another one; they count only when a feed of --feeds gives that one")
 	n.add_argument("--regions", metavar="PATH", help="curated/terrestrial/regions.json (dvbgen/regions.py): with --feeds, "
 		"a country list, area lists and the main stations instead of a region per transmitter site of an official feed")
 	n.add_argument("--out", help="cables.xml or terrestrial.xml")
@@ -478,7 +480,7 @@ def main(argv=None):
 
 
 def run_networks(args, parser):
-	from . import network_report, networks, region_ids, regions
+	from . import joined_networks, network_report, networks, region_ids, regions
 	found, weights, kinds, groups, scanned, accounts, out_of_band = [], {}, {}, {}, {}, {}, {}
 	for text in args.source:
 		kind, name, path, weight = parse_source(text)
@@ -515,6 +517,7 @@ def run_networks(args, parser):
 	try:
 		listed = names_file.read(args.names_file, "networks")
 		region_settings = regions.read(args.regions) if args.delivery == "terrestrial" else None
+		joined = joined_networks.read(args.joined)
 	except ValueError as e:
 		parser.error(str(e))
 	from . import bandlimits
@@ -532,6 +535,9 @@ def run_networks(args, parser):
 	feed_section = run_network_feeds(args, found, result, config) if with_feeds else None
 	if feed_section:
 		result = feed_section["result"]
+	# The old lists of a network that went into another one, while a feed gives that one
+	joined = joined_networks.active(joined, result, feed_section["previews"] if feed_section and feed_section["on"] else ())
+	joined_networks.apply(result, joined)
 	# Lines above the broadcasting band of their country leave (through the retention below)
 	band = bandlimits.apply(result, limits, feed_section["feeds"] if feed_section else (), date.today()) \
 		if limits is not None else None
@@ -634,7 +640,7 @@ def run_networks(args, parser):
 		new_ids = [k for k in new_ids if k not in leaving]
 		region_ids.write(args.regions_out, networks.shown_names(nets, args.delivery), ids, regrouped.members if regrouped else None, kept=leaving,
 			what=deliveries.get(args.delivery).filename,
-			moved=regrouped.moved if regrouped else None, previous=before)
+			moved={**(regrouped.moved if regrouped else {}), **{old: [into] for old, into in joined.items()}}, previous=before)
 	if args.changes_json or args.changes_md:
 		from . import network_changes as netchanges
 		first = None if users is not None else (len(nets), sum(len(n.transponders) for n in nets))

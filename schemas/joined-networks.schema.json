@@ -1,0 +1,64 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "dvb-tuning-joined-networks-v1",
+	"title": "Cable networks that went into another one: curated/cables/joined-networks.json",
+	"description": "One entry per old network. dvbgen/joined_networks.py decides.",
+	"x-files": [
+		"curated/cables/joined-networks.json"
+	],
+	"type": "object",
+	"required": [
+		"about",
+		"format",
+		"networks"
+	],
+	"properties": {
+		"about": {
+			"type": "string",
+			"minLength": 1,
+			"description": "What the file is, for people who open it."
+		},
+		"format": {
+			"const": 1,
+			"description": "The version of this format."
+		},
+		"networks": {
+			"type": "array",
+			"description": "The old networks.",
+			"items": {
+				"type": "object",
+				"description": "An old network.",
+				"required": [
+					"key",
+					"into",
+					"reason",
+					"evidence"
+				],
+				"properties": {
+					"key": {
+						"type": "string",
+						"pattern": "^[A-Z]{2}-[a-z0-9]+$",
+						"description": "The network key of the old network."
+					},
+					"into": {
+						"type": "string",
+						"pattern": "^[A-Z]{2}-[a-z0-9]+$",
+						"description": "The network key of the network it is part of now."
+					},
+					"reason": {
+						"type": "string",
+						"minLength": 1,
+						"description": "Why it is the same network now."
+					},
+					"evidence": {
+						"type": "string",
+						"pattern": "^https://[^\\s<>\\\"]+$",
+						"description": "The page that shows it."
+					}
+				},
+				"additionalProperties": false
+			}
+		}
+	},
+	"additionalProperties": false
+}

@@ -119,7 +119,8 @@ lines the symbol rate confirms nothing; the frequencies do.
   The [imprint](https://helpdesk.vodafonekabelforum.de/wiki/Impressum) wants consent for the use of texts and pictures.
   - Every year has a page of its own: look for that of the new year and change the address in the parser.
   - The list is called "Vodafone Deutschland", because Czechia has a "Vodafone" too.
-  - Older lists of this network, such as Unitymedia and Kabel Deutschland, have frequencies of before the change.
+  - Older lists of this network, such as Unitymedia and Kabel Deutschland, have frequencies of before the change. They
+    [are part of this list now](../how-it-works/cables-terrestrial-regions.md#joined-providers).
 - **wilhelm.tel** (`de-wilhelmtel`): says "QAM" without a number, so no modulation. The open lists have the provider under its former name
   WTNET, mostly 1 MHz beside the frequencies of today, so it is a network of its own.
 

@@ -10,6 +10,7 @@ do this: the front page and the reports of a run show it, see the [runbook](runb
 | let in a position the gate holds back | [`positions-allowlist.json`](#approving-a-position) |
 | confirm what one receiver reports | [Proposals from receivers](#proposals-from-receivers) |
 | set how a country is divided into regions | [`regions.json`](#terrestrial-regions) |
+| send an old cable network to the one it is part of now | [`joined-networks.json`](#joined-providers) |
 | record the ID of a new region | [`region-ids.json`](#region-ids) |
 | set the highest frequency of a country | [`band-limits.json`](#band-limits) |
 | get a refused official list through | [Official sources](#official-sources) |
@@ -123,6 +124,18 @@ It adds what is new and never changes an entry. Two cases need more:
   run then reads the list of before under the new key, so the region is not in the list twice.
 - **A former name should lead to a region:** `region_ids.py former terrestrial-regions.json names.json`, with `{"old name": "ID"}` in
   `names.json`. A name that is still in the list is refused.
+
+## Joined providers
+
+`curated/cables/joined-networks.json` has the cable networks that [went into another one](../how-it-works/cables-terrestrial-regions.md#joined-providers):
+
+```json
+{"key": "DE-oldname", "into": "DE-newname", "reason": "...", "evidence": "https://..."}
+```
+
+- **Only when it is certain** that the whole old network has the channels of the new one. A list whose name only looks like it stays.
+- The new network needs an official feed. Without it the entry does nothing.
+- Leave the old network in `names.json` and `region-ids.json`: they are needed when its list comes back.
 
 ## Band limits
 
