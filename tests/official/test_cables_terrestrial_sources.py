@@ -375,7 +375,7 @@ def test_a_cable_line_outside_the_band_is_left_out_whatever_the_parser_does(tmp_
 
 
 def test_a_parser_that_takes_too_long_leaves_only_its_own_feed_out(tmp_path, monkeypatch):
-	s, raw = one_source(tmp_path, monkeypatch, "at-kabelplus", lambda text, stats: re.search(r"(a+)+$", "a" * 60 + "b"))
+	s, raw = one_source(tmp_path, monkeypatch, "at-kabelplus", lambda text, stats: time.sleep(60))
 	monkeypatch.setattr(run, "PARSE_TIME", 0.2)
 	assert run.export(raw, str(tmp_path / "out"), out=lambda s: None) == {s.feed: "none"}
 	assert "took more than 0.2 seconds" in (tmp_path / "out" / "refused.txt").read_text()

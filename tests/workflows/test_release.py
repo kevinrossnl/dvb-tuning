@@ -389,7 +389,7 @@ def test_removing_the_package_forgets_the_token_and_keeps_the_lists(tmp_path):
 	# does the user's own file of before (.own); the FAQ says how to put the image's file back
 	assert {p: p.read_bytes() for p in etc.rglob("*.xml*")} == lists
 	assert len(lists) == 4
-	assert "revoke" in r.stdout and "github.com" in r.stdout
+	assert "revoke it on github.com > Settings" in r.stdout
 
 
 def tokens(etc):
