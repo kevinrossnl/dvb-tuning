@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 23:07 UTC",
+ "generated": "2026-12-28 23:21 UTC",
  "commit": "44898cfbc3e7f350378b624f4e6d532cd5bcf310",
- "code": "06281f676ec60de8790a6074f3876a69f7f0f4b3",
- "run": "52405103010",
+ "code": "44898cfbc3e7f350378b624f4e6d532cd5bcf310",
+ "run": "52407456215",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "9f21f65222fc44e7d5249ee6a6284c7b8354ab98b37d91bcd492ee9f92e0e0fd"
+   "sha256": "f07fbdaf97260914e5b357f338c2c788392727fd55890326ed9397ca8aecbe42"
   },
   "cables": {
-   "entries": 176,
-   "lines": 11081,
-   "sha256": "4af012a7dddb4d8928b07cb48370daa2b8793592fe3bf2e84f47db17aaf1b8e5"
+   "entries": 192,
+   "lines": 11709,
+   "sha256": "d48d9512e1cb47aec1a62a5066019d5d463fa01622d6760f334d728ec97a006d"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "092a686ecf0a3e8730d8d6918f36e33bf4957b020bd18bf6e8b21fdde58418d3"
+   "sha256": "acfee3982af75f21626dc95f3d24f9d45adcce00cbb368ca14c797b5d008e057"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "0a4d6bbaed4c8646292bdad83b7f00c88a7ffaa6799a1c1f246d871bbe72acc0"
+   "sha256": "f7fc8f3c2bab119a3aea1c18cdb93c76938fcfa45e3bbd0c1ca8f214d61843dd"
   }
  },
  "sources": [
@@ -486,6 +486,14 @@
    "sha256": "acd152b09e579696df5dbe4c5a616e73588d74a74940bdb6c38e889e3f8b6c10"
   },
   {
+   "name": "de-burgstaedt",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "242794c18e891a7c14a1f7989f4c13f4b05728a17f890db048a46c9b0932e1e4"
+  },
+  {
    "name": "de-dachau",
    "lists": [
     "cables"
@@ -508,6 +516,21 @@
    ],
    "read": "2026-12-26",
    "sha256": "755a1940c4610a7b681814351d81364afc3a4a31364e1d819940246a474f8cb2"
+  },
+  {
+   "name": "de-herzo",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "e6b6b34d8460bf29f149ec2d18748e4355dc6e5623579776e8f0c74187b68c69"
+  },
+  {
+   "name": "de-hohenmoelsen",
+   "lists": [
+    "cables"
+   ],
+   "state": "not delivered"
   },
   {
    "name": "de-komro",
@@ -564,6 +587,38 @@
    ],
    "read": "2026-12-26",
    "sha256": "8be6595a55fd3e9ca9a3518bcc497992f3cc13f94f17bb3d865276a9d00a3f23"
+  },
+  {
+   "name": "de-satkabel",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "015bfcab4c97a7e71c320cb744c38626cbaac253aecd827baed3ab7560211a8d"
+  },
+  {
+   "name": "de-servicekabel",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "f6fa33ac2de401fbd31273f4811fdce27d40c97e278b0607046e8f4f42cdc2d9"
+  },
+  {
+   "name": "de-telekom",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "39fb310eabbc58062622fcdb8af2c7f7ab6f10d73b6bf1953d3e3bea42aa9e7f"
+  },
+  {
+   "name": "de-vodafone",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-28",
+   "sha256": "8105f422adca956c39e15cb51af81f87dbec9efad54f96786627cba393a18d38"
   },
   {
    "name": "de-wilhelmtel",

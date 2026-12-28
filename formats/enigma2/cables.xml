@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Monday, 28th of December 2026 23:07:00 [UTC], commit 44898cfbc3e7f350378b624f4e6d532cd5bcf310
+	File created on Monday, 28th of December 2026 23:21:00 [UTC], commit 44898cfbc3e7f350378b624f4e6d532cd5bcf310
 -->
 <cables>
 	<cable name="CableBruteforce All" flags="9" id="xx:cable:cablebruteforceall">
@@ -4889,7 +4889,7 @@
 		<transponder frequency="778000" symbol_rate="6900000" fec_inner="7" modulation="3" />
 		<transponder frequency="786000" symbol_rate="6900000" fec_inner="7" modulation="5" />
 	</cable>
-	<cable name="Germany: all possible channels" flags="9" countrycode="DEU" id="de:possible" oldnames="AG Grossschoenau e.V.|Antennengemeinschaft Marbach|Antennentechnik Weser-Ems|Bosch Hamburg|EWT Breitbandnetz|FAKS|JSK Dresden|Kabel Berlin|Kabelcom Rheinhessen|Kabelnetz Guben|KEVAG Telekom GmbH Neuwied/Koblenz|KEVAG Telekom GmbH Westerwaldkreis|KKS Moeckl Mittweida|KMS-Muenchen|Lehrbaum Kabel-TV|Marienfeld-MM Duisburg|Martens TV Hamburg|Netzwerksuche|neu.sw Medianet|RKS Berlin|TeleColumbus Berlin|TeleColumbus Plauen|Vodafone (KD)|Vodafone (old)|WTC Berlin|WTNET">
+	<cable name="Germany: all possible channels" flags="9" countrycode="DEU" id="de:possible" oldnames="AG Grossschoenau e.V.|Antennengemeinschaft Marbach|Antennentechnik Weser-Ems|Bosch Hamburg|EWT Breitbandnetz|FAKS|JSK Dresden|Kabel Berlin|Kabelcom Rheinhessen|Kabelnetz Guben|KEVAG Telekom GmbH Neuwied/Koblenz|KEVAG Telekom GmbH Westerwaldkreis|KKS Moeckl Mittweida|KMS-Muenchen|Lehrbaum Kabel-TV|Marienfeld-MM Duisburg|Martens TV Hamburg|Netzwerksuche|neu.sw Medianet|RKS Berlin|TeleColumbus Berlin|TeleColumbus Plauen|WTC Berlin|WTNET">
 		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="3" />
@@ -5192,6 +5192,47 @@
 		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
+	<cable name="GAG Burgstädt Lunzenau" flags="9" countrycode="DEU" id="de:cable:gagburgstadtlunzenau">
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="802000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="826000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
 	<cable name="Hanau Synvia" flags="9" countrycode="DEU" id="de:cable:hanausynvia">
 		<transponder frequency="258000" symbol_rate="6900000" fec_inner="0" modulation="0" />
 		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="0" />
@@ -5238,6 +5279,44 @@
 		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="0" />
 		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="0" />
 		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="0" />
+	</cable>
+	<cable name="Herzo Media" flags="9" countrycode="DEU" id="de:cable:herzomedia">
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="786000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="794000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="802000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
 	<cable name="Hessen Unitymedia" flags="9" countrycode="DEU" id="de:cable:hessenunitymedia">
 		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="5" />
@@ -5984,6 +6063,316 @@
 		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
+	<cable name="S+K ServiceKabel" flags="9" countrycode="DEU" id="de:cable:skservicekabel">
+		<transponder frequency="121000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="262000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="270000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="278000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="286000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="850000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="SAT-Kabel Chemnitz-Adelsberg" flags="9" countrycode="DEU" id="de:cable:satkabelchemnitzadelsberg">
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="SAT-Kabel Geithain" flags="9" countrycode="DEU" id="de:cable:satkabelgeithain">
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="186000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="194000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="202000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="210000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="234000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="242000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="250000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="258000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="466000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="SAT-Kabel Niederfrohna" flags="9" countrycode="DEU" id="de:cable:satkabelniederfrohna">
+		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="186000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="218000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="226000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="234000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="250000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="258000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6111000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6111000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="SAT-Kabel Wittgensdorf Chemnitzer Str." flags="9" countrycode="DEU" id="de:cable:satkabelwittgensdorfchemnitzerstr">
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="186000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="194000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="226000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="234000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="242000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="250000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="SAT-Kabel Wittgensdorf Herzogshöhe" flags="9" countrycode="DEU" id="de:cable:satkabelwittgensdorfherzogshohe">
+		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="218000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="226000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="234000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="242000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="250000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="258000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="SAT-Kabel Wittgensdorf Oberdorf" flags="9" countrycode="DEU" id="de:cable:satkabelwittgensdorfoberdorf">
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="802000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="826000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="SAT-Kabel Wittgensdorf Steinberg" flags="9" countrycode="DEU" id="de:cable:satkabelwittgensdorfsteinberg">
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="170000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
 	<cable name="Stadtwerke Barmstedt" flags="9" countrycode="DEU" id="de:cable:stadtwerkebarmstedt">
 		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="5" />
@@ -6041,6 +6430,248 @@
 		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
+	<cable name="Telekom Zuhause Kabel Mitte" flags="9" countrycode="DEU" id="de:cable:telekomzuhausekabelmitte">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Telekom Zuhause Kabel Nord" flags="9" countrycode="DEU" id="de:cable:telekomzuhausekabelnord">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Telekom Zuhause Kabel Ost" flags="9" countrycode="DEU" id="de:cable:telekomzuhausekabelost">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Telekom Zuhause Kabel Süd" flags="9" countrycode="DEU" id="de:cable:telekomzuhausekabelsud">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Telekom Zuhause Kabel West" flags="9" countrycode="DEU" id="de:cable:telekomzuhausekabelwest">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
 	<cable name="Unitymedia" flags="9" countrycode="DEU" id="de:cable:unitymedia">
 		<transponder frequency="113000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="121000" symbol_rate="6900000" fec_inner="0" modulation="5" />
@@ -6074,6 +6705,35 @@
 		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Vodafone Deutschland" flags="9" countrycode="DEU" id="de:cable:vodafone" oldnames="Vodafone (KD)|Vodafone (old)">
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 	</cable>
 	<cable name="Vodafone Muenchen" flags="9" countrycode="DEU" id="de:cable:vodafonemuenchen">
 		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="3" />
