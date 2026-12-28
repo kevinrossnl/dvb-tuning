@@ -143,6 +143,10 @@ and close the issue.
 
 - `receiver-uploads` red on a scan: the comment on the pull request says why; nothing to do unless the check itself is
   wrong. Red on a pull request that is no scan: expected, review it by hand.
+- `receiver-uploads` with *Startup failure*: the policy that lets it start is gone or names another file
+  ([the Actions policy](when-public.md#the-actions-policy-for-receiver-uploads)).
+- `receiver-uploads` says "a problem on main": the generator stops without the scan too. Every scan waits then. Repair `main`, then close and
+  reopen the pull request of the scan: the check runs again.
 - `satellites-operators` red: the summary of the run says which page or step; a bot protection is recorded
   (`fleet_access`), never worked around.
 - The operators pull request without tests: the run of `satellites-operators` starts `tests` on the branch
@@ -253,6 +257,7 @@ one.
     bypass its rules only when merging a pull request), and so do tools that work with a maintainer's credentials:
     they push a branch and open a pull request. Required are the checks `unit` and `lint` of `tests.yml`; turn on
     "Allow auto-merge" (Settings > General), which the automatic merge of receiver scans uses (when-public.md).
+11. Make [the Actions policy for `receiver-uploads`](when-public.md#the-actions-policy-for-receiver-uploads), or GitHub refuses to start it.
 
 ## When nobody is there for a while
 
