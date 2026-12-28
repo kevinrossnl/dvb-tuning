@@ -1,13 +1,37 @@
 {
+	"03ffdfbdeab28de9f0a2bf8719f9bbd4f0618e16": [
+		"clients/enigma2 clients/common",
+		"clients/enigma2-lite clients/shell",
+		"clients/neutrino clients/shell/lists-common.sh",
+		"clients/shell",
+		"clients/shell clients/enigma2-lite"
+	],
 	"04baf9cbb7c744da33d2f103fcec6fa66a572c8d": [],
 	"0b0221b3d40d487131d05e9df5010678dd2c466e": [],
 	"18546fc22ae208a6e01af8e697a4f14cc229f0cf": [],
 	"36c7159597f7e50b9305d57a076b222ba50c4aac": [],
+	"3b119cbce81e18bf9392a576b2f18c208996adff": [
+		".github/workflows/results.yml dvbgen scripts/results scripts/checks scripts/common",
+		".github/workflows/site.yml dvbgen/site.py dvbgen/site.css scripts/common",
+		"clients/enigma2 clients/common",
+		"clients/vdr clients/shell/lists-common.sh",
+		"dvbgen/parts.py scripts/results/parts.py scripts/results/layout.py scripts/checks/previous.py .github/workflows/results.yml"
+	],
 	"3e1dacbd9a055108cae988f36941ca8c93117a90": [],
 	"47a59c747c34e60170204a541c4448d242c7bfeb": [],
 	"53326e91ec89981d754070f455c48b790fd820a2": [],
 	"5a8628bacf955dc000db3fae112ab75827955527": [],
 	"77d09d64026736e4b263a6d27f52b310b02fabb4": [],
+	"78f1210cd23a07a815d411cc2384cc15ec3d3341": [
+		".github/workflows/satellites-operators.yml dvbgen scripts/satellites scripts/common",
+		"clients/enigma2 clients/common",
+		"clients/enigma2-lite clients/shell",
+		"clients/neutrino clients/shell/lists-common.sh",
+		"clients/neutrino clients/shell/lists-common.sh dvbgen/formats/neutrino.py scripts/results/export_format.py",
+		"clients/shell",
+		"clients/shell clients/enigma2-lite",
+		"dvbgen/formats/neutrino.py scripts/results/export_format.py"
+	],
 	"7a78d4ccb8d32454bfc9f3ff15becc2ec6605028": [],
 	"82644520ebf4ceb8d707ad6668d30d474e1f0bb3": [],
 	"8f6aea7eb4fe26f5ac38451a3c94a2f391226eb5": [],

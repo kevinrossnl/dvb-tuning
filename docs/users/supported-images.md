@@ -24,8 +24,8 @@ The brand and the processor of the box do not matter.
 | VTi 16, OpenATV 6.4, the original Vu+ image | Does not work (Python 2) | Tested |
 | DreamOS | Does not work (no `opkg`) | Not tested |
 
-"Tested" means that it worked on that day; the plugin and the script have changed since. These tests were done on Vu+ boxes with satellite tuners. Not tested yet: real cable and terrestrial tuners, Unicable,
-motor dishes, multistream and T2MI, and boxes of other brands. Can you help? [What is tested](../maintainers/testing.md)
+"Tested" means that it worked on that day; the plugin and the script have changed since. These tests were done on Vu+ boxes with satellite tuners, and without reception on a DM800se. Not tested yet: reception by
+cable and antenna, Unicable, motor dishes, multistream and T2MI, and boxes of other brands. Can you help? [What is tested](../maintainers/testing.md)
 says how old each test is, and how to send a report.
 
 **Is something missing in your image?** Then the plugin switches off only the part that needs it, and says so. For
@@ -80,6 +80,7 @@ update is not available on VTi. Like the script, it does not scan or contribute.
 1. Download [the package](https://github.com/kevinrossnl/dvb-tuning/releases/latest/download/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk)
    on a PC and copy it to `/tmp` on the box. Many old images can not download from GitHub themselves.
 2. Run `opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk` on the box.
-3. Restart the GUI.
+3. On OpenPLi and the original Vu+ image: run `opkg install curl` too, or the update can not download.
+4. Restart the GUI.
 
 More: [Channel Lists Update Lite](../../clients/enigma2-lite/README.md).
