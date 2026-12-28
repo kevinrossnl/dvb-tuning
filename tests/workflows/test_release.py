@@ -37,6 +37,21 @@ def test_version_comes_from_the_upload_tool(tmp_path):
 	assert os.path.basename(build.build(str(tmp_path))) == f"{build.PACKAGE}_{up.VERSION}_all.ipk"
 
 
+@pytest.mark.parametrize("script", ["enigma2", "enigma2-lite"])
+def test_a_package_gets_a_version_opkg_sorts_right(tmp_path, script):
+	"""1.1~beta1 comes before 1.1; 1.1-beta1 and 1.1b1 would come after it, so the box would never get 1.1."""
+	def run(version):
+		return subprocess.run([sys.executable, os.path.join(ROOT, "clients", script, "build_ipk.py"), str(tmp_path), "--version", version],
+			capture_output=True, text=True)
+	for version in ("1.1-beta1", "1.1b1", "v1.1", "1.1~", "1"):
+		done = run(version)
+		assert done.returncode == 2 and "1.1~beta1" in done.stderr, version
+	assert not os.listdir(tmp_path)
+	done = run("1.1~beta1")
+	assert done.returncode == 0, done.stderr
+	assert [name for name in os.listdir(tmp_path) if name.endswith("_1.1~beta1_all.ipk")]
+
+
 def test_the_package_installs_its_feed_as_a_conffile(tmp_path):
 	path = build.build(str(tmp_path), feed_repo="org/dvbgen")
 	m = members(path)

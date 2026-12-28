@@ -44,6 +44,14 @@ def plugin_version():
 		raise SystemExit("no VERSION in channel_lists_update.py")
 	return m.group(1)
 
+
+def package_version(text):
+	"""--version: 1.1 or 1.1.2, or 1.1~beta1 for a test package. opkg sorts "~" before the version itself, so 1.1 comes
+	after it as an update; it takes 1.1-beta1 and 1.1b1 for newer than 1.1."""
+	if not re.fullmatch(r"[0-9]{1,4}(?:\.[0-9]{1,4}){1,3}(?:~(?:beta|rc)[0-9]{1,3})?", text):
+		raise argparse.ArgumentTypeError(f"{text!r}: use 1.1 or 1.1.2, or 1.1~beta1 for a test package")
+	return text
+
 # Depends: OE splits the Python standard library into packages (python3-manifest.json of openembedded-core); every part
 # the plugin and the tool import is named, so opkg installs what a bare image lacks, plus the CA certificates for https.
 CONTROL = """Package: {package}
@@ -300,7 +308,7 @@ def build(outdir, version=None, feed_repo=FEED_REPO):
 def main():
 	p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
 	p.add_argument("outdir", nargs="?", default=".")
-	p.add_argument("--version", help="default: VERSION of channel_lists_update.py")
+	p.add_argument("--version", type=package_version, help="1.1, or 1.1~beta1 for a test package (default: VERSION of channel_lists_update.py)")
 	p.add_argument("--feed-repo", default=FEED_REPO, help=f"owner/repo of the opkg feed (default {FEED_REPO})")
 	p.add_argument("--language-packs", action="store_true", help="also build the package of every language pack")
 	p.add_argument("--print-version", action="store_true", help="only print the version")
