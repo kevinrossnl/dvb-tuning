@@ -23,25 +23,30 @@ The opkg feed of the boxes points at the latest release. So a box finds the new 
 
 Each entry is the text of its release. Write a first line, and then one indented item per part of the plugin.
 
-- 1.0 (first public version): the enigma2 plugin "Channel Lists Update", with a main screen of four lines (Update lists,
-  Contribute scans, Test and report a problem, Advanced) and a settings page for the phone.
-  - **Update lists** (for everyone, no account): installs the newest `satellites.xml`. With a cable or terrestrial tuner
-    also `cables.xml` and `terrestrial.xml`, and with an ATSC or QAM-B tuner `atsc.xml`. Every list is checked before it
-    is installed. The lists of the image are never changed, and Restore brings them back.
-  - **What the lists cover**: besides the lists of the image also channels from official sources.
-    - `terrestrial.xml` has a list of the whole country and lists per area for many countries. Among them are Bulgaria, Belarus, Åland, Gibraltar, Kosovo, Morocco, Uzbekistan, the French overseas territories,
-      Greece, Serbia, Namibia, Colombia, Cyprus, Georgia, Lesotho and South Africa. Some come from an official plan, so not every channel
-      need be on air. "All channels, scan list" finds everything where not every channel is known.
-    - `cables.xml` has networks in Germany (Magdeburg, Dittersdorf, Engen, Dachau), Austria (Mölltal), Finland and Estonia (Elisa), Poland (ZW Media),
-      Ukraine (Maxnet) and on Åland. Eleven small networks have only a start frequency: choose the network scan of the box.
-    - `atsc.xml` has the United States, Canada, the Bahamas, the Dominican Republic, Mexico and South Korea.
+- 1.0 (first public version): the enigma2 plugin "Channel Lists Update". It keeps the lists of satellite, cable and
+  terrestrial frequencies on your receiver up to date, so that a channel search finds new channels. You need no account.
+  How to install: https://github.com/kevinrossnl/dvb-tuning/blob/main/docs/users/install.md
+  - **Update lists**: installs the newest `satellites.xml`, once a week in standby or when you press a button. With a cable
+    or terrestrial tuner also `cables.xml` and `terrestrial.xml`, and with an ATSC or QAM-B tuner `atsc.xml`. Every list
+    is checked before it is installed. Your channels and favourites do not change.
+  - **Going back**: the lists of the image are never changed. Restore brings them back.
+  - **Terrestrial**: many countries have a list of the whole country and lists per area, made from official sources. Some
+    come from an official plan, so not every channel need be on air.
+  - **Cable**: networks with "(start frequency)" in their name have only that one frequency. For those, choose the network
+    scan of the box. Is your provider or region not in the list? Use "all possible channels" of your country, if it is there.
+  - **ATSC**: the United States, Canada, the Bahamas, the Dominican Republic, Mexico and South Korea.
   - **What's new**: shows what changed after an update, first for your own satellites and region.
   - **Your region or provider** stays set in the tuner when its name differs in the new list.
-  - **Contribute scans** (optional, off by default): a quick scan or a full scan in standby, sent as a pull request.
-    Cable and terrestrial are only sent after a separate choice.
-  - **GitHub**: sign in with a code and a QR code, or use a token of your own. The token is never shown.
-  - **Test and report a problem**: a self-test, a tune test, and a report for a GitHub issue without personal data.
-  - **Advanced**: catching up a missed time, sending right after a scan, scanning behind a positioner, and updating the
-    fork automatically.
-  - **Updates of the plugin** come from its own opkg feed, with the software update of the image.
-  - **Languages**: 45. English, German and Dutch are included; the plugin offers the language pack for the others.
+  - **Contribute scans** (optional, off by default): your box checks in standby what it receives and sends the result as a
+    public pull request. This needs a GitHub account. Cable and terrestrial are only sent after a separate choice.
+  - **Test and report a problem**: a self-test, a tune test, and a report for a GitHub issue. You read the report before you
+    send it.
+  - **Advanced**: catching up a missed time, sending right after a scan, scanning behind a positioner, and updating your copy
+    of the project (fork) automatically.
+  - **New versions** of the plugin come with the software update of the image.
+  - **Languages**: English and 45 translations. German and Dutch are included; for the others the plugin offers a language
+    pack. All except English and Dutch are machine translations.
+  - **Other images**: for Python 2 there are a small menu plugin (Lite) and a script. There is also a client for Neutrino.
+  - **Not tested yet**: reception with a cable, DVB-T, DVB-T2 or ATSC tuner, Unicable, motor dishes, multistream, T2MI, and
+    enigma2 boxes of other brands than Vu+.
+  - **Experimental**: the lists for the satellite meters Satlink ST-6986 and Satlook Micro+, G2 and HD.
