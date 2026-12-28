@@ -9,7 +9,7 @@ Dates in the tables are written with non-breaking hyphens, so GitHub does not br
 Other names: the aliases of a satellite, as CelesTrak, the ITU or a fleet page write them (`aliases`; used to link it
 to the CelesTrak objects).
 
-20 operators, 166 satellites, 6 uncertain.
+20 operators, 165 satellites, 5 uncertain.
 
 ## Operators
 
@@ -23,7 +23,7 @@ to the CelesTrak objects).
 | [Gazprom Space Systems](#gazprom-space-systems) | RU | 4 | 2026‑12‑13 | [www.gazprom-spacesystems.ru](https://www.gazprom-spacesystems.ru/en/infrastructure/) | ok |
 | [Hellas Sat](#hellas-sat) | – | 2 | 2026‑12‑13 | [www.hellas-sat.net](https://www.hellas-sat.net/) | ok |
 | [Hispasat](#hispasat) | ES | 8 | 2026‑12‑13 | [www.hispasat.com](https://www.hispasat.com/en/satellite-fleet) | ok |
-| [Intelsat (part of SES since 2025)](#intelsat-part-of-ses-since-2025) | – | 29 | 2026‑12‑13 | [my.intelsat.com](https://my.intelsat.com/ephemeris/public) | ok |
+| [Intelsat (part of SES since 2025)](#intelsat-part-of-ses-since-2025) | – | 28 | 2026‑12‑13 | [my.intelsat.com](https://my.intelsat.com/ephemeris/public) | ok |
 | [Measat](#measat) | MY | 3 | 2026‑12‑13 | [www.measat.com](https://www.measat.com/our-coverage/measat-fleet/) | robots.txt, by hand |
 | [Nilesat](#nilesat) | EG | 2 | 2026‑12‑13 | [nilesat.org](https://nilesat.org/) | ok |
 | [RSCC](#rscc) | RU | 9 | 2026‑12‑13 | [eng.rscc.ru](https://eng.rscc.ru/) | untrusted certificate |
@@ -178,7 +178,6 @@ Fleet page access (`fleet_access`): how the page answers automated requests. ok;
 | 65.0E | Amos 4 | Spacecom (Amos) |  |  |  |
 | 66.0E | Intelsat 17 | Intelsat (part of SES since 2025) |  |  |  |
 | 68.5E | Intelsat 20 | Intelsat (part of SES since 2025) |  |  |  |
-| 68.5E | Intelsat 36 | Intelsat (part of SES since 2025) | *uncertain*<br>on the fleet page (2026‑12‑17)<br>possibly out of service: not in place at CelesTrak, drifting or in an eccentric orbit (INTELSAT 36 (IS-36), elements 2026‑12‑17) |  |  |
 | 70.5E | Eutelsat 70B | Eutelsat |  |  |  |
 | 72.1E | Intelsat 22 | Intelsat (part of SES since 2025) |  |  |  |
 | 75.0E | ABS-2 | ABS |  |  |  |
@@ -387,7 +386,6 @@ Position status: empty = confirmed; *uncertain* with the reason (`uncertain_reas
 | 62.0E | Intelsat 39 |  |  |  |
 | 66.0E | Intelsat 17 |  |  |  |
 | 68.5E | Intelsat 20 |  |  |  |
-| 68.5E | Intelsat 36 | *uncertain*<br>on the fleet page (2026‑12‑17)<br>possibly out of service: not in place at CelesTrak, drifting or in an eccentric orbit (INTELSAT 36 (IS-36), elements 2026‑12‑17) |  |  |
 | 72.1E | Intelsat 22 |  |  |  |
 | 166.0E | Intelsat 19 |  |  |  |
 | 169.0E | Horizons 3e |  |  | H-3E |
