@@ -285,12 +285,25 @@ def _formats(run):
 		*_table(("Format", "What for", "All in one file"), rows), ""] if rows else []
 
 
+def _positions(run):
+	return sum(k == "satellites" for k, _ in run.places)
+
+
+def _entries(run, kind):
+	"""How much is in a list: "174 providers". A position with two bands is two satellites in satellites.xml: "211 satellites at
+	147 positions"."""
+	n = run.kinds[kind].entries
+	if deliveries.by_folder(kind).networks:
+		return report_pages.amount(n, kind)
+	return f"{report_pages.amount(n, kind, 'satellite')} at {report_pages.amount(_positions(run), kind)}"
+
+
 def front_page(run):
 	repo = run_info.repository()
 	lines = [title([f"{k}.xml" for k in run.kinds]), "", run_info.made_line(),
 		"These lists tell a receiver where to search for channels. They are made from open lists, official sources and receiver scans.", "",
 		*_table(("List", "Entries", "Lines", "Last change"),
-			[(f"[{k}.xml]({layout.ENIGMA2}/{k}.xml)", report_pages.amount(v.entries, k), v.lines, v.change)
+			[(f"[{k}.xml]({layout.ENIGMA2}/{k}.xml)", _entries(run, k), v.lines, v.change)
 				for k, v in run.kinds.items()]), "",
 		f"What changed: [CHANGES.md](CHANGES.md). Every older version: the [history]({repo}/tree/history) branch.", "",
 		*_formats(run), "## I am looking for...", "",
@@ -368,7 +381,9 @@ def kind_page(run, kind, text):
 	for (one, _), parts in run.rows.items():
 		if one == kind:
 			totals.update({p: len(part.rows) for p, part in parts.items()})
-	rows = [(d.units.capitalize(), k.entries), ("Lines", k.lines), ("Last change", k.change),
+	entries = [(d.units.capitalize(), k.entries)] if d.networks else [("Satellites, one per band of a position", k.entries),
+		("Orbital positions", _positions(run))]
+	rows = [*entries, ("Lines", k.lines), ("Last change", k.change),
 		("Lines that wait to be removed", len(k.waiting))]
 	rows += [(COUNTED[p] + ", rows on the pages", totals[p]) for p in COUNTED if totals[p]]
 	body = [f"[The list](../{layout.ENIGMA2}/{d.filename}) · [what changed](../CHANGES.md) · "

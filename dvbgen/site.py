@@ -278,6 +278,10 @@ def _num(n):
 	return f"{n:,}".replace(",", "\u202f")
 
 
+def _satellites(n):
+	return f"{_num(n)} satellite{'' if n == 1 else 's'}"
+
+
 # --- charts (inline SVG, no scripts: values as <title> tooltips and in a table next to each chart) ---
 
 def _nice(top):
@@ -319,7 +323,7 @@ def line_chart(title, series, unit="transponders"):
 			parts.append(f'<circle class="dot {cls}" cx="{x(d):.1f}" cy="{y(v):.1f}" r="4"><title>{esc(name)} {d}: {_num(v)} {esc(unit)}</title></circle>')
 		if len(series) > 1 and pts:
 			parts.append(f'<text class="label" x="{w - right + 8}" y="{y(pts[-1][1]) + 4:.1f}">{esc(name)}</text>')
-	parts.append("</svg>")
+	parts.append("</svg></div>")
 	rows = [[d] + [_num(dict(pts).get(d, 0)) if d in dict(pts) else "" for _, _, pts in series] for d in days]
 	tab = table(["Date"] + [n for n, _, _ in series], rows, numeric=range(1, len(series) + 1))
 	legend = ""
@@ -350,7 +354,7 @@ def bar_chart(title, bars, unit="changes"):
 			f"<title>{esc(label)}: {_num(v)} {esc(unit)}</title></rect>")
 		if len(bars) <= 12 or i in (0, len(bars) - 1):
 			parts.append(f'<text class="tick" x="{bx + bw / 2:.1f}" y="{h - 8}" text-anchor="middle">{esc(label)}</text>')
-	parts.append("</svg>")
+	parts.append("</svg></div>")
 	tab = table(["Week", unit.capitalize()], [[esc(l), _num(v)] for l, v in bars], numeric=(1,))
 	return f"<figure><figcaption>{esc(title)}</figcaption>{''.join(parts)}<details><summary>Table</summary>{tab}</details></figure>"
 
@@ -438,7 +442,7 @@ class Builder:
 		positions = {sat_real(s) for s in d.satellites}
 		sat_sources = grouped({s for found in d.sat_prov.values() for e in found for s in e.get("sources") or []})
 		rows = [("Last run", esc(self.last_run())),
-			("Orbital positions", _num(len(positions))),
+			("Orbital positions", f"{_num(len(positions))}, with {_satellites(len(d.satellites))} in satellites.xml (one per band)"),
 			("Satellite transponders", f"{_num(len(tps))} ({_num(s2)} DVB-S2)"),
 			("Satellite services (count)", _num(sum(d.services["satellites"].values())))]
 		for delivery in deliveries.NETWORK_KEYS:
@@ -473,14 +477,15 @@ class Builder:
 
 	def satellites(self):
 		d = self.data
-		rows = []
+		rows, positions = [], len({sat_real(s) for s in d.satellites})
 		for s in d.satellites:
 			slug = d.slugs[s.position]
 			disputed = sum(1 for t in s.transponders if (d.entry(s.position, t) or {}).get("disputed"))
 			rows.append([esc(degrees(sat_real(s))), esc(sat_band(s)), f'<a href="{slug}.html">{esc(s.name)}</a>',
 				_num(len(s.transponders)), _num(sum(t.system == 1 for t in s.transponders)), _num(disputed)])
-		body = (f"<h1>Orbital positions</h1>\n<p>{_num(len(d.satellites))} entries of satellites.xml (one per position "
-			"and band), west to east.</p>\n"
+		body = (f"<h1>Orbital positions</h1>\n<p>{_satellites(len(d.satellites))} of satellites.xml at "
+			f"{_num(positions)} orbital position{'' if positions == 1 else 's'}, west to east. A position with two bands is in the list "
+			"once per band.</p>\n"
 			+ table(["Position", "Band", "Satellite", "Transponders", "DVB-S2", "Lines with a disagreement"], rows, numeric=(3, 4, 5)))
 		self.write("satellites/index.html", page("Orbital positions", "../", body, "feeds/all.atom"))
 		per_position = defaultdict(list)

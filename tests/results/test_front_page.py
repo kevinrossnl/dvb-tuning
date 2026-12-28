@@ -116,7 +116,7 @@ def test_the_numbers_of_the_lists(made):
 	text = (made[0] / "README.md").read_text()
 	assert (f"Made 2026-12-24 00:33 UTC from commit [3071c9d5](https://github.com/kevinrossnl/dvb-tuning/commit/{COMMIT}), run "
 		"[20500000000](https://github.com/kevinrossnl/dvb-tuning/actions/runs/20500000000).") in text
-	assert "| [satellites.xml](formats/enigma2/satellites.xml) | 3 positions | 4 | - |" in text
+	assert "| [satellites.xml](formats/enigma2/satellites.xml) | 3 satellites at 2 positions | 4 | - |" in text
 	assert ("| [cables.xml](formats/enigma2/cables.xml) | 2 providers | 2 | 2026-12-23: 1 provider new, 2 providers removed |") in text
 	assert "[NL](reports/cables/nl.md) · [any country](reports/cables/xx.md) (2)" in text
 	assert "[19.2E](reports/satellites/19.2e.md) · [all 2](reports/README.md#satellite)" in text  # 38.2E: two entries, one position
@@ -228,8 +228,7 @@ def test_a_run_with_nothing_but_satellites_still_has_its_pages(tmp_path, monkeyp
 	monkeypatch.delenv(report_pages.ENV, raising=False)
 	(tmp_path / "satellites.xml").write_text(satxml.format([Satellite(192, "19.2E Astra", 1, [tp(10714000)])]))
 	assert "reports/satellites.md" in front_page.write(str(tmp_path), str(tmp_path / "no"), str(tmp_path / "no"))
-	assert "| 1 positions" not in (tmp_path / "README.md").read_text()
-	assert "| 1 position | 1 | - |" in (tmp_path / "README.md").read_text()
+	assert "| 1 satellite at 1 position | 1 | - |" in (tmp_path / "README.md").read_text()
 
 
 def test_a_run_on_main_says_so(monkeypatch):

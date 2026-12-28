@@ -476,7 +476,7 @@ def numbers():
 def pages_markdown(n):
 	"""The section "Per position" of the summary, from numbers()."""
 	return [f"## Per position ({n['pages']})", "",
-		f"satellites.xml has {n['lines']} lines on {n['positions']} positions; {n['waiting']} of them wait to be removed. Every "
+		f"satellites.xml has {n['lines']} lines of {n['positions']} satellites; {n['waiting']} of them wait to be removed. Every "
 		"row is on the page of its position in reports/satellites/. ", "", "| On the pages | Rows |", "|---|---|",
 		*(f"| {report_pages.PARTS[part]} | {n[part]} |" for part in ("disagree", "left_out", "check")), "",
 		"| Not in the list, because | Lines |", "|---|---|", *(f"| {_esc(k)} | {v} |" for k, v in n["left_out_why"].items()), ""]

@@ -473,6 +473,51 @@ def test_the_check_reads_the_database_too(built, tmp_path):
 		site.check(str(bad), names)
 
 
+def test_two_lines_with_one_label_have_their_own_sources(tmp_path):
+	"""One frequency twice, with another symbol rate: every line shows who lists that one."""
+	results = make_results(tmp_path / "results")
+	path = Path(layout.find(str(results), "satellites.xml"))
+	path.write_text(path.read_text().replace(_tp(10744000, 0, 22000000), _tp(10744000, 0, 22000000) + "\n" + _tp(10744000, 0, 5000000)))
+	path = results / "provenance" / "satellites" / "19.2e.json"
+	data = json.loads(path.read_text())
+	lines = next(one["lines"] for one in data["satellites"] if one["position"] == 192)
+	first = next(line for line in lines if line["line"].startswith("10744 H"))
+	first["sources"] = ["kingofsat"]
+	first.pop("disputed", None)
+	first.pop("fields", None)
+	lines.insert(lines.index(first) + 1, {**first, "line": "10744 H 5000 DVB-S QPSK 3/4", "symbol_rate": 5000000, "sources": ["lyngsat"]})
+	path.write_text(json.dumps(data))
+	site.build(str(results), str(tmp_path / "out"), repo="owner/name")
+	page = (tmp_path / "out" / "satellites" / "19.2e-ku.html").read_text()
+	rows = [re.sub("<[^>]+>", "|", row) for row in page.split("<tr>") if ">10744</a>" in row]
+	assert len(rows) == 2
+	for row in rows:
+		assert ("lyngsat" in row, "kingofsat" in row) == ("|5000|" in row, "|22000|" in row), row
+
+
+def test_the_satellites_and_the_positions_are_both_named(built):
+	"""A position with two bands is twice in satellites.xml: the two numbers must not look like two answers to one question."""
+	out = built[2]
+	assert re.search(r"Orbital positions</th><td>3, with 3 satellites in satellites.xml \(one per band\)<", (out / "index.html").read_text())
+	assert "3 satellites of satellites.xml at 3 orbital positions" in (out / "satellites" / "index.html").read_text()
+
+
+def test_a_chart_scrolls_on_a_phone(built):
+	"""Scaled to the width of a phone its text was 6 pixels high."""
+	out = built[2]
+	page = (out / "history.html").read_text()
+	assert page.count('<div class="scroll"><svg ') == page.count("<svg ") >= 3 and page.count("</svg></div>") == page.count("</svg>")
+	assert re.search(r"figure svg \{[^}]*min-width: 34rem", (out / "site.css").read_text())
+
+
+def test_atsc_is_named_where_it_is_shown(built):
+	"""The feed of a country has the changes of all three kinds of lists."""
+	out = built[2]
+	assert "atsc-changes.json" in (out / "index.html").read_text()
+	assert "Atom feed of United States (cable, terrestrial and ATSC)" in (out / "atsc" / "us.html").read_text()
+	assert "cable, terrestrial and ATSC, United States" in (out / "feeds" / "countries" / "us.atom").read_text()
+
+
 def test_names_are_escaped(built):
 	_, _, out, _ = built
 	sat = (out / "satellites" / "19.2e-ku.html").read_text()
