@@ -6,7 +6,7 @@
 Built by .github/workflows/site.yml from a copy of the results branch and the history branch; nothing it writes is
 committed. Pages (English, no scripts but on the search page, one local CSS file, charts as inline SVG): a start page, one page per satellite
 position, one per country for cable and terrestrial, one per satellite meter (of docs/users/), the history and how to use the files. Feeds (Atom, dvbgen/atom.py):
-all changes, one per satellite position and one per country (cable and terrestrial together). Data: the series of
+all changes, one per satellite position and one per country (cable, terrestrial and ATSC together). Data: the series of
 dvbgen/history.py as CSV and JSON. dvbgen/site_data.py adds the pages per source (sources/), the JSON lists (json-draft/,
 a draft) and the search page with its data set (search/).
 
@@ -450,7 +450,7 @@ class Builder:
 		files = [(FILE[SATELLITE], "satellite transponders for enigma2")]
 		files += [(d.filename, f"{d.key} {d.units} for enigma2") for d in deliveries.NETWORKS]
 		files += [("CHANGES.md", "what changed in the last run"),
-			("satellites-changes.json", "the same, for programs (also cables- and terrestrial-changes.json)"),
+			("satellites-changes.json", "the same, for programs (also cables-, terrestrial- and atsc-changes.json)"),
 			("SOURCES.md", "the sources and their licences")]
 		from . import layout
 		file_list = "".join(f'<li><a href="{esc(self.raw + layout.place(f))}">{esc(f)}</a>: {esc(t)}</li>' for f, t in files)
@@ -586,7 +586,7 @@ class Builder:
 			+ table([one.capitalize(), *(["Places"] if with_sites else []), "Transponders", "Sources", "Lines with a disagreement",
 				"Kept, no longer confirmed", "Services (count)"], rows, numeric=[i + with_sites for i in (1, 3, 4, 5)]) +
 			f'\n<h2 id="changes">Recent changes</h2>\n{change_list(recent, "../", with_link=False)}\n'
-			f'<p><a href="../feeds/countries/{cc.lower()}.atom">Atom feed of {esc(country_name(cc))} (cable and terrestrial)</a></p>')
+			f'<p><a href="../feeds/countries/{cc.lower()}.atom">Atom feed of {esc(country_name(cc))} (cable, terrestrial and ATSC)</a></p>')
 		self.write(f"{FOLDER[delivery]}/{cc.lower()}.html", page(f"{DELIVERY_TITLE[delivery]} {country_name(cc)}", "../",
 			body, f"feeds/countries/{cc.lower()}.atom"))
 
@@ -698,7 +698,7 @@ class Builder:
 			alt = f"{FOLDER[sorted(kinds)[0]]}/{cc.lower()}.html"
 			if not os.path.exists(os.path.join(self.out, *alt.split("/"))):
 				alt = f"{FOLDER[sorted(kinds)[0]]}/index.html"
-			write(f"feeds/countries/{cc.lower()}.atom", f"{TITLE}: cable and terrestrial, {country_name(cc)}", alt,
+			write(f"feeds/countries/{cc.lower()}.atom", f"{TITLE}: cable, terrestrial and ATSC, {country_name(cc)}", alt,
 				[e for dl, k, e in self.entries if dl != SATELLITE and k == cc])
 
 	def data_files(self):

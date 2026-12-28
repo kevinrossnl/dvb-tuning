@@ -24,8 +24,8 @@ Nothing it builds is committed to a branch. Standard library only; the reference
 - `meters/index.html` and one page per satellite meter (`meters/satlook.html`, `meters/satlink.html`): the text of the page in
   `docs/users/`, so change it there. Another meter: a line in `METERS` of `dvbgen/site.py`;
 - `how-to-use.html`: the plugin, the files by hand, the feeds and the data;
-- `feeds/all.atom` (every change), `feeds/satellites/<position>.atom` and `feeds/countries/<country>.atom` (cable and
-  terrestrial of one country): Atom 1.0, at most the newest 100 entries each.
+- `feeds/all.atom` (every change), `feeds/satellites/<position>.atom` and `feeds/countries/<country>.atom` (cable,
+  terrestrial and ATSC of one country): Atom 1.0, at most the newest 100 entries each.
 
 Never on it: service names (services only as a count), receiver accounts or boxes (receiver scans only as
 "receiver scans (n)"; the build stops when a receiver name turns up in a file, or three or more service names of at least two words, the SQLite file
