@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 22:12 UTC",
- "commit": "d863cfae03ddd03f79df6ef4d23948ef01ca1b4a",
- "code": "d863cfae03ddd03f79df6ef4d23948ef01ca1b4a",
- "run": "52396425181",
+ "generated": "2026-12-28 22:41 UTC",
+ "commit": "346c3aa61d8330cd52762ecacd8c53f4fc62434f",
+ "code": "346c3aa61d8330cd52762ecacd8c53f4fc62434f",
+ "run": "52401263270",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "9639f7fc8d9c874003d8dff0fabdcea5d3e0e0048f990b61b54779e8b80d74c4"
+   "sha256": "a2e920ebf92cb1b3d71f4af9d46af7f7ca0e306c282f4d8d5a25eda5904254eb"
   },
   "cables": {
    "entries": 176,
    "lines": 11072,
-   "sha256": "b9e46c3a6f64e1522d34bc30129939e2b1cd6bb2c770a259bd74e7b37ca44e2c"
+   "sha256": "b14eeeef982a403e37655aa372fe5597d8139524b033ae9e4283533cb966de86"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "ed8c167fa563e114d52707763637fde2185601809a894641467565a9f029ae74"
+   "sha256": "6ca961439b3c68e536370f916a4975eb8b13d41bdad574770f603fe446831684"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "4cc5e591c1c1fc8a9ea9a192b31a00d714f9b37991a7894fdbd408b60253ef70"
+   "sha256": "4ce0c82ad4d12423c3be4306780e06011b0b89b8a362f1969720d45abf5395f0"
   }
  },
  "sources": [
@@ -51,7 +51,7 @@
     "satellites"
    ],
    "read": "2026-12-28",
-   "sha256": "5410188751c0daa959bea834bb71f1d1ec825c82d0d1e56c01f498d0f6bfb308"
+   "sha256": "459f5d8d5b01d3355361ed7e298f572bb3209a1e0b0675ec14e4a7fdf93bc0f2"
   },
   {
    "name": "lyngsat",
