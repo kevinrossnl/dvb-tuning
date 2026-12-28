@@ -12,8 +12,7 @@
 	"36c7159597f7e50b9305d57a076b222ba50c4aac": [],
 	"3b119cbce81e18bf9392a576b2f18c208996adff": [
 		"clients/enigma2 clients/common",
-		"clients/vdr clients/shell/lists-common.sh",
-		"dvbgen/parts.py scripts/results/parts.py scripts/results/layout.py scripts/checks/previous.py .github/workflows/results.yml"
+		"clients/vdr clients/shell/lists-common.sh"
 	],
 	"3e1dacbd9a055108cae988f36941ca8c93117a90": [],
 	"47a59c747c34e60170204a541c4448d242c7bfeb": [],

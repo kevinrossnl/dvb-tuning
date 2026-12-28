@@ -25,6 +25,8 @@ ALLOWED = {
 	("satellites-operators.yml", "proposal"): {"proposal/"},
 	("site.yml", "site"): {"_site/"},
 	("site.yml", "github-pages"): {"_site/"},  # the same folder for GitHub Pages, only with PAGES_ENABLED
+	("tests.yml", "tests-${{ matrix.python }}-${{ matrix.part }}"): {"tests-part.json"},  # which tests a part ran
+	("tests.yml", "coverage-data-${{ matrix.part }}"): {"coverage-part-${{ matrix.part }}.data"},
 	("tests.yml", "coverage-html"): {"coverage-html/"},
 	("tests.yml", "coverage-total"): {"coverage-total.json"},
 	("tests.yml", "coverage-xml"): {"coverage.xml"},  # the coverage report for the SonarQube Cloud analysis (job sonar)  # the total of a main run, the baseline of the next runs  # the code coverage report of the unit tests  # the website, built from the results and history branches

@@ -15,3 +15,5 @@ __pycache__/
 /.coverage.*
 /coverage.json
 /coverage-html/
+/coverage-part-*.data
+/tests-part.json

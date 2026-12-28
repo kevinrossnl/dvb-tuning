@@ -51,6 +51,7 @@ keeps this list complete.
 
 - `checks/coverage_summary.py`: the code coverage of the tests for the summary of `tests.yml`. `--baseline` compares with main, `--save-total` saves the total.
 - `checks/coverage_baseline.py`: fetches the coverage of the newest passed run of main, to compare with (`tests.yml`).
+- `checks/parts_complete.py`: whether the parts of the tests together ran every test once (`tests.yml`, job `unit`).
 - `checks/denylist.py`: accounts and receivers that may no longer contribute, `inputs/denylist.json` (`compare.sh`).
 - `checks/enigma2_parse.py`: reads a satellites.xml, cables.xml or terrestrial.xml the way enigma2 does and checks it is what the generator meant (results workflow, `checks/receiver_generate.sh`).
 - `checks/perf_budget.py`: the [performance budgets](../docs/maintainers/performance.md) of the check on a receiver, and the size of the results branch (tests, `results/monitor.py`).

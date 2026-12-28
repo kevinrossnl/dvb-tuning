@@ -353,15 +353,16 @@ def test_every_workflow_with_python_uses_the_same_fixed_version():
 						continue
 					versions.add(version)
 			if matrix:
-				assert path.name == "tests.yml", path.name
+				assert path.name == "tests.yml" or list(matrix) == ["part"], path.name  # part: one version, tests divided
 	assert len(versions) == 1
 	results = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "results.yml").read_text())
 	assert any("actions/setup-python" in str(s.get("uses", "")) for s in results["jobs"]["compare"]["steps"])
 	tests = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "tests.yml").read_text())
 	# and on the newest Python (3.14), so a change of the language shows before an image has it
 	assert [x["python"] for x in tests["jobs"]["unit"]["strategy"]["matrix"]["include"]] == [versions.pop(), MINIMUM_PYTHON, NEWEST_PYTHON]
-	assert tests["jobs"]["unit"]["runs-on"] == FORK_TESTS.replace("FALLBACK", "matrix.os")
-	assert tests["jobs"]["unit"]["strategy"]["fail-fast"] is False
+	for name in ("part", "unit"):
+		assert tests["jobs"][name]["runs-on"] == FORK_TESTS.replace("FALLBACK", "matrix.os")
+		assert tests["jobs"][name]["strategy"]["fail-fast"] is False
 
 
 def _tests_workflow():
@@ -390,6 +391,8 @@ def test_a_pull_request_from_a_branch_of_this_repository_is_not_tested_twice():
 	for name, job in data["jobs"].items():
 		if name == "sonar":  # no required check; holds the token, so never for a fork (test_sonarcloud.py)
 			assert job["if"] == NO_FORK
+		elif name == "unit":  # after the parts, also when one of them failed (test_split_tests.py)
+			assert job["if"] == "always()"
 		else:
 			assert "if" not in job, name
 		for step in job["steps"]:
@@ -425,15 +428,15 @@ def test_the_release_runs_every_test():
 
 
 def test_the_release_has_more_time_than_its_tests_alone():
-	"""The release runs the tests of the unit job and then builds and publishes, on the same runners."""
+	"""The release runs all tests in one job and then builds and publishes, on the same runners."""
 	def limit(workflow, job):
 		return yaml.safe_load(next(p for p in WORKFLOWS if p.name == workflow).read_text())["jobs"][job]["timeout-minutes"]
-	assert limit("release.yml", "release") >= limit("tests.yml", "unit") + 10
+	assert limit("release.yml", "release") >= limit("tests.yml", "part") + 10
 
 
-@pytest.mark.parametrize("workflow, job, select", [("tests.yml", "unit", ""), ("results.yml", "fast-tests", ' -m "not slow"'),
-	("release.yml", "release", "")], ids=["unit", "fast-tests", "release"])
-def test_the_ci_tests_run_in_parallel_with_a_capped_number_of_workers(workflow, job, select):
+@pytest.mark.parametrize("workflow, job, select, divided", [("tests.yml", "part", "", ' --part "$PART" --part-report tests-part.json'),
+	("results.yml", "fast-tests", ' -m "not slow"', ' --part "$PART/3"'), ("release.yml", "release", "", "")], ids=["part", "fast-tests", "release"])
+def test_the_ci_tests_run_in_parallel_with_a_capped_number_of_workers(workflow, job, select, divided):
 	"""The unit tests, the fast tests of the results run and the tests of a release use pytest-xdist: one worker per core (`-n auto`),
 	at most TEST_WORKERS (repository variable, default 6). Up to four self-hosted runners share one host of 24 cores,
 	so 6 per job fills it without overcommitting; GitHub's runners have fewer cores and get one worker per core.
@@ -442,9 +445,9 @@ def test_the_ci_tests_run_in_parallel_with_a_capped_number_of_workers(workflow, 
 	steps = [s for s in data["jobs"][job]["steps"] if "pytest" in s.get("run", "")]
 	assert len(steps) == 1, [s.get("name") for s in steps]
 	step = steps[0]
-	assert step["run"] == 'python3 -m pytest -q tests%s -n auto --maxprocesses "$TEST_WORKERS"' % select
+	assert step["run"] == 'python3 -m pytest -q tests%s -n auto --maxprocesses "$TEST_WORKERS"%s' % (select, divided)
 	assert step["env"]["TEST_WORKERS"] == "${{ vars.TEST_WORKERS || '6' }}"
-	assert set(step["env"]) <= {"TEST_WORKERS", "PYTEST_ADDOPTS", "COVERAGE_DIR", "NEEDS_EXTRA_MODULES"}  # the unit job: coverage, twisted and opencv
+	assert set(step["env"]) <= {"TEST_WORKERS", "PYTEST_ADDOPTS", "COVERAGE_DIR", "COVERAGE_CORE", "NEEDS_EXTRA_MODULES", "PART"}  # the job part: coverage, twisted and opencv
 	assert any("pip install -q --require-hashes -r requirements-dev.txt" in s.get("run", "") for s in data["jobs"][job]["steps"])
 	# with --require-hashes every dependency of the plugin is pinned too; no environment marker, so 3.9 gets it as well
 	assert {"pytest-xdist", "execnet"} <= set(requirement_names("requirements-dev.txt"))
@@ -562,7 +565,7 @@ def test_python_tools_are_installed_with_pinned_versions_and_hashes():
 
 def test_lua_is_installed_where_its_tests_must_run():
 	"""The Python 3.12 job installs Lua 5.2 too; the tests of the Neutrino menu and checksum fail there without it."""
-	steps = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "tests.yml").read_text())["jobs"]["unit"]["steps"]
+	steps = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "tests.yml").read_text())["jobs"]["part"]["steps"]
 	install = next(s for s in steps if "lua5.2" in s.get("run", ""))
 	run = next(s for s in steps if "pytest -q tests" in s.get("run", ""))
 	assert install["if"] == "matrix.python == '3.12'" and steps.index(install) < steps.index(run)
@@ -571,7 +574,7 @@ def test_lua_is_installed_where_its_tests_must_run():
 def test_twisted_and_opencv_are_installed_where_their_tests_must_run():
 	"""The Python 3.12 job installs them and sets NEEDS_EXTRA_MODULES, so a missing module fails the tests of
 	tests/clients/enigma2/test_receiver_web.py instead of skipping them; no test file skips on them in its own way."""
-	steps = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "tests.yml").read_text())["jobs"]["unit"]["steps"]
+	steps = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "tests.yml").read_text())["jobs"]["part"]["steps"]
 	install = next(s for s in steps if "requirements-tests-extra.txt" in s.get("run", ""))
 	run = next(s for s in steps if "pytest -q tests" in s.get("run", ""))
 	assert install["if"] == "matrix.python == '3.12'" and steps.index(install) < steps.index(run)

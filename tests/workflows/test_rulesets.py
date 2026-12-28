@@ -71,7 +71,7 @@ def test_main_requires_the_tests_and_lint_but_not_strict():
 
 def test_the_required_checks_run_on_every_pull_request_without_secrets():
 	"""A required check that is skipped counts as passed: the jobs unit and lint must run (not be skipped) on every
-	pull request, from a fork and from a branch of this repository, and need no secret. A push tests main only, so a
+	pull request (unit always, also after a failed part: test_split_tests.py), from a fork and from a branch of this repository, and need no secret. A push tests main only, so a
 	branch with a pull request is not tested twice."""
 	path = ROOT / ".github" / "workflows" / "tests.yml"
 	data = yaml.safe_load(path.read_text())
@@ -80,10 +80,11 @@ def test_the_required_checks_run_on_every_pull_request_without_secrets():
 	assert trigger["push"] == {"branches": ["main"]}
 	assert "workflow_dispatch" in trigger  # receiver-uploads and satellites-operators start it
 	for name in ("unit", "lint"):
-		assert "if" not in data["jobs"][name], name
+		assert data["jobs"][name].get("if", "always()") == "always()", name
 		assert "secrets." not in yaml.safe_dump(data["jobs"][name]), name
 	# the only secret of the workflow is the token of the code analysis, in its own job (no required check)
-	assert set(data["jobs"]) - {"unit", "lint"} <= {"py2", "sonar"}
+	assert set(data["jobs"]) - {"unit", "lint"} <= {"part", "py2", "sonar"}
+	assert "secrets." not in yaml.safe_dump(data["jobs"]["part"])
 	assert "secrets." not in yaml.safe_dump(data["jobs"].get("py2", {}))
 	top_level = {key: value for key, value in data.items() if key != "jobs"}  # env, concurrency, ...: no secret either
 	assert "secrets." not in yaml.safe_dump(top_level)
