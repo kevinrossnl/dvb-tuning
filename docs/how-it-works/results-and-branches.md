@@ -65,8 +65,6 @@ A run with only new data (`inputs/`, `curated/`) compares nothing. Two things ar
 A receiver can test the new lists: set the source of its lists to `results-dev`. How to approve:
 [runbook](../maintainers/runbook.md#lists-of-new-code-wait-issue-results-approval). In `metadata/run.json`, `code` is the commit of the generator.
 
-Before the launch (`curated/launch.json`) nothing waits. The summary of the run then only shows what differs.
-
 ## The results branch
 
 At the top are only `README.md` (the front page: the lists, what needs attention, a link to every country), `LICENSE`, `SOURCES.md`, `CHANGES.md` and `SHA256SUMS`. The folders:

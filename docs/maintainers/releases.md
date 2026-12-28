@@ -52,7 +52,7 @@ Every run, also between two releases, is on the [history branch](../data/results
 
 These releases are never "latest": the latest release stays the feed of the plugin. Without a release of the plugin none is made.
 
-**Turning it on**, at the launch, after the first release of the plugin:
+**Turning it on**, after the first release of the plugin:
 
 1. Add the repository variable `RESULTS_VERSIONS` with the value `true` (Settings > Secrets and variables > Actions > Variables).
 2. Start the `results` workflow by hand. It makes the release `lists-<today>`. Check that it is not marked latest and

@@ -45,11 +45,9 @@ concurrency:
   group: cables-terrestrial-sources
   cancel-in-progress: false
 jobs:
-  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
-  # that can write or holds a credential follows PUBLISH_RUNNER instead, as build does for the key of th-nbtc.
   build:
     if: github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 70
     permissions:
       contents: read
@@ -137,7 +135,7 @@ jobs:
     # feed of that source). Nothing of third parties is read here.
     needs: build
     if: always() && needs.build.result != 'skipped' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write

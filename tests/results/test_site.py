@@ -511,12 +511,12 @@ def test_the_site_workflow_reads_only_and_always_uploads_the_site():
 	assert "secrets." not in text and "git push" not in text
 
 
-PAGES = "vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !github.event.repository.private"
+PAGES = "vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main'"
 
 
 def test_the_site_is_only_deployed_when_switched_on_and_only_what_the_build_made():
-	"""GitHub Pages: nothing is deployed unless the repository variable PAGES_ENABLED is "true", from main, in a public
-	repository. The job has the two rights a deployment needs and nothing else, runs no code of this repository and
+	"""GitHub Pages: nothing is deployed unless the repository variable PAGES_ENABLED is "true", from main. The
+	job has the two rights a deployment needs and nothing else, runs no code of this repository and
 	publishes the artifact of the build of the same run (made after the tests and the check of the built files)."""
 	data = _workflow("site.yml")
 	assert set(data["jobs"]) == {"build", "deploy"}

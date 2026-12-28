@@ -106,7 +106,7 @@ SCAN = {"name": "livingroom", "contributor": "example", "region": "NL", "positio
 	("curated/cables/start-values.json", ["networks", 0, "symbol_rate"], KeyError),
 	("curated/cables/names.json", ["networks", 0, "flags"], "9"), ("curated/terrestrial/region-ids.json", ["regions", 0, "id"], "all"),
 	("curated/terrestrial/region-map.json", ["countries", "AT", 0, "kind"], "n:n"), ("curated/atsc/plan.json", ["countries", "US", "url"], KeyError),
-	("curated/launch.json", ["pre_launch"], "yes"), ("inputs/feeds/cables/dk-aura.json", ["observations", 0, "centre_frequency"], 5),
+	("inputs/feeds/cables/dk-aura.json", ["observations", 0, "centre_frequency"], 5),
 	("inputs/feeds/terrestrial/lu-ilr.json", ["observations", 0, "status"], "gone"), ("inputs/fleets/measat.json", ["fetched"], KeyError),
 ])
 def test_a_wrong_file_is_refused(file, path, value):

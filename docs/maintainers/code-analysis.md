@@ -13,7 +13,7 @@ tests. It is **advice**: a red `sonar` job is no reason to stop, and it is no re
 | the weekly operators pull request | no: it changes only `curated/` and `inputs/` |
 | any run without the secret `SONAR_TOKEN` | no; that is no failure |
 
-The job has read rights only and uses the runner of `PUBLISH_RUNNER` ([Configuration](configuration.md)), because it holds a secret.
+The job has read rights only.
 
 ## What it analyses
 
@@ -26,9 +26,6 @@ The job has read rights only and uses the runner of `PUBLISH_RUNNER` ([Configura
   Python 2.7 run are not.
 
 The coverage steps in the unit job never make that job fail. Without the report the analysis runs without coverage.
-
-While the repository is private, the plan of the organisation limits the lines of code (about 35,000 now). Leave a client folder out of
-`sonar.sources` when that limit comes near.
 
 ## By design
 

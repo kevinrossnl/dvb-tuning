@@ -1,5 +1,5 @@
 """The rulesets for the public repository (.github/rulesets/*.json, applied with the API by the maintainer, see
-docs/maintainers/when-public.md "When the repository becomes public"): main only through pull requests, with the jobs
+docs/maintainers/repository-settings.md): main only through pull requests, with the jobs
 unit and lint of tests.yml as required status checks (not strict; not receiver-uploads, which runs on pull_request_target and
 hangs its check on main, not on the pull request; no code analysis), admins bypass only through a pull request (no
 direct pushes, also not by the maintainers), the deploy key of the feeds pushes straight to main; no signed commits
@@ -102,7 +102,7 @@ def test_release_tags_only_for_admins():
 
 
 def test_maintaining_describes_the_rulesets_and_the_required_checks():
-	section = (ROOT / "docs" / "maintainers" / "when-public.md").read_text()
+	section = (ROOT / "docs" / "maintainers" / "repository-settings.md").read_text()
 	assert "receiver-uploads / check" not in section.replace("no required status check `receiver-uploads / check`", "")
 	for needed in (".github/rulesets/main.json", ".github/rulesets/release-tags.json", ".github/rulesets/data-branches.json",
 			"--input", "pull_request_target", "Repository admin", "deploy key", "15368", "Allow auto-merge",
@@ -112,10 +112,10 @@ def test_maintaining_describes_the_rulesets_and_the_required_checks():
 	assert "pull_request_target" in (receiver[True] if True in receiver else receiver["on"])
 
 
-def test_when_public_records_the_residual_risk_of_the_deploy_key():
+def test_the_settings_page_records_the_residual_risk_of_the_deploy_key():
 	"""The deploy key may push to main, so a leaked key reaches the data branches and the next release through code on
 	main: the accepted risk is written down, with the check before a release tag."""
-	section = (ROOT / "docs" / "maintainers" / "when-public.md").read_text()
+	section = (ROOT / "docs" / "maintainers" / "repository-settings.md").read_text()
 	start = section.index("**Residual risk of the deploy key (accepted).**")
 	text = " ".join(section[start:].split("\n\n**")[0].split())
 	for needed in ("change code and workflows on `main`", "`results`, `history` and `cache`", "next release tag",

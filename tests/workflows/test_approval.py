@@ -35,11 +35,6 @@ def git(cwd, *args):
 	return subprocess.run(["git", *who, *args], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
 
 
-def launched(work, live=True):
-	(work / "curated").mkdir(exist_ok=True)
-	(work / "launch.json").write_text(json.dumps({"pre_launch": not live}))
-
-
 @pytest.fixture
 def work(tmp_path):
 	"""A checkout of main with a small generator, published once on results of origin."""
@@ -54,8 +49,8 @@ def work(tmp_path):
 		script(work / path, (ROOT / path).read_text(encoding="utf-8"))
 	for name in ("dvbgen", "clients"):
 		os.symlink(ROOT / name, work / name)
-	launched(work)
-	(work / ".gitignore").write_text("/open/\n/out/\n/state/\n/tmp/\n/output\n/summary\n/approval/\n/published-code/\n/launch.json\n__pycache__/\n")
+	(work / "curated").mkdir()
+	(work / ".gitignore").write_text("/open/\n/out/\n/state/\n/tmp/\n/output\n/summary\n/approval/\n/published-code/\n__pycache__/\n")
 	(work / "open").mkdir()
 	(work / "curated" / "names.json").write_text("{}\n")
 	(work / "inputs").mkdir()
@@ -98,7 +93,7 @@ def compare(work, approve=False):
 	if not published:
 		return {"published": ""}, first.stderr
 	s = step(WORKFLOW, "compare", "published_code.sh")
-	r = run(s, work, **{**dict.fromkeys(s["env"], "x"), "PUBLISHED": published, "LAUNCH_FILE": str(work / "launch.json"),
+	r = run(s, work, **{**dict.fromkeys(s["env"], "x"), "PUBLISHED": published,
 		"GITHUB_STEP_SUMMARY": str(work / "summary")})
 	assert r.returncode == 0, r.stdout + r.stderr
 	return outputs(work), first.stderr + r.stderr
@@ -202,19 +197,9 @@ def test_code_with_a_new_field_in_curated_does_not_stop_the_new_data(work):
 	assert "worked with its own `curated/`" in (work / "approval" / "README.md").read_text()
 
 
-def test_before_the_launch_the_text_does_not_say_that_something_waits(tmp_path):
+def test_the_text_says_what_waits_and_how_to_approve(tmp_path):
 	for found in (None, [("satellites.xml", 1, 1)]):
-		text = approval.write(tmp_path, found, hold=False, own_curated=True)
-		assert "Nothing waits" in text and "To approve" not in text and "stays as it is" not in text and "still gets" not in text
-		assert "To approve" in approval.write(tmp_path, found) and "Nothing waits" not in approval.write(tmp_path, found)
-
-
-def test_before_the_launch_nothing_waits(work):
-	launched(work, live=False)
-	change(work, "12000")
-	found, said = compare(work)
-	assert found["hold"] == "false" and "not public yet" in " ".join(said.split())
-	assert "| `satellites.xml` | 1 | 1 |" in (work / "summary").read_text()  # but it is shown
+		assert "To approve" in approval.write(tmp_path, found, own_curated=True)
 
 
 # --- the approval ---------------------------------------------------------------------------------------------------------

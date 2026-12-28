@@ -144,7 +144,7 @@ and close the issue.
 - `receiver-uploads` red on a scan: the comment on the pull request says why; nothing to do unless the check itself is
   wrong. Red on a pull request that is no scan: expected, review it by hand.
 - `receiver-uploads` with *Startup failure*: the policy that lets it start is gone or names another file
-  ([the Actions policy](when-public.md#the-actions-policy-for-receiver-uploads)).
+  ([the Actions policy](repository-settings.md#the-actions-policy-for-receiver-uploads)).
 - `receiver-uploads` says "a problem on main": the generator stops without the scan too. Every scan waits then. Repair `main`, then close and
   reopen the pull request of the scan: the check runs again.
 - `satellites-operators` red: the summary of the run says which page or step; a bot protection is recorded
@@ -244,20 +244,21 @@ one.
 3. Settings > Code security: turn on **private vulnerability reporting** ([SECURITY.md](../../SECURITY.md)).
 4. Repository variables: none needed; set only what [configuration.md](configuration.md) says you want different.
 5. Run the `tests` workflow by hand: green.
-6. Run the `results` workflow by hand: it creates the `cache`, `results` and `history` branches. Check that
+6. Push `main` and `cache` only: `history` names commits of `main`, so in a new repository it starts empty. Run the `results` workflow
+   by hand (with `force` while there is no `results` branch): it creates the `cache`, `results` and `history` branches. Check that
    `results` has the four lists in `formats/enigma2/`, `SHA256SUMS` and a front page without errors.
 7. Run `satellites-operators` and `cables-terrestrial-sources` by hand once.
 8. Put the maintainers' accounts in `curated/trusted-receivers.json`.
 9. Make [the deploy key of the feeds](#rotating-the-deploy-key-of-the-feeds) and deliver the feeds.
-10. When the repository becomes public: apply the three rulesets of `.github/rulesets/` (`main`, the release tags
+10. Make the [labels](repository-settings.md#labels) and apply the three [rulesets](repository-settings.md#rulesets) of `.github/rulesets/` (`main`, the release tags
     `v*` and the data branches) with the API, untick "Allow merge commits" and tick "Allow auto-merge" (Settings > General; squash and
     rebase only), then start a `results` run by hand and check that it publishes; and have
-    at least two maintainers ([docs/maintainers/when-public.md](when-public.md)). From then on the admins do not
+    at least two maintainers. From then on the admins do not
     push to `main` directly: also the maintainer works through a pull request (the `main` ruleset lets an admin
     bypass its rules only when merging a pull request), and so do tools that work with a maintainer's credentials:
     they push a branch and open a pull request. Required are the checks `unit` and `lint` of `tests.yml`; turn on
-    "Allow auto-merge" (Settings > General), which the automatic merge of receiver scans uses (when-public.md).
-11. Make [the Actions policy for `receiver-uploads`](when-public.md#the-actions-policy-for-receiver-uploads), or GitHub refuses to start it.
+    "Allow auto-merge" (Settings > General), which the automatic merge of receiver scans uses.
+11. Make [the Actions policy for `receiver-uploads`](repository-settings.md#the-actions-policy-for-receiver-uploads), or GitHub refuses to start it.
 
 ## When nobody is there for a while
 

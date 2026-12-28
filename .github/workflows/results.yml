@@ -27,7 +27,7 @@ name: results
 # New code that makes other lists from the same data waits for a maintainer (scripts/results/approval.py; docs/how-it-works/
 # results-and-branches.md, "New code and results-dev"): "compare" makes the lists with both codes, "publish-dev" puts the new
 # ones on the branch results-dev with an issue (label results-approval), and "publish" gives results those of the code
-# published last. A run by hand with "approve" publishes them. Before the launch nothing is held back.
+# published last. A run by hand with "approve" publishes them.
 # Only a run on main writes branches or issues; a run by hand on another branch ends with its artifacts.
 # This workflow never fetches LyngSat or KingOfSat. Runs by hand, on every change to the code or the sources in main,
 # after the receiver-uploads workflow merged a scan (a merge with the workflow token starts no push workflows, so
@@ -59,11 +59,9 @@ concurrency:
   group: results
   cancel-in-progress: false
 jobs:
-  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
-  # that can write or holds a credential follows PUBLISH_RUNNER instead.
   compare:
     # Reads third-party data: read rights only, no stored credentials.
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
       hold: ${{ steps.approval.outputs.hold == 'true' }}  # the lists of the new code wait for an approval
@@ -430,7 +428,7 @@ jobs:
     # (scripts/checks/push_touches_code.py); otherwise the job passes at once. Runs the code of main with read rights only and
     # without credentials or secrets; "publish" waits for it. Divided over three jobs at the same time (tests/split_tests.py):
     # a red one makes the result of the job red. That the parts together have every test is checked in tests.yml.
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 30  # as the job part of tests.yml
     permissions:
       contents: read
@@ -466,7 +464,7 @@ jobs:
     # third parties is read here.
     needs: compare
     if: always() && needs.compare.result != 'skipped' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
@@ -496,7 +494,7 @@ jobs:
     # fast-tests: a red test of code that was not published before stops the publication.
     needs: [compare, save-cache, fast-tests]
     if: needs.compare.result == 'success' && needs.compare.outputs.publish == 'true' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
@@ -619,7 +617,7 @@ jobs:
     # only the artifact of "compare", no data of third parties, and never code with a red test.
     needs: [compare, fast-tests]
     if: needs.compare.outputs.hold == 'true' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: write
@@ -673,7 +671,7 @@ jobs:
     # by hand). A waiting run that a newer one replaces starts no jobs, so it gets no issue.
     needs: [compare, fast-tests, save-cache, publish, publish-dev]
     if: github.ref == 'refs/heads/main' && (failure() || (always() && contains(needs.*.result, 'cancelled')))
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       issues: write

@@ -75,11 +75,11 @@ Publishing on GitHub Pages is off until it is switched on: [Website](#website).
 ## Website
 
 The job `deploy` of `site.yml` publishes the files of the artifact `site` on GitHub Pages. It is **off**: it runs only when the repository variable
-`PAGES_ENABLED` is `true`, only from `main` and never in a private repository. It runs no code of this repository; it
+`PAGES_ENABLED` is `true`, and only from `main`. It runs no code of this repository; it
 takes the files the build of the same run made, after the tests of the site passed and `dvbgen site` found no service
 or receiver name in them. Its rights are `pages: write` and `id-token: write`, nothing else.
 
-Switching it on, once the repository is public:
+Switching it on:
 
 1. Settings > Pages > Source: **GitHub Actions**. GitHub makes the environment `github-pages`; it accepts deployments
    from `main` only (Settings > Environments, "Deployment branches").

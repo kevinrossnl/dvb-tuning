@@ -18,8 +18,7 @@ For contributors: [CONTRIBUTING.md](../../CONTRIBUTING.md). For vulnerabilities:
 
 - [Configuration](configuration.md): every repository variable, secret and environment variable
 - [Releases, formats and versions](releases.md): the plugin, the scan format, weekly releases of the lists
-- [Self-hosted runner](self-hosted-runner.md): running the workflows on your own computer
-- [When the repository becomes public](when-public.md): what changes then
+- [Settings of the repository](repository-settings.md): rulesets, labels and the Actions policy
 - [Moving the project](moving-the-project.md): to another owner
 
 ## Changing the code

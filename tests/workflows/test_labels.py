@@ -1,5 +1,5 @@
 """Every label the issue forms, the workflows and the scripts use is in the checklist for a new repository
-(docs/maintainers/when-public.md): GitHub drops a label of an issue form that does not exist without a word."""
+(docs/maintainers/repository-settings.md): GitHub drops a label of an issue form that does not exist without a word."""
 import re
 import shlex
 from pathlib import Path
@@ -8,7 +8,7 @@ import pytest
 
 yaml = pytest.importorskip("yaml")
 ROOT = Path(__file__).resolve().parents[2]
-PAGE = ROOT / "docs" / "maintainers" / "when-public.md"
+PAGE = ROOT / "docs" / "maintainers" / "repository-settings.md"
 
 
 def used():

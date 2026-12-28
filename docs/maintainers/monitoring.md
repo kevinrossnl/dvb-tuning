@@ -7,7 +7,7 @@ Every results run measures the load of the project. A value past its limit opens
 | Receiver pull requests in 24 hours | more than 200 | Batch the merges: a label, and one merge every quarter of an hour |
 | Failed automatic merges in 24 hours | more than 5 | Look at the runs of `receiver-uploads` |
 | API requests left this hour | less than 20% | Look for a workflow that loops, or spread the runs |
-| Longest wait of a job for a runner | more than 30 minutes | Look which jobs keep the runners busy; is the self-hosted runner on? |
+| Longest wait of a job for a runner | more than 30 minutes | Look which jobs keep the runners busy |
 | Size of the repository | more than 1000 MB | Decide whether the receiver data moves to a repository of its own |
 | Median time of a results run | more than 15 minutes | See [performance.md](performance.md#size-of-the-results-branch) |
 | Last answer of a source that the workflow `cables-terrestrial-sources` asks every week | more than 14 days ago | Look at the newest runs of that workflow: does the site refuse, or did the page change? Until then its last feed stays in the lists |

@@ -26,16 +26,12 @@ name: receiver-uploads
 # the results, the pull request fails instead of breaking main; without the open sources it could not run, and a
 # maintainer looks first.
 # Accounts younger than 30 days, accounts and receivers in inputs/denylist.json and more than 5 receivers per account
-# are refused. While this repository is not public: allow workflows from fork pull requests in Settings > Actions.
+# are refused.
 # "edited" and no branch filter, so that a change of the base (for example to a data branch) starts the workflow
 # again and cancels the running one (concurrency group of the pull request); the check runs only for base main, and the
 # merge job reads the base again right before every merge attempt.
-# runs-on: all jobs can write (comments, labels, the merge), so they follow the repository variable PUBLISH_RUNNER,
-# like the other jobs with write rights, and only while the repository is private (github.event.repository.private):
-# the jobs read files of a fork, so a public repository always runs them on GitHub's runners, whatever the variables
-# say. Never set RUNNER or PUBLISH_RUNNER in a public repository (docs/maintainers/self-hosted-runner.md, "Self-hosted runner"). The check
-# runs no code of the pull request either way (above), and the step that reads its files has no token beyond the
-# one of this job; the generator check runs without it.
+# The check runs no code of the pull request (above), and the step that reads its files has no token beyond the one of
+# this job; the generator check runs without it.
 on:
   pull_request_target:
     types: [opened, synchronize, reopened, edited, closed]  # closed: for the job "tell" only
@@ -57,7 +53,7 @@ jobs:
       github.event.pull_request.head.repo.full_name != github.repository &&
       github.event.pull_request.base.ref == 'main' && github.event.action != 'closed' &&
       (github.event.action != 'edited' || github.event.changes.base)
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: read
@@ -241,7 +237,7 @@ jobs:
   merge:
     needs: check
     if: needs.check.outputs.result == 'pass'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write
@@ -357,7 +353,7 @@ jobs:
     # A check that does not pass (again) turns off the auto-merge an earlier check of the pull request turned on.
     needs: check
     if: "!cancelled() && needs.check.result != 'skipped' && needs.check.outputs.result != 'pass'"
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       contents: write
@@ -379,7 +375,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_run' && github.event.workflow_run.event == 'pull_request' &&
       github.event.workflow_run.head_repository.full_name != github.repository
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
       actions: write
@@ -426,7 +422,7 @@ jobs:
       !cancelled() && (needs.merge.outputs.merged == 'true' || needs.start.outputs.number != '' ||
       (github.event.action == 'closed' && github.event.pull_request.merged && github.event.pull_request.base.ref == 'main' &&
       github.event.pull_request.head.repo.full_name != github.repository))
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && github.event.repository.private && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     # One at a time for a pull request: the second one sees the comment of the first.
     concurrency:

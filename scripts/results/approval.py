@@ -16,8 +16,7 @@ It reads refs/approval/results and refs/approval/results-dev, which the workflow
 compare reads the four lists of enigma2 in both folders, without their comments (time, commit). Different lists are held
 back: the new ones go to results-dev, the ones of the code published last to results. OUT gets README.md (the text of the
 issue) and a <list>.diff per list. --own-curated: the code published last could only work with its own curated/, so the
-differences are also those of curated/; the text says so. Before the launch (curated/launch.json "pre_launch": true) nothing is held back,
-the differences are only shown.
+differences are also those of curated/; the text says so.
 """
 import re
 import subprocess
@@ -26,7 +25,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts" / "checks")]
-import previous  # noqa: E402
 import push_touches_code  # noqa: E402
 from dvbgen import deliveries  # noqa: E402
 
@@ -98,25 +96,21 @@ The run has the differences line by line in its artifact `results-dev`, folder `
 """
 
 
-def write(out, found, hold=True, own_curated=False):
-	"""README.md in out: the text of the issue, or before the launch (hold False) of the summary only. found: differences(),
+def write(out, found, own_curated=False):
+	"""README.md in out: the text of the issue. found: differences(),
 	None when the published code failed."""
 	if found is None:
-		text = "The code published last can not read the data of now, so there is nothing to compare the new code with."
-		if hold:
-			text += (" The branch `results` **stays as it is, also without the new data**, until the new code is approved or "
-				"repaired.")
-		text += "\n"
+		text = ("The code published last can not read the data of now, so there is nothing to compare the new code with."
+			" The branch `results` **stays as it is, also without the new data**, until the new code is approved or repaired.\n")
 	else:
-		text = "With the same data the new code on `main` makes other lists than the code published last."
-		if hold:
-			text += " `results` still gets the lists of the code published last, with the new data."
+		text = ("With the same data the new code on `main` makes other lists than the code published last."
+			" `results` still gets the lists of the code published last, with the new data.")
 		if own_curated:
 			text += ("\n\nThe code published last can not read `curated/` of now. It worked with its own `curated/`, so the changes "
-				"of `curated/` are among the differences" + (" and wait as well." if hold else "."))
+				"of `curated/` are among the differences and wait as well.")
 		text += ("\n\n| List | Lines gone | Lines new |\n|---|---|---|\n"
 			+ "".join(f"| `{name}` | {gone} | {new} |\n" for name, gone, new in found))
-	text += HOW if hold else "\nNothing waits: the project is not public yet, so this run publishes the lists of the new code.\n"
+	text += HOW
 	(out / "README.md").write_text(text, encoding="utf-8")
 	return text
 
@@ -128,13 +122,8 @@ def decide(out, found, own_curated=False):
 		print("hold=false")
 		print("the new code makes the same lists: approved", file=sys.stderr)
 		return
-	hold = not previous.pre_launch()
-	text = write(out, found, hold, own_curated)
-	print(f"hold={'true' if hold else 'false'}")
-	print(text, file=sys.stderr)
-	if not hold:
-		print("::notice::the new code makes other lists than the code published last; published, because the project is not "
-			"public yet (curated/launch.json pre_launch)", file=sys.stderr)
+	print("hold=true")
+	print(write(out, found, own_curated), file=sys.stderr)
 
 
 def main(argv):

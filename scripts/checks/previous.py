@@ -16,14 +16,7 @@ checked as such, any other name as a satellites.xml.
 Without PREVIOUS.XML (or when it does not exist: the first run) only the value checks run. --force publishes a big
 change anyway (the workflow's input "force", for a change that is meant). Exit code 1 when the file must not be
 published, else 0. In a GitHub workflow the findings are shown as annotations.
-
-Before going public (curated/launch.json "pre_launch": true; another file with the
-environment variable LAUNCH_FILE): nothing is live, so for cables.xml and terrestrial.xml the deviation of the counts
-(providers or regions missing, also per country, and the number of transponders) is reported as a warning and the file
-is published; what receivers refuse and the mass value changes still stop it, and satellites.xml keeps every
-check, as does atsc.xml. At the launch the flag is set to false (docs/maintainers/when-public.md).
 """
-import json
 import os
 import sys
 from pathlib import Path
@@ -35,18 +28,6 @@ from dvbgen import deliveries, parts  # noqa: E402
 from dvbgen.formats import enigma2  # noqa: E402
 
 MAX_CHANGED = 0.10  # share of the transponders of the previous version that may get other values in one run
-LAUNCH = Path(__file__).resolve().parents[2] / "curated" / "launch.json"
-
-
-def pre_launch():
-	"""True while curated/launch.json (or LAUNCH_FILE) says "pre_launch": true."""
-	path = Path(os.environ.get("LAUNCH_FILE") or LAUNCH)
-	try:
-		return json.loads(path.read_text(encoding="utf-8")).get("pre_launch") is True
-	except (OSError, ValueError, AttributeError):
-		return False
-
-
 OTHER_MAX_LOST = 0.25  # of the lists or of the transponders of a file check_other() compares
 
 
@@ -158,10 +139,6 @@ def main(argv):
 			reason = "; ".join(f"{lost_n} of the {of} {receiver.NETWORK_FILES[kind]['networks']} of {code} missing ({', '.join(gone[code][:5])}{', ...' if lost_n > 5 else ''})"
 				for code, lost_n, of in lost) + (f" (more than {100 * parts.COUNTRY_MAX_LOST:g} % and at least "
 				f"{parts.COUNTRY_MIN_LOST} of one country)")
-	if reason and kind in parts.KINDS and pre_launch():
-		say("warning", f"differs a lot from the previous version, published anyway because the project is not public "
-			f"yet (curated/launch.json pre_launch; before going public): {reason}")
-		reason = ""
 	if not reason:
 		try:
 			reason = value_reason(args[0], previous, kind)
