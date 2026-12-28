@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 20:37 UTC",
- "commit": "8f57bd1544075aa83dd5209ded26def58f58adad",
- "code": "8f57bd1544075aa83dd5209ded26def58f58adad",
- "run": "52380724822",
+ "generated": "2026-12-28 21:30 UTC",
+ "commit": "244954ff76bcbc28c03b7ac07f3a0126fef78136",
+ "code": "244954ff76bcbc28c03b7ac07f3a0126fef78136",
+ "run": "52389632541",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "cf6388ce6f5b098ad72598dcac71dbc871bb9a9207f9d3bdec3686ade4e38f14"
+   "sha256": "14ca2edbdfd229637bc66cd2a1ce91ec7b9fd28f437744922ba85b6cc139a858"
   },
   "cables": {
    "entries": 174,
    "lines": 10999,
-   "sha256": "ed9e1b1372f15c26888055f6049b746e385c241e324a915367bdf5e34c0256e8"
+   "sha256": "94b2252e0c25961e7fb3c245796a204422212cd93849dc8b60cd1687b2fe2545"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "1a772b3bb5eae1246e7286da932f17f1c922f8f1480754554a30d80f71da4a9c"
+   "sha256": "78129194820c89141b2a3558999fe82d685ac9fa35513086d1c3cdbd3f315e58"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "c7a057639e48ec7190b6f555c9e741501d987490a06226184e915c96585a677d"
+   "sha256": "e09003e3ea60106c6b9c969ec7b0b5a46b604c7e21b9249befa6be1e3f2c31fa"
   }
  },
  "sources": [
@@ -300,6 +300,20 @@
    ],
    "read": "2026-12-21",
    "sha256": "ceaccc16792206ead83e11c270ebdaefd0372afce615e5062c3f8ea53c3ed44d"
+  },
+  {
+   "name": "at-ainet",
+   "lists": [
+    "cables"
+   ],
+   "state": "not delivered"
+  },
+  {
+   "name": "at-hiway",
+   "lists": [
+    "cables"
+   ],
+   "state": "not delivered"
   },
   {
    "name": "at-kabelplus",
