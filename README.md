@@ -30,7 +30,8 @@ transponders and see what changed.
 
 - **Not a way to watch TV.** There are no streams, keys or softcams here, and nothing that opens encrypted channels.
 - **Not a channel list with favourites.** We make no bouquets and no channel order. The plugin updates the list of
-  frequencies and never touches your channels or favourites. To add new channels, you run a channel search.
+  frequencies and leaves your channels and favourites as they are. To add new channels, you run a channel search, or you
+  [let the plugin do it](docs/users/new-channels.md) (off by default).
 - **Not a promise of reception.** A transponder in the list exists according to our sources. Whether you receive it
   depends on your dish or antenna, your location and your provider.
 - **Not an official source.** We are not a regulator, broadcaster or provider, and not part of LyngSat, KingOfSat,

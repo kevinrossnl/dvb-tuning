@@ -5,7 +5,8 @@ transponders are new, gone or changed.
 
 ![The screen What's new](images/whats-new.png)
 
-To find the channels of a new transponder, scan that satellite or region again.
+To find the channels of a new transponder, scan that satellite or region again. For satellites the plugin can also [add new
+channels automatically](new-channels.md). The list then starts with the channels it added.
 
 ## How to read it
 

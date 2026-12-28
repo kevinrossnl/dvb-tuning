@@ -16,6 +16,7 @@ If you like, your receiver can also send what it finds to this project. That is 
 
 - [Update lists](update-lists.md): when it updates, and which satellites and countries you get
 - [What's new](whats-new.md): what changed in the last update
+- [Add new channels automatically](new-channels.md): search the new transponders after an update (off by default)
 - [Going back to the list that came with your box](going-back.md): undo an update
 
 ## Help the project

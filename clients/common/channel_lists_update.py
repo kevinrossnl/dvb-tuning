@@ -3662,10 +3662,10 @@ def restore_list(kind, which, target, workdir, state_path, now=None):
 
 def update_satellites(s, transport=urllib_transport, source=None, target=SATELLITES, workdir=SAT_WORKDIR,
 		state_path=SAT_STATE, dry_run=False, out=print, now=None, force=False, image=SAT_IMAGE, changes_path=SAT_CHANGES,
-		lists=None):
+		lists=None, *, queue_new=False):
 	"""Download, check and install; after an installation also changes.json ("what's new", see save_changes).
 	lists: lists_context() to take the positions of the choice of the lists (index.json of the results), None for the
-	full list as before. -> result dict (see install_satellites). Raises UploadError (SatellitesDeviation when the
+	full list as before. queue_new: keep the new transponders of this box for a search (queue_new_transponders). -> result dict (see install_satellites). Raises UploadError (SatellitesDeviation when the
 	download differs too much from the file on the box and force is not set)."""
 	branch, path = satellites_source(source)
 	data = selection = None
@@ -3686,6 +3686,8 @@ def update_satellites(s, transport=urllib_transport, source=None, target=SATELLI
 	r = install_satellites(data, target, workdir, state_path, dry_run, now, force, image, selection=selection)
 	if r["action"] == "installed":
 		note_own_changes("satellites", before, data, lists, state_path, other_choice)
+		if queue_new:
+			queue_new_transponders(before, data, lists, state_path, now)
 	if selection and selection.get("index"):
 		r["selection"] = selection["key"]
 	if r.get("forced"):
@@ -4833,9 +4835,9 @@ def _own_changed(kind, a, b):
 	return False
 
 
-def own_difference(kind, old, new):
-	"""{"added", "removed", "changed", "lines"} between two lists of transponders. The nearest pair first, each once. A line
-	without a pair is not removed when its frequency is still there: several lines of it became one."""
+def _own_differences(kind, old, new):
+	"""(added, removed, changed) between two lists of transponders. The nearest pair first, each once. A line without a pair
+	is not removed when its frequency is still there: several lines of it became one."""
 	freq, tolerance, same, _changed = OWN_LIST[kind]
 	pairs = sorted((abs((a.get(freq) or 0) - (b.get(freq) or 0)), _own_changed(kind, a, b), i, n) for i, a in enumerate(old) for n, b in enumerate(new)
 		if abs((a.get(freq) or 0) - (b.get(freq) or 0)) <= tolerance and all(_stream(a, k) == _stream(b, k) for k in same))
@@ -4847,9 +4849,16 @@ def own_difference(kind, old, new):
 			if _own_changed(kind, old[i], new[n]):
 				changed.append(new[n])
 	left -= {i for distance, _differs, i, _n in pairs if not distance}
-	groups = [("+", [new[n] for n in right]), ("-", [old[i] for i in left]), ("~", changed)]
-	lines = [sign + " " + _own_label(kind, tp) for sign, tps in groups for tp in sorted(tps, key=lambda t: t.get(freq) or 0)]
-	return {"added": len(right), "removed": len(left), "changed": len(changed), "lines": lines[:OWN_LINES]}
+	return [new[n] for n in right], [old[i] for i in left], changed
+
+
+def own_difference(kind, old, new):
+	"""{"added", "removed", "changed", "lines"} between two lists of transponders."""
+	freq = OWN_LIST[kind][0]
+	added, removed, changed = _own_differences(kind, old, new)
+	lines = [sign + " " + _own_label(kind, tp) for sign, tps in (("+", added), ("-", removed), ("~", changed))
+		for tp in sorted(tps, key=lambda t: t.get(freq) or 0)]
+	return {"added": len(added), "removed": len(removed), "changed": len(changed), "lines": lines[:OWN_LINES]}
 
 
 def _stream(tp, key):
@@ -4924,6 +4933,9 @@ def own_changes_told(state_path=None):
 		for entries in (state.get(OWN_CHANGES) or {}).values():
 			for e in entries:
 				e["told"] = True
+		news = state[NEW_CHANNELS].get("news") if isinstance(state.get(NEW_CHANNELS), dict) else None
+		if news:
+			news["told"] = True
 	update_json(state_path or SAT_STATE, told)
 
 
@@ -4942,6 +4954,57 @@ def note_own_changes(kind, before, data, ctx, state_path=None, other_choice=Fals
 		keep_own_changes(kind, own_changes(kind, before, data, ctx, other_choice) if before else [], state_path)
 	except Exception as e:  # never let the news stop the update of a list
 		print(f"what changed for this receiver: {type(e).__name__}: {e}")
+
+
+# --- the transponders to search for new channels ("Add new channels automatically") --------------------------------
+#
+# Off by default. With it on, the plugin asks an update to keep the new and changed transponders of this box in state.json
+# ("new_channels", "queue"). It searches them in standby (plugin.NewChannelsJob), each once.
+
+NEW_CHANNELS = "new_channels"
+NEW_QUEUE = 200  # transponders that wait at most
+NEW_SEARCHED_KEEP = 60 * 86400  # seconds: a line that leaves the list and comes back is not searched again within this time
+
+
+def new_transponders(old, new, ctx):
+	"""The new and changed satellite transponders from the list old to new (bytes) for the satellites of this box, as
+	[position (west negative), frequency, polarization, symbol rate, stream, T2MI PLP, system, modulation, PLS code]. What is not in both lists as a
+	satellite has nothing to compare with: a new dish does not mean that everything on it is new."""
+	positions = own_positions(ctx)
+	if not positions or not old:
+		return []
+	a, b = _own_satellites(old, positions), _own_satellites(new, positions)
+	out = []
+	for pos in sorted(set(a) & set(b)):
+		added, _removed, changed = _own_differences("satellites", a[pos][1], b[pos][1])
+		for row in sorted([pos, tp.get("frequency") or 0, tp.get("polarization") or 0, tp.get("symbol_rate") or 0, _stream(tp, "is_id"),
+				_stream(tp, "t2mi_plp_id")] + [_stream(tp, key) for key in ("system", "modulation", "pls_code")] for tp in added + changed):
+			if row not in out:
+				out.append(row)
+	return out
+
+
+def new_transponder_key(row):
+	return ":".join(str(x) for x in row)
+
+
+def queue_new_transponders(before, data, ctx, state_path=None, now=None):
+	"""After an installation (as note_own_changes): what the plugin still has to search. Never raises."""
+	try:
+		rows = new_transponders(before, data, ctx) if before else []
+		if not rows:
+			return
+		now = int(time.time() if now is None else now)
+
+		def merge(state):
+			entry = state.get(NEW_CHANNELS) if isinstance(state.get(NEW_CHANNELS), dict) else {}
+			searched = {k: t for k, t in (entry.get("searched") or {}).items() if now - t < NEW_SEARCHED_KEEP}
+			queue = list(entry.get("queue") or [])
+			queue += [row for row in rows if row not in queue and new_transponder_key(row) not in searched]
+			state[NEW_CHANNELS] = dict(entry, queue=queue[:NEW_QUEUE], searched=searched)
+		update_json(state_path or SAT_STATE, merge)
+	except Exception as e:  # never let the search for channels stop the update of a list
+		print(f"new transponders for this receiver: {type(e).__name__}: {e}")
 
 
 def suggest_networks(kind, index, names, current, timezone, zone_tab=None, region_table=None):

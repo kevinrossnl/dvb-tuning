@@ -32,8 +32,8 @@ When an update fails, the receiver keeps using the list it has.
 
 ## The lists are updated, but I see no new channels
 
-The plugin does not change your channels. Restart the GUI if the plugin says that a new file waits. Then run a channel
-search on that satellite, region or provider.
+An update does not change your channels. Restart the GUI if the plugin says that a new file waits. Then run a channel
+search on that satellite, region or provider. For satellites the plugin can [do that for you](new-channels.md).
 
 ## The scan does nothing or finds little
 

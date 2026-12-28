@@ -8,11 +8,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: plugin.py:4547
+#: plugin.py:4783
 msgid "Contribute scans - step 2 of 2: link to GitHub"
 msgstr "ஸ்கேன்களைப் பகிர் – படி 2/2: GitHub உடன் இணை"
 
-#: plugin.py:4548
+#: plugin.py:4784
 #, python-format
 msgid ""
 "1. Scan the code with your phone, or go to %(url)s\n"
@@ -26,7 +26,7 @@ msgstr ""
 "குறியீட்டை உள்ளிடவும்.\n"
 "3. Authorize ஐ அழுத்தவும்."
 
-#: plugin.py:4550
+#: plugin.py:4786
 msgid ""
 "Why? Your scans go into the project as a proposal under your name. "
 "For that the receiver must be able to make a copy (fork) and a "
@@ -36,7 +36,7 @@ msgstr ""
 "சேரும். அதற்கு ரிசீவர் உங்களுக்காக ஒரு நகல் (fork) மற்றும் முன்மொழிவை "
 "உருவாக்க வேண்டும்."
 
-#: plugin.py:4552
+#: plugin.py:4788
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories. You can always revoke it: github.com > Settings > "
@@ -46,7 +46,7 @@ msgstr ""
 "எழுதும் அனுமதி தருகிறது. எப்போதும் திரும்பப் பெறலாம்: github.com > "
 "Settings > Applications."
 
-#: plugin.py:4554
+#: plugin.py:4790
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories, also to their workflow files (to keep your fork up to "
@@ -57,7 +57,7 @@ msgstr ""
 "தருகிறது (fork ஐப் புதுப்பித்து வைக்க). எப்போது வேண்டுமானாலும் "
 "திரும்பப் பெறலாம்: github.com > Settings > Applications."
 
-#: plugin.py:4577
+#: plugin.py:4813
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -70,23 +70,23 @@ msgstr ""
 "திட்டப் பட்டியலில் உள்ள பிழையாக இருக்கலாம். இருந்தாலும் நிறுவவா? "
 "'%(restore)s' மூலம் எப்போதும் திரும்பலாம்."
 
-#: plugin.py:1496
+#: plugin.py:1670 plugin.py:4272
 msgid "The scheduled job is running; try again later."
 msgstr "திட்டமிட்ட பணி இயங்குகிறது; பின்னர் முயலவும்."
 
-#: plugin.py:1498
+#: plugin.py:1672 plugin.py:4274
 msgid "A recording is running; try again when it has finished."
 msgstr "பதிவு நடக்கிறது; முடிந்ததும் மீண்டும் முயலவும்."
 
-#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+#: layout.py:919 layout.py:933 layout.py:975 plugin.py:3040 plugin.py:4863
 msgid "Close"
 msgstr "மூடு"
 
-#: layout.py:526 plugin.py:2873
+#: layout.py:532 plugin.py:3088
 msgid "Set up from your phone"
 msgstr "தொலைபேசியில் அமை"
 
-#: plugin.py:2879
+#: plugin.py:3094
 #, python-format
 msgid ""
 "Scan the code with your phone (on the same network as the receiver) "
@@ -105,25 +105,25 @@ msgstr ""
 "அங்கு அமைப்புகளை நிரப்பி சேமி என்பதை அழுத்தவும். இந்தத் திரை "
 "திறந்திருக்கும் வரை, அதிகபட்சம் 10 நிமிடம் இணைப்பு வேலை செய்யும்."
 
-#: plugin.py:2881 webconfig.py:98
+#: plugin.py:3096 webconfig.py:98
 msgid "The link works for one phone and one save."
 msgstr "இந்த இணைப்பு ஒரு தொலைபேசிக்கும் ஒரு சேமிப்புக்கும் மட்டுமே."
 
-#: plugin.py:4014 plugin.py:4023
+#: plugin.py:4233 plugin.py:4242
 msgid "Downloading satellites.xml ..."
 msgstr "satellites.xml பதிவிறக்கப்படுகிறது ..."
 
-#: plugin.py:4050
+#: plugin.py:4286
 msgid "Put the previous satellites.xml back?"
 msgstr "முந்தைய satellites.xml-ஐ மீட்டமைக்கவா?"
 
-#: plugin.py:4090
+#: plugin.py:4326
 msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
 msgstr ""
 "GUI தொடங்கும்போது enigma2 satellites.xml-ஐப் படிக்கும். இப்போது GUI-ஐ "
 "மறுதொடக்கம் செய்யவா?"
 
-#: plugin.py:4098
+#: plugin.py:4334
 msgid ""
 "Remove the access token from this receiver? Uploads stop until you "
 "enter a new one. Revoke it on GitHub too if it may have leaked."
@@ -132,19 +132,19 @@ msgstr ""
 "பதிவேற்றம் நிற்கும். கசிந்திருக்கலாம் என்றால் GitHub-இலும் ரத்து "
 "செய்யவும்."
 
-#: plugin.py:4113 webconfig.py:1585
+#: plugin.py:4349 webconfig.py:1604
 msgid "The token was removed."
 msgstr "டோக்கன் நீக்கப்பட்டது."
 
-#: plugin.py:4198
+#: plugin.py:4434
 msgid "Testing the connection ..."
 msgstr "இணைப்பு சோதிக்கப்படுகிறது ..."
 
-#: plugin.py:4232
+#: plugin.py:4468
 msgid "Uploading ..."
 msgstr "பதிவேற்றப்படுகிறது ..."
 
-#: plugin.py:4337
+#: plugin.py:4573
 msgid ""
 "Run a full scan of the chosen satellites now? The live service is "
 "stopped. The channel list is backed up first and restored when the "
@@ -154,7 +154,7 @@ msgstr ""
 "தற்போதைய சேனல் நிறுத்தப்படும். சேனல் பட்டியல் முதலில் சேமிக்கப்பட்டு "
 "ஸ்கேன் முடிந்ததும் மீட்டமைக்கப்படும்; இதற்குப் பல நிமிடங்கள் ஆகலாம்."
 
-#: plugin.py:4340
+#: plugin.py:4576
 msgid ""
 "Check the transponders of the chosen satellites now? The live service "
 "is stopped during the check; the channel list is not changed."
@@ -163,19 +163,19 @@ msgstr ""
 "சரிபார்க்கவா? சரிபார்ப்பின்போது தற்போதைய சேனல் நிற்கும்; சேனல் "
 "பட்டியல் மாறாது."
 
-#: plugin.py:4436
+#: plugin.py:4672
 msgid "Link to GitHub"
 msgstr "GitHub உடன் இணை"
 
-#: plugin.py:4458
+#: plugin.py:4694
 msgid "Token on the TV"
 msgstr "டிவியில் டோக்கன்"
 
-#: plugin.py:4286 plugin.py:4459
+#: plugin.py:4522 plugin.py:4695
 msgid "Token via phone"
 msgstr "தொலைபேசி வழி டோக்கன்"
 
-#: plugin.py:4569
+#: plugin.py:4805
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now (%(new)d "
@@ -188,7 +188,7 @@ msgstr ""
 "திட்டப் பட்டியலில் உள்ள பிழையாக இருக்கலாம். இருந்தாலும் நிறுவவா? "
 "'%(restore)s' மூலம் எப்போதும் திரும்பலாம்."
 
-#: plugin.py:4574
+#: plugin.py:4810
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -201,7 +201,7 @@ msgstr ""
 "பட்டியலில் உள்ள பிழையாக இருக்கலாம். இருந்தாலும் நிறுவவா? "
 "'%(restore)s' மூலம் எப்போதும் திரும்பலாம்."
 
-#: plugin.py:4606
+#: plugin.py:4842
 #, python-format
 msgid ""
 "Upload the channel list of the box (%(count)d transponders on "
@@ -214,32 +214,32 @@ msgstr ""
 "\n"
 "இது %(repo)s க்கான pull request இல் பொதுவாகும்."
 
-#: layout.py:479 plugin.py:4621 webconfig.py:1146
+#: layout.py:483 plugin.py:4857 webconfig.py:1162
 msgid "What's new"
 msgstr "புதியவை"
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "yes"
 msgstr "ஆம்"
 
-#: plugin.py:5079
+#: plugin.py:5315
 msgid "Running the self-test ..."
 msgstr "சுய சோதனை நடக்கிறது ..."
 
-#: plugin.py:5163
+#: plugin.py:5399
 #, python-format
 msgid "Plugin version: %(version)s"
 msgstr "செருகுநிரல் பதிப்பு: %(version)s"
 
-#: plugin.py:5164
+#: plugin.py:5400
 msgid "Details"
 msgstr "விவரங்கள்"
 
-#: plugin.py:5176
+#: plugin.py:5412
 msgid "Report a problem"
 msgstr "சிக்கலைப் புகாரளி"
 
-#: plugin.py:5181
+#: plugin.py:5417
 msgid ""
 "Scan the code with your phone. The page shows the report with a "
 "button to open a GitHub issue with it (a GitHub account is needed) "
@@ -251,7 +251,7 @@ msgstr ""
 "தேவை) நகலெடுக்க ஒரு பொத்தானும் இருக்கும். அறிக்கையில் டோக்கன், IP "
 "முகவரிகள் அல்லது வரிசை எண்கள் இல்லை."
 
-#: plugin.py:5186
+#: plugin.py:5422
 msgid ""
 "Scan the code to open a new issue on GitHub with a short summary "
 "filled in (a GitHub account is needed). Paste the full report from "
@@ -265,57 +265,57 @@ msgstr ""
 "issue-இல் ஒட்டவும். அதில் டோக்கன், IP முகவரிகள், ஹோஸ்ட் பெயர்கள், "
 "வரிசை எண்கள் இல்லை."
 
-#: plugin.py:1501
+#: plugin.py:1675
 #, python-format
 msgid "Not started: %(reason)s."
 msgstr "தொடங்கவில்லை: %(reason)s."
 
-#: plugin.py:2883
+#: plugin.py:3098
 msgid "OpenWebif asks for the user name and password of the receiver."
 msgstr "OpenWebif ரிசீவரின் பயனர்பெயரையும் கடவுச்சொல்லையும் கேட்கிறது."
 
-#: plugin.py:2898
+#: plugin.py:3113
 #, python-format
 msgid "Settings saved from the phone (%(time)s)."
 msgstr "தொலைபேசியிலிருந்து அமைப்புகள் சேமிக்கப்பட்டன (%(time)s)."
 
-#: plugin.py:3789
+#: plugin.py:4006
 msgid "Not linked: contributing stays off."
 msgstr "இணைக்கப்படவில்லை: பகிர்வு அணைந்தே இருக்கும்."
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Link again"
 msgstr "மீண்டும் இணை"
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Remove the link of this receiver"
 msgstr "இந்த ரிசீவரின் இணைப்பை நீக்கு"
 
-#: layout.py:481 plugin.py:3903
+#: layout.py:485 plugin.py:4122
 msgid "Restore"
 msgstr "மீட்டமை"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Yes"
 msgstr "ஆம்"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "No"
 msgstr "இல்லை"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Back"
 msgstr "பின்செல்"
 
-#: plugin.py:3920 plugin.py:3923
+#: plugin.py:4139 plugin.py:4142
 msgid "Save the changes?"
 msgstr "மாற்றங்களைச் சேமிக்கவா?"
 
-#: plugin.py:3995
+#: plugin.py:4214
 msgid "Settings saved from the phone (taken over)."
 msgstr "அமைப்புகள் தொலைபேசியிலிருந்து சேமிக்கப்பட்டன (ஏற்கப்பட்டன)."
 
-#: plugin.py:4052
+#: plugin.py:4288
 msgid ""
 "Remove the project's satellites.xml, so the one that came with the "
 "box is used again?"
@@ -323,19 +323,19 @@ msgstr ""
 "பெட்டியுடன் வந்தது மீண்டும் பயன்பட, திட்டத்தின் satellites.xml ஐ "
 "நீக்கவா?"
 
-#: plugin.py:4069
+#: plugin.py:4305
 #, python-format
 msgid "Put the previous %(file)s back?"
 msgstr "முந்தைய %(file)s ஐ திரும்ப வைக்கவா?"
 
-#: plugin.py:4092
+#: plugin.py:4328
 #, python-format
 msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
 msgstr ""
 "GUI தொடங்கும்போது enigma2 %(files)s ஐப் படிக்கிறது. இப்போது GUI ஐ "
 "மறுதொடக்கம் செய்யவா?"
 
-#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+#: plugin.py:4358 plugin.py:4517 plugin.py:4762
 msgid ""
 "The settings page needs OpenWebif, which is not installed or not "
 "running on this receiver."
@@ -343,7 +343,7 @@ msgstr ""
 "அமைப்புப் பக்கத்துக்கு OpenWebif தேவை; அது இந்த ரிசீவரில் "
 "நிறுவப்படவில்லை அல்லது இயங்கவில்லை."
 
-#: plugin.py:4566
+#: plugin.py:4802
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now "
@@ -356,18 +356,18 @@ msgstr ""
 "திட்டப் பட்டியலில் உள்ள பிழையாக இருக்கலாம். இருந்தாலும் நிறுவவா? "
 "'%(restore)s' மூலம் எப்போதும் திரும்பலாம்."
 
-#: plugin.py:4599
+#: plugin.py:4835
 #, python-format
 msgid "Channels: %(services)d"
 msgstr "சேனல்கள்: %(services)d"
 
-#: plugin.py:4601
+#: plugin.py:4837
 msgid "Also cable or terrestrial data: it shows roughly where you live."
 msgstr ""
 "கேபிள் அல்லது நிலப்பரப்பு தரவும்: நீங்கள் எங்கே வசிக்கிறீர்கள் "
 "என்பதைத் தோராயமாகக் காட்டும்."
 
-#: plugin.py:4604
+#: plugin.py:4840
 #, python-format
 msgid ""
 "Upload the last scan (%(when)s: %(count)d transponders on "
@@ -380,64 +380,64 @@ msgstr ""
 "\n"
 "இது %(repo)s க்கான pull request இல் பொதுவாகும்."
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "no"
 msgstr "இல்லை"
 
-#: changes.py:116 plugin.py:4786 selftest.py:173
+#: changes.py:116 plugin.py:5022 selftest.py:173
 msgid "unknown"
 msgstr "தெரியவில்லை"
 
-#: plugin.py:5102
+#: plugin.py:5338
 msgid "No satellites configured for the tuners."
 msgstr "டியூனர்களுக்குச் செயற்கைக்கோள்கள் அமைக்கப்படவில்லை."
 
-#: plugin.py:5105
+#: plugin.py:5341
 msgid "Tune test: which position?"
 msgstr "டியூன் சோதனை: எந்த நிலை?"
 
-#: plugin.py:5112
+#: plugin.py:5348
 #, python-format
 msgid "Tuning %(position)s ..."
 msgstr "%(position)s டியூன் செய்யப்படுகிறது ..."
 
-#: plugin.py:5142
+#: plugin.py:5378
 #, python-format
 msgid "Everything OK (%(count)d checks)"
 msgstr "அனைத்தும் சரி (%(count)d சோதனைகள்)"
 
-#: plugin.py:5158
+#: plugin.py:5394
 #, python-format
 msgid "Box: %(model)s"
 msgstr "ரிசீவர்: %(model)s"
 
-#: plugin.py:5160
+#: plugin.py:5396
 #, python-format
 msgid "Image: %(image)s"
 msgstr "இமேஜ்: %(image)s"
 
-#: plugin.py:5162
+#: plugin.py:5398
 #, python-format
 msgid "Tuners: %(tuners)s"
 msgstr "டியூனர்கள்: %(tuners)s"
 
-#: plugin.py:2656
+#: plugin.py:2871
 msgid "Apply these changes made on the web page of Channel Lists Update?"
 msgstr ""
 "Channel Lists Update இணையப் பக்கத்தில் செய்த இந்த மாற்றங்களைப் "
 "பயன்படுத்தவா?"
 
-#: plugin.py:2905
+#: plugin.py:3120
 #, python-format
 msgid "Waiting for the phone ... (%(time)s left)"
 msgstr "தொலைபேசிக்காகக் காத்திருக்கிறது ... (%(time)s மீதம்)"
 
-#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#: plugin.py:4166 plugin.py:4171 webconfig.py:1557 webconfig.py:1591 webconfig.py:1623 webconfig.py:1632 webconfig.py:1654 webconfig.py:1660
 #, python-format
 msgid "Not saved: %(reason)s"
 msgstr "சேமிக்கப்படவில்லை: %(reason)s"
 
-#: plugin.py:3955
+#: plugin.py:4174
 msgid ""
 "The settings were changed on the phone page meanwhile. Save the "
 "values of this screen anyway?"
@@ -445,7 +445,7 @@ msgstr ""
 "இதற்கிடையில் தொலைபேசிப் பக்கத்தில் அமைப்புகள் மாற்றப்பட்டன. "
 "இருந்தாலும் இந்தத் திரையின் மதிப்புகளைச் சேமிக்கவா?"
 
-#: plugin.py:3998
+#: plugin.py:4217
 msgid ""
 "The settings were changed on the phone page meanwhile. GREEN asks "
 "before it overwrites them."
@@ -453,14 +453,14 @@ msgstr ""
 "இதற்கிடையில் தொலைபேசிப் பக்கத்தில் அமைப்புகள் மாற்றப்பட்டன. "
 "மேலெழுதும் முன் பச்சை கேட்கும்."
 
-#: plugin.py:4070
+#: plugin.py:4306
 #, python-format
 msgid ""
 "Remove the project's %(file)s, so the one that came with the box is "
 "used again?"
 msgstr "பெட்டியுடன் வந்தது மீண்டும் பயன்பட, திட்டத்தின் %(file)s ஐ நீக்கவா?"
 
-#: plugin.py:4181
+#: plugin.py:4417
 msgid ""
 "This image can not scan; uploading the box's lamedb5 and updating "
 "satellites.xml still work."
@@ -468,51 +468,51 @@ msgstr ""
 "இந்த இமேஜால் ஸ்கேன் செய்ய முடியாது; lamedb5 பதிவேற்றமும் "
 "satellites.xml புதுப்பிப்பும் இன்னும் வேலை செய்யும்."
 
-#: plugin.py:4185
+#: plugin.py:4421
 msgid "No scheduled scan"
 msgstr "திட்டமிட்ட ஸ்கேன் இல்லை"
 
-#: plugin.py:4492
+#: plugin.py:4728
 #, python-format
 msgid "Waiting for GitHub ... (%(time)s left)"
 msgstr "GitHub-க்காகக் காத்திருக்கிறது ... (%(time)s மீதம்)"
 
-#: plugin.py:4494 webconfig.py:1283
+#: plugin.py:4730 webconfig.py:1302
 msgid "Asking GitHub for a code ..."
 msgstr "GitHub-இடம் குறியீடு கேட்கப்படுகிறது ..."
 
-#: plugin.py:4751 selftest.py:499
+#: plugin.py:4987 selftest.py:512
 msgid "no tuners found"
 msgstr "டியூனர்கள் எதுவும் கிடைக்கவில்லை"
 
-#: plugin.py:4960
+#: plugin.py:5196
 #, python-format
 msgid "no transponders in satellites.xml for %(position)s"
 msgstr "%(position)s க்கு satellites.xml இல் டிரான்ஸ்பாண்டர்கள் இல்லை"
 
-#: plugin.py:5190
+#: plugin.py:5426
 msgid "The self-test after the update found a problem."
 msgstr "புதுப்பிப்புக்குப் பின் சுய சோதனை ஒரு சிக்கலைக் கண்டது."
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "pull request from my fork"
 msgstr "என் fork-இலிருந்து pull request"
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "direct (repository maintainer only)"
 msgstr "direct (களஞ்சியப் பராமரிப்பாளர் மட்டும்)"
 
-#: plugin.py:4185
+#: plugin.py:4421
 #, python-format
 msgid "Next scheduled scan: %(when)s"
 msgstr "அடுத்த திட்டமிட்ட ஸ்கேன்: %(when)s"
 
-#: plugin.py:4480
+#: plugin.py:4716
 #, python-format
 msgid "Sign in with GitHub: %(reason)s"
 msgstr "GitHub உள்நுழைவு: %(reason)s"
 
-#: plugin.py:5054
+#: plugin.py:5290
 #, python-format
 msgid ""
 "The tune test (YELLOW) tunes up to %(count)d transponders of a "
@@ -521,38 +521,38 @@ msgstr ""
 "டியூன் சோதனை (மஞ்சள்) ஒரு நிலையின் %(count)d டிரான்ஸ்பாண்டர்கள் வரை "
 "இசைக்கும், காலியான ட்யூனரில் மட்டும்."
 
-#: plugin.py:127 plugin.py:4511
+#: plugin.py:127 plugin.py:4747
 #, python-format
 msgid "Error: %(reason)s"
 msgstr "பிழை: %(reason)s"
 
-#: plugin.py:4499
+#: plugin.py:4735
 #, python-format
 msgid "Signed in: %(user)s"
 msgstr "உள்நுழைந்தவர்: %(user)s"
 
-#: plugin.py:4507 webconfig.py:1570
+#: plugin.py:4743 webconfig.py:1589
 msgid "Sign-in cancelled."
 msgstr "உள்நுழைவு ரத்து செய்யப்பட்டது."
 
-#: plugin.py:4759
+#: plugin.py:4995
 msgid "positioner"
 msgstr "மோட்டார்"
 
-#: plugin.py:4778
+#: plugin.py:5014
 #, python-format
 msgid "a tuner could not be read: %(error)s"
 msgstr "ஒரு டியூனரைப் படிக்க முடியவில்லை: %(error)s"
 
-#: layout.py:368 plugin.py:5118
+#: layout.py:370 plugin.py:5354
 msgid "OK: "
 msgstr "OK: "
 
-#: plugin.py:5118
+#: plugin.py:5354
 msgid "FAILED: "
 msgstr "தோல்வி: "
 
-#: plugin.py:5094
+#: plugin.py:5330
 #, python-format
 msgid "Self-test failed: %(reason)s"
 msgstr "சுய சோதனை தோல்வி: %(reason)s"
@@ -683,11 +683,11 @@ msgstr ""
 "இந்த உரைகள் இயந்திர மொழிபெயர்ப்பு; மேம்பாடுகள் GitHub இல் "
 "வரவேற்கப்படுகின்றன."
 
-#: layout.py:287
+#: layout.py:289
 msgid "Access token set"
 msgstr "அணுகல் டோக்கன் அமைக்கப்பட்டது"
 
-#: layout.py:289
+#: layout.py:291
 msgid ""
 "Not linked to GitHub yet: sign in with GitHub, or paste an access "
 "token."
@@ -695,11 +695,11 @@ msgstr ""
 "இன்னும் GitHub உடன் இணைக்கப்படவில்லை: GitHub மூலம் உள்நுழையவும், "
 "அல்லது அணுகல் டோக்கனை ஒட்டவும்."
 
-#: layout.py:290
+#: layout.py:292
 msgid "Sign in with GitHub via code/QR"
 msgstr "குறியீடு/QR மூலம் GitHub இல் உள்நுழை"
 
-#: layout.py:291
+#: layout.py:293
 msgid ""
 "Only for public repositories: GitHub gives the sign-in write access "
 "to your public repositories."
@@ -707,11 +707,11 @@ msgstr ""
 "பொது களஞ்சியங்களுக்கு மட்டும்: உள்நுழைவுக்கு உங்கள் பொது "
 "களஞ்சியங்களில் எழுதும் உரிமையை GitHub தருகிறது."
 
-#: layout.py:292
+#: layout.py:294
 msgid "Or paste an access token"
 msgstr "அல்லது அணுகல் டோக்கனை ஒட்டவும்"
 
-#: layout.py:293
+#: layout.py:295
 msgid ""
 "Classic token: scope public_repo (repo for a private repository), "
 "plus workflow to update your fork automatically. Or a fine-grained "
@@ -722,11 +722,11 @@ msgstr ""
 "க்கு மட்டும் fine-grained டோக்கன்: Contents மற்றும் Pull requests "
 "படிக்க, எழுத."
 
-#: layout.py:296
+#: layout.py:298
 msgid "Contributions go as a pull request from your fork."
 msgstr "பங்களிப்புகள் உங்கள் fork இலிருந்து pull request ஆக அனுப்பப்படும்."
 
-#: layout.py:297
+#: layout.py:299
 msgid ""
 "Filled in automatically after linking; only needed when your fork is "
 "under another account."
@@ -734,7 +734,7 @@ msgstr ""
 "இணைத்த பின் தானாக நிரப்பப்படும்; உங்கள் fork வேறு கணக்கில் இருந்தால் "
 "மட்டுமே தேவை."
 
-#: layout.py:298
+#: layout.py:300
 msgid ""
 "The branch of the community repository that receives your pull "
 "requests; leave it as it is."
@@ -742,27 +742,27 @@ msgstr ""
 "உங்கள் pull request களைப் பெறும் சமூக களஞ்சியத்தின் கிளை; அப்படியே "
 "விடுங்கள்."
 
-#: layout.py:299
+#: layout.py:301
 msgid ""
 "The branch that is written to directly; only for repository "
 "maintainers."
 msgstr "நேரடியாக எழுதப்படும் கிளை; களஞ்சிய பராமரிப்பாளர்களுக்கு மட்டும்."
 
-#: layout.py:300
+#: layout.py:302
 #, python-format
 msgid "Linked as %(login)s via sign-in"
 msgstr "உள்நுழைவு மூலம் %(login)s ஆக இணைக்கப்பட்டது"
 
-#: layout.py:301
+#: layout.py:303
 #, python-format
 msgid "Linked as %(login)s via access token"
 msgstr "அணுகல் டோக்கன் மூலம் %(login)s ஆக இணைக்கப்பட்டது"
 
-#: layout.py:302
+#: layout.py:304
 msgid "Linked via sign-in"
 msgstr "உள்நுழைவு மூலம் இணைக்கப்பட்டது"
 
-#: layout.py:545
+#: layout.py:551
 #, python-format
 msgid ""
 "%(when)s\n"
@@ -780,17 +780,17 @@ msgstr ""
 "ஒருபோதும் இல்லை: நீங்கள் பார்ப்பது, பதிவுகள், பிடித்தவை, உங்கள் IP "
 "முகவரி."
 
-#: layout.py:549
+#: layout.py:555
 msgid ""
 "Also public: the number of your GitHub account and the name of the "
 "tuner."
 msgstr "இவையும் பொது: உங்கள் GitHub கணக்கு எண் மற்றும் டியூனரின் பெயர்."
 
-#: layout.py:551
+#: layout.py:557
 msgid "Also public: what the providers broadcast about these transponders."
 msgstr "இந்த டிரான்ஸ்பாண்டர்கள் பற்றி வழங்குநர்கள் ஒளிபரப்புவதும் பொதுவாகும்."
 
-#: layout.py:554
+#: layout.py:560
 msgid ""
 "It also tries frequencies that providers announce and that are not in "
 "the list yet."
@@ -798,7 +798,7 @@ msgstr ""
 "வழங்குநர்கள் அறிவிக்கும், பட்டியலில் இன்னும் இல்லாத அதிர்வெண்களையும் "
 "முயற்சிக்கும்."
 
-#: layout.py:556
+#: layout.py:562
 msgid ""
 "also tries frequencies that providers announce and that are not in "
 "the list yet"
@@ -806,21 +806,21 @@ msgstr ""
 "வழங்குநர்கள் அறிவிக்கும், பட்டியலில் இன்னும் இல்லாத அதிர்வெண்களையும் "
 "முயற்சிக்கும்"
 
-#: layout.py:624
+#: layout.py:630
 msgid "For developers: only change this if you know what you are doing"
 msgstr ""
 "உருவாக்குநர்களுக்கு: என்ன செய்கிறீர்கள் என்று தெரிந்தால் மட்டும் "
 "மாற்றவும்"
 
-#: layout.py:648
+#: layout.py:654
 msgid "Send the channels too"
 msgstr "சேனல்களையும் அனுப்பு"
 
-#: layout.py:652
+#: layout.py:658
 msgid "Update my fork automatically"
 msgstr "என் fork-ஐ தானாகப் புதுப்பி"
 
-#: layout.py:654
+#: layout.py:660
 msgid ""
 "On: the plugin keeps your fork up to date itself (with the permission "
 "\"workflow\" that linking asks for). Off: when your fork is behind, the "
@@ -831,7 +831,7 @@ msgstr ""
 "பின்தங்கினால், github.com இல் Sync fork அழுத்தும்படி செருகுநிரல் "
 "ஒருமுறை கேட்கும்."
 
-#: layout.py:656
+#: layout.py:662
 msgid ""
 "Update my fork automatically is on. For it GitHub must give this "
 "receiver the permission \"workflow\": link again now?"
@@ -839,7 +839,7 @@ msgstr ""
 "\"என் fork-ஐ தானாகப் புதுப்பி\" இயக்கத்தில் உள்ளது. அதற்கு GitHub இந்த "
 "ரிசீவருக்கு \"workflow\" அனுமதி தர வேண்டும்: இப்போது மீண்டும் இணைக்கவா?"
 
-#: layout.py:658
+#: layout.py:664
 msgid ""
 "sign in with GitHub again (or give your token the permission "
 "\"workflow\"), so that the plugin may update your fork"
@@ -848,7 +848,7 @@ msgstr ""
 "\"workflow\" அனுமதி கொடுக்கவும்), அப்போது செருகுநிரல் உங்கள் fork-ஐப் "
 "புதுப்பிக்கலாம்"
 
-#: layout.py:661
+#: layout.py:667
 msgid ""
 "Not sent: your fork is behind. The project changed something in its "
 "automatic checks. Your copy (fork) on GitHub must therefore be "
@@ -859,19 +859,19 @@ msgstr ""
 "உங்கள் நகலை (fork) ஒருமுறை புதுப்பிக்க வேண்டும். பெறுவி இப்போது அதைத் "
 "தானே செய்ய அனுமதி இல்லை."
 
-#: layout.py:663
+#: layout.py:669
 msgid "Do it myself"
 msgstr "நானே செய்கிறேன்"
 
-#: layout.py:664
+#: layout.py:670
 msgid "Automatically from now on"
 msgstr "இனி தானாக"
 
-#: layout.py:665
+#: layout.py:671
 msgid "Later"
 msgstr "பிறகு"
 
-#: layout.py:666
+#: layout.py:672
 #, python-format
 msgid ""
 "Open your fork on GitHub (scan the code):\n"
@@ -884,11 +884,11 @@ msgstr ""
 "அங்கே \"Sync fork\"-ஐ அழுத்தவும்.\n"
 "பிறகு OK அழுத்தவும்: மீண்டும் முயல்."
 
-#: layout.py:667
+#: layout.py:673
 msgid "Try again"
 msgstr "மீண்டும் முயல்"
 
-#: layout.py:668
+#: layout.py:674
 msgid ""
 "Your access token may not update your fork: it lacks the permission "
 "\"workflow\" (classic token: tick workflow; fine-grained token: "
@@ -900,21 +900,21 @@ msgstr ""
 "fine-grained டோக்கன்: Workflows, படித்தல் மற்றும் எழுதுதல்). "
 "github.com-இல் அதனுடன் ஒரு டோக்கனை உருவாக்கி தொலைபேசி வழி அனுப்பவும்."
 
-#: layout.py:670
+#: layout.py:676
 msgid "your fork on GitHub is behind; press \"Sync fork\" there"
 msgstr ""
 "GitHub-இல் உங்கள் fork பின்தங்கியுள்ளது; அங்கே \"Sync fork\"-ஐ "
 "அழுத்தவும்"
 
-#: layout.py:671
+#: layout.py:677
 msgid "Open your fork on GitHub"
 msgstr "GitHub-இல் உங்கள் fork-ஐத் திற"
 
-#: layout.py:672
+#: layout.py:678
 msgid "New access token (with the permission \"workflow\")"
 msgstr "புதிய அணுகல் டோக்கன் (\"workflow\" அனுமதியுடன்)"
 
-#: layout.py:673
+#: layout.py:679
 msgid ""
 "Press \"Sync fork\" there. The receiver sends the scan again at the "
 "next scheduled scan, or at once with Send now on the TV. To have this "
@@ -926,11 +926,11 @@ msgstr ""
 "இது தானாக நடக்க: மேம்பட்டவை பகுதியில் \"என் fork-ஐ தானாகப் புதுப்பி\" "
 "என்பதை இயக்கி மீண்டும் இணைக்கவும்."
 
-#: layout.py:696
+#: layout.py:702
 msgid "Cable and terrestrial (opt-in)"
 msgstr "கேபிள், நிலப்பரப்பு (விருப்பம்)"
 
-#: layout.py:700
+#: layout.py:706
 msgid ""
 "Off by default. Provider and region show roughly where you live and "
 "become public; no town is sent."
@@ -938,7 +938,7 @@ msgstr ""
 "இயல்பாக முடக்கம். வழங்குநரும் பகுதியும் நீங்கள் எங்கே வசிக்கிறீர்கள் "
 "என்பதைத் தோராயமாகக் காட்டி பொதுவாகும்; ஊர் அனுப்பப்படாது."
 
-#: layout.py:701
+#: layout.py:707
 msgid ""
 "empty = the most common provider of the channels; region level at "
 "most, no town"
@@ -946,7 +946,7 @@ msgstr ""
 "காலி = சேனல்களின் அதிகம் வரும் வழங்குநர்; அதிகபட்சம் பகுதி நிலை, ஊர் "
 "இல்லை"
 
-#: layout.py:702
+#: layout.py:708
 msgid ""
 "Also send the channels (names and IDs) of the uploaded transponders; "
 "nothing of the box itself."
@@ -954,7 +954,7 @@ msgstr ""
 "பதிவேற்றிய டிரான்ஸ்பாண்டர்களின் சேனல்களையும் (பெயர்கள், ID) அனுப்பு; "
 "பெட்டியைப் பற்றி எதுவும் இல்லை."
 
-#: layout.py:704
+#: layout.py:710
 msgid ""
 "Nothing of cable or terrestrial is sent with this scan type: the full "
 "scan only scans satellites."
@@ -962,37 +962,37 @@ msgstr ""
 "இந்த ஸ்கேன் வகையில் கேபிள் அல்லது ஆண்டெனா பற்றி எதுவும் "
 "அனுப்பப்படாது: முழு ஸ்கேன் செயற்கைக்கோள்களை மட்டுமே தேடும்."
 
-#: layout.py:706
+#: layout.py:712
 msgid "I understand this and want to share it"
 msgstr "இதைப் புரிந்துகொண்டேன், பகிர விரும்புகிறேன்"
 
-#: layout.py:728
+#: layout.py:734
 msgid "Country"
 msgstr "நாடு"
 
-#: layout.py:731
+#: layout.py:737
 #, python-format
 msgid "Dish %(positions)s"
 msgstr "டிஷ் %(positions)s"
 
-#: layout.py:732
+#: layout.py:738
 #, python-format
 msgid "Motor dish %(positions)s"
 msgstr "மோட்டார் டிஷ் %(positions)s"
 
-#: layout.py:733
+#: layout.py:739
 msgid "Choose"
 msgstr "தேர்வு செய்க"
 
-#: layout.py:734
+#: layout.py:740
 msgid "more than 120 cm"
 msgstr "120 செ.மீ.க்கு மேல்"
 
-#: layout.py:735
+#: layout.py:741
 msgid "Don't know"
 msgstr "தெரியாது"
 
-#: layout.py:736
+#: layout.py:742
 msgid ""
 "Required: the size of this dish (\"Don't know\" is fine). It goes with "
 "your scans, so that the signal values of receivers can be compared."
@@ -1000,7 +1000,7 @@ msgstr ""
 "கட்டாயம்: இந்த டிஷின் அளவு (\"தெரியாது\" என்பதும் சரி). ரிசீவர்களின் "
 "சிக்னல் மதிப்புகளை ஒப்பிட இது ஸ்கேன்களுடன் அனுப்பப்படும்."
 
-#: layout.py:738
+#: layout.py:744
 msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
@@ -1008,29 +1008,29 @@ msgstr ""
 "ஒவ்வொரு டிஷின் அளவையும் தேர்வு செய்க: தேர்வு செய்த பின்னரே ஸ்கேன்கள் "
 "பதிவேற்றப்படும்."
 
-#: layout.py:755
+#: layout.py:761
 msgid "Dishes"
 msgstr "டிஷ்கள்"
 
-#: layout.py:756
+#: layout.py:762
 #, python-format
 msgid "Dish %(number)d"
 msgstr "டிஷ் %(number)d"
 
-#: layout.py:757
+#: layout.py:763
 #, python-format
 msgid "%(count)d dishes"
 msgstr "%(count)d டிஷ்கள்"
 
-#: layout.py:758
+#: layout.py:764
 msgid "Which dish each satellite is on"
 msgstr "ஒவ்வொரு செயற்கைக்கோளும் எந்த டிஷில் உள்ளது"
 
-#: layout.py:759
+#: layout.py:765
 msgid "The size of every dish. Required; \"Don't know\" is fine."
 msgstr "ஒவ்வொரு டிஷின் அளவு. கட்டாயம்; \"தெரியாது\" என்பதும் சரி."
 
-#: layout.py:760
+#: layout.py:766
 msgid ""
 "Satellites with the same number are on the same dish. Change it when "
 "the receiver guessed wrong."
@@ -1038,11 +1038,11 @@ msgstr ""
 "ஒரே எண் கொண்ட செயற்கைக்கோள்கள் ஒரே டிஷில் உள்ளன. ரிசீவர் தவறாக "
 "ஊகித்தால் மாற்றவும்."
 
-#: layout.py:785
+#: layout.py:791
 msgid "(choose a country)"
 msgstr "(ஒரு நாட்டைத் தேர்ந்தெடுக்கவும்)"
 
-#: layout.py:786
+#: layout.py:792
 msgid ""
 "Choose the country of the receiver: scans are only uploaded once it "
 "is chosen."
@@ -1050,49 +1050,49 @@ msgstr ""
 "ரிசீவரின் நாட்டைத் தேர்ந்தெடுக்கவும்: அது தேர்ந்தெடுக்கப்பட்ட பிறகே "
 "ஸ்கேன்கள் பதிவேற்றப்படும்."
 
-#: layout.py:795
+#: layout.py:801
 msgid "Restore the previous satellites.xml"
 msgstr "முந்தைய satellites.xml ஐ மீட்டமை"
 
-#: layout.py:796
+#: layout.py:802
 msgid "Use the list that came with the box again"
 msgstr "பெட்டியுடன் வந்த பட்டியலை மீண்டும் பயன்படுத்து"
 
-#: layout.py:797
+#: layout.py:803
 #, python-format
 msgid "Also update %(file)s"
 msgstr "%(file)s ஐயும் புதுப்பி"
 
-#: layout.py:798
+#: layout.py:804
 #, python-format
 msgid "Restore the previous %(file)s"
 msgstr "முந்தைய %(file)s ஐ மீட்டமை"
 
-#: layout.py:799
+#: layout.py:805
 #, python-format
 msgid "Use the %(file)s that came with the box again"
 msgstr "பெட்டியுடன் வந்த %(file)s ஐ மீண்டும் பயன்படுத்து"
 
-#: layout.py:801
+#: layout.py:807
 #, python-format
 msgid "Put your own %(file)s back"
 msgstr "உங்கள் சொந்த %(file)s ஐ மீட்டமை"
 
-#: layout.py:802
+#: layout.py:808
 #, python-format
 msgid "Put your own %(file)s back (the one of before the first update)?"
 msgstr ""
 "உங்கள் சொந்த %(file)s ஐ (முதல் புதுப்பிப்புக்கு முந்தையது) "
 "மீட்டமைக்கவா?"
 
-#: layout.py:803
+#: layout.py:809
 #, python-format
 msgid "Your own %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "உங்கள் சொந்த %(file)s மீண்டும் வந்தது; இடைமுகம் மறுதொடக்கம் செய்த "
 "பின் பயன்படும்"
 
-#: layout.py:804
+#: layout.py:810
 msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
@@ -1100,7 +1100,7 @@ msgstr ""
 "GitHub உள்நுழைவு மூலம் இணைக்கப்பட்டது. மீண்டும் இணைக்க அல்லது இந்த "
 "ரிசீவரின் இணைப்பை நீக்க OK அழுத்தவும்."
 
-#: layout.py:805
+#: layout.py:811
 msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
@@ -1108,13 +1108,13 @@ msgstr ""
 "அணுகல் டோக்கனுடன் இணைக்கப்பட்டது. மீண்டும் இணைக்க அல்லது இந்த "
 "ரிசீவரின் இணைப்பை நீக்க OK அழுத்தவும்."
 
-#: layout.py:806
+#: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
 msgstr ""
 "இன்னும் இணைக்கப்படவில்லை: இந்த ரிசீவரை உங்கள் GitHub கணக்குடன் இணைக்க "
 "OK அழுத்தவும்."
 
-#: layout.py:807
+#: layout.py:813
 msgid ""
 "Switch on: you first see exactly what happens and what becomes "
 "public, then you link your GitHub account (once)."
@@ -1122,13 +1122,13 @@ msgstr ""
 "இயக்கு: முதலில் என்ன நடக்கும், எது பொதுவாகும் என்பதைத் துல்லியமாகப் "
 "பார்ப்பீர்கள், பிறகு உங்கள் GitHub கணக்கை இணைப்பீர்கள் (ஒருமுறை)."
 
-#: layout.py:809
+#: layout.py:815
 msgid "Switching off stops scanning and sending; your link stays saved."
 msgstr ""
 "அணைத்தால் ஸ்கேன் செய்வதும் அனுப்புவதும் நிற்கும்; இணைப்பு "
 "சேமிக்கப்பட்டிருக்கும்."
 
-#: layout.py:810
+#: layout.py:816
 msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
@@ -1136,21 +1136,52 @@ msgstr ""
 "டோக்கன் ஒருபோதும் காட்டப்படாது, புள்ளிகள் மட்டும். எண் விசைகள் அல்லது "
 "USB விசைப்பலகையால் தட்டச்சு செய்யவும்; எளிது: தொலைபேசி வழி டோக்கன்."
 
-#: layout.py:812
+#: layout.py:818
 msgid "The day of the week on which this happens."
 msgstr "இது நடக்கும் வாரத்தின் நாள்."
 
-#: layout.py:813
+#: layout.py:819
 msgid "It starts around this time, only while the receiver is in standby."
 msgstr ""
 "சுமார் இந்த நேரத்தில் தொடங்கும், ரிசீவர் காத்திருப்பில் இருக்கும்போது "
 "மட்டும்."
 
-#: layout.py:815
+#: layout.py:821
 msgid "Report problems"
 msgstr "சிக்கல்களைப் புகாரளி"
 
-#: layout.py:1250
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "புதிய சேனல்களை தானாகச் சேர்"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"புதுப்பித்த பின், பெறுநர் காத்திருப்பில் உங்கள் செயற்கைக்கோள்களின் "
+"புதிய, மாறிய டிரான்ஸ்பாண்டர்களில் தேடி, கிடைத்த சேனல்களைச் "
+"சேர்க்கும். உங்கள் சேனல்களும் பிடித்தவையும் அப்படியே இருக்கும்."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "தானாகச் சேர்த்த சேனல்களை அகற்று"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"தானாகச் சேர்த்த சேனல்களை அகற்றவா? பிடித்தவை அல்லது டைமர்களில் உள்ளவை "
+"இருக்கும்."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "அகற்றிய சேனல்கள்: %(count)d"
+
+#: layout.py:1264
 msgid ""
 "incomplete: not every position was scanned; the last complete scan is "
 "kept"
@@ -1158,7 +1189,7 @@ msgstr ""
 "முழுமையற்றது: எல்லா நிலைகளும் ஸ்கேன் செய்யப்படவில்லை; கடைசி முழு "
 "ஸ்கேன் வைக்கப்படுகிறது"
 
-#: layout.py:1349
+#: layout.py:1363
 #, python-format
 msgid ""
 "%(count)d transponders lock with little margin above the signal they "
@@ -1169,124 +1200,124 @@ msgstr ""
 "இடைவெளியுடன் மட்டுமே பிடிக்கப்படுகின்றன. டிஷை இன்னும் துல்லியமாகத் "
 "திருப்புவது (அல்லது பெரிய டிஷ்) இவற்றுக்கு முதலில் உதவும்:"
 
-#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#: changes.py:179 changes.py:227 changes.py:287 changes.py:301 layout.py:1365
 #, python-format
 msgid "and %(count)d more"
 msgstr "மேலும் %(count)d"
 
-#: layout.py:1509
+#: layout.py:1523
 #, python-format
 msgid "Default of this box: %(choice)s"
 msgstr "இந்தப் பெட்டியின் இயல்புநிலை: %(choice)s"
 
-#: layout.py:1510
+#: layout.py:1524
 msgid "All satellites"
 msgstr "அனைத்து செயற்கைக்கோள்களும்"
 
-#: layout.py:1511
+#: layout.py:1525
 msgid "My positions"
 msgstr "என் நிலைகள்"
 
-#: layout.py:1512
+#: layout.py:1526
 #, python-format
 msgid "Visible arc %(range)s"
 msgstr "தெரியும் வளைவு %(range)s"
 
-#: layout.py:1513
+#: layout.py:1527
 #, python-format
 msgid "Countries in %(file)s"
 msgstr "%(file)s இல் உள்ள நாடுகள்"
 
-#: layout.py:1514
+#: layout.py:1528
 #, python-format
 msgid "Proposal: %(countries)s"
 msgstr "பரிந்துரை: %(countries)s"
 
-#: layout.py:1515
+#: layout.py:1529
 msgid "All countries"
 msgstr "அனைத்து நாடுகளும்"
 
-#: layout.py:1516
+#: layout.py:1530
 msgid "Chosen countries"
 msgstr "தேர்ந்தெடுத்த நாடுகள்"
 
-#: layout.py:1517
+#: layout.py:1531
 msgid "Border area"
 msgstr "எல்லைப் பகுதி"
 
-#: layout.py:1518
+#: layout.py:1532
 #, python-format
 msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
 msgstr ""
 "எல்லைக்கு அருகிலா? \"தேர்ந்தெடுத்த நாடுகள்\" என்பதைத் தேர்ந்து "
 "%(countries)s ஐயும் குறிக்கவும்."
 
-#: layout.py:1519
+#: layout.py:1533
 msgid "no country found"
 msgstr "நாடு கிடைக்கவில்லை"
 
-#: layout.py:1520
+#: layout.py:1534
 msgid "Search lists for cable"
 msgstr "கேபிள் தேடல் பட்டியல்கள்"
 
-#: layout.py:1521
+#: layout.py:1535
 msgid "Short (CableBruteforce Kurz)"
 msgstr "சுருக்கம் (CableBruteforce Kurz)"
 
-#: layout.py:1522
+#: layout.py:1536
 msgid "Extended (all search lists)"
 msgstr "விரிவு (அனைத்து பட்டியல்கள்)"
 
-#: layout.py:1523
+#: layout.py:1537
 msgid "All lists for now"
 msgstr "இப்போதைக்கு அனைத்து பட்டியல்களும்"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every %(day)s around %(time)s, in standby:"
 msgstr "ஒவ்வொரு %(day)s அன்றும் சுமார் %(time)s, காத்திருப்பில்:"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every day around %(time)s, in standby:"
 msgstr "ஒவ்வொரு நாளும் சுமார் %(time)s, காத்திருப்பில்:"
 
-#: layout.py:558
+#: layout.py:564
 msgid "Only when you start it:"
 msgstr "நீங்களே தொடங்கும்போது மட்டும்:"
 
-#: layout.py:559
+#: layout.py:565
 #, python-format
 msgid "the receiver checks the known transponders (about %(minutes)d min)"
 msgstr ""
 "ரிசீவர் தெரிந்த டிரான்ஸ்பாண்டர்களைச் சரிபார்க்கிறது (சுமார் "
 "%(minutes)d நிமி)"
 
-#: layout.py:560
+#: layout.py:566
 msgid "the receiver scans the satellites completely (up to 45 min)"
 msgstr "ரிசீவர் செயற்கைக்கோள்களை முழுமையாக ஸ்கேன் செய்கிறது (45 நிமி வரை)"
 
-#: layout.py:561
+#: layout.py:567
 msgid "the receiver takes its channel list (no scan)"
 msgstr "ரிசீவர் தன் சேனல் பட்டியலை எடுக்கிறது (ஸ்கேன் இல்லை)"
 
-#: layout.py:697
+#: layout.py:703
 msgid "Share cable transponders and channels"
 msgstr "கேபிள் டிரான்ஸ்பாண்டர், சேனல் பகிர்"
 
-#: layout.py:698
+#: layout.py:704
 msgid "Share terrestrial transponders and channels"
 msgstr "நிலப்பரப்பு டிரான்ஸ்பாண்டர், சேனல் பகிர்"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Cable provider"
 msgstr "கேபிள் வழங்குநர்"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Terrestrial region or provider"
 msgstr "நிலப்பரப்பு பகுதி/வழங்குநர்"
 
-#: layout.py:817
+#: layout.py:830
 msgid ""
 "After every update the plugin runs its self-test. If it finds a "
 "failure, the box shows the report once with a QR code, so you can "
@@ -1297,7 +1328,7 @@ msgstr ""
 "குறியீட்டுடன் காட்டும்; நீங்களே GitHub இல் ஒரு issue திறக்கலாம். "
 "எதுவும் தானாக அனுப்பப்படாது."
 
-#: layout.py:818
+#: layout.py:832
 msgid ""
 "Keeps the satellite list (and the cable or terrestrial list if you "
 "have such a tuner) up to date. No account needed."
@@ -1305,7 +1336,7 @@ msgstr ""
 "செயற்கைக்கோள் பட்டியலை (அத்தகைய ட்யூனர் இருந்தால் கேபிள் அல்லது "
 "ஆண்டெனா பட்டியலையும்) புதுப்பித்து வைக்கிறது. கணக்கு தேவையில்லை."
 
-#: layout.py:819
+#: layout.py:833
 msgid ""
 "Help make the list better for everyone: your receiver sends the "
 "transponders it receives to the project. Free GitHub account needed."
@@ -1314,17 +1345,17 @@ msgstr ""
 "டிரான்ஸ்பாண்டர்களைத் திட்டத்துக்கு அனுப்புகிறது. இலவச GitHub கணக்கு "
 "தேவை."
 
-#: layout.py:820
+#: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr ""
 "அனைத்தும் வேலை செய்கிறதா எனச் சரிபார்க்கவும், அல்லது புகாருக்கு "
 "அறிக்கை உருவாக்கவும்."
 
-#: layout.py:821
+#: layout.py:835
 msgid "Settings you hardly ever need."
 msgstr "அரிதாகவே தேவைப்படும் அமைப்புகள்."
 
-#: layout.py:823
+#: layout.py:837
 msgid ""
 "In standby the receiver checks for a new list. Then only the box's "
 "software restarts; the TV stays off. Choose Not automatically to do "
@@ -1334,7 +1365,7 @@ msgstr ""
 "மென்பொருள் மட்டும் மறுதொடக்கம்; டிவி அணைந்தே இருக்கும். அனைத்தையும் "
 "நீங்களே செய்ய தானியக்கமில்லை என்பதைத் தேர்வுசெய்யவும்."
 
-#: layout.py:824
+#: layout.py:838
 msgid ""
 "When the receiver was busy or switched off at the planned time, the "
 "update or scan is caught up later. Choose how long after the time "
@@ -1344,7 +1375,7 @@ msgstr ""
 "இருந்தால், புதுப்பிப்பு அல்லது ஸ்கேன் பின்னர் ஈடுசெய்யப்படும். அந்த "
 "நேரத்துக்குப் பிறகு எவ்வளவு நேரம் வரை அனுமதி என்பதைத் தேர்வுசெய்யவும்."
 
-#: layout.py:825
+#: layout.py:839
 msgid ""
 "Go back to the project's previous list, or to the list that came with "
 "your box."
@@ -1352,7 +1383,7 @@ msgstr ""
 "திட்டத்தின் முந்தைய பட்டியலுக்கு, அல்லது சாதனத்துடன் வந்த "
 "பட்டியலுக்குத் திரும்பவும்."
 
-#: layout.py:830
+#: layout.py:844
 msgid ""
 "The receiver scans by itself around the chosen time, only in standby. "
 "Not automatically: only when you press Scan now."
@@ -1361,7 +1392,7 @@ msgstr ""
 "காத்திருப்பில் மட்டும். தானியக்கமில்லை: இப்போது ஸ்கேன் அழுத்தும்போது "
 "மட்டும்."
 
-#: layout.py:831
+#: layout.py:845
 msgid ""
 "After an update in standby the TV shows once, for ten seconds after "
 "you switch the receiver on, what changed for your satellites and "
@@ -1371,15 +1402,15 @@ msgstr ""
 "பத்து விநாடிகள் உங்கள் செயற்கைக்கோள்கள், பகுதிகளில் மாறியதைக் "
 "காட்டும். உங்களுக்கு எதுவும் மாறவில்லை என்றால் குறிப்பு இல்லை."
 
-#: layout.py:832 webconfig.py:1220
+#: layout.py:846 webconfig.py:1239
 msgid "Where the file comes from in the repository; leave it as it is."
 msgstr "களஞ்சியத்தில் கோப்பு எங்கிருந்து வருகிறது; அப்படியே விடுங்கள்."
 
-#: layout.py:833
+#: layout.py:847
 msgid "Shows a QR code; fill in the settings on your phone."
 msgstr "QR குறியீட்டைக் காட்டும்; அமைப்புகளைத் தொலைபேசியில் நிரப்புங்கள்."
 
-#: layout.py:834
+#: layout.py:848
 msgid ""
 "Public. 2 to 32 characters: lower-case letters, digits and -. No room "
 "or personal name."
@@ -1387,23 +1418,23 @@ msgstr ""
 "பொது. 2 முதல் 32 எழுத்துகள்: சிறிய எழுத்துகள், எண்கள், -. அறை அல்லது "
 "நபர் பெயர் வேண்டாம்."
 
-#: layout.py:835
+#: layout.py:849
 msgid "Public. Where the receiver is."
 msgstr "பொது. ரிசீவர் இருக்கும் இடம்."
 
-#: layout.py:836
+#: layout.py:850
 msgid "Off: the scan stays on the receiver until you press Send now."
 msgstr "அணைப்பு: இப்போது அனுப்பு அழுத்தும் வரை ஸ்கேன் ரிசீவரில் இருக்கும்."
 
-#: layout.py:837
+#: layout.py:851
 msgid "The community repository (owner/repo); leave it as it is."
 msgstr "சமூகக் களஞ்சியம் (உரிமையாளர்/repo); அப்படியே விடுங்கள்."
 
-#: layout.py:843
+#: layout.py:857
 msgid "When the receiver scans and which satellites."
 msgstr "ரிசீவர் எப்போது, எந்தச் செயற்கைக்கோள்களை ஸ்கேன் செய்கிறது."
 
-#: layout.py:844
+#: layout.py:858
 #, python-format
 msgid ""
 "Quick: about %(minutes)d minutes, your channel list does not change. "
@@ -1414,25 +1445,25 @@ msgstr ""
 "45 நிமிடங்கள் வரை, பின்னர் சேனல் பட்டியல் மீட்டமைக்கப்படும். ஸ்கேன் "
 "இல்லை: சாதனத்தின் சேனல் பட்டியலை அனுப்பும்."
 
-#: layout.py:845
+#: layout.py:859
 msgid "Which satellites are scanned."
 msgstr "எந்தச் செயற்கைக்கோள்கள் ஸ்கேன் செய்யப்படும்."
 
-#: layout.py:846
+#: layout.py:860
 msgid ""
 "Also scans positions that only a positioner reaches; this moves the "
 "dish."
 msgstr "பொசிஷனர் மட்டுமே அடையும் நிலைகளையும் ஸ்கேன் செய்யும்; டிஷ் நகரும்."
 
-#: layout.py:847 webconfig.py:1193
+#: layout.py:861 webconfig.py:1209
 msgid "none chosen = all"
 msgstr "தேர்வில்லை = அனைத்தும்"
 
-#: layout.py:859 layout.py:860 layout.py:861
+#: layout.py:873 layout.py:874 layout.py:875
 msgid "Same time and checks as the satellite list."
 msgstr "செயற்கைக்கோள் பட்டியலின் அதே நேரம், அதே சரிபார்ப்புகள்."
 
-#: layout.py:862
+#: layout.py:876
 msgid ""
 "Which satellites and countries the lists hold: smaller lists let an "
 "older receiver start faster."
@@ -1440,17 +1471,17 @@ msgstr ""
 "பட்டியல்களில் எந்த செயற்கைக்கோள்களும் நாடுகளும் உள்ளன: சிறிய "
 "பட்டியல்கள் பழைய ரிசீவரை வேகமாகத் தொடங்க வைக்கும்."
 
-#: layout.py:863
+#: layout.py:877
 msgid "Positions set in a tuner are always in the list."
 msgstr "ட்யூனரில் அமைத்த நிலைகள் எப்போதும் பட்டியலில் இருக்கும்."
 
-#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+#: layout.py:878 layout.py:879 layout.py:880 layout.py:881
 msgid "A region or provider set in a tuner is always in the list."
 msgstr ""
 "ட்யூனரில் அமைத்த பகுதி அல்லது வழங்குநர் எப்போதும் பட்டியலில் "
 "இருக்கும்."
 
-#: layout.py:868
+#: layout.py:882
 msgid ""
 "Short is enough for most receivers; extended adds every brute-force "
 "search list."
@@ -1458,7 +1489,7 @@ msgstr ""
 "பெரும்பாலான ரிசீவர்களுக்கு சுருக்கம் போதும்; விரிவு எல்லா முழுத் "
 "தேடல் பட்டியல்களையும் சேர்க்கும்."
 
-#: layout.py:869
+#: layout.py:883
 msgid ""
 "Installs the full lists once, to set up a new tuner, region or "
 "provider; the next update takes your choice again."
@@ -1467,99 +1498,99 @@ msgstr ""
 "ஒருமுறை நிறுவும்; அடுத்த புதுப்பிப்பு மீண்டும் உங்கள் தேர்வை "
 "எடுக்கும்."
 
-#: layout.py:1089
+#: layout.py:1103
 msgid "the satellites.xml that came with the box"
 msgstr "பெட்டியுடன் வந்த satellites.xml"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "a recording started"
 msgstr "ஒரு பதிவு தொடங்கியது"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "the receiver was switched on"
 msgstr "ரிசீவர் இயக்கப்பட்டது"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "the screen was closed"
 msgstr "திரை மூடப்பட்டது"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "it did not end in time"
 msgstr "நேரத்தில் முடியவில்லை"
 
-#: layout.py:1379
+#: layout.py:1393
 msgid "Failed (details in the self-test)"
 msgstr "தோல்வி (விவரங்கள் சுய சோதனையில்)"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "WARN"
 msgstr "எச்சரிக்கை"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "FAIL"
 msgstr "தோல்வி"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "INFO"
 msgstr "தகவல்"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "box"
 msgstr "பெட்டி"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "image"
 msgstr "இமேஜ்"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "plugin"
 msgstr "செருகுநிரல்"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "multiboot"
 msgstr "மல்டிபூட்"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "tuners"
 msgstr "டியூனர்கள்"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "schedule"
 msgstr "அட்டவணை"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "repository"
 msgstr "களஞ்சியம்"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "account"
 msgstr "கணக்கு"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "space"
 msgstr "இடம்"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "state"
 msgstr "நிலை"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "signal"
 msgstr "சிக்னல்"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "feed"
 msgstr "ஃபீட்"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "clock"
 msgstr "கடிகாரம்"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "security"
 msgstr "பாதுகாப்பு"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "cables/terrestrial"
 msgstr "கேபிள்/தரைவழி"
 
@@ -1567,7 +1598,7 @@ msgstr "கேபிள்/தரைவழி"
 msgid "Update lists"
 msgstr "பட்டியல்களைப் புதுப்பி"
 
-#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+#: layout.py:66 layout.py:488 selftest.py:369 webconfig.py:611 webconfig.py:1166
 msgid "Contribute scans"
 msgstr "ஸ்கேன்களைப் பகிர்"
 
@@ -1583,7 +1614,7 @@ msgstr "மேம்பட்டவை"
 msgid "When and what"
 msgstr "எப்போது, என்ன"
 
-#: layout.py:70 webconfig.py:1193
+#: layout.py:70 webconfig.py:1209
 msgid "Satellites to scan"
 msgstr "ஸ்கேன் செய்ய செயற்கைக்கோள்கள்"
 
@@ -1595,7 +1626,7 @@ msgstr "கேபிள், ஆண்டெனாவைப் பகிர்"
 msgid "Contribute scans - step 1 of 2"
 msgstr "ஸ்கேன்களைப் பகிர் – படி 1/2"
 
-#: layout.py:73 layout.py:517 webconfig.py:610
+#: layout.py:73 layout.py:521 webconfig.py:619
 msgid "Access token"
 msgstr "அணுகல் டோக்கன்"
 
@@ -1611,140 +1642,140 @@ msgstr "டிஷ் வாரியாக செயற்கைக்கோள�
 msgid "Which lists"
 msgstr "எந்தப் பட்டியல்கள்"
 
-#: layout.py:385 layout.py:392 layout.py:421
+#: layout.py:387 layout.py:394 layout.py:423
 msgid "Off"
 msgstr "அணை"
 
-#: layout.py:394
+#: layout.py:396
 msgid "On · not linked"
 msgstr "இயக்கம் · இணைக்கப்படவில்லை"
 
-#: layout.py:395 layout.py:421
+#: layout.py:397 layout.py:423
 msgid "On"
 msgstr "இயக்கம்"
 
-#: layout.py:401
+#: layout.py:403
 msgid "not linked"
 msgstr "இணைக்கப்படவில்லை"
 
-#: layout.py:402
+#: layout.py:404
 msgid "linked"
 msgstr "இணைக்கப்பட்டது"
 
-#: layout.py:415 layout.py:1284 webconfig.py:1197
+#: layout.py:417 layout.py:1298 webconfig.py:1213
 msgid "no satellites configured for the tuners"
 msgstr "டியூனர்களுக்குச் செயற்கைக்கோள்கள் அமைக்கப்படவில்லை"
 
-#: layout.py:603 webconfig.py:626
+#: layout.py:609 webconfig.py:637
 msgid "full scan, channel list restored afterwards"
 msgstr "முழு ஸ்கேன், பின்னர் சேனல் பட்டியல் மீட்டமைப்பு"
 
-#: layout.py:905
+#: layout.py:919
 msgid "Open"
 msgstr "திற"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:928 layout.py:929 layout.py:930 layout.py:931 layout.py:932 layout.py:974 webconfig.py:1303 webconfig.py:1448
 msgid "Cancel"
 msgstr "ரத்து"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:929 layout.py:930 layout.py:931 layout.py:932 webconfig.py:1146 webconfig.py:1149
 msgid "Save"
 msgstr "சேமி"
 
-#: layout.py:906
+#: layout.py:920
 msgid "Update now"
 msgstr "இப்போது புதுப்பி"
 
-#: layout.py:907
+#: layout.py:921
 msgid "Send now"
 msgstr "இப்போது அனுப்பு"
 
-#: layout.py:907 webconfig.py:1201
+#: layout.py:921 webconfig.py:1217
 msgid "Test connection"
 msgstr "இணைப்பைச் சோதி"
 
-#: layout.py:908
+#: layout.py:922
 msgid "Scan now"
 msgstr "இப்போது ஸ்கேன்"
 
-#: layout.py:914
+#: layout.py:928
 msgid "Agree, continue"
 msgstr "ஒப்புக்கொள், தொடர்"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Self-test"
 msgstr "சுய சோதனை"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Tune test"
 msgstr "டியூன் சோதனை"
 
-#: layout.py:537 layout.py:919 webconfig.py:1246
+#: layout.py:543 layout.py:933 webconfig.py:1265
 msgid "Report"
 msgstr "அறிக்கை"
 
-#: layout.py:1086
+#: layout.py:1100
 msgid "community satellites.xml"
 msgstr "சமூகத்தின் satellites.xml"
 
-#: layout.py:1088
+#: layout.py:1102
 msgid "own satellites.xml in /etc/enigma2"
 msgstr "/etc/enigma2 இல் உள்ள சொந்த satellites.xml"
 
-#: layout.py:1142
+#: layout.py:1156
 #, python-format
 msgid "%(file)s: own file in /etc/enigma2"
 msgstr "%(file)s: /etc/enigma2 இல் உங்கள் சொந்தக் கோப்பு"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last scan: never"
 msgstr "கடைசி ஸ்கேன்: எப்போதும் இல்லை"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last upload: never"
 msgstr "கடைசி பதிவேற்றம்: எப்போதும் இல்லை"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last scan: %(when)s, failed"
 msgstr "கடைசி ஸ்கேன்: %(when)s, தோல்வி"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last upload: %(when)s, failed"
 msgstr "கடைசி பதிவேற்றம்: %(when)s, தோல்வி"
 
-#: layout.py:1164 layout.py:1164
+#: layout.py:1178 layout.py:1178
 msgid "uploaded"
 msgstr "பதிவேற்றப்பட்டது"
 
-#: layout.py:1167
+#: layout.py:1181
 #, python-format
 msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
 msgstr "கடைசி பதிவேற்றம்: %(when)s, %(count)d டிரான்ஸ்பாண்டர்கள், %(outcome)s"
 
-#: layout.py:1189
+#: layout.py:1203
 msgid "No automatic update planned"
 msgstr "தானியங்கு புதுப்பிப்பு திட்டமிடப்படவில்லை"
 
-#: layout.py:1193
+#: layout.py:1207
 #, python-format
 msgid "Next automatic update: %(when)s"
 msgstr "அடுத்த தானியங்கு புதுப்பிப்பு: %(when)s"
 
-#: layout.py:1226
+#: layout.py:1240
 msgid "a recording is running"
 msgstr "ஒரு பதிவு நடைபெறுகிறது"
 
-#: layout.py:1236
+#: layout.py:1250
 msgid "no space left on the flash of the receiver"
 msgstr "ரிசீவரின் ஃபிளாஷ் நினைவகத்தில் இடம் இல்லை"
 
-#: layout.py:1238
+#: layout.py:1252
 msgid "the flash of the receiver is read-only"
 msgstr "ரிசீவரின் ஃபிளாஷ் நினைவகம் படிக்க மட்டும்"
 
-#: layout.py:1262
+#: layout.py:1276
 msgid ""
 "repository not found or private (without a token only a public "
 "repository can be read)"
@@ -1752,11 +1783,11 @@ msgstr ""
 "களஞ்சியம் கிடைக்கவில்லை அல்லது தனிப்பட்டது (டோக்கன் இல்லாமல் பொது "
 "களஞ்சியத்தை மட்டுமே படிக்க முடியும்)"
 
-#: layout.py:1264
+#: layout.py:1278
 msgid "the access token was not accepted (401): check it in the settings"
 msgstr "அணுகல் டோக்கன் ஏற்கப்படவில்லை (401): அமைப்புகளில் சரிபார்க்கவும்"
 
-#: layout.py:1266
+#: layout.py:1280
 msgid ""
 "the clock of the receiver is wrong: set the time (time server) in the "
 "settings of the image"
@@ -1764,7 +1795,7 @@ msgstr ""
 "ரிசீவரின் கடிகாரம் தவறாக உள்ளது: இமேஜின் அமைப்புகளில் நேரத்தை (நேர "
 "சேவையகம்) அமைக்கவும்"
 
-#: layout.py:1268
+#: layout.py:1282
 msgid ""
 "GitHub's limit for this internet connection was reached; it is tried "
 "again later"
@@ -1772,67 +1803,67 @@ msgstr ""
 "இந்த இணைய இணைப்புக்கான GitHub வரம்பு எட்டப்பட்டது; பின்னர் மீண்டும் "
 "முயற்சிக்கப்படும்"
 
-#: layout.py:1270
+#: layout.py:1284
 msgid "GitHub has a problem (server error); it is tried again later"
 msgstr ""
 "GitHub-இல் சிக்கல் உள்ளது (சேவையகப் பிழை); பின்னர் மீண்டும் "
 "முயற்சிக்கப்படும்"
 
-#: layout.py:1272
+#: layout.py:1286
 msgid "the server could not be reached: check the network connection"
 msgstr "சேவையகத்தை அடைய முடியவில்லை: பிணைய இணைப்பைச் சரிபார்க்கவும்"
 
-#: layout.py:1274
+#: layout.py:1288
 msgid "another update or upload is running; try again later"
 msgstr ""
 "ஒரு புதுப்பிப்பு அல்லது பதிவேற்றம் ஏற்கனவே நடக்கிறது; பின்னர் "
 "முயலுங்கள்"
 
-#: layout.py:1276
+#: layout.py:1290
 msgid "not installed: very different from the file in use"
 msgstr "நிறுவப்படவில்லை: பயன்பாட்டில் உள்ள கோப்பிலிருந்து மிகவும் வேறுபடுகிறது"
 
-#: layout.py:1278
+#: layout.py:1292
 msgid "not installed: very different from the satellites.xml in use"
 msgstr ""
 "நிறுவப்படவில்லை: பயன்பாட்டில் உள்ள satellites.xml இலிருந்து மிகவும் "
 "வேறுபடுகிறது"
 
-#: layout.py:1280
+#: layout.py:1294
 msgid "already uploaded today (at most once a day per receiver)"
 msgstr ""
 "இன்று ஏற்கனவே பதிவேற்றப்பட்டது (ஒரு ரிசீவருக்கு நாளுக்கு அதிகபட்சம் "
 "ஒருமுறை)"
 
-#: layout.py:1282
+#: layout.py:1296
 msgid "no satellite transponders to upload; run a scan first"
 msgstr ""
 "பதிவேற்ற செயற்கைக்கோள் டிரான்ஸ்பாண்டர்கள் இல்லை; முதலில் ஸ்கேன் "
 "செய்யுங்கள்"
 
-#: layout.py:1288
+#: layout.py:1302
 msgid "the settings for contributing are not complete"
 msgstr "பகிர்வதற்கான அமைப்புகள் முழுமையாக இல்லை"
 
-#: layout.py:1296
+#: layout.py:1310
 msgid "no free tuner"
 msgstr "இலவச டியூனர் இல்லை"
 
-#: layout.py:1298
+#: layout.py:1312
 msgid "another job is running; try again later"
 msgstr "வேறு பணி இயங்குகிறது; பின்னர் மீண்டும் முயலவும்"
 
-#: layout.py:1316
+#: layout.py:1330
 msgid "satellites.xml is already up to date"
 msgstr "satellites.xml ஏற்கனவே புதுப்பித்த நிலையில் உள்ளது"
 
-#: layout.py:1318
+#: layout.py:1332
 msgid "The previous satellites.xml is back; it is used after a GUI restart"
 msgstr ""
 "முந்தைய satellites.xml திரும்ப வந்தது; இடைமுக மறுதொடக்கத்திற்குப் "
 "பிறகு பயன்படும்"
 
-#: layout.py:1320
+#: layout.py:1334
 msgid ""
 "The satellites.xml that came with the box is used again after a GUI "
 "restart"
@@ -1840,27 +1871,27 @@ msgstr ""
 "GUI மறுதொடக்கத்திற்குப் பிறகு பெட்டியுடன் வந்த satellites.xml "
 "மீண்டும் பயன்படுத்தப்படும்"
 
-#: layout.py:1482
+#: layout.py:1496
 msgid "The project's list may be wrong for now; wait for the next version."
 msgstr ""
 "திட்டப் பட்டியல் இப்போது தவறாக இருக்கலாம்; அடுத்த பதிப்புக்குக் "
 "காத்திருங்கள்."
 
-#: layout.py:1484 layout.py:1488
+#: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
 "GitHub இணைப்பைச் சரிபார்க்கவும் (ஸ்கேன்களைப் பகிர் > GitHub) அல்லது "
 "மீண்டும் இணைக்கவும்."
 
-#: layout.py:1486
+#: layout.py:1500
 msgid "Check the network connection of the receiver."
 msgstr "ரிசீவரின் பிணைய இணைப்பைச் சரிபாருங்கள்."
 
-#: layout.py:1490
+#: layout.py:1504
 msgid "Free some space on the receiver."
 msgstr "ரிசீவரில் சிறிது இடத்தை விடுவியுங்கள்."
 
-#: layout.py:1492
+#: layout.py:1506
 msgid ""
 "Plugin updates do not come with the software update: install the "
 "plugin again from the project's feed."
@@ -1868,13 +1899,13 @@ msgstr ""
 "செருகுநிரல் புதுப்பிப்புகள் மென்பொருள் புதுப்பிப்புடன் வருவதில்லை: "
 "திட்டத்தின் ஃபீடிலிருந்து செருகுநிரலை மீண்டும் நிறுவுங்கள்."
 
-#: layout.py:1494
+#: layout.py:1508
 msgid "Update satellites.xml, or use the file that came with the box again."
 msgstr ""
 "satellites.xml ஐப் புதுப்பிக்கவும், அல்லது பெட்டியுடன் வந்த கோப்பை "
 "மீண்டும் பயன்படுத்தவும்."
 
-#: layout.py:1496
+#: layout.py:1510
 msgid ""
 "This image lacks a part the scan needs; updating satellites.xml still "
 "works."
@@ -1882,107 +1913,107 @@ msgstr ""
 "ஸ்கேனுக்குத் தேவையான ஒரு பகுதி இந்த இமேஜில் இல்லை; satellites.xml "
 "புதுப்பிப்பு இன்னும் வேலை செய்யும்."
 
-#: layout.py:1498
+#: layout.py:1512
 msgid "Restart the GUI, or wait for the restart in standby."
 msgstr ""
 "இடைமுகத்தை மறுதொடக்கம் செய்யுங்கள், அல்லது காத்திருப்பு நிலையில் "
 "மறுதொடக்கத்திற்குக் காத்திருங்கள்."
 
-#: layout.py:1500
+#: layout.py:1514
 msgid "Check the tuner setup of the receiver."
 msgstr "ரிசீவரின் டியூனர் அமைப்புகளைச் சரிபாருங்கள்."
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Not automatically"
 msgstr "தானியக்கமில்லை"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Weekly"
 msgstr "வாரந்தோறும்"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Daily"
 msgstr "தினமும்"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Quick: known transponders"
 msgstr "விரைவு: தெரிந்த டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Thorough: full scan"
 msgstr "முழுமை: முழு ஸ்கேன்"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "No scan: the box's channel list"
 msgstr "ஸ்கேன் இல்லை: சாதனத்தின் சேனல் பட்டியல்"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · weekly"
 msgstr "இயக்கம் · வாரந்தோறும்"
 
-#: layout.py:395
+#: layout.py:397
 #, python-format
 msgid "On · %(login)s"
 msgstr "இயக்கம் · %(login)s"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "all %(count)d"
 msgstr "அனைத்தும் %(count)d"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "%(chosen)d of %(count)d"
 msgstr "%(chosen)d / %(count)d"
 
-#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+#: layout.py:500 layout.py:610 webconfig.py:631 webconfig.py:1204
 msgid "Automatic scan"
 msgstr "தானியங்கு ஸ்கேன்"
 
-#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+#: layout.py:505 layout.py:610 webconfig.py:633 webconfig.py:637 webconfig.py:1207
 msgid "Scan type"
 msgstr "ஸ்கேன் வகை"
 
-#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+#: layout.py:491 layout.py:515 layout.py:617 webconfig.py:63
 msgid "Receiver name"
 msgstr "ரிசீவர் பெயர்"
 
-#: layout.py:1084
+#: layout.py:1098
 #, python-format
 msgid "community satellites.xml, %(count)d satellites (%(when)s)"
 msgstr "சமூகத்தின் satellites.xml, %(count)d செயற்கைக்கோள்கள் (%(when)s)"
 
-#: layout.py:1134
+#: layout.py:1148
 #, python-format
 msgid "%(file)s: the last update failed (%(when)s)"
 msgstr "%(file)s: கடைசி புதுப்பிப்பு தோல்வியடைந்தது (%(when)s)"
 
-#: layout.py:1136
+#: layout.py:1150
 #, python-format
 msgid "%(file)s: new file after the next GUI restart"
 msgstr "%(file)s: அடுத்த GUI மறுதொடக்கத்துக்குப் பின் புதிய கோப்பு"
 
-#: layout.py:1138
+#: layout.py:1152
 #, python-format
 msgid "%(file)s: the file that came with the box"
 msgstr "%(file)s: பெட்டியுடன் வந்த கோப்பு"
 
-#: layout.py:1140
+#: layout.py:1154
 #, python-format
 msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
 msgstr "%(file)s: சமூகக் கோப்பு, %(count)d டிரான்ஸ்பாண்டர்கள் (%(when)s)"
 
-#: layout.py:1161
+#: layout.py:1175
 #, python-format
 msgid "Last scan: %(when)s, %(count)d transponders"
 msgstr "கடைசி ஸ்கேன்: %(when)s, %(count)d டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:1166
+#: layout.py:1180
 #, python-format
 msgid "Last upload: %(when)s, %(outcome)s"
 msgstr "கடைசி பதிவேற்றம்: %(when)s, %(outcome)s"
 
-#: layout.py:1176
+#: layout.py:1190
 #, python-format
 msgid ""
 "Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
@@ -1997,7 +2028,7 @@ msgstr[1] ""
 "விரைவு ஸ்கேன்: %(count)d %(what)s அதிர்வெண்கள் தவிர்க்கப்பட்டன, "
 "டியூனர் %(type)s இல் உள்ளது"
 
-#: layout.py:1179
+#: layout.py:1193
 #, python-format
 msgid ""
 "Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
@@ -2012,37 +2043,37 @@ msgstr[1] ""
 "விரைவு ஸ்கேன்: %(count)d DVB-T2 அதிர்வெண்கள் தவிர்க்கப்பட்டன, "
 "டியூனரில் DVB-T2 இல்லை"
 
-#: layout.py:1192
+#: layout.py:1206
 #, python-format
 msgid "Not updated yet; next check: %(when)s"
 msgstr "இன்னும் புதுப்பிக்கப்படவில்லை; அடுத்த சரிபார்ப்பு: %(when)s"
 
-#: layout.py:1224
+#: layout.py:1238
 #, python-format
 msgid "a timer starts at %(time)s, within the time the scan needs"
 msgstr ""
 "%(time)s மணிக்கு ஒரு டைமர் தொடங்குகிறது, ஸ்கேன் எடுக்கும் "
 "நேரத்திற்குள்"
 
-#: layout.py:1261
+#: layout.py:1275
 msgid "repository or file not found, or the token cannot read it (404)"
 msgstr ""
 "களஞ்சியம் அல்லது கோப்பு கிடைக்கவில்லை, அல்லது டோக்கனால் அதைப் படிக்க "
 "முடியாது (404)"
 
-#: layout.py:1294
+#: layout.py:1308
 #, python-format
 msgid "aborted: %(reason)s"
 msgstr "நிறுத்தப்பட்டது: %(reason)s"
 
-#: layout.py:1314
+#: layout.py:1328
 #, python-format
 msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
 msgstr ""
 "நிறுவப்பட்டது: %(satellites)d செயற்கைக்கோள்கள், %(transponders)d "
 "டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:1322
+#: layout.py:1336
 #, python-format
 msgid ""
 "%(file)s installed: %(networks)d networks, %(transponders)d "
@@ -2051,41 +2082,41 @@ msgstr ""
 "%(file)s நிறுவப்பட்டது: %(networks)d நெட்வொர்க்குகள், "
 "%(transponders)d டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:1324
+#: layout.py:1338
 #, python-format
 msgid "%(file)s is already up to date"
 msgstr "%(file)s ஏற்கனவே புதியது"
 
-#: layout.py:1326
+#: layout.py:1340
 #, python-format
 msgid "The previous %(file)s is back; it is used after a GUI restart"
 msgstr "முந்தைய %(file)s திரும்பியது; GUI மறுதொடக்கத்துக்குப் பின் பயன்படும்"
 
-#: layout.py:1330
+#: layout.py:1344
 #, python-format
 msgid "The %(file)s that came with the box is used again after a GUI restart"
 msgstr ""
 "GUI மறுதொடக்கத்திற்குப் பிறகு பெட்டியுடன் வந்த %(file)s மீண்டும் "
 "பயன்படுத்தப்படும்"
 
-#: layout.py:1336
+#: layout.py:1350
 msgid "Uploaded: pull request opened"
 msgstr "பதிவேற்றப்பட்டது: pull request திறக்கப்பட்டது"
 
-#: layout.py:1338
+#: layout.py:1352
 msgid "Uploaded: pull request updated"
 msgstr "பதிவேற்றப்பட்டது: pull request புதுப்பிக்கப்பட்டது"
 
-#: layout.py:1340
+#: layout.py:1354
 msgid "Uploaded: open the pull request on GitHub once"
 msgstr "பதிவேற்றப்பட்டது: GitHub இல் pull request ஐ ஒருமுறை திறங்கள்"
 
-#: layout.py:1341
+#: layout.py:1355
 #, python-format
 msgid "Uploaded: %(count)d transponders"
 msgstr "பதிவேற்றப்பட்டது: %(count)d டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:1343
+#: layout.py:1357
 #, python-format
 msgid ""
 "Scan finished: %(found)d of %(total)d transponders received on "
@@ -2094,145 +2125,145 @@ msgstr ""
 "ஸ்கேன் முடிந்தது: %(positions)s இல் %(total)d இல் %(found)d "
 "டிரான்ஸ்பாண்டர்கள் பெறப்பட்டன"
 
-#: layout.py:1345
+#: layout.py:1359
 #, python-format
 msgid "Full scan finished: %(found)d transponders on %(positions)s"
 msgstr "முழு ஸ்கேன் முடிந்தது: %(positions)s இல் %(found)d டிரான்ஸ்பாண்டர்கள்"
 
-#: layout.py:1372
+#: layout.py:1386
 msgid "Finished."
 msgstr "முடிந்தது."
 
-#: layout.py:1375 layout.py:1378
+#: layout.py:1389 layout.py:1392
 #, python-format
 msgid "Failed: %(reason)s"
 msgstr "தோல்வி: %(reason)s"
 
-#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+#: layout.py:507 layout.py:1571 layout.py:1588 webconfig.py:1001
 msgid "Satellites"
 msgstr "செயற்கைக்கோள்கள்"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · daily"
 msgstr "இயக்கம் · தினமும்"
 
-#: layout.py:408
+#: layout.py:410
 msgid "quick"
 msgstr "விரைவு"
 
-#: layout.py:408
+#: layout.py:410
 msgid "thorough"
 msgstr "முழுமை"
 
-#: layout.py:408
+#: layout.py:410
 msgid "no scan"
 msgstr "ஸ்கேன் இல்லை"
 
-#: layout.py:471 webconfig.py:1137
+#: layout.py:475 webconfig.py:1153
 msgid "Automatic update"
 msgstr "தானியங்கு புதுப்பிப்பு"
 
-#: layout.py:520 webconfig.py:1211
+#: layout.py:524 webconfig.py:1227
 msgid "Show what's new after an update"
 msgstr "புதுப்பிப்புக்குப் பின் புதியவற்றைக் காட்டு"
 
-#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+#: layout.py:529 layout.py:614 webconfig.py:641 webconfig.py:1232
 msgid "Send right after the scan"
 msgstr "ஸ்கேன் முடிந்ததும் உடனே அனுப்பு"
 
-#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+#: layout.py:529 layout.py:612 webconfig.py:639 webconfig.py:1233
 msgid "Also scan behind a positioner"
 msgstr "பொசிஷனருக்குப் பின்னாலும் ஸ்கேன் செய்"
 
-#: layout.py:528 webconfig.py:59
+#: layout.py:534 webconfig.py:59
 msgid "Upstream repository"
 msgstr "மூல களஞ்சியம்"
 
-#: layout.py:529 webconfig.py:58
+#: layout.py:535 webconfig.py:58
 msgid "Upload mode"
 msgstr "பதிவேற்ற முறை"
 
-#: layout.py:534 webconfig.py:614 webconfig.py:1220
+#: layout.py:540 webconfig.py:623 webconfig.py:1239
 msgid "Source (branch:path)"
 msgstr "மூலம் (branch:path)"
 
-#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+#: layout.py:612 layout.py:614 layout.py:616 layout.py:626 webconfig.py:611 webconfig.py:614 webconfig.py:625 webconfig.py:635 webconfig.py:639 webconfig.py:641
 msgid "on"
 msgstr "இயக்கு"
 
-#: layout.py:1117 layout.py:1123
+#: layout.py:1131 layout.py:1137
 #, python-format
 msgid "In use now: %(file)s"
 msgstr "இப்போது பயன்பாட்டில்: %(file)s"
 
-#: layout.py:1125
+#: layout.py:1139
 #, python-format
 msgid "satellites.xml: the last update failed (%(when)s)"
 msgstr "satellites.xml: கடைசி புதுப்பிப்பு தோல்வி (%(when)s)"
 
-#: layout.py:1155
+#: layout.py:1169
 #, python-format
 msgid "Last upload: %(when)s, not sent: your fork is behind"
 msgstr ""
 "கடைசி பதிவேற்றம்: %(when)s, அனுப்பப்படவில்லை: உங்கள் fork "
 "பின்தங்கியுள்ளது"
 
-#: layout.py:1160
+#: layout.py:1174
 #, python-format
 msgid "Last scan: %(when)s, done"
 msgstr "கடைசி ஸ்கேன்: %(when)s, முடிந்தது"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "nothing changed"
 msgstr "மாற்றம் இல்லை"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "pull request opened"
 msgstr "pull request திறக்கப்பட்டது"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "pull request updated"
 msgstr "pull request புதுப்பிக்கப்பட்டது"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "open the pull request on GitHub"
 msgstr "GitHub-இல் pull request-ஐத் திறக்கவும்"
 
-#: layout.py:1210
+#: layout.py:1224
 msgid "Contributing is off: nothing is scanned or uploaded."
 msgstr "பகிர்வு அணைக்கப்பட்டுள்ளது: எதுவும் ஸ்கேன் அல்லது பதிவேற்றம் ஆகாது."
 
-#: layout.py:1212
+#: layout.py:1226
 msgid "Contributing is off: nothing is scanned."
 msgstr "பகிர்வு அணைக்கப்பட்டுள்ளது: எதுவும் ஸ்கேன் ஆகாது."
 
-#: layout.py:1245
+#: layout.py:1259
 #, python-format
 msgid "%(count)d warning"
 msgid_plural "%(count)d warnings"
 msgstr[0] "%(count)d எச்சரிக்கை"
 msgstr[1] "%(count)d எச்சரிக்கைகள்"
 
-#: layout.py:1246
+#: layout.py:1260
 #, python-format
 msgid "%(count)d failure"
 msgid_plural "%(count)d failures"
 msgstr[0] "%(count)d தோல்வி"
 msgstr[1] "%(count)d தோல்விகள்"
 
-#: layout.py:1301
+#: layout.py:1315
 msgid "the quick scan is not available on this image"
 msgstr "விரைவு ஸ்கேன் இந்த இமேஜில் கிடைக்காது"
 
-#: layout.py:1302
+#: layout.py:1316
 msgid "the full scan is not available on this image"
 msgstr "முழு ஸ்கேன் இந்த இமேஜில் கிடைக்காது"
 
-#: layout.py:1303
+#: layout.py:1317
 msgid "restarting the GUI is not available on this image"
 msgstr "GUI மறுதொடக்கம் இந்த இமேஜில் கிடைக்காது"
 
-#: layout.py:1334
+#: layout.py:1348
 #, python-format
 msgid ""
 "Nothing changed: the repository already has these %(count)d "
@@ -2241,52 +2272,52 @@ msgstr ""
 "எதுவும் மாறவில்லை: களஞ்சியத்தில் இந்த %(count)d டிரான்ஸ்பாண்டர்கள் "
 "ஏற்கனவே உள்ளன"
 
-#: layout.py:526 layout.py:1626
+#: layout.py:532 layout.py:1640
 msgid "Other"
 msgstr "மற்றவை"
 
-#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#: layout.py:368 webconfig.py:1634 webconfig.py:1662
 #, python-format
 msgid "Note: %(warning)s."
 msgstr "குறிப்பு: %(warning)s."
 
-#: layout.py:473 layout.py:498
+#: layout.py:477 layout.py:502
 msgid "Day"
 msgstr "நாள்"
 
-#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+#: layout.py:479 layout.py:504 webconfig.py:1156 webconfig.py:1206
 msgid "Time"
 msgstr "நேரம்"
 
-#: layout.py:531
+#: layout.py:537
 msgid "Fork owner"
 msgstr "fork உரிமையாளர்"
 
-#: layout.py:531 webconfig.py:61
+#: layout.py:537 webconfig.py:61
 msgid "Pull request to branch"
 msgstr "pull request இலக்கு branch"
 
-#: layout.py:533 webconfig.py:62
+#: layout.py:539 webconfig.py:62
 msgid "Branch"
 msgstr "Branch"
 
-#: layout.py:1119
+#: layout.py:1133
 #, python-format
 msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
 msgstr ""
 "அடுத்த இடைமுக மறுதொடக்கத்திற்குப் பிறகு: %(file)s (மறுதொடக்கம் "
 "%(when)s அல்லது நீங்கள்)"
 
-#: layout.py:1121
+#: layout.py:1135
 #, python-format
 msgid "After the next GUI restart: %(file)s"
 msgstr "அடுத்த இடைமுக மறுதொடக்கத்திற்குப் பிறகு: %(file)s"
 
-#: layout.py:368
+#: layout.py:370
 msgid "ERROR: "
 msgstr "பிழை: "
 
-#: layout.py:479
+#: layout.py:483
 #, python-format
 msgid "What's new (%(date)s)"
 msgstr "புதியவை (%(date)s)"
@@ -2369,7 +2400,7 @@ msgstr[1] ""
 "%(file)s: சேர்க்கப்பட்ட டிரான்ஸ்பாண்டர்கள்: %(added)d, நீக்கப்பட்டவை: "
 "%(removed)d"
 
-#: changes.py:259 changes.py:272
+#: changes.py:298 changes.py:311
 msgid "Changed for your satellites and regions:"
 msgstr "உங்கள் செயற்கைக்கோள்கள் மற்றும் பகுதிகளில் மாற்றங்கள்:"
 
@@ -2409,6 +2440,11 @@ msgid ""
 msgstr ""
 "%(file)s பெட்டியுடன் வந்த கோப்பை மாற்றுகிறது (%(networks)d "
 "நெட்வொர்க்குகள், %(transponders)d டிரான்ஸ்பாண்டர்கள்)"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "சேர்த்த சேனல்கள்: %(count)d"
 
 #: changes.py:95
 #, python-format
@@ -2455,6 +2491,15 @@ msgstr[1] ""
 #, python-format
 msgid "%(file)s: the list now follows your choice of countries"
 msgstr "%(file)s: பட்டியல் இப்போது உங்கள் நாடுகள் தேர்வைப் பின்பற்றுகிறது"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"புதிய அதிர்வெண் கொண்ட டிரான்ஸ்பாண்டர்கள்: %(count)d. அவற்றுக்கு சேனல் "
+"தேடலை இயக்கவும்."
 
 #: webconfig.py:94
 msgid ""
@@ -2512,7 +2557,7 @@ msgstr "அணுகல் டோக்கன் இன்னும் இல்
 msgid "enter the access token again"
 msgstr "அணுகல் டோக்கனை மீண்டும் உள்ளிடவும்"
 
-#: webconfig.py:935
+#: webconfig.py:946
 msgid "The proposal, all, or country codes such as nl,de"
 msgstr "பரிந்துரை, all அல்லது nl,de போன்ற நாட்டுக் குறியீடுகள்"
 
@@ -2525,7 +2570,7 @@ msgstr "உங்கள் பயனர்பெயர் (fork உரிமை�
 msgid "the window must be 0 to %(max)d minutes"
 msgstr "சாளரம் 0 முதல் %(max)d நிமிடங்கள் இருக்க வேண்டும்"
 
-#: webconfig.py:870
+#: webconfig.py:881
 #, python-format
 msgid ""
 "From this page, %(signin)s needs OpenWebif authentication; start it "
@@ -2534,11 +2579,11 @@ msgstr ""
 "இந்தப் பக்கத்திலிருந்து %(signin)s க்கு OpenWebif அங்கீகாரம் தேவை; "
 "அதற்குப் பதிலாக டிவியில் தொடங்கவும்."
 
-#: webconfig.py:870 webconfig.py:1273
+#: webconfig.py:881 webconfig.py:1292
 msgid "Sign in with GitHub"
 msgstr "GitHub மூலம் உள்நுழை"
 
-#: channel_lists_update.py:407 webconfig.py:354
+#: channel_lists_update.py:408 webconfig.py:354
 #, python-format
 msgid "the country must be %(hint)s"
 msgstr "நாடு %(hint)s ஆக இருக்க வேண்டும்"
@@ -2567,17 +2612,17 @@ msgstr "satellites.xml க்கான தெரியாத அட்டவண�
 msgid "the satellites.xml source must be branch:path"
 msgstr "satellites.xml மூலம் கிளை:பாதை ஆக இருக்க வேண்டும்"
 
-#: webconfig.py:598
+#: webconfig.py:607
 msgid "(empty)"
 msgstr "(காலி)"
 
-#: webconfig.py:1222
+#: webconfig.py:1241
 msgid "This page is not encrypted: use it only on your own network."
 msgstr ""
 "இந்தப் பக்கம் குறியாக்கம் செய்யப்படவில்லை: உங்கள் சொந்த "
 "நெட்வொர்க்கில் மட்டும் பயன்படுத்தவும்."
 
-#: webconfig.py:1247
+#: webconfig.py:1266
 msgid ""
 "Copy the report below into a new issue, or open the issue with the "
 "report filled in (a GitHub account is needed)."
@@ -2585,15 +2630,15 @@ msgstr ""
 "கீழே உள்ள அறிக்கையைப் புதிய issue-இல் நகலெடுக்கவும், அல்லது அறிக்கை "
 "நிரப்பப்பட்ட issue-ஐத் திறக்கவும் (GitHub கணக்கு தேவை)."
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Open a GitHub issue with this report"
 msgstr "இந்த அறிக்கையுடன் GitHub issue திற"
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Copy report"
 msgstr "அறிக்கையை நகலெடு"
 
-#: webconfig.py:1250
+#: webconfig.py:1269
 msgid ""
 "The report is too long for the link: copy it first and paste it into "
 "the issue."
@@ -2601,32 +2646,32 @@ msgstr ""
 "இணைப்புக்கு அறிக்கை மிக நீளமானது: முதலில் நகலெடுத்து issue இல் "
 "ஒட்டுங்கள்."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Confirmed on the TV and applied."
 msgstr "டிவியில் உறுதிசெய்யப்பட்டுப் பயன்படுத்தப்பட்டது."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Refused on the TV; nothing was changed."
 msgstr "டிவியில் மறுக்கப்பட்டது; எதுவும் மாற்றப்படவில்லை."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Not confirmed in time; nothing was changed."
 msgstr "நேரத்தில் உறுதிசெய்யப்படவில்லை; எதுவும் மாற்றப்படவில்லை."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Withdrawn; nothing was changed."
 msgstr "திரும்பப் பெறப்பட்டது; எதுவும் மாற்றப்படவில்லை."
 
-#: webconfig.py:1512
+#: webconfig.py:1531
 msgid "Wait a minute before running it again."
 msgstr "மீண்டும் இயக்கும் முன் ஒரு நிமிடம் காத்திருக்கவும்."
 
-#: webconfig.py:1655
+#: webconfig.py:1674
 #, python-format
 msgid "Waiting for Yes on the TV: %(changes)s."
 msgstr "தொலைக்காட்சியில் உறுதிப்படுத்தலுக்குக் காத்திருக்கிறது: %(changes)s."
 
-#: webconfig.py:1578 webconfig.py:1655
+#: webconfig.py:1597 webconfig.py:1674
 #, python-format
 msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
 msgstr ""
@@ -2652,16 +2697,16 @@ msgstr "தெரியாத டிஷ் எண்"
 msgid "the access token must be one line without spaces"
 msgstr "அணுகல் டோக்கன் இடைவெளி இல்லாத ஒரு வரியாக இருக்க வேண்டும்"
 
-#: webconfig.py:794
+#: webconfig.py:805
 #, python-format
 msgid "signed in as %(login)s; the token is saved"
 msgstr "%(login)s ஆக உள்நுழைந்தது; டோக்கன் சேமிக்கப்பட்டது"
 
-#: webconfig.py:1139 webconfig.py:1189
+#: webconfig.py:1155 webconfig.py:1205
 msgid "Day (weekly)"
 msgstr "நாள் (வாரந்தோறும்)"
 
-#: webconfig.py:1179
+#: webconfig.py:1195
 msgid ""
 "The token is stored on the receiver; anyone with root access to the "
 "receiver can read it. Give it as few rights as possible and revoke it "
@@ -2671,7 +2716,7 @@ msgstr ""
 "அதைப் படிக்கலாம். அதற்கு மிகக் குறைந்த உரிமைகளைக் கொடுத்து, "
 "நிறுத்தும்போது GitHub-இல் ரத்து செய்யவும்."
 
-#: webconfig.py:1204
+#: webconfig.py:1220
 msgid ""
 "Runs the self-test of the plugin and makes a report for a GitHub "
 "issue (no token, IP addresses, host names or serial numbers)."
@@ -2680,25 +2725,25 @@ msgstr ""
 "உருவாக்கும் (டோக்கன், IP முகவரிகள், ஹோஸ்ட் பெயர்கள், வரிசை எண்கள் "
 "இல்லாமல்)."
 
-#: webconfig.py:1205
+#: webconfig.py:1221
 msgid "Self-test and report"
 msgstr "சுய சோதனை மற்றும் அறிக்கை"
 
-#: webconfig.py:1226
+#: webconfig.py:1245
 msgid "Forget the token"
 msgstr "டோக்கனை மற"
 
-#: webconfig.py:1256
+#: webconfig.py:1275
 msgid "Copied."
 msgstr "நகலெடுக்கப்பட்டது."
 
-#: webconfig.py:1397
+#: webconfig.py:1416
 msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
 msgstr ""
 "பயன்முறை: மாற்றங்கள் உடனே பயன்படுத்தப்படும் (OpenWebif அங்கீகாரம் "
 "இயக்கத்தில் உள்ளது)."
 
-#: webconfig.py:1399
+#: webconfig.py:1418
 msgid ""
 "Mode: changes are applied at once (the QR code screen is open on the "
 "TV)."
@@ -2706,7 +2751,7 @@ msgstr ""
 "பயன்முறை: மாற்றங்கள் உடனே பயன்படுத்தப்படும் (QR குறியீட்டுத் திரை "
 "டிவியில் திறந்துள்ளது)."
 
-#: webconfig.py:1400
+#: webconfig.py:1419
 msgid ""
 "Mode: confirm on the TV. Changes to the account, the repository or "
 "the satellites.xml source, and everything that makes the receiver "
@@ -2718,7 +2763,7 @@ msgstr ""
 "வைக்கும் அனைத்தும் டிவியில் ஆம் என்ற பிறகே பயன்படுத்தப்படும்; மற்ற "
 "மாற்றங்கள் உடனே."
 
-#: webconfig.py:1403
+#: webconfig.py:1422
 msgid ""
 "Turn on OpenWebif authentication to apply these changes without "
 "confirming on the TV."
@@ -2726,16 +2771,16 @@ msgstr ""
 "இந்த மாற்றங்களை டிவியில் உறுதிசெய்யாமல் பயன்படுத்த OpenWebif "
 "அங்கீகாரத்தை இயக்கவும்."
 
-#: webconfig.py:1408 webconfig.py:1424
+#: webconfig.py:1427 webconfig.py:1443
 #, python-format
 msgid "Waiting for Yes on the TV (%(minutes)d min left)."
 msgstr "டிவியில் ஆம் என்பதற்காகக் காத்திருக்கிறது (%(minutes)d நிமி மீதம்)."
 
-#: webconfig.py:1423
+#: webconfig.py:1442
 msgid "Look at the TV and choose Yes."
 msgstr "தொலைக்காட்சியைப் பார்த்து ஆம் என்பதைத் தேர்ந்தெடுக்கவும்."
 
-#: webconfig.py:1410 webconfig.py:1426
+#: webconfig.py:1429 webconfig.py:1445
 msgid ""
 "The receiver is in standby: the question appears when the TV is "
 "switched on."
@@ -2743,15 +2788,15 @@ msgstr ""
 "ரிசீவர் காத்திருப்பு நிலையில் உள்ளது: டிவி இயக்கப்படும்போது கேள்வி "
 "தோன்றும்."
 
-#: webconfig.py:1429
+#: webconfig.py:1448
 msgid "This page refreshes itself."
 msgstr "இந்தப் பக்கம் தானாகப் புதுப்பிக்கப்படும்."
 
-#: webconfig.py:1434
+#: webconfig.py:1453
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: webconfig.py:1554
+#: webconfig.py:1573
 msgid ""
 "This form has expired or comes from another page. Reload the page and "
 "try again."
@@ -2759,12 +2804,12 @@ msgstr ""
 "இந்தப் படிவம் காலாவதியானது அல்லது வேறு பக்கத்திலிருந்து வந்தது. "
 "பக்கத்தை மீண்டும் ஏற்றி மீண்டும் முயலவும்."
 
-#: webconfig.py:1613
+#: webconfig.py:1632
 #, python-format
 msgid "Not tested: %(reason)s"
 msgstr "சோதிக்கப்படவில்லை: %(reason)s"
 
-#: webconfig.py:1665 webconfig.py:1667
+#: webconfig.py:1684 webconfig.py:1686
 msgid "Saved."
 msgstr "சேமிக்கப்பட்டது."
 
@@ -2772,27 +2817,27 @@ msgstr "சேமிக்கப்பட்டது."
 msgid "unknown dish size"
 msgstr "தெரியாத டிஷ் அளவு"
 
-#: webconfig.py:1032
+#: webconfig.py:1046
 msgid "use auto, all or country codes such as nl,de"
 msgstr "auto, all அல்லது nl,de போன்ற நாட்டுக் குறியீடுகளைப் பயன்படுத்தவும்"
 
-#: webconfig.py:1177
+#: webconfig.py:1193
 msgid "Which token?"
 msgstr "எந்த டோக்கன்?"
 
-#: webconfig.py:1280
+#: webconfig.py:1299
 msgid "Open this page and enter the code below:"
 msgstr "இந்தப் பக்கத்தைத் திறந்து கீழே உள்ள குறியீட்டை உள்ளிடவும்:"
 
-#: webconfig.py:1588
+#: webconfig.py:1607
 msgid "The self-test is not available here."
 msgstr "சுய சோதனை இங்கு கிடைக்காது."
 
-#: webconfig.py:1600
+#: webconfig.py:1619
 msgid "Sign in with GitHub is not available."
 msgstr "GitHub உள்நுழைவு கிடைக்காது."
 
-#: webconfig.py:1665
+#: webconfig.py:1684
 msgid ""
 "This link no longer works; open the QR code screen on the TV again to "
 "change more."
@@ -2800,28 +2845,28 @@ msgstr ""
 "இந்த இணைப்பு இனி வேலை செய்யாது; மேலும் மாற்ற TV-இல் QR குறியீட்டுத் "
 "திரையை மீண்டும் திறக்கவும்."
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "new token"
 msgstr "புதிய டோக்கன்"
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "will be removed"
 msgstr "நீக்கப்படும்"
 
-#: webconfig.py:1022
+#: webconfig.py:1036
 msgid "unknown choice of satellites"
 msgstr "தெரியாத செயற்கைக்கோள் தேர்வு"
 
-#: webconfig.py:1276 webconfig.py:1281
+#: webconfig.py:1295 webconfig.py:1300
 #, python-format
 msgid "Waiting for GitHub (%(minutes)d min left) ..."
 msgstr "GitHub-க்காகக் காத்திருக்கிறது (%(minutes)d நிமி. மீதம்) ..."
 
-#: webconfig.py:1549
+#: webconfig.py:1568
 msgid "This link was already used."
 msgstr "இந்த இணைப்பு ஏற்கனவே பயன்படுத்தப்பட்டது."
 
-#: webconfig.py:1583
+#: webconfig.py:1602
 #, python-format
 msgid "Not removed: %(reason)s"
 msgstr "நீக்கப்படவில்லை: %(reason)s"
@@ -2987,14 +3032,14 @@ msgstr ""
 "கேபிள் நேரலை டிவியால் பயன்படுத்தப்படுகிறது (%(live)s); காத்திருப்பு "
 "நிலையில் மீண்டும் முயலவும்"
 
-#: selftest.py:304
+#: selftest.py:317
 #, python-format
 msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
 msgstr ""
 "டியூனர் %(tuner)s: பகுதி அல்லது வழங்குநர் %(old)s இப்போது %(new)s என "
 "அழைக்கப்படுகிறது."
 
-#: selftest.py:305
+#: selftest.py:318
 #, python-format
 msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
 msgstr ""
@@ -3043,7 +3088,7 @@ msgstr ""
 "%(file)s பதிவிறக்கப்பட்டு SHA256SUMS உடன் சரிபார்க்கப்பட்டது: "
 "பட்டியல்கள்: %(networks)d, டிரான்ஸ்பாண்டர்கள்: %(transponders)d"
 
-#: selftest.py:307
+#: selftest.py:320
 #, python-format
 msgid ""
 "Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
@@ -3052,7 +3097,7 @@ msgstr ""
 "டியூனர் %(tuner)s: %(old)s பட்டியலில் இல்லை. டியூனர் அமைப்பில் பகுதி "
 "அல்லது வழங்குநரை மீண்டும் தேர்ந்தெடுக்கவும்."
 
-#: selftest.py:308
+#: selftest.py:321
 #, python-format
 msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
 msgstr ""
@@ -3119,7 +3164,7 @@ msgstr "கடைசி terrestrial.xml புதுப்பிப்பு"
 msgid "last atsc.xml update"
 msgstr "கடைசி atsc.xml புதுப்பிப்பு"
 
-#: selftest.py:292
+#: selftest.py:292 selftest.py:311
 #, python-format
 msgid "%(label)s: %(when)s OK - %(message)s"
 msgstr "%(label)s: %(when)s சரி - %(message)s"
@@ -3147,7 +3192,7 @@ msgstr ""
 "%(wget)s: opkg ஊட்டங்களின் சான்றிதழ் சரிபார்ப்பை wget-இடம் விடுகிறது, "
 "இந்த wget அதைச் செய்யாமல் இருக்கலாம் (GNU Wget செய்கிறது)"
 
-#: selftest.py:357
+#: selftest.py:370
 msgid ""
 "the scan is on, but no tuner has a satellite set, so every scan stops "
 "at once: set up the tuners in Menu > Setup > Service searching > "
@@ -3160,12 +3205,12 @@ msgstr ""
 "அமைக்கவும், அல்லது \"ஸ்கேன் இல்லை: சாதனத்தின் சேனல் பட்டியல்\" என்ற "
 "மூலத்தைத் தேர்ந்தெடுக்கவும்"
 
-#: selftest.py:381
+#: selftest.py:394
 #, python-format
 msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
 msgstr "%(repo)s: satellites.xml பதிவிறக்கப்பட்டது, %(size)d KB"
 
-#: selftest.py:386
+#: selftest.py:399
 #, python-format
 msgid ""
 "the download passes the checks: %(satellites)d satellites, "
@@ -3174,20 +3219,20 @@ msgstr ""
 "பதிவிறக்கம் சோதனைகளில் தேறுகிறது: செயற்கைக்கோள்கள்: %(satellites)d, "
 "டிரான்ஸ்பாண்டர்கள்: %(transponders)d"
 
-#: selftest.py:451
+#: selftest.py:464
 msgid "satellites.xml update"
 msgstr "satellites.xml புதுப்பிப்பு"
 
-#: selftest.py:457
+#: selftest.py:470
 #, python-format
 msgid "in the next window (%(chance)s)"
 msgstr "அடுத்த சாளரத்தில் (%(chance)s)"
 
-#: selftest.py:458
+#: selftest.py:471
 msgid "as soon as the receiver allows it"
 msgstr "பெறுநர் அனுமதித்தவுடன்"
 
-#: selftest.py:471
+#: selftest.py:484
 msgid ""
 "OpenWebif has no password while an access token is set: anyone on "
 "your network can control this receiver, change its settings and "
@@ -3240,7 +3285,7 @@ msgstr ""
 msgid "%(path)s has no src line"
 msgstr "%(path)s-இல் src வரி இல்லை"
 
-#: selftest.py:355
+#: selftest.py:368
 #, python-format
 msgid ""
 "\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
@@ -3252,26 +3297,26 @@ msgstr ""
 "நின்றுவிடும்: மெனு > அமைப்புகள் > சேனல் தேடல் > ட்யூனர் அமைப்பு "
 "என்பதில் ட்யூனர்களை அமைக்கவும்"
 
-#: selftest.py:379
+#: selftest.py:392
 msgid " (without a token only a public repository can be read)"
 msgstr " (டோக்கன் இல்லாமல் பொது களஞ்சியத்தை மட்டுமே படிக்க முடியும்)"
 
-#: selftest.py:394
+#: selftest.py:407
 #, python-format
 msgid "the download differs a lot from the file on the box: %(reason)s"
 msgstr ""
 "பதிவிறக்கம் பெட்டியில் உள்ள கோப்பிலிருந்து மிகவும் வேறுபடுகிறது: "
 "%(reason)s"
 
-#: selftest.py:428
+#: selftest.py:441
 msgid "connection test"
 msgstr "இணைப்புச் சோதனை"
 
-#: selftest.py:453
+#: selftest.py:466
 msgid "scan"
 msgstr "ஸ்கேன்"
 
-#: selftest.py:459
+#: selftest.py:472
 #, python-format
 msgid ""
 "a new satellites.xml is installed but not active yet: the GUI "
@@ -3281,11 +3326,11 @@ msgstr ""
 "GUI காத்திருப்பில் %(when)s மீண்டும் தொடங்கும், அல்லது நீங்களே "
 "மீண்டும் தொடங்குங்கள்"
 
-#: selftest.py:470
+#: selftest.py:483
 msgid "OpenWebif asks for a password"
 msgstr "OpenWebif கடவுச்சொல் கேட்கிறது"
 
-#: selftest.py:556
+#: selftest.py:569
 msgid "contributing scans is off: no account needed"
 msgstr "ஸ்கேன்களைப் பங்களிப்பது அணைக்கப்பட்டுள்ளது: கணக்கு தேவையில்லை"
 
@@ -3308,7 +3353,7 @@ msgstr ""
 "கடைசி ஸ்கேனில் குறைந்த இடைவெளி (தேவையான SNR-க்கு மேல் dB): "
 "%(transponders)s%(more)s"
 
-#: selftest.py:420
+#: selftest.py:433
 #, python-format
 msgid ""
 "%(file)s: the download differs a lot from the file on the box: "
@@ -3317,7 +3362,7 @@ msgstr ""
 "%(file)s: பதிவிறக்கம் பெட்டியில் உள்ள கோப்பிலிருந்து மிகவும் "
 "வேறுபடுகிறது: %(reason)s"
 
-#: selftest.py:385
+#: selftest.py:398
 #, python-format
 msgid "the download would be refused: %(error)s"
 msgstr "பதிவிறக்கம் நிராகரிக்கப்படும்: %(error)s"
@@ -3370,11 +3415,11 @@ msgstr ""
 "மொழித் தொகுப்பை நிறுவ முடியவில்லை. ரிசீவரின் இணைய இணைப்பைச் "
 "சரிபார்த்து, பின்னர் \"%(line)s\" மூலம் மீண்டும் முயலவும்."
 
-#: channel_lists_update.py:1020
+#: channel_lists_update.py:1021
 msgid "Share cable or terrestrial data?"
 msgstr "கேபிள் அல்லது நிலப்பரப்பு தரவைப் பகிரவா?"
 
-#: channel_lists_update.py:1021
+#: channel_lists_update.py:1022
 msgid ""
 "This becomes public on GitHub: your account, your country and your "
 "cable provider or transmitter region. From that, others can see "
@@ -3385,7 +3430,7 @@ msgstr ""
 "அல்லது ஒளிபரப்புப் பகுதி. நீங்கள் வசிக்கும் இடத்தை மற்றவர்கள் "
 "தோராயமாக அறியலாம். பின்னர் நிறுத்தினாலும் வரலாற்றில் இருக்கும்."
 
-#: channel_lists_update.py:1918
+#: channel_lists_update.py:1919
 #, python-format
 msgid ""
 "fork %(upstream)s on github.com first (the Fork button), give the "
@@ -3409,7 +3454,7 @@ msgstr ""
 "கிளாசிக் டோக்கன்: scope workflow; fine-grained டோக்கன்: Workflows "
 "படிக்க, எழுத; GitHub இல் உள்நுழை: இயக்கிய பின் மீண்டும் உள்நுழையவும்"
 
-#: channel_lists_update.py:359
+#: channel_lists_update.py:360
 msgid ""
 "the access token is not valid (it holds a space, a line break or "
 "another character a token never has): enter it again"
@@ -3417,7 +3462,7 @@ msgstr ""
 "அணுகல் டோக்கன் செல்லாது (இடைவெளி, வரி முறிவு அல்லது டோக்கனில் "
 "ஒருபோதும் இல்லாத வேறு எழுத்து உள்ளது): மீண்டும் உள்ளிடவும்"
 
-#: channel_lists_update.py:1037
+#: channel_lists_update.py:1038
 msgid ""
 "1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
 "letter or digit"
@@ -3425,7 +3470,7 @@ msgstr ""
 "1-40 எழுத்துகள், எண்கள், இடைவெளிகள் மற்றும் . & + ' ( ) -, எழுத்து "
 "அல்லது எண்ணுடன் தொடங்கும்"
 
-#: channel_lists_update.py:2049
+#: channel_lists_update.py:2050
 msgid ""
 "no GitHub client_id is set: the OAuth App for the device flow has not "
 "been registered yet (set github_client_id in the settings, see the "
@@ -3435,21 +3480,21 @@ msgstr ""
 "இன்னும் பதிவு செய்யப்படவில்லை (அமைப்புகளில் github_client_id ஐ "
 "அமைக்கவும், README ஐப் பார்க்கவும்)"
 
-#: channel_lists_update.py:375 channel_lists_update.py:379
+#: channel_lists_update.py:376 channel_lists_update.py:380
 msgid "the upstream repository (owner/repo) is needed"
 msgstr "upstream களஞ்சியம் (உரிமையாளர்/repo) தேவை"
 
-#: channel_lists_update.py:377 channel_lists_update.py:393
+#: channel_lists_update.py:378 channel_lists_update.py:394
 msgid "owner and repository must not contain slashes or spaces"
 msgstr ""
 "உரிமையாளர் மற்றும் களஞ்சியத்தில் சாய்வுக்கோடுகள் அல்லது இடைவெளிகள் "
 "இருக்கக்கூடாது"
 
-#: channel_lists_update.py:388
+#: channel_lists_update.py:389
 msgid "mode must be pr or direct"
 msgstr "பயன்முறை pr அல்லது direct ஆக இருக்க வேண்டும்"
 
-#: channel_lists_update.py:402
+#: channel_lists_update.py:403
 msgid ""
 "the receiver name must be 2 to 32 lower-case letters, digits or '-', "
 "starting with a letter or digit"
@@ -3457,26 +3502,26 @@ msgstr ""
 "ரிசீவரின் பெயர் 2 முதல் 32 சிற்றெழுத்துகள், எண்கள் அல்லது '-' ஆக "
 "இருந்து எழுத்து அல்லது எண்ணுடன் தொடங்க வேண்டும்"
 
-#: channel_lists_update.py:404
+#: channel_lists_update.py:405
 #, python-format
 msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
 msgstr "ரிசீவரின் நாடு தேர்ந்தெடுக்கப்படவில்லை: தேர்ந்தெடுக்கவும் (%(hint)s)"
 
-#: channel_lists_update.py:409
+#: channel_lists_update.py:410
 msgid "the dish must be a size such as 80cm or 1.2m"
 msgstr "டிஷ் 80cm அல்லது 1.2m போன்ற அளவாக இருக்க வேண்டும்"
 
-#: channel_lists_update.py:411
+#: channel_lists_update.py:412
 msgid "the size of a dish is not chosen: choose it in Contribute scans"
 msgstr ""
 "ஒரு டிஷின் அளவு தேர்வு செய்யப்படவில்லை: ஸ்கேன்களைப் பகிர் என்பதில் "
 "தேர்வு செய்க"
 
-#: channel_lists_update.py:415
+#: channel_lists_update.py:416
 msgid "the access token is missing"
 msgstr "அணுகல் டோக்கன் இல்லை"
 
-#: channel_lists_update.py:1603
+#: channel_lists_update.py:1604
 #, python-format
 msgid ""
 "the server did not accept the access token (401)%(more)s. Check the "
@@ -3485,7 +3530,7 @@ msgstr ""
 "சேவையகம் அணுகல் டோக்கனை ஏற்கவில்லை (401)%(more)s. அமைப்புகளில் "
 "டோக்கனைச் சரிபார்க்கவும்."
 
-#: channel_lists_update.py:1605
+#: channel_lists_update.py:1606
 #, python-format
 msgid ""
 "access denied (403)%(more)s: the token needs write access to %(repo)s "
@@ -3496,7 +3541,7 @@ msgstr ""
 "உரிமை தேவை (Contents (மற்றும் Pull requests) படிக்க, எழுத உள்ள "
 "fine-grained டோக்கன்)."
 
-#: channel_lists_update.py:1608
+#: channel_lists_update.py:1609
 #, python-format
 msgid ""
 "not found (404)%(more)s: check the owner and repository, and that the "
@@ -3505,7 +3550,7 @@ msgstr ""
 "கிடைக்கவில்லை (404)%(more)s: உரிமையாளர் மற்றும் களஞ்சியத்தையும், "
 "டோக்கன் %(repo)s ஐப் பார்க்க முடியுமா என்பதையும் சரிபார்க்கவும்."
 
-#: channel_lists_update.py:1610
+#: channel_lists_update.py:1611
 #, python-format
 msgid ""
 "conflict (409)%(more)s: the file or branch changed during the upload, "
@@ -3514,44 +3559,44 @@ msgstr ""
 "முரண்பாடு (409)%(more)s: பதிவேற்றத்தின்போது கோப்பு அல்லது கிளை "
 "மாறியது, மீண்டும் முயலவும்."
 
-#: channel_lists_update.py:1614
+#: channel_lists_update.py:1615
 #, python-format
 msgid "the server refused the request (422)%(more)s."
 msgstr "சேவையகம் கோரிக்கையை நிராகரித்தது (422)%(more)s."
 
-#: channel_lists_update.py:2819
+#: channel_lists_update.py:2820
 #, python-format
 msgid "could not reach %(host)s: %(error)s"
 msgstr "%(host)s ஐ அடைய முடியவில்லை: %(error)s"
 
-#: channel_lists_update.py:398
+#: channel_lists_update.py:399
 msgid "the branch is missing"
 msgstr "கிளை இல்லை"
 
-#: channel_lists_update.py:400
+#: channel_lists_update.py:401
 msgid "the branch name is not valid"
 msgstr "கிளையின் பெயர் செல்லாது"
 
-#: channel_lists_update.py:414
+#: channel_lists_update.py:415
 #, python-format
 msgid "the access token is missing (set token or put it in %(file)s)"
 msgstr ""
 "அணுகல் டோக்கன் இல்லை (டோக்கனை உள்ளிடவும் அல்லது %(file)s இல் "
 "வைக்கவும்)"
 
-#: channel_lists_update.py:1882
+#: channel_lists_update.py:1883
 msgid "could not read the user name of the token; set fork_owner"
 msgstr "டோக்கனின் பயனர் பெயரைப் படிக்க முடியவில்லை; fork_owner ஐ அமைக்கவும்"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "fine-grained token"
 msgstr "fine-grained டோக்கன்"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "token"
 msgstr "டோக்கன்"
 
-#: channel_lists_update.py:2045
+#: channel_lists_update.py:2046
 msgid ""
 "the token has no workflow permission: updating your fork "
 "automatically is not possible; when your fork is behind, the plugin "
@@ -3561,27 +3606,27 @@ msgstr ""
 "புதுப்பிக்க முடியாது; உங்கள் fork பின்தங்கும்போது, github.com இல் "
 "Sync fork ஐ ஒருமுறை அழுத்தச் சொருகி கேட்கும்"
 
-#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#: channel_lists_update.py:2078 channel_lists_update.py:2125
 #, python-format
 msgid "GitHub refused the sign-in: %(reason)s"
 msgstr "GitHub உள்நுழைவை நிராகரித்தது: %(reason)s"
 
-#: channel_lists_update.py:2081
+#: channel_lists_update.py:2082
 #, python-format
 msgid "GitHub did not start the sign-in (HTTP %(status)s)"
 msgstr "GitHub உள்நுழைவைத் தொடங்கவில்லை (HTTP %(status)s)"
 
-#: channel_lists_update.py:2125
+#: channel_lists_update.py:2126
 #, python-format
 msgid "unexpected answer from GitHub (HTTP %(status)s)"
 msgstr "GitHub இடமிருந்து எதிர்பாராத பதில் (HTTP %(status)s)"
 
-#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#: channel_lists_update.py:2232 channel_lists_update.py:2525
 #, python-format
 msgid "settings not complete: %(problem)s"
 msgstr "அமைப்புகள் முழுமையில்லை: %(problem)s"
 
-#: channel_lists_update.py:2034
+#: channel_lists_update.py:2035
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3594,7 +3639,7 @@ msgstr ""
 "அணைக்கப்பட்டுள்ளது: உங்கள் fork பின்தங்கும்போது, github.com இல் Sync "
 "fork ஐ ஒருமுறை அழுத்தச் சொருகி கேட்கும்"
 
-#: channel_lists_update.py:2039
+#: channel_lists_update.py:2040
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself (Update my fork automatically is off, so it does "
@@ -3604,7 +3649,7 @@ msgstr ""
 "புதுப்பிக்க முடியும் (என் fork ஐத் தானாகப் புதுப்பி "
 "அணைக்கப்பட்டுள்ளதால் அது செய்வதில்லை)"
 
-#: channel_lists_update.py:2042
+#: channel_lists_update.py:2043
 #, python-format
 msgid ""
 "Update my fork automatically is on, but the token has no workflow "
@@ -3619,7 +3664,7 @@ msgstr ""
 "அனுமதியைக் கொடுக்கவும் (%(hint)s), அல்லது அமைப்பை அணைத்து, "
 "கேட்கும்போது github.com இல் Sync fork ஐ அழுத்தவும்"
 
-#: channel_lists_update.py:2076
+#: channel_lists_update.py:2077
 msgid ""
 "the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
 "Device Flow\" in its settings)"
@@ -3627,7 +3672,7 @@ msgstr ""
 "GitHub OAuth செயலிக்கு device flow இயக்கப்படவில்லை (அதன் அமைப்புகளில் "
 "\"Enable Device Flow\" ஐத் தேர்வு செய்யவும்)"
 
-#: channel_lists_update.py:2080
+#: channel_lists_update.py:2081
 #, python-format
 msgid ""
 "GitHub did not start the sign-in (HTTP %(status)s) - check "
@@ -3636,40 +3681,40 @@ msgstr ""
 "GitHub உள்நுழைவைத் தொடங்கவில்லை (HTTP %(status)s) - github_client_id "
 "ஐச் சரிபார்க்கவும்"
 
-#: channel_lists_update.py:2098
+#: channel_lists_update.py:2099
 msgid "sign-in cancelled"
 msgstr "உள்நுழைவு ரத்து செய்யப்பட்டது"
 
-#: channel_lists_update.py:2100 channel_lists_update.py:2118
+#: channel_lists_update.py:2101 channel_lists_update.py:2119
 msgid "the code has expired; start the sign-in again"
 msgstr "குறியீடு காலாவதியானது; உள்நுழைவை மீண்டும் தொடங்கவும்"
 
-#: channel_lists_update.py:2120
+#: channel_lists_update.py:2121
 msgid "the sign-in was denied on GitHub"
 msgstr "GitHub இல் உள்நுழைவு மறுக்கப்பட்டது"
 
-#: channel_lists_update.py:2122
+#: channel_lists_update.py:2123
 msgid "the device flow is not enabled for the GitHub OAuth App"
 msgstr "GitHub OAuth செயலிக்கு device flow இயக்கப்படவில்லை"
 
-#: channel_lists_update.py:2234
+#: channel_lists_update.py:2235
 #, python-format
 msgid "token accepted (user %(user)s, written as contributor)"
 msgstr ""
 "டோக்கன் ஏற்கப்பட்டது (பயனர் %(user)s, பங்களிப்பாளராகக் "
 "குறிக்கப்படுவார்)"
 
-#: channel_lists_update.py:2244
+#: channel_lists_update.py:2245
 #, python-format
 msgid "upstream %(repo)s found (default branch %(branch)s)"
 msgstr "upstream %(repo)s கண்டறியப்பட்டது (இயல்புக் கிளை %(branch)s)"
 
-#: channel_lists_update.py:2245
+#: channel_lists_update.py:2246
 #, python-format
 msgid "upstream %(repo)s found (default branch unknown)"
 msgstr "upstream %(repo)s கண்டறியப்பட்டது (இயல்புக் கிளை தெரியாது)"
 
-#: channel_lists_update.py:2032
+#: channel_lists_update.py:2033
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3681,7 +3726,7 @@ msgstr ""
 "உள்ளது: சொருகி முயலும், GitHub மறுத்தால் github.com இல் Sync fork "
 "கேட்கும்"
 
-#: channel_lists_update.py:2038
+#: channel_lists_update.py:2039
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself"
@@ -3689,7 +3734,7 @@ msgstr ""
 "டோக்கனுக்கு workflow அனுமதி உள்ளது: சொருகி உங்கள் fork ஐத் தானே "
 "புதுப்பிக்க முடியும்"
 
-#: channel_lists_update.py:2268
+#: channel_lists_update.py:2269
 #, python-format
 msgid ""
 "uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
@@ -3698,12 +3743,12 @@ msgstr ""
 "பதிவேற்றங்கள் fork இன் %(branch)s க்குச் செல்கின்றன, %(repo)s "
 "%(base)s க்கு pull request உடன்"
 
-#: channel_lists_update.py:2257
+#: channel_lists_update.py:2258
 #, python-format
 msgid "no fork %(fork)s yet; the first upload creates it"
 msgstr "இன்னும் fork %(fork)s இல்லை; முதல் பதிவேற்றம் அதை உருவாக்கும்"
 
-#: channel_lists_update.py:2272
+#: channel_lists_update.py:2273
 msgid ""
 "fine-grained token: GitHub does not let it open the pull request in "
 "the upstream repository; after the first upload the result gives the "
@@ -3714,20 +3759,20 @@ msgstr ""
 "ஒருமுறை திறக்க இணைப்பை முடிவு தரும், பின்வரும் பதிவேற்றங்கள் அதைப் "
 "புதுப்பிக்கும்"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access"
 msgstr "எழுதும் உரிமை"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access could not be checked; the first upload will tell"
 msgstr "எழுதும் உரிமையைச் சரிபார்க்க முடியவில்லை; முதல் பதிவேற்றம் காட்டும்"
 
-#: channel_lists_update.py:2280
+#: channel_lists_update.py:2281
 #, python-format
 msgid "branch %(branch)s exists"
 msgstr "கிளை %(branch)s உள்ளது"
 
-#: channel_lists_update.py:2281
+#: channel_lists_update.py:2282
 #, python-format
 msgid ""
 "branch %(branch)s does not exist yet; the first upload creates it "
@@ -3736,29 +3781,29 @@ msgstr ""
 "கிளை %(branch)s இன்னும் இல்லை; முதல் பதிவேற்றம் அதை %(base)s "
 "இலிருந்து உருவாக்கும்"
 
-#: channel_lists_update.py:2236
+#: channel_lists_update.py:2237
 #, python-format
 msgid "%(error)s (the user of the token is needed as contributor)"
 msgstr "%(error)s (டோக்கனின் பயனர் பங்களிப்பாளராகத் தேவை)"
 
-#: channel_lists_update.py:2251
+#: channel_lists_update.py:2252
 #, python-format
 msgid "the token belongs to the owner of %(repo)s: use mode direct"
 msgstr ""
 "டோக்கன் %(repo)s இன் உரிமையாளருக்குச் சொந்தம்: direct பயன்முறையைப் "
 "பயன்படுத்தவும்"
 
-#: channel_lists_update.py:2254
+#: channel_lists_update.py:2255
 #, python-format
 msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
 msgstr "fork %(fork)s இல்லை (அல்லது டோக்கனுக்கு அதன் அணுகல் இல்லை): %(advice)s"
 
-#: channel_lists_update.py:2264
+#: channel_lists_update.py:2265
 #, python-format
 msgid "fork %(fork)s found"
 msgstr "fork %(fork)s கண்டறியப்பட்டது"
 
-#: channel_lists_update.py:2277
+#: channel_lists_update.py:2278
 #, python-format
 msgid ""
 "the token can read %(repo)s but not write to it (mode direct is for "
@@ -3767,26 +3812,26 @@ msgstr ""
 "டோக்கன் %(repo)s ஐப் படிக்கலாம் ஆனால் எழுத முடியாது (direct பயன்முறை "
 "பராமரிப்பாளருக்கு; pr பயன்முறையைப் பயன்படுத்தவும்)"
 
-#: channel_lists_update.py:2259
+#: channel_lists_update.py:2260
 #, python-format
 msgid "%(fork)s exists but is not a fork of %(repo)s"
 msgstr "%(fork)s உள்ளது, ஆனால் அது %(repo)s இன் fork அல்ல"
 
-#: channel_lists_update.py:2266
+#: channel_lists_update.py:2267
 #, python-format
 msgid "branch %(branch)s exists in the fork"
 msgstr "கிளை %(branch)s fork இல் உள்ளது"
 
-#: channel_lists_update.py:2267
+#: channel_lists_update.py:2268
 #, python-format
 msgid "branch %(branch)s does not exist yet in the fork"
 msgstr "கிளை %(branch)s இன்னும் fork இல் இல்லை"
 
-#: channel_lists_update.py:2282
+#: channel_lists_update.py:2283
 msgid "the default branch"
 msgstr "இயல்புக் கிளை"
 
-#: channel_lists_update.py:2261
+#: channel_lists_update.py:2262
 #, python-format
 msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "

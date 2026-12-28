@@ -1,8 +1,9 @@
 # FAQ
 
 **Does the plugin change my channel list?**
-No. It only updates the lists that the channel search uses. Your channels and favourites stay as they are. Run a channel
-search after an update to find new transponders.
+No, unless you ask for it. It only updates the lists that the channel search uses. Your channels and favourites stay as
+they are. Run a channel search after an update to find new channels, or let the plugin [add new
+channels](new-channels.md). That is off by default, and it only adds.
 
 **Is the satellites.xml of my image lost?**
 No. It is never changed. See [Going back](going-back.md).

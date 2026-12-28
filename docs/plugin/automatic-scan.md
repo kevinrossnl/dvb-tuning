@@ -115,6 +115,8 @@ package does this too.
 The plugin does not know which demux enigma2 uses during this scan. It opens the same two filters on every demux and only
 listens.
 
+The search for [new channels after an update](new-channels.md) uses the same backup and restore.
+
 ### Restore by hand
 
 Only when the plugin can not do it. The log names the problem.

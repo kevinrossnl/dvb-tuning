@@ -9,11 +9,11 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 "
 "&& (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
-#: plugin.py:4547
+#: plugin.py:4783
 msgid "Contribute scans - step 2 of 2: link to GitHub"
 msgstr "Dalintis paieškomis – 2 žingsnis iš 2: susieti su GitHub"
 
-#: plugin.py:4548
+#: plugin.py:4784
 #, python-format
 msgid ""
 "1. Scan the code with your phone, or go to %(url)s\n"
@@ -26,7 +26,7 @@ msgstr ""
 "įveskite kodą viršuje.\n"
 "3. Paspauskite Authorize."
 
-#: plugin.py:4550
+#: plugin.py:4786
 msgid ""
 "Why? Your scans go into the project as a proposal under your name. "
 "For that the receiver must be able to make a copy (fork) and a "
@@ -35,7 +35,7 @@ msgstr ""
 "Kodėl? Jūsų paieškos patenka į projektą kaip pasiūlymas jūsų vardu. "
 "Tam imtuvas turi galėti už jus sukurti kopiją (fork) ir pasiūlymą."
 
-#: plugin.py:4552
+#: plugin.py:4788
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories. You can always revoke it: github.com > Settings > "
@@ -45,7 +45,7 @@ msgstr ""
 "jūsų viešų saugyklų. Visada galite jį atšaukti: github.com > Settings "
 "> Applications."
 
-#: plugin.py:4554
+#: plugin.py:4790
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories, also to their workflow files (to keep your fork up to "
@@ -56,7 +56,7 @@ msgstr ""
 "atnaujintas). Bet kada galite tai atšaukti: github.com > Settings > "
 "Applications."
 
-#: plugin.py:4577
+#: plugin.py:4813
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -68,23 +68,23 @@ msgstr ""
 "(%(new)d vietoj %(old)d siųstuvų). Tai gali būti klaida projekto "
 "sąraše. Vis tiek įdiegti? Visada galite grįžti atgal su '%(restore)s'."
 
-#: plugin.py:1496
+#: plugin.py:1670 plugin.py:4272
 msgid "The scheduled job is running; try again later."
 msgstr "Vykdoma suplanuota užduotis; bandykite vėliau."
 
-#: plugin.py:1498
+#: plugin.py:1672 plugin.py:4274
 msgid "A recording is running; try again when it has finished."
 msgstr "Vyksta įrašymas; bandykite, kai jis baigsis."
 
-#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+#: layout.py:919 layout.py:933 layout.py:975 plugin.py:3040 plugin.py:4863
 msgid "Close"
 msgstr "Uždaryti"
 
-#: layout.py:526 plugin.py:2873
+#: layout.py:532 plugin.py:3088
 msgid "Set up from your phone"
 msgstr "Nustatyti telefonu"
 
-#: plugin.py:2879
+#: plugin.py:3094
 #, python-format
 msgid ""
 "Scan the code with your phone (on the same network as the receiver) "
@@ -103,25 +103,25 @@ msgstr ""
 "Ten užpildykite nustatymus ir paspauskite Išsaugoti. Nuoroda veikia, "
 "kol šis ekranas atidarytas, ne ilgiau kaip 10 minučių."
 
-#: plugin.py:2881 webconfig.py:98
+#: plugin.py:3096 webconfig.py:98
 msgid "The link works for one phone and one save."
 msgstr "Nuoroda veikia vienam telefonui ir vienam išsaugojimui."
 
-#: plugin.py:4014 plugin.py:4023
+#: plugin.py:4233 plugin.py:4242
 msgid "Downloading satellites.xml ..."
 msgstr "Atsisiunčiamas satellites.xml ..."
 
-#: plugin.py:4050
+#: plugin.py:4286
 msgid "Put the previous satellites.xml back?"
 msgstr "Grąžinti ankstesnį satellites.xml?"
 
-#: plugin.py:4090
+#: plugin.py:4326
 msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2 nuskaito satellites.xml paleidžiant GUI. Paleisti GUI iš "
 "naujo dabar?"
 
-#: plugin.py:4098
+#: plugin.py:4334
 msgid ""
 "Remove the access token from this receiver? Uploads stop until you "
 "enter a new one. Revoke it on GitHub too if it may have leaked."
@@ -129,19 +129,19 @@ msgstr ""
 "Pašalinti prieigos raktą iš šio imtuvo? Įkėlimai sustos, kol įvesite "
 "naują. Atšaukite jį ir GitHub, jei jis galėjo nutekėti."
 
-#: plugin.py:4113 webconfig.py:1585
+#: plugin.py:4349 webconfig.py:1604
 msgid "The token was removed."
 msgstr "Raktas pašalintas."
 
-#: plugin.py:4198
+#: plugin.py:4434
 msgid "Testing the connection ..."
 msgstr "Tikrinamas ryšys ..."
 
-#: plugin.py:4232
+#: plugin.py:4468
 msgid "Uploading ..."
 msgstr "Įkeliama ..."
 
-#: plugin.py:4337
+#: plugin.py:4573
 msgid ""
 "Run a full scan of the chosen satellites now? The live service is "
 "stopped. The channel list is backed up first and restored when the "
@@ -151,7 +151,7 @@ msgstr ""
 "sustabdomas. Kanalų sąrašas pirma išsaugomas ir po paieškos "
 "atkuriamas; tai gali užtrukti daug minučių."
 
-#: plugin.py:4340
+#: plugin.py:4576
 msgid ""
 "Check the transponders of the chosen satellites now? The live service "
 "is stopped during the check; the channel list is not changed."
@@ -159,19 +159,19 @@ msgstr ""
 "Patikrinti pasirinktų palydovų transponderius dabar? Dabartinis "
 "kanalas tikrinimo metu sustabdomas; kanalų sąrašas nesikeičia."
 
-#: plugin.py:4436
+#: plugin.py:4672
 msgid "Link to GitHub"
 msgstr "Susieti su GitHub"
 
-#: plugin.py:4458
+#: plugin.py:4694
 msgid "Token on the TV"
 msgstr "Raktas per TV"
 
-#: plugin.py:4286 plugin.py:4459
+#: plugin.py:4522 plugin.py:4695
 msgid "Token via phone"
 msgstr "Raktas telefonu"
 
-#: plugin.py:4569
+#: plugin.py:4805
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now (%(new)d "
@@ -183,7 +183,7 @@ msgstr ""
 "vietoj %(old)d siųstuvų). Tai gali būti klaida projekto sąraše. Vis "
 "tiek įdiegti? Visada galite grįžti atgal su '%(restore)s'."
 
-#: plugin.py:4574
+#: plugin.py:4810
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -196,7 +196,7 @@ msgstr ""
 "projekto sąraše. Vis tiek įdiegti? Visada galite grįžti atgal su "
 "'%(restore)s'."
 
-#: plugin.py:4606
+#: plugin.py:4842
 #, python-format
 msgid ""
 "Upload the channel list of the box (%(count)d transponders on "
@@ -209,32 +209,32 @@ msgstr ""
 "\n"
 "Jis taps viešas pull request į %(repo)s."
 
-#: layout.py:479 plugin.py:4621 webconfig.py:1146
+#: layout.py:483 plugin.py:4857 webconfig.py:1162
 msgid "What's new"
 msgstr "Naujienos"
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "yes"
 msgstr "taip"
 
-#: plugin.py:5079
+#: plugin.py:5315
 msgid "Running the self-test ..."
 msgstr "Vykdoma savitikra ..."
 
-#: plugin.py:5163
+#: plugin.py:5399
 #, python-format
 msgid "Plugin version: %(version)s"
 msgstr "Papildinio versija: %(version)s"
 
-#: plugin.py:5164
+#: plugin.py:5400
 msgid "Details"
 msgstr "Išsamiau"
 
-#: plugin.py:5176
+#: plugin.py:5412
 msgid "Report a problem"
 msgstr "Pranešti apie problemą"
 
-#: plugin.py:5181
+#: plugin.py:5417
 msgid ""
 "Scan the code with your phone. The page shows the report with a "
 "button to open a GitHub issue with it (a GitHub account is needed) "
@@ -245,7 +245,7 @@ msgstr ""
 "atidaryti GitHub problemą su ja (reikia GitHub paskyros) ir mygtuku "
 "ją nukopijuoti. Ataskaitoje nėra rakto, IP adresų ar serijos numerių."
 
-#: plugin.py:5186
+#: plugin.py:5422
 msgid ""
 "Scan the code to open a new issue on GitHub with a short summary "
 "filled in (a GitHub account is needed). Paste the full report from "
@@ -259,57 +259,57 @@ msgstr ""
 "problemą). Joje nėra rakto, IP adresų, kompiuterių vardų ar serijos "
 "numerių."
 
-#: plugin.py:1501
+#: plugin.py:1675
 #, python-format
 msgid "Not started: %(reason)s."
 msgstr "Nepaleista: %(reason)s."
 
-#: plugin.py:2883
+#: plugin.py:3098
 msgid "OpenWebif asks for the user name and password of the receiver."
 msgstr "OpenWebif prašo imtuvo naudotojo vardo ir slaptažodžio."
 
-#: plugin.py:2898
+#: plugin.py:3113
 #, python-format
 msgid "Settings saved from the phone (%(time)s)."
 msgstr "Nustatymai išsaugoti iš telefono (%(time)s)."
 
-#: plugin.py:3789
+#: plugin.py:4006
 msgid "Not linked: contributing stays off."
 msgstr "Nesusieta: dalijimasis lieka išjungtas."
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Link again"
 msgstr "Susieti iš naujo"
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Remove the link of this receiver"
 msgstr "Pašalinti šio imtuvo susiejimą"
 
-#: layout.py:481 plugin.py:3903
+#: layout.py:485 plugin.py:4122
 msgid "Restore"
 msgstr "Atkurti"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Yes"
 msgstr "Taip"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "No"
 msgstr "Ne"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Back"
 msgstr "Atgal"
 
-#: plugin.py:3920 plugin.py:3923
+#: plugin.py:4139 plugin.py:4142
 msgid "Save the changes?"
 msgstr "Įrašyti pakeitimus?"
 
-#: plugin.py:3995
+#: plugin.py:4214
 msgid "Settings saved from the phone (taken over)."
 msgstr "Nustatymai išsaugoti iš telefono (perimti)."
 
-#: plugin.py:4052
+#: plugin.py:4288
 msgid ""
 "Remove the project's satellites.xml, so the one that came with the "
 "box is used again?"
@@ -317,19 +317,19 @@ msgstr ""
 "Pašalinti projekto satellites.xml, kad vėl būtų naudojamas imtuvo "
 "failas?"
 
-#: plugin.py:4069
+#: plugin.py:4305
 #, python-format
 msgid "Put the previous %(file)s back?"
 msgstr "Grąžinti ankstesnį %(file)s?"
 
-#: plugin.py:4092
+#: plugin.py:4328
 #, python-format
 msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2 nuskaito %(files)s, kai paleidžiama GUI. Paleisti GUI iš "
 "naujo dabar?"
 
-#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+#: plugin.py:4358 plugin.py:4517 plugin.py:4762
 msgid ""
 "The settings page needs OpenWebif, which is not installed or not "
 "running on this receiver."
@@ -337,7 +337,7 @@ msgstr ""
 "Nustatymų puslapiui reikia OpenWebif, kuris šiame imtuve neįdiegtas "
 "arba neveikia."
 
-#: plugin.py:4566
+#: plugin.py:4802
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now "
@@ -349,18 +349,18 @@ msgstr ""
 "%(missing)d iš %(total)d tinklų). Tai gali būti klaida projekto "
 "sąraše. Vis tiek įdiegti? Visada galite grįžti atgal su '%(restore)s'."
 
-#: plugin.py:4599
+#: plugin.py:4835
 #, python-format
 msgid "Channels: %(services)d"
 msgstr "Kanalai: %(services)d"
 
-#: plugin.py:4601
+#: plugin.py:4837
 msgid "Also cable or terrestrial data: it shows roughly where you live."
 msgstr ""
 "Taip pat kabelinės ar antžeminės TV duomenys: jie apytiksliai rodo, "
 "kur gyvenate."
 
-#: plugin.py:4604
+#: plugin.py:4840
 #, python-format
 msgid ""
 "Upload the last scan (%(when)s: %(count)d transponders on "
@@ -373,62 +373,62 @@ msgstr ""
 "\n"
 "Ji taps vieša pull request į %(repo)s."
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "no"
 msgstr "ne"
 
-#: changes.py:116 plugin.py:4786 selftest.py:173
+#: changes.py:116 plugin.py:5022 selftest.py:173
 msgid "unknown"
 msgstr "nežinoma"
 
-#: plugin.py:5102
+#: plugin.py:5338
 msgid "No satellites configured for the tuners."
 msgstr "Imtuvams nenustatyta palydovų."
 
-#: plugin.py:5105
+#: plugin.py:5341
 msgid "Tune test: which position?"
 msgstr "Derinimo testas: kuri pozicija?"
 
-#: plugin.py:5112
+#: plugin.py:5348
 #, python-format
 msgid "Tuning %(position)s ..."
 msgstr "Derinama %(position)s ..."
 
-#: plugin.py:5142
+#: plugin.py:5378
 #, python-format
 msgid "Everything OK (%(count)d checks)"
 msgstr "Viskas gerai (%(count)d patikros)"
 
-#: plugin.py:5158
+#: plugin.py:5394
 #, python-format
 msgid "Box: %(model)s"
 msgstr "Dėžutė: %(model)s"
 
-#: plugin.py:5160
+#: plugin.py:5396
 #, python-format
 msgid "Image: %(image)s"
 msgstr "Atvaizdas: %(image)s"
 
-#: plugin.py:5162
+#: plugin.py:5398
 #, python-format
 msgid "Tuners: %(tuners)s"
 msgstr "Imtuvai: %(tuners)s"
 
-#: plugin.py:2656
+#: plugin.py:2871
 msgid "Apply these changes made on the web page of Channel Lists Update?"
 msgstr "Taikyti šiuos Channel Lists Update tinklalapyje atliktus pakeitimus?"
 
-#: plugin.py:2905
+#: plugin.py:3120
 #, python-format
 msgid "Waiting for the phone ... (%(time)s left)"
 msgstr "Laukiama telefono ... (liko %(time)s)"
 
-#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#: plugin.py:4166 plugin.py:4171 webconfig.py:1557 webconfig.py:1591 webconfig.py:1623 webconfig.py:1632 webconfig.py:1654 webconfig.py:1660
 #, python-format
 msgid "Not saved: %(reason)s"
 msgstr "Neišsaugota: %(reason)s"
 
-#: plugin.py:3955
+#: plugin.py:4174
 msgid ""
 "The settings were changed on the phone page meanwhile. Save the "
 "values of this screen anyway?"
@@ -436,7 +436,7 @@ msgstr ""
 "Nustatymai tuo metu buvo pakeisti telefono puslapyje. Vis tiek "
 "įrašyti šio ekrano reikšmes?"
 
-#: plugin.py:3998
+#: plugin.py:4217
 msgid ""
 "The settings were changed on the phone page meanwhile. GREEN asks "
 "before it overwrites them."
@@ -444,14 +444,14 @@ msgstr ""
 "Nustatymai tuo metu buvo pakeisti telefono puslapyje. ŽALIAS paklaus "
 "prieš juos perrašant."
 
-#: plugin.py:4070
+#: plugin.py:4306
 #, python-format
 msgid ""
 "Remove the project's %(file)s, so the one that came with the box is "
 "used again?"
 msgstr "Pašalinti projekto %(file)s, kad vėl būtų naudojamas imtuvo failas?"
 
-#: plugin.py:4181
+#: plugin.py:4417
 msgid ""
 "This image can not scan; uploading the box's lamedb5 and updating "
 "satellites.xml still work."
@@ -459,51 +459,51 @@ msgstr ""
 "Šis atvaizdas negali ieškoti; lamedb5 įkėlimas ir satellites.xml "
 "atnaujinimas vis tiek veikia."
 
-#: plugin.py:4185
+#: plugin.py:4421
 msgid "No scheduled scan"
 msgstr "Nėra suplanuotos paieškos"
 
-#: plugin.py:4492
+#: plugin.py:4728
 #, python-format
 msgid "Waiting for GitHub ... (%(time)s left)"
 msgstr "Laukiama GitHub ... (liko %(time)s)"
 
-#: plugin.py:4494 webconfig.py:1283
+#: plugin.py:4730 webconfig.py:1302
 msgid "Asking GitHub for a code ..."
 msgstr "Prašoma kodo iš GitHub ..."
 
-#: plugin.py:4751 selftest.py:499
+#: plugin.py:4987 selftest.py:512
 msgid "no tuners found"
 msgstr "imtuvų nerasta"
 
-#: plugin.py:4960
+#: plugin.py:5196
 #, python-format
 msgid "no transponders in satellites.xml for %(position)s"
 msgstr "satellites.xml nėra transponderių pozicijai %(position)s"
 
-#: plugin.py:5190
+#: plugin.py:5426
 msgid "The self-test after the update found a problem."
 msgstr "Savitikra po atnaujinimo rado problemą."
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "pull request from my fork"
 msgstr "pull request iš mano šakos"
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "direct (repository maintainer only)"
 msgstr "direct (tik saugyklos prižiūrėtojas)"
 
-#: plugin.py:4185
+#: plugin.py:4421
 #, python-format
 msgid "Next scheduled scan: %(when)s"
 msgstr "Kita suplanuota paieška: %(when)s"
 
-#: plugin.py:4480
+#: plugin.py:4716
 #, python-format
 msgid "Sign in with GitHub: %(reason)s"
 msgstr "Prisijungimas per GitHub: %(reason)s"
 
-#: plugin.py:5054
+#: plugin.py:5290
 #, python-format
 msgid ""
 "The tune test (YELLOW) tunes up to %(count)d transponders of a "
@@ -512,38 +512,38 @@ msgstr ""
 "Derinimo testas (GELTONAS) suderina iki %(count)d vienos pozicijos "
 "transponderių, tik laisvame imtuve."
 
-#: plugin.py:127 plugin.py:4511
+#: plugin.py:127 plugin.py:4747
 #, python-format
 msgid "Error: %(reason)s"
 msgstr "Klaida: %(reason)s"
 
-#: plugin.py:4499
+#: plugin.py:4735
 #, python-format
 msgid "Signed in: %(user)s"
 msgstr "Prisijungta: %(user)s"
 
-#: plugin.py:4507 webconfig.py:1570
+#: plugin.py:4743 webconfig.py:1589
 msgid "Sign-in cancelled."
 msgstr "Prisijungimas atšauktas."
 
-#: plugin.py:4759
+#: plugin.py:4995
 msgid "positioner"
 msgstr "motoras"
 
-#: plugin.py:4778
+#: plugin.py:5014
 #, python-format
 msgid "a tuner could not be read: %(error)s"
 msgstr "nepavyko nuskaityti imtuvo: %(error)s"
 
-#: layout.py:368 plugin.py:5118
+#: layout.py:370 plugin.py:5354
 msgid "OK: "
 msgstr "OK: "
 
-#: plugin.py:5118
+#: plugin.py:5354
 msgid "FAILED: "
 msgstr "NEPAVYKO: "
 
-#: plugin.py:5094
+#: plugin.py:5330
 #, python-format
 msgid "Self-test failed: %(reason)s"
 msgstr "Savitikra nepavyko: %(reason)s"
@@ -666,11 +666,11 @@ msgid ""
 "GitHub."
 msgstr "Šie tekstai yra mašininis vertimas; patobulinimai laukiami GitHub."
 
-#: layout.py:287
+#: layout.py:289
 msgid "Access token set"
 msgstr "Prieigos raktas nustatytas"
 
-#: layout.py:289
+#: layout.py:291
 msgid ""
 "Not linked to GitHub yet: sign in with GitHub, or paste an access "
 "token."
@@ -678,11 +678,11 @@ msgstr ""
 "Dar nesusieta su GitHub: prisijunkite per GitHub arba įklijuokite "
 "prieigos raktą."
 
-#: layout.py:290
+#: layout.py:292
 msgid "Sign in with GitHub via code/QR"
 msgstr "Prisijungti per GitHub kodu/QR"
 
-#: layout.py:291
+#: layout.py:293
 msgid ""
 "Only for public repositories: GitHub gives the sign-in write access "
 "to your public repositories."
@@ -690,11 +690,11 @@ msgstr ""
 "Tik viešoms saugykloms: GitHub suteikia prisijungimui rašymo teisę į "
 "jūsų viešas saugyklas."
 
-#: layout.py:292
+#: layout.py:294
 msgid "Or paste an access token"
 msgstr "Arba įklijuokite prieigos raktą"
 
-#: layout.py:293
+#: layout.py:295
 msgid ""
 "Classic token: scope public_repo (repo for a private repository), "
 "plus workflow to update your fork automatically. Or a fine-grained "
@@ -705,11 +705,11 @@ msgstr ""
 "fine-grained raktas tik jūsų fork: Contents ir Pull requests "
 "skaitymas ir rašymas."
 
-#: layout.py:296
+#: layout.py:298
 msgid "Contributions go as a pull request from your fork."
 msgstr "Indėliai siunčiami kaip pull request iš jūsų forko."
 
-#: layout.py:297
+#: layout.py:299
 msgid ""
 "Filled in automatically after linking; only needed when your fork is "
 "under another account."
@@ -717,7 +717,7 @@ msgstr ""
 "Užpildoma automatiškai susiejus; reikia tik jei jūsų forkas yra "
 "kitoje paskyroje."
 
-#: layout.py:298
+#: layout.py:300
 msgid ""
 "The branch of the community repository that receives your pull "
 "requests; leave it as it is."
@@ -725,27 +725,27 @@ msgstr ""
 "Bendruomenės saugyklos šaka, gaunanti jūsų pull request; palikite "
 "taip."
 
-#: layout.py:299
+#: layout.py:301
 msgid ""
 "The branch that is written to directly; only for repository "
 "maintainers."
 msgstr "Šaka, į kurią rašoma tiesiogiai; tik saugyklos prižiūrėtojams."
 
-#: layout.py:300
+#: layout.py:302
 #, python-format
 msgid "Linked as %(login)s via sign-in"
 msgstr "Susieta kaip %(login)s per prisijungimą"
 
-#: layout.py:301
+#: layout.py:303
 #, python-format
 msgid "Linked as %(login)s via access token"
 msgstr "Susieta kaip %(login)s per prieigos raktą"
 
-#: layout.py:302
+#: layout.py:304
 msgid "Linked via sign-in"
 msgstr "Susieta per prisijungimą"
 
-#: layout.py:545
+#: layout.py:551
 #, python-format
 msgid ""
 "%(when)s\n"
@@ -762,7 +762,7 @@ msgstr ""
 "dydžiai, priimti transponderiai ir jų signalas.\n"
 "Niekada: ką žiūrite, įrašai, mėgstamieji, jūsų IP adresas."
 
-#: layout.py:549
+#: layout.py:555
 msgid ""
 "Also public: the number of your GitHub account and the name of the "
 "tuner."
@@ -770,11 +770,11 @@ msgstr ""
 "Taip pat vieša: jūsų GitHub paskyros numeris ir imtuvo (tunerio) "
 "pavadinimas."
 
-#: layout.py:551
+#: layout.py:557
 msgid "Also public: what the providers broadcast about these transponders."
 msgstr "Taip pat vieša: ką tiekėjai transliuoja apie šiuos transponderius."
 
-#: layout.py:554
+#: layout.py:560
 msgid ""
 "It also tries frequencies that providers announce and that are not in "
 "the list yet."
@@ -782,7 +782,7 @@ msgstr ""
 "Taip pat išbando dažnius, kuriuos skelbia tiekėjai ir kurių sąraše "
 "dar nėra."
 
-#: layout.py:556
+#: layout.py:562
 msgid ""
 "also tries frequencies that providers announce and that are not in "
 "the list yet"
@@ -790,19 +790,19 @@ msgstr ""
 "taip pat išbando dažnius, kuriuos skelbia tiekėjai ir kurių sąraše "
 "dar nėra"
 
-#: layout.py:624
+#: layout.py:630
 msgid "For developers: only change this if you know what you are doing"
 msgstr "Kūrėjams: keiskite tik jei žinote, ką darote"
 
-#: layout.py:648
+#: layout.py:654
 msgid "Send the channels too"
 msgstr "Siųsti ir kanalus"
 
-#: layout.py:652
+#: layout.py:658
 msgid "Update my fork automatically"
 msgstr "Automatiškai atnaujinti mano fork"
 
-#: layout.py:654
+#: layout.py:660
 msgid ""
 "On: the plugin keeps your fork up to date itself (with the permission "
 "\"workflow\" that linking asks for). Off: when your fork is behind, the "
@@ -812,7 +812,7 @@ msgstr ""
 "prašoma susiejant). Išj.: kai fork atsilieka, įskiepis vieną kartą "
 "paprašys github.com paspausti Sync fork."
 
-#: layout.py:656
+#: layout.py:662
 msgid ""
 "Update my fork automatically is on. For it GitHub must give this "
 "receiver the permission \"workflow\": link again now?"
@@ -820,7 +820,7 @@ msgstr ""
 "„Automatiškai atnaujinti mano fork“ įjungta. Tam GitHub turi suteikti "
 "šiam imtuvui leidimą \"workflow\": susieti iš naujo dabar?"
 
-#: layout.py:658
+#: layout.py:664
 msgid ""
 "sign in with GitHub again (or give your token the permission "
 "\"workflow\"), so that the plugin may update your fork"
@@ -828,7 +828,7 @@ msgstr ""
 "vėl prisijunkite per GitHub (arba suteikite prieigos raktui leidimą "
 "\"workflow\"), kad papildinys galėtų atnaujinti jūsų fork"
 
-#: layout.py:661
+#: layout.py:667
 msgid ""
 "Not sent: your fork is behind. The project changed something in its "
 "automatic checks. Your copy (fork) on GitHub must therefore be "
@@ -838,19 +838,19 @@ msgstr ""
 "automatiniuose patikrinimuose. Todėl jūsų kopiją (fork) GitHub reikia "
 "vieną kartą atnaujinti. Imtuvas dabar negali to padaryti pats."
 
-#: layout.py:663
+#: layout.py:669
 msgid "Do it myself"
 msgstr "Padarysiu pats"
 
-#: layout.py:664
+#: layout.py:670
 msgid "Automatically from now on"
 msgstr "Nuo šiol automatiškai"
 
-#: layout.py:665
+#: layout.py:671
 msgid "Later"
 msgstr "Vėliau"
 
-#: layout.py:666
+#: layout.py:672
 #, python-format
 msgid ""
 "Open your fork on GitHub (scan the code):\n"
@@ -863,11 +863,11 @@ msgstr ""
 "Ten paspauskite \"Sync fork\".\n"
 "Tada paspauskite OK: Bandyti dar kartą."
 
-#: layout.py:667
+#: layout.py:673
 msgid "Try again"
 msgstr "Bandyti dar kartą"
 
-#: layout.py:668
+#: layout.py:674
 msgid ""
 "Your access token may not update your fork: it lacks the permission "
 "\"workflow\" (classic token: tick workflow; fine-grained token: "
@@ -879,19 +879,19 @@ msgstr ""
 "raktas: Workflows, skaitymas ir rašymas). Sukurkite github.com raktą "
 "su juo ir nusiųskite telefonu."
 
-#: layout.py:670
+#: layout.py:676
 msgid "your fork on GitHub is behind; press \"Sync fork\" there"
 msgstr "jūsų fork GitHub atsilieka; ten paspauskite \"Sync fork\""
 
-#: layout.py:671
+#: layout.py:677
 msgid "Open your fork on GitHub"
 msgstr "Atidaryti savo fork GitHub"
 
-#: layout.py:672
+#: layout.py:678
 msgid "New access token (with the permission \"workflow\")"
 msgstr "Naujas prieigos raktas (su leidimu \"workflow\")"
 
-#: layout.py:673
+#: layout.py:679
 msgid ""
 "Press \"Sync fork\" there. The receiver sends the scan again at the "
 "next scheduled scan, or at once with Send now on the TV. To have this "
@@ -903,11 +903,11 @@ msgstr ""
 "televizoriuje. Kad tai vyktų automatiškai: skiltyje Išplėstiniai "
 "įjunkite \"Automatiškai atnaujinti mano fork\" ir susiekite iš naujo."
 
-#: layout.py:696
+#: layout.py:702
 msgid "Cable and terrestrial (opt-in)"
 msgstr "Kabelinė ir antžeminė (pasirinktinai)"
 
-#: layout.py:700
+#: layout.py:706
 msgid ""
 "Off by default. Provider and region show roughly where you live and "
 "become public; no town is sent."
@@ -915,7 +915,7 @@ msgstr ""
 "Pagal nutylėjimą išjungta. Tiekėjas ir regionas apytiksliai rodo, kur "
 "gyvenate, ir tampa vieši; gyvenvietė nesiunčiama."
 
-#: layout.py:701
+#: layout.py:707
 msgid ""
 "empty = the most common provider of the channels; region level at "
 "most, no town"
@@ -923,7 +923,7 @@ msgstr ""
 "tuščia = dažniausias kanalų tiekėjas; ne smulkiau nei regionas, be "
 "gyvenvietės"
 
-#: layout.py:702
+#: layout.py:708
 msgid ""
 "Also send the channels (names and IDs) of the uploaded transponders; "
 "nothing of the box itself."
@@ -931,7 +931,7 @@ msgstr ""
 "Siųsti ir įkeltų transponderių kanalus (pavadinimus ir ID); nieko "
 "apie patį imtuvą."
 
-#: layout.py:704
+#: layout.py:710
 msgid ""
 "Nothing of cable or terrestrial is sent with this scan type: the full "
 "scan only scans satellites."
@@ -939,37 +939,37 @@ msgstr ""
 "Su šia paieška nieko iš kabelio ar antenos nesiunčiama: išsami "
 "paieška ieško tik palydovų."
 
-#: layout.py:706
+#: layout.py:712
 msgid "I understand this and want to share it"
 msgstr "Suprantu tai ir noriu bendrinti"
 
-#: layout.py:728
+#: layout.py:734
 msgid "Country"
 msgstr "Šalis"
 
-#: layout.py:731
+#: layout.py:737
 #, python-format
 msgid "Dish %(positions)s"
 msgstr "Lėkštė %(positions)s"
 
-#: layout.py:732
+#: layout.py:738
 #, python-format
 msgid "Motor dish %(positions)s"
 msgstr "Motorinė lėkštė %(positions)s"
 
-#: layout.py:733
+#: layout.py:739
 msgid "Choose"
 msgstr "Pasirinkite"
 
-#: layout.py:734
+#: layout.py:740
 msgid "more than 120 cm"
 msgstr "daugiau nei 120 cm"
 
-#: layout.py:735
+#: layout.py:741
 msgid "Don't know"
 msgstr "Nežinau"
 
-#: layout.py:736
+#: layout.py:742
 msgid ""
 "Required: the size of this dish (\"Don't know\" is fine). It goes with "
 "your scans, so that the signal values of receivers can be compared."
@@ -977,7 +977,7 @@ msgstr ""
 "Privaloma: šios lėkštės dydis (\"Nežinau\" irgi tinka). Jis siunčiamas "
 "kartu su paieškomis, kad būtų galima palyginti imtuvų signalo vertes."
 
-#: layout.py:738
+#: layout.py:744
 msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
@@ -985,29 +985,29 @@ msgstr ""
 "Pasirinkite kiekvienos lėkštės dydį: paieškos įkeliamos tik jį "
 "pasirinkus."
 
-#: layout.py:755
+#: layout.py:761
 msgid "Dishes"
 msgstr "Lėkštės"
 
-#: layout.py:756
+#: layout.py:762
 #, python-format
 msgid "Dish %(number)d"
 msgstr "Lėkštė %(number)d"
 
-#: layout.py:757
+#: layout.py:763
 #, python-format
 msgid "%(count)d dishes"
 msgstr "Lėkščių: %(count)d"
 
-#: layout.py:758
+#: layout.py:764
 msgid "Which dish each satellite is on"
 msgstr "Ant kurios lėkštės yra kiekvienas palydovas"
 
-#: layout.py:759
+#: layout.py:765
 msgid "The size of every dish. Required; \"Don't know\" is fine."
 msgstr "Kiekvienos lėkštės dydis. Privaloma; \"Nežinau\" irgi tinka."
 
-#: layout.py:760
+#: layout.py:766
 msgid ""
 "Satellites with the same number are on the same dish. Change it when "
 "the receiver guessed wrong."
@@ -1015,55 +1015,55 @@ msgstr ""
 "Palydovai su tuo pačiu numeriu yra ant tos pačios lėkštės. "
 "Pakeiskite, jei imtuvas atspėjo neteisingai."
 
-#: layout.py:785
+#: layout.py:791
 msgid "(choose a country)"
 msgstr "(pasirinkite šalį)"
 
-#: layout.py:786
+#: layout.py:792
 msgid ""
 "Choose the country of the receiver: scans are only uploaded once it "
 "is chosen."
 msgstr "Pasirinkite imtuvo šalį: skenavimai įkeliami tik ją pasirinkus."
 
-#: layout.py:795
+#: layout.py:801
 msgid "Restore the previous satellites.xml"
 msgstr "Atkurti ankstesnį satellites.xml"
 
-#: layout.py:796
+#: layout.py:802
 msgid "Use the list that came with the box again"
 msgstr "Vėl naudoti imtuvo sąrašą"
 
-#: layout.py:797
+#: layout.py:803
 #, python-format
 msgid "Also update %(file)s"
 msgstr "Atnaujinti ir %(file)s"
 
-#: layout.py:798
+#: layout.py:804
 #, python-format
 msgid "Restore the previous %(file)s"
 msgstr "Atkurti ankstesnį %(file)s"
 
-#: layout.py:799
+#: layout.py:805
 #, python-format
 msgid "Use the %(file)s that came with the box again"
 msgstr "Vėl naudoti imtuvo %(file)s"
 
-#: layout.py:801
+#: layout.py:807
 #, python-format
 msgid "Put your own %(file)s back"
 msgstr "Grąžinti savo %(file)s"
 
-#: layout.py:802
+#: layout.py:808
 #, python-format
 msgid "Put your own %(file)s back (the one of before the first update)?"
 msgstr "Grąžinti savo %(file)s (tą, kuris buvo prieš pirmą atnaujinimą)?"
 
-#: layout.py:803
+#: layout.py:809
 #, python-format
 msgid "Your own %(file)s is back; it is used after a GUI restart"
 msgstr "Jūsų %(file)s grąžintas; jis naudojamas po sąsajos paleidimo iš naujo"
 
-#: layout.py:804
+#: layout.py:810
 msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
@@ -1071,7 +1071,7 @@ msgstr ""
 "Susieta prisijungus per GitHub. Paspauskite OK, kad susietumėte iš "
 "naujo arba pašalintumėte šio imtuvo susiejimą."
 
-#: layout.py:805
+#: layout.py:811
 msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
@@ -1079,13 +1079,13 @@ msgstr ""
 "Susieta su prieigos raktu. Paspauskite OK, kad susietumėte iš naujo "
 "arba pašalintumėte šio imtuvo susiejimą."
 
-#: layout.py:806
+#: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
 msgstr ""
 "Dar nesusieta: paspauskite OK, kad susietumėte šį imtuvą su savo "
 "GitHub paskyra."
 
-#: layout.py:807
+#: layout.py:813
 msgid ""
 "Switch on: you first see exactly what happens and what becomes "
 "public, then you link your GitHub account (once)."
@@ -1093,11 +1093,11 @@ msgstr ""
 "Įjungti: pirmiausia tiksliai pamatysite, kas vyksta ir kas tampa "
 "vieša, tada susiesite GitHub paskyrą (vieną kartą)."
 
-#: layout.py:809
+#: layout.py:815
 msgid "Switching off stops scanning and sending; your link stays saved."
 msgstr "Išjungus sustabdoma paieška ir siuntimas; susiejimas išsaugomas."
 
-#: layout.py:810
+#: layout.py:816
 msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
@@ -1105,19 +1105,50 @@ msgstr ""
 "Raktas niekada nerodomas, tik taškai. Įveskite jį skaičių mygtukais "
 "arba USB klaviatūra; paprasčiau: Raktas telefonu."
 
-#: layout.py:812
+#: layout.py:818
 msgid "The day of the week on which this happens."
 msgstr "Savaitės diena, kada tai vyksta."
 
-#: layout.py:813
+#: layout.py:819
 msgid "It starts around this time, only while the receiver is in standby."
 msgstr "Prasideda apie šį laiką, tik kai imtuvas veikia budėjimo režimu."
 
-#: layout.py:815
+#: layout.py:821
 msgid "Report problems"
 msgstr "Pranešti apie problemas"
 
-#: layout.py:1250
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Automatiškai pridėti naujus kanalus"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Po atnaujinimo imtuvas budėdamas ieško naujuose ir pasikeitusiuose "
+"jūsų palydovų transponderiuose ir prideda rastus kanalus. Jūsų "
+"kanalai ir mėgstamieji lieka tokie patys."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Pašalinti automatiškai pridėtus kanalus"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Pašalinti automatiškai pridėtus kanalus? Esantys mėgstamuosiuose ar "
+"laikmačiuose lieka."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Pašalinta kanalų: %(count)d"
+
+#: layout.py:1264
 msgid ""
 "incomplete: not every position was scanned; the last complete scan is "
 "kept"
@@ -1125,7 +1156,7 @@ msgstr ""
 "nepilnas: ne visos pozicijos nuskenuotos; paliekamas paskutinis "
 "pilnas skenavimas"
 
-#: layout.py:1349
+#: layout.py:1363
 #, python-format
 msgid ""
 "%(count)d transponders lock with little margin above the signal they "
@@ -1136,122 +1167,122 @@ msgstr ""
 "reikiamo signalo. Tiksliau nukreipta lėkštė (arba didesnė lėkštė) "
 "pirmiausia padeda jiems:"
 
-#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#: changes.py:179 changes.py:227 changes.py:287 changes.py:301 layout.py:1365
 #, python-format
 msgid "and %(count)d more"
 msgstr "ir dar %(count)d"
 
-#: layout.py:1509
+#: layout.py:1523
 #, python-format
 msgid "Default of this box: %(choice)s"
 msgstr "Šios dėžutės numatytasis: %(choice)s"
 
-#: layout.py:1510
+#: layout.py:1524
 msgid "All satellites"
 msgstr "Visi palydovai"
 
-#: layout.py:1511
+#: layout.py:1525
 msgid "My positions"
 msgstr "Mano pozicijos"
 
-#: layout.py:1512
+#: layout.py:1526
 #, python-format
 msgid "Visible arc %(range)s"
 msgstr "Matomas lankas %(range)s"
 
-#: layout.py:1513
+#: layout.py:1527
 #, python-format
 msgid "Countries in %(file)s"
 msgstr "Šalys faile %(file)s"
 
-#: layout.py:1514
+#: layout.py:1528
 #, python-format
 msgid "Proposal: %(countries)s"
 msgstr "Pasiūlymas: %(countries)s"
 
-#: layout.py:1515
+#: layout.py:1529
 msgid "All countries"
 msgstr "Visos šalys"
 
-#: layout.py:1516
+#: layout.py:1530
 msgid "Chosen countries"
 msgstr "Pasirinktos šalys"
 
-#: layout.py:1517
+#: layout.py:1531
 msgid "Border area"
 msgstr "Pasienio zona"
 
-#: layout.py:1518
+#: layout.py:1532
 #, python-format
 msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
 msgstr ""
 "Prie sienos? Pasirinkite \"Pasirinktos šalys\" ir pažymėkite ir "
 "%(countries)s."
 
-#: layout.py:1519
+#: layout.py:1533
 msgid "no country found"
 msgstr "šalis nerasta"
 
-#: layout.py:1520
+#: layout.py:1534
 msgid "Search lists for cable"
 msgstr "Kabelio paieškos sąrašai"
 
-#: layout.py:1521
+#: layout.py:1535
 msgid "Short (CableBruteforce Kurz)"
 msgstr "Trumpas (CableBruteforce Kurz)"
 
-#: layout.py:1522
+#: layout.py:1536
 msgid "Extended (all search lists)"
 msgstr "Išplėstinis (visi paieškos sąrašai)"
 
-#: layout.py:1523
+#: layout.py:1537
 msgid "All lists for now"
 msgstr "Kol kas visi sąrašai"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every %(day)s around %(time)s, in standby:"
 msgstr "Kiekvieną %(day)s apie %(time)s, budėjimo režime:"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every day around %(time)s, in standby:"
 msgstr "Kasdien apie %(time)s, budėjimo režime:"
 
-#: layout.py:558
+#: layout.py:564
 msgid "Only when you start it:"
 msgstr "Tik kai paleidžiate patys:"
 
-#: layout.py:559
+#: layout.py:565
 #, python-format
 msgid "the receiver checks the known transponders (about %(minutes)d min)"
 msgstr "imtuvas patikrina žinomus transponderius (apie %(minutes)d min)"
 
-#: layout.py:560
+#: layout.py:566
 msgid "the receiver scans the satellites completely (up to 45 min)"
 msgstr "imtuvas visiškai nuskenuoja palydovus (iki 45 min)"
 
-#: layout.py:561
+#: layout.py:567
 msgid "the receiver takes its channel list (no scan)"
 msgstr "imtuvas paima savo kanalų sąrašą (be paieškos)"
 
-#: layout.py:697
+#: layout.py:703
 msgid "Share cable transponders and channels"
 msgstr "Bendrinti kabelinės transponderius ir kanalus"
 
-#: layout.py:698
+#: layout.py:704
 msgid "Share terrestrial transponders and channels"
 msgstr "Bendrinti antžeminės transponderius ir kanalus"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Cable provider"
 msgstr "Kabelinės TV tiekėjas"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Terrestrial region or provider"
 msgstr "Antžeminės TV regionas ar tiekėjas"
 
-#: layout.py:817
+#: layout.py:830
 msgid ""
 "After every update the plugin runs its self-test. If it finds a "
 "failure, the box shows the report once with a QR code, so you can "
@@ -1261,7 +1292,7 @@ msgstr ""
 "klaidą, imtuvas vieną kartą parodo ataskaitą su QR kodu, kad "
 "galėtumėte atidaryti issue GitHub. Niekas nesiunčiama automatiškai."
 
-#: layout.py:818
+#: layout.py:832
 msgid ""
 "Keeps the satellite list (and the cable or terrestrial list if you "
 "have such a tuner) up to date. No account needed."
@@ -1269,7 +1300,7 @@ msgstr ""
 "Atnaujina palydovų sąrašą (ir kabelinės ar antžeminės televizijos "
 "sąrašą, jei turite tokį imtuvą). Paskyros nereikia."
 
-#: layout.py:819
+#: layout.py:833
 msgid ""
 "Help make the list better for everyone: your receiver sends the "
 "transponders it receives to the project. Free GitHub account needed."
@@ -1277,15 +1308,15 @@ msgstr ""
 "Padėkite pagerinti sąrašą visiems: imtuvas siunčia projektui "
 "priimamus transponderius. Reikia nemokamos GitHub paskyros."
 
-#: layout.py:820
+#: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr "Patikrinkite, ar viskas veikia, arba sukurkite ataskaitą pranešimui."
 
-#: layout.py:821
+#: layout.py:835
 msgid "Settings you hardly ever need."
 msgstr "Nustatymai, kurių beveik niekada neprireikia."
 
-#: layout.py:823
+#: layout.py:837
 msgid ""
 "In standby the receiver checks for a new list. Then only the box's "
 "software restarts; the TV stays off. Choose Not automatically to do "
@@ -1295,7 +1326,7 @@ msgstr ""
 "tik įrenginio programinė įranga; televizorius lieka išjungtas. "
 "Pasirinkite Ne automatiškai, jei viską darysite patys."
 
-#: layout.py:824
+#: layout.py:838
 msgid ""
 "When the receiver was busy or switched off at the planned time, the "
 "update or scan is caught up later. Choose how long after the time "
@@ -1305,7 +1336,7 @@ msgstr ""
 "ar paieška atliekami vėliau. Pasirinkite, kiek laiko po to dar "
 "leidžiama."
 
-#: layout.py:825
+#: layout.py:839
 msgid ""
 "Go back to the project's previous list, or to the list that came with "
 "your box."
@@ -1313,7 +1344,7 @@ msgstr ""
 "Grįžti prie ankstesnio projekto sąrašo arba prie sąrašo, gauto su "
 "įrenginiu."
 
-#: layout.py:830
+#: layout.py:844
 msgid ""
 "The receiver scans by itself around the chosen time, only in standby. "
 "Not automatically: only when you press Scan now."
@@ -1321,7 +1352,7 @@ msgstr ""
 "Imtuvas pats ieško apie pasirinktą laiką, tik budėjimo režimu. Ne "
 "automatiškai: tik kai paspaudžiate Ieškoti dabar."
 
-#: layout.py:831
+#: layout.py:845
 msgid ""
 "After an update in standby the TV shows once, for ten seconds after "
 "you switch the receiver on, what changed for your satellites and "
@@ -1331,15 +1362,15 @@ msgstr ""
 "sekundžių, įjungus imtuvą parodo, kas pasikeitė jūsų palydovams ir "
 "regionams. Jei jums niekas nepasikeitė, pranešimo nėra."
 
-#: layout.py:832 webconfig.py:1220
+#: layout.py:846 webconfig.py:1239
 msgid "Where the file comes from in the repository; leave it as it is."
 msgstr "Iš kur failas saugykloje; palikite taip."
 
-#: layout.py:833
+#: layout.py:847
 msgid "Shows a QR code; fill in the settings on your phone."
 msgstr "Rodo QR kodą; nustatymus užpildykite telefone."
 
-#: layout.py:834
+#: layout.py:848
 msgid ""
 "Public. 2 to 32 characters: lower-case letters, digits and -. No room "
 "or personal name."
@@ -1347,23 +1378,23 @@ msgstr ""
 "Vieša. Nuo 2 iki 32 simbolių: mažosios raidės, skaitmenys ir -. Be "
 "kambario ar asmens vardo."
 
-#: layout.py:835
+#: layout.py:849
 msgid "Public. Where the receiver is."
 msgstr "Vieša. Kur stovi imtuvas."
 
-#: layout.py:836
+#: layout.py:850
 msgid "Off: the scan stays on the receiver until you press Send now."
 msgstr "Išj.: paieška lieka imtuve, kol paspausite Siųsti dabar."
 
-#: layout.py:837
+#: layout.py:851
 msgid "The community repository (owner/repo); leave it as it is."
 msgstr "Bendruomenės saugykla (savininkas/repo); palikite taip."
 
-#: layout.py:843
+#: layout.py:857
 msgid "When the receiver scans and which satellites."
 msgstr "Kada imtuvas ieško ir kuriuos palydovus."
 
-#: layout.py:844
+#: layout.py:858
 #, python-format
 msgid ""
 "Quick: about %(minutes)d minutes, your channel list does not change. "
@@ -1374,25 +1405,25 @@ msgstr ""
 "iki 45 minučių, kanalų sąrašas po to atkuriamas. Be paieškos: siunčia "
 "įrenginio kanalų sąrašą."
 
-#: layout.py:845
+#: layout.py:859
 msgid "Which satellites are scanned."
 msgstr "Kurie palydovai skenuojami."
 
-#: layout.py:846
+#: layout.py:860
 msgid ""
 "Also scans positions that only a positioner reaches; this moves the "
 "dish."
 msgstr "Ieško ir pozicijų, kurias pasiekia tik pozicionierius; antena sukasi."
 
-#: layout.py:847 webconfig.py:1193
+#: layout.py:861 webconfig.py:1209
 msgid "none chosen = all"
 msgstr "nieko nepasirinkta = visi"
 
-#: layout.py:859 layout.py:860 layout.py:861
+#: layout.py:873 layout.py:874 layout.py:875
 msgid "Same time and checks as the satellite list."
 msgstr "Tas pats laikas ir tie patys patikrinimai kaip palydovų sąrašui."
 
-#: layout.py:862
+#: layout.py:876
 msgid ""
 "Which satellites and countries the lists hold: smaller lists let an "
 "older receiver start faster."
@@ -1400,15 +1431,15 @@ msgstr ""
 "Kokius palydovus ir šalis turi sąrašai: mažesni sąrašai leidžia "
 "senesniam imtuvui pasileisti greičiau."
 
-#: layout.py:863
+#: layout.py:877
 msgid "Positions set in a tuner are always in the list."
 msgstr "Imtuve nustatytos pozicijos visada yra sąraše."
 
-#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+#: layout.py:878 layout.py:879 layout.py:880 layout.py:881
 msgid "A region or provider set in a tuner is always in the list."
 msgstr "Imtuve nustatytas regionas ar tiekėjas visada yra sąraše."
 
-#: layout.py:868
+#: layout.py:882
 msgid ""
 "Short is enough for most receivers; extended adds every brute-force "
 "search list."
@@ -1416,7 +1447,7 @@ msgstr ""
 "Trumpo užtenka daugumai imtuvų; išplėstinis prideda visus perrinkimo "
 "paieškos sąrašus."
 
-#: layout.py:869
+#: layout.py:883
 msgid ""
 "Installs the full lists once, to set up a new tuner, region or "
 "provider; the next update takes your choice again."
@@ -1425,99 +1456,99 @@ msgstr ""
 "imtuvą, regioną ar tiekėją; kitas atnaujinimas vėl naudos jūsų "
 "pasirinkimą."
 
-#: layout.py:1089
+#: layout.py:1103
 msgid "the satellites.xml that came with the box"
 msgstr "imtuvo satellites.xml"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "a recording started"
 msgstr "prasidėjo įrašymas"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "the receiver was switched on"
 msgstr "imtuvas buvo įjungtas"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "the screen was closed"
 msgstr "ekranas buvo uždarytas"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "it did not end in time"
 msgstr "nebaigė laiku"
 
-#: layout.py:1379
+#: layout.py:1393
 msgid "Failed (details in the self-test)"
 msgstr "Nepavyko (išsamiau savitikroje)"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "WARN"
 msgstr "ĮSPĖJIMAS"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "FAIL"
 msgstr "KLAIDA"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "INFO"
 msgstr "INFO"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "box"
 msgstr "imtuvas"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "image"
 msgstr "atvaizdas"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "plugin"
 msgstr "papildinys"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "multiboot"
 msgstr "multiboot"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "tuners"
 msgstr "imtuvai"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "schedule"
 msgstr "tvarkaraštis"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "repository"
 msgstr "saugykla"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "account"
 msgstr "paskyra"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "space"
 msgstr "vieta"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "state"
 msgstr "būsena"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "signal"
 msgstr "signalas"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "feed"
 msgstr "šaltinis"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "clock"
 msgstr "laikrodis"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "security"
 msgstr "saugumas"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "cables/terrestrial"
 msgstr "kabelinė/antžeminė"
 
@@ -1525,7 +1556,7 @@ msgstr "kabelinė/antžeminė"
 msgid "Update lists"
 msgstr "Atnaujinti sąrašus"
 
-#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+#: layout.py:66 layout.py:488 selftest.py:369 webconfig.py:611 webconfig.py:1166
 msgid "Contribute scans"
 msgstr "Dalintis paieškomis"
 
@@ -1541,7 +1572,7 @@ msgstr "Išplėstiniai"
 msgid "When and what"
 msgstr "Kada ir ką"
 
-#: layout.py:70 webconfig.py:1193
+#: layout.py:70 webconfig.py:1209
 msgid "Satellites to scan"
 msgstr "Ieškomi palydovai"
 
@@ -1553,7 +1584,7 @@ msgstr "Dalintis kabeliu ir antena"
 msgid "Contribute scans - step 1 of 2"
 msgstr "Dalintis paieškomis – 1 žingsnis iš 2"
 
-#: layout.py:73 layout.py:517 webconfig.py:610
+#: layout.py:73 layout.py:521 webconfig.py:619
 msgid "Access token"
 msgstr "Prieigos raktas"
 
@@ -1569,140 +1600,140 @@ msgstr "Palydovai pagal lėkštę"
 msgid "Which lists"
 msgstr "Kurie sąrašai"
 
-#: layout.py:385 layout.py:392 layout.py:421
+#: layout.py:387 layout.py:394 layout.py:423
 msgid "Off"
 msgstr "Išj."
 
-#: layout.py:394
+#: layout.py:396
 msgid "On · not linked"
 msgstr "Įj. · nesusieta"
 
-#: layout.py:395 layout.py:421
+#: layout.py:397 layout.py:423
 msgid "On"
 msgstr "Įj."
 
-#: layout.py:401
+#: layout.py:403
 msgid "not linked"
 msgstr "nesusieta"
 
-#: layout.py:402
+#: layout.py:404
 msgid "linked"
 msgstr "susieta"
 
-#: layout.py:415 layout.py:1284 webconfig.py:1197
+#: layout.py:417 layout.py:1298 webconfig.py:1213
 msgid "no satellites configured for the tuners"
 msgstr "imtuvams nenustatyta palydovų"
 
-#: layout.py:603 webconfig.py:626
+#: layout.py:609 webconfig.py:637
 msgid "full scan, channel list restored afterwards"
 msgstr "visa paieška, kanalų sąrašas po to atkuriamas"
 
-#: layout.py:905
+#: layout.py:919
 msgid "Open"
 msgstr "Atidaryti"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:928 layout.py:929 layout.py:930 layout.py:931 layout.py:932 layout.py:974 webconfig.py:1303 webconfig.py:1448
 msgid "Cancel"
 msgstr "Atšaukti"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:929 layout.py:930 layout.py:931 layout.py:932 webconfig.py:1146 webconfig.py:1149
 msgid "Save"
 msgstr "Išsaugoti"
 
-#: layout.py:906
+#: layout.py:920
 msgid "Update now"
 msgstr "Atnaujinti dabar"
 
-#: layout.py:907
+#: layout.py:921
 msgid "Send now"
 msgstr "Siųsti dabar"
 
-#: layout.py:907 webconfig.py:1201
+#: layout.py:921 webconfig.py:1217
 msgid "Test connection"
 msgstr "Tikrinti ryšį"
 
-#: layout.py:908
+#: layout.py:922
 msgid "Scan now"
 msgstr "Ieškoti dabar"
 
-#: layout.py:914
+#: layout.py:928
 msgid "Agree, continue"
 msgstr "Sutinku, toliau"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Self-test"
 msgstr "Savitikra"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Tune test"
 msgstr "Derinimo testas"
 
-#: layout.py:537 layout.py:919 webconfig.py:1246
+#: layout.py:543 layout.py:933 webconfig.py:1265
 msgid "Report"
 msgstr "Ataskaita"
 
-#: layout.py:1086
+#: layout.py:1100
 msgid "community satellites.xml"
 msgstr "bendruomenės satellites.xml"
 
-#: layout.py:1088
+#: layout.py:1102
 msgid "own satellites.xml in /etc/enigma2"
 msgstr "savas satellites.xml aplanke /etc/enigma2"
 
-#: layout.py:1142
+#: layout.py:1156
 #, python-format
 msgid "%(file)s: own file in /etc/enigma2"
 msgstr "%(file)s: savas failas aplanke /etc/enigma2"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last scan: never"
 msgstr "Paskutinė paieška: niekada"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last upload: never"
 msgstr "Paskutinis įkėlimas: niekada"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last scan: %(when)s, failed"
 msgstr "Paskutinė paieška: %(when)s, nepavyko"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last upload: %(when)s, failed"
 msgstr "Paskutinis įkėlimas: %(when)s, nepavyko"
 
-#: layout.py:1164 layout.py:1164
+#: layout.py:1178 layout.py:1178
 msgid "uploaded"
 msgstr "įkelta"
 
-#: layout.py:1167
+#: layout.py:1181
 #, python-format
 msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
 msgstr "Paskutinis įkėlimas: %(when)s, transponderių: %(count)d, %(outcome)s"
 
-#: layout.py:1189
+#: layout.py:1203
 msgid "No automatic update planned"
 msgstr "Automatinis atnaujinimas nesuplanuotas"
 
-#: layout.py:1193
+#: layout.py:1207
 #, python-format
 msgid "Next automatic update: %(when)s"
 msgstr "Kitas automatinis atnaujinimas: %(when)s"
 
-#: layout.py:1226
+#: layout.py:1240
 msgid "a recording is running"
 msgstr "vyksta įrašymas"
 
-#: layout.py:1236
+#: layout.py:1250
 msgid "no space left on the flash of the receiver"
 msgstr "imtuvo „flash“ atmintyje nebėra vietos"
 
-#: layout.py:1238
+#: layout.py:1252
 msgid "the flash of the receiver is read-only"
 msgstr "imtuvo „flash“ atmintis yra tik skaitoma"
 
-#: layout.py:1262
+#: layout.py:1276
 msgid ""
 "repository not found or private (without a token only a public "
 "repository can be read)"
@@ -1710,11 +1741,11 @@ msgstr ""
 "saugykla nerasta arba privati (be prieigos rakto galima skaityti tik "
 "viešą saugyklą)"
 
-#: layout.py:1264
+#: layout.py:1278
 msgid "the access token was not accepted (401): check it in the settings"
 msgstr "prieigos raktas nepriimtas (401): patikrinkite jį nustatymuose"
 
-#: layout.py:1266
+#: layout.py:1280
 msgid ""
 "the clock of the receiver is wrong: set the time (time server) in the "
 "settings of the image"
@@ -1722,91 +1753,91 @@ msgstr ""
 "imtuvo laikrodis rodo neteisingai: nustatykite laiką (laiko serverį) "
 "atvaizdo nustatymuose"
 
-#: layout.py:1268
+#: layout.py:1282
 msgid ""
 "GitHub's limit for this internet connection was reached; it is tried "
 "again later"
 msgstr "pasiekta GitHub riba šiam interneto ryšiui; bus bandoma vėliau"
 
-#: layout.py:1270
+#: layout.py:1284
 msgid "GitHub has a problem (server error); it is tried again later"
 msgstr "GitHub turi problemą (serverio klaida); bus bandoma vėliau"
 
-#: layout.py:1272
+#: layout.py:1286
 msgid "the server could not be reached: check the network connection"
 msgstr "nepavyksta pasiekti serverio: patikrinkite tinklo ryšį"
 
-#: layout.py:1274
+#: layout.py:1288
 msgid "another update or upload is running; try again later"
 msgstr "atnaujinimas arba įkėlimas jau vyksta; bandykite vėliau"
 
-#: layout.py:1276
+#: layout.py:1290
 msgid "not installed: very different from the file in use"
 msgstr "neįdiegta: labai skiriasi nuo naudojamo failo"
 
-#: layout.py:1278
+#: layout.py:1292
 msgid "not installed: very different from the satellites.xml in use"
 msgstr "neįdiegta: labai skiriasi nuo naudojamo satellites.xml"
 
-#: layout.py:1280
+#: layout.py:1294
 msgid "already uploaded today (at most once a day per receiver)"
 msgstr ""
 "šiandien jau įkelta (ne dažniau kaip kartą per dieną kiekvienam "
 "imtuvui)"
 
-#: layout.py:1282
+#: layout.py:1296
 msgid "no satellite transponders to upload; run a scan first"
 msgstr "nėra palydovinių siųstuvų įkėlimui; pirmiausia atlikite paiešką"
 
-#: layout.py:1288
+#: layout.py:1302
 msgid "the settings for contributing are not complete"
 msgstr "dalijimosi nustatymai neužbaigti"
 
-#: layout.py:1296
+#: layout.py:1310
 msgid "no free tuner"
 msgstr "nėra laisvo imtuvo"
 
-#: layout.py:1298
+#: layout.py:1312
 msgid "another job is running; try again later"
 msgstr "vykdoma kita užduotis; bandykite vėliau"
 
-#: layout.py:1316
+#: layout.py:1330
 msgid "satellites.xml is already up to date"
 msgstr "satellites.xml jau naujausias"
 
-#: layout.py:1318
+#: layout.py:1332
 msgid "The previous satellites.xml is back; it is used after a GUI restart"
 msgstr ""
 "Ankstesnis satellites.xml grąžintas; jis bus naudojamas po sąsajos "
 "paleidimo iš naujo"
 
-#: layout.py:1320
+#: layout.py:1334
 msgid ""
 "The satellites.xml that came with the box is used again after a GUI "
 "restart"
 msgstr "Imtuvo satellites.xml vėl naudojamas po GUI paleidimo iš naujo"
 
-#: layout.py:1482
+#: layout.py:1496
 msgid "The project's list may be wrong for now; wait for the next version."
 msgstr ""
 "Projekto sąrašas šiuo metu gali būti klaidingas; palaukite kitos "
 "versijos."
 
-#: layout.py:1484 layout.py:1488
+#: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
 "Patikrinkite susiejimą su GitHub (Dalintis paieškomis > GitHub) arba "
 "susiekite iš naujo."
 
-#: layout.py:1486
+#: layout.py:1500
 msgid "Check the network connection of the receiver."
 msgstr "Patikrinkite imtuvo tinklo ryšį."
 
-#: layout.py:1490
+#: layout.py:1504
 msgid "Free some space on the receiver."
 msgstr "Atlaisvinkite šiek tiek vietos imtuve."
 
-#: layout.py:1492
+#: layout.py:1506
 msgid ""
 "Plugin updates do not come with the software update: install the "
 "plugin again from the project's feed."
@@ -1814,11 +1845,11 @@ msgstr ""
 "Papildinio atnaujinimai neateina su programinės įrangos atnaujinimu: "
 "įdiekite papildinį iš naujo iš projekto sklaidos."
 
-#: layout.py:1494
+#: layout.py:1508
 msgid "Update satellites.xml, or use the file that came with the box again."
 msgstr "Atnaujinkite satellites.xml arba vėl naudokite imtuvo failą."
 
-#: layout.py:1496
+#: layout.py:1510
 msgid ""
 "This image lacks a part the scan needs; updating satellites.xml still "
 "works."
@@ -1826,107 +1857,107 @@ msgstr ""
 "Šiam atvaizdui trūksta dalies, kurios reikia paieškai; satellites.xml "
 "atnaujinimas vis tiek veikia."
 
-#: layout.py:1498
+#: layout.py:1512
 msgid "Restart the GUI, or wait for the restart in standby."
 msgstr ""
 "Paleiskite sąsają iš naujo arba palaukite paleidimo iš naujo budėjimo "
 "režime."
 
-#: layout.py:1500
+#: layout.py:1514
 msgid "Check the tuner setup of the receiver."
 msgstr "Patikrinkite imtuvo derintuvų nustatymus."
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Not automatically"
 msgstr "Ne automatiškai"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Weekly"
 msgstr "Kas savaitę"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Daily"
 msgstr "Kasdien"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Quick: known transponders"
 msgstr "Greita: žinomi transponderiai"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Thorough: full scan"
 msgstr "Išsami: visa paieška"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "No scan: the box's channel list"
 msgstr "Be paieškos: įrenginio kanalų sąrašas"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · weekly"
 msgstr "Įj. · kas savaitę"
 
-#: layout.py:395
+#: layout.py:397
 #, python-format
 msgid "On · %(login)s"
 msgstr "Įj. · %(login)s"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "all %(count)d"
 msgstr "visi %(count)d"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "%(chosen)d of %(count)d"
 msgstr "%(chosen)d iš %(count)d"
 
-#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+#: layout.py:500 layout.py:610 webconfig.py:631 webconfig.py:1204
 msgid "Automatic scan"
 msgstr "Automatinė paieška"
 
-#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+#: layout.py:505 layout.py:610 webconfig.py:633 webconfig.py:637 webconfig.py:1207
 msgid "Scan type"
 msgstr "Paieškos tipas"
 
-#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+#: layout.py:491 layout.py:515 layout.py:617 webconfig.py:63
 msgid "Receiver name"
 msgstr "Imtuvo pavadinimas"
 
-#: layout.py:1084
+#: layout.py:1098
 #, python-format
 msgid "community satellites.xml, %(count)d satellites (%(when)s)"
 msgstr "bendruomenės satellites.xml, %(count)d palydovai (%(when)s)"
 
-#: layout.py:1134
+#: layout.py:1148
 #, python-format
 msgid "%(file)s: the last update failed (%(when)s)"
 msgstr "%(file)s: paskutinis atnaujinimas nepavyko (%(when)s)"
 
-#: layout.py:1136
+#: layout.py:1150
 #, python-format
 msgid "%(file)s: new file after the next GUI restart"
 msgstr "%(file)s: naujas failas po kito GUI paleidimo iš naujo"
 
-#: layout.py:1138
+#: layout.py:1152
 #, python-format
 msgid "%(file)s: the file that came with the box"
 msgstr "%(file)s: imtuvo failas"
 
-#: layout.py:1140
+#: layout.py:1154
 #, python-format
 msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
 msgstr "%(file)s: bendruomenės failas, %(count)d siųstuvų (%(when)s)"
 
-#: layout.py:1161
+#: layout.py:1175
 #, python-format
 msgid "Last scan: %(when)s, %(count)d transponders"
 msgstr "Paskutinė paieška: %(when)s, transponderių: %(count)d"
 
-#: layout.py:1166
+#: layout.py:1180
 #, python-format
 msgid "Last upload: %(when)s, %(outcome)s"
 msgstr "Paskutinis įkėlimas: %(when)s, %(outcome)s"
 
-#: layout.py:1176
+#: layout.py:1190
 #, python-format
 msgid ""
 "Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
@@ -1944,7 +1975,7 @@ msgstr[2] ""
 "Greita paieška: praleista %(count)d %(what)s dažnių, imtuvas "
 "nustatytas į %(type)s"
 
-#: layout.py:1179
+#: layout.py:1193
 #, python-format
 msgid ""
 "Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
@@ -1962,189 +1993,189 @@ msgstr[2] ""
 "Greita paieška: praleista %(count)d DVB-T2 dažnių, imtuvas neturi "
 "DVB-T2"
 
-#: layout.py:1192
+#: layout.py:1206
 #, python-format
 msgid "Not updated yet; next check: %(when)s"
 msgstr "Dar neatnaujinta; kitas patikrinimas: %(when)s"
 
-#: layout.py:1224
+#: layout.py:1238
 #, python-format
 msgid "a timer starts at %(time)s, within the time the scan needs"
 msgstr "laikmatis prasideda %(time)s, per paieškai reikalingą laiką"
 
-#: layout.py:1261
+#: layout.py:1275
 msgid "repository or file not found, or the token cannot read it (404)"
 msgstr "saugykla arba failas nerastas, arba raktas negali jo perskaityti (404)"
 
-#: layout.py:1294
+#: layout.py:1308
 #, python-format
 msgid "aborted: %(reason)s"
 msgstr "nutraukta: %(reason)s"
 
-#: layout.py:1314
+#: layout.py:1328
 #, python-format
 msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
 msgstr "Įdiegta: %(satellites)d palydovai, %(transponders)d siųstuvai"
 
-#: layout.py:1322
+#: layout.py:1336
 #, python-format
 msgid ""
 "%(file)s installed: %(networks)d networks, %(transponders)d "
 "transponders"
 msgstr "%(file)s įdiegtas: %(networks)d tinklų, %(transponders)d siųstuvų"
 
-#: layout.py:1324
+#: layout.py:1338
 #, python-format
 msgid "%(file)s is already up to date"
 msgstr "%(file)s jau atnaujintas"
 
-#: layout.py:1326
+#: layout.py:1340
 #, python-format
 msgid "The previous %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "Ankstesnis %(file)s grąžintas; jis naudojamas po GUI paleidimo iš "
 "naujo"
 
-#: layout.py:1330
+#: layout.py:1344
 #, python-format
 msgid "The %(file)s that came with the box is used again after a GUI restart"
 msgstr "Imtuvo %(file)s vėl naudojamas po GUI paleidimo iš naujo"
 
-#: layout.py:1336
+#: layout.py:1350
 msgid "Uploaded: pull request opened"
 msgstr "Įkelta: pull request atidarytas"
 
-#: layout.py:1338
+#: layout.py:1352
 msgid "Uploaded: pull request updated"
 msgstr "Įkelta: pull request atnaujintas"
 
-#: layout.py:1340
+#: layout.py:1354
 msgid "Uploaded: open the pull request on GitHub once"
 msgstr "Įkelta: vieną kartą atidarykite pull request GitHub"
 
-#: layout.py:1341
+#: layout.py:1355
 #, python-format
 msgid "Uploaded: %(count)d transponders"
 msgstr "Įkelta: %(count)d siųstuvai"
 
-#: layout.py:1343
+#: layout.py:1357
 #, python-format
 msgid ""
 "Scan finished: %(found)d of %(total)d transponders received on "
 "%(positions)s"
 msgstr "Paieška baigta: priimta %(found)d iš %(total)d siųstuvų, %(positions)s"
 
-#: layout.py:1345
+#: layout.py:1359
 #, python-format
 msgid "Full scan finished: %(found)d transponders on %(positions)s"
 msgstr "Pilna paieška baigta: %(found)d siųstuvai, %(positions)s"
 
-#: layout.py:1372
+#: layout.py:1386
 msgid "Finished."
 msgstr "Baigta."
 
-#: layout.py:1375 layout.py:1378
+#: layout.py:1389 layout.py:1392
 #, python-format
 msgid "Failed: %(reason)s"
 msgstr "Nepavyko: %(reason)s"
 
-#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+#: layout.py:507 layout.py:1571 layout.py:1588 webconfig.py:1001
 msgid "Satellites"
 msgstr "Palydovai"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · daily"
 msgstr "Įj. · kasdien"
 
-#: layout.py:408
+#: layout.py:410
 msgid "quick"
 msgstr "greita"
 
-#: layout.py:408
+#: layout.py:410
 msgid "thorough"
 msgstr "išsami"
 
-#: layout.py:408
+#: layout.py:410
 msgid "no scan"
 msgstr "be paieškos"
 
-#: layout.py:471 webconfig.py:1137
+#: layout.py:475 webconfig.py:1153
 msgid "Automatic update"
 msgstr "Automatinis atnaujinimas"
 
-#: layout.py:520 webconfig.py:1211
+#: layout.py:524 webconfig.py:1227
 msgid "Show what's new after an update"
 msgstr "Rodyti naujienas po atnaujinimo"
 
-#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+#: layout.py:529 layout.py:614 webconfig.py:641 webconfig.py:1232
 msgid "Send right after the scan"
 msgstr "Siųsti iškart po paieškos"
 
-#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+#: layout.py:529 layout.py:612 webconfig.py:639 webconfig.py:1233
 msgid "Also scan behind a positioner"
 msgstr "Ieškoti ir už pozicionieriaus"
 
-#: layout.py:528 webconfig.py:59
+#: layout.py:534 webconfig.py:59
 msgid "Upstream repository"
 msgstr "Pagrindinė saugykla"
 
-#: layout.py:529 webconfig.py:58
+#: layout.py:535 webconfig.py:58
 msgid "Upload mode"
 msgstr "Įkėlimo režimas"
 
-#: layout.py:534 webconfig.py:614 webconfig.py:1220
+#: layout.py:540 webconfig.py:623 webconfig.py:1239
 msgid "Source (branch:path)"
 msgstr "Šaltinis (šaka:kelias)"
 
-#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+#: layout.py:612 layout.py:614 layout.py:616 layout.py:626 webconfig.py:611 webconfig.py:614 webconfig.py:625 webconfig.py:635 webconfig.py:639 webconfig.py:641
 msgid "on"
 msgstr "įjungta"
 
-#: layout.py:1117 layout.py:1123
+#: layout.py:1131 layout.py:1137
 #, python-format
 msgid "In use now: %(file)s"
 msgstr "Dabar naudojamas: %(file)s"
 
-#: layout.py:1125
+#: layout.py:1139
 #, python-format
 msgid "satellites.xml: the last update failed (%(when)s)"
 msgstr "satellites.xml: paskutinis atnaujinimas nepavyko (%(when)s)"
 
-#: layout.py:1155
+#: layout.py:1169
 #, python-format
 msgid "Last upload: %(when)s, not sent: your fork is behind"
 msgstr "Paskutinis įkėlimas: %(when)s, neišsiųsta: jūsų fork atsilieka"
 
-#: layout.py:1160
+#: layout.py:1174
 #, python-format
 msgid "Last scan: %(when)s, done"
 msgstr "Paskutinė paieška: %(when)s, atlikta"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "nothing changed"
 msgstr "niekas nepakeista"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "pull request opened"
 msgstr "pull request atidarytas"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "pull request updated"
 msgstr "pull request atnaujintas"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "open the pull request on GitHub"
 msgstr "atidarykite pull request GitHub svetainėje"
 
-#: layout.py:1210
+#: layout.py:1224
 msgid "Contributing is off: nothing is scanned or uploaded."
 msgstr "Dalinimasis išjungtas: niekas neieškoma ir neįkeliama."
 
-#: layout.py:1212
+#: layout.py:1226
 msgid "Contributing is off: nothing is scanned."
 msgstr "Dalinimasis išjungtas: niekas neieškoma."
 
-#: layout.py:1245
+#: layout.py:1259
 #, python-format
 msgid "%(count)d warning"
 msgid_plural "%(count)d warnings"
@@ -2152,7 +2183,7 @@ msgstr[0] "%(count)d įspėjimas"
 msgstr[1] "%(count)d įspėjimai"
 msgstr[2] "%(count)d įspėjimų"
 
-#: layout.py:1246
+#: layout.py:1260
 #, python-format
 msgid "%(count)d failure"
 msgid_plural "%(count)d failures"
@@ -2160,71 +2191,71 @@ msgstr[0] "%(count)d klaida"
 msgstr[1] "%(count)d klaidos"
 msgstr[2] "%(count)d klaidų"
 
-#: layout.py:1301
+#: layout.py:1315
 msgid "the quick scan is not available on this image"
 msgstr "greita paieška šiame atvaizde neprieinama"
 
-#: layout.py:1302
+#: layout.py:1316
 msgid "the full scan is not available on this image"
 msgstr "pilna paieška šiame atvaizde neprieinama"
 
-#: layout.py:1303
+#: layout.py:1317
 msgid "restarting the GUI is not available on this image"
 msgstr "GUI paleidimas iš naujo šiame atvaizde neprieinamas"
 
-#: layout.py:1334
+#: layout.py:1348
 #, python-format
 msgid ""
 "Nothing changed: the repository already has these %(count)d "
 "transponders"
 msgstr "Niekas nepasikeitė: saugykloje jau yra šie %(count)d siųstuvai"
 
-#: layout.py:526 layout.py:1626
+#: layout.py:532 layout.py:1640
 msgid "Other"
 msgstr "Kita"
 
-#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#: layout.py:368 webconfig.py:1634 webconfig.py:1662
 #, python-format
 msgid "Note: %(warning)s."
 msgstr "Pastaba: %(warning)s."
 
-#: layout.py:473 layout.py:498
+#: layout.py:477 layout.py:502
 msgid "Day"
 msgstr "Diena"
 
-#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+#: layout.py:479 layout.py:504 webconfig.py:1156 webconfig.py:1206
 msgid "Time"
 msgstr "Laikas"
 
-#: layout.py:531
+#: layout.py:537
 msgid "Fork owner"
 msgstr "Forko savininkas"
 
-#: layout.py:531 webconfig.py:61
+#: layout.py:537 webconfig.py:61
 msgid "Pull request to branch"
 msgstr "Pull request į šaką"
 
-#: layout.py:533 webconfig.py:62
+#: layout.py:539 webconfig.py:62
 msgid "Branch"
 msgstr "Šaka"
 
-#: layout.py:1119
+#: layout.py:1133
 #, python-format
 msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
 msgstr ""
 "Po kito sąsajos paleidimo iš naujo: %(file)s (paleidimas %(when)s "
 "arba jūsų)"
 
-#: layout.py:1121
+#: layout.py:1135
 #, python-format
 msgid "After the next GUI restart: %(file)s"
 msgstr "Po kito sąsajos paleidimo iš naujo: %(file)s"
 
-#: layout.py:368
+#: layout.py:370
 msgid "ERROR: "
 msgstr "KLAIDA: "
 
-#: layout.py:479
+#: layout.py:483
 #, python-format
 msgid "What's new (%(date)s)"
 msgstr "Naujienos (%(date)s)"
@@ -2304,7 +2335,7 @@ msgstr[0] "%(file)s: pridėta transponderių: %(added)d, pašalinta: %(removed)d
 msgstr[1] "%(file)s: pridėta transponderių: %(added)d, pašalinta: %(removed)d"
 msgstr[2] "%(file)s: pridėta transponderių: %(added)d, pašalinta: %(removed)d"
 
-#: changes.py:259 changes.py:272
+#: changes.py:298 changes.py:311
 msgid "Changed for your satellites and regions:"
 msgstr "Pakeitimai jūsų palydovams ir regionams:"
 
@@ -2344,6 +2375,11 @@ msgid ""
 msgstr ""
 "%(file)s pakeičia imtuvo failą (tinklų: %(networks)d, transponderių: "
 "%(transponders)d)"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Pridėta kanalų: %(count)d"
 
 #: changes.py:95
 #, python-format
@@ -2397,6 +2433,15 @@ msgstr[2] ""
 msgid "%(file)s: the list now follows your choice of countries"
 msgstr "%(file)s: sąrašas dabar atitinka jūsų pasirinktas šalis"
 
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transponderių su nauju dažniu: %(count)d. Atlikite jiems kanalų "
+"paiešką."
+
 #: webconfig.py:94
 msgid ""
 "Without an OpenWebif password anyone on your network can control this "
@@ -2449,7 +2494,7 @@ msgstr "prieigos rakto vis dar trūksta"
 msgid "enter the access token again"
 msgstr "įveskite prieigos raktą dar kartą"
 
-#: webconfig.py:935
+#: webconfig.py:946
 msgid "The proposal, all, or country codes such as nl,de"
 msgstr "Pasiūlymas, all arba šalių kodai, pvz. nl,de"
 
@@ -2462,7 +2507,7 @@ msgstr "Jūsų naudotojo vardas (šakos savininkas)"
 msgid "the window must be 0 to %(max)d minutes"
 msgstr "langas turi būti nuo 0 iki %(max)d minučių"
 
-#: webconfig.py:870
+#: webconfig.py:881
 #, python-format
 msgid ""
 "From this page, %(signin)s needs OpenWebif authentication; start it "
@@ -2471,11 +2516,11 @@ msgstr ""
 "Iš šio puslapio %(signin)s reikia OpenWebif autentifikavimo; verčiau "
 "pradėkite televizoriuje."
 
-#: webconfig.py:870 webconfig.py:1273
+#: webconfig.py:881 webconfig.py:1292
 msgid "Sign in with GitHub"
 msgstr "Prisijungti per GitHub"
 
-#: channel_lists_update.py:407 webconfig.py:354
+#: channel_lists_update.py:408 webconfig.py:354
 #, python-format
 msgid "the country must be %(hint)s"
 msgstr "šalis turi būti %(hint)s"
@@ -2504,15 +2549,15 @@ msgstr "nežinomas satellites.xml tvarkaraštis"
 msgid "the satellites.xml source must be branch:path"
 msgstr "satellites.xml šaltinis turi būti šaka:kelias"
 
-#: webconfig.py:598
+#: webconfig.py:607
 msgid "(empty)"
 msgstr "(tuščia)"
 
-#: webconfig.py:1222
+#: webconfig.py:1241
 msgid "This page is not encrypted: use it only on your own network."
 msgstr "Šis puslapis nešifruotas: naudokite jį tik savo tinkle."
 
-#: webconfig.py:1247
+#: webconfig.py:1266
 msgid ""
 "Copy the report below into a new issue, or open the issue with the "
 "report filled in (a GitHub account is needed)."
@@ -2521,15 +2566,15 @@ msgstr ""
 "atidarykite problemą su jau užpildyta ataskaita (reikia GitHub "
 "paskyros)."
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Open a GitHub issue with this report"
 msgstr "Atidaryti GitHub problemą su šia ataskaita"
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Copy report"
 msgstr "Kopijuoti ataskaitą"
 
-#: webconfig.py:1250
+#: webconfig.py:1269
 msgid ""
 "The report is too long for the link: copy it first and paste it into "
 "the issue."
@@ -2537,32 +2582,32 @@ msgstr ""
 "Ataskaita per ilga nuorodai: pirmiausia ją nukopijuokite ir "
 "įklijuokite į problemą."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Confirmed on the TV and applied."
 msgstr "Patvirtinta televizoriuje ir pritaikyta."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Refused on the TV; nothing was changed."
 msgstr "Atmesta televizoriuje; niekas nepakeista."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Not confirmed in time; nothing was changed."
 msgstr "Nepatvirtinta laiku; niekas nepakeista."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Withdrawn; nothing was changed."
 msgstr "Atšaukta; niekas nepakeista."
 
-#: webconfig.py:1512
+#: webconfig.py:1531
 msgid "Wait a minute before running it again."
 msgstr "Prieš paleisdami dar kartą palaukite minutę."
 
-#: webconfig.py:1655
+#: webconfig.py:1674
 #, python-format
 msgid "Waiting for Yes on the TV: %(changes)s."
 msgstr "Laukiama patvirtinimo televizoriuje: %(changes)s."
 
-#: webconfig.py:1578 webconfig.py:1655
+#: webconfig.py:1597 webconfig.py:1674
 #, python-format
 msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
 msgstr "Išsaugota. Laukiama patvirtinimo televizoriuje: %(changes)s."
@@ -2584,16 +2629,16 @@ msgstr "nežinomas lėkštės numeris"
 msgid "the access token must be one line without spaces"
 msgstr "prieigos raktas turi būti viena eilutė be tarpų"
 
-#: webconfig.py:794
+#: webconfig.py:805
 #, python-format
 msgid "signed in as %(login)s; the token is saved"
 msgstr "prisijungta kaip %(login)s; raktas išsaugotas"
 
-#: webconfig.py:1139 webconfig.py:1189
+#: webconfig.py:1155 webconfig.py:1205
 msgid "Day (weekly)"
 msgstr "Diena (kas savaitę)"
 
-#: webconfig.py:1179
+#: webconfig.py:1195
 msgid ""
 "The token is stored on the receiver; anyone with root access to the "
 "receiver can read it. Give it as few rights as possible and revoke it "
@@ -2603,7 +2648,7 @@ msgstr ""
 "gali jį perskaityti. Suteikite jam kuo mažiau teisių ir atšaukite jį "
 "GitHub, kai baigsite."
 
-#: webconfig.py:1204
+#: webconfig.py:1220
 msgid ""
 "Runs the self-test of the plugin and makes a report for a GitHub "
 "issue (no token, IP addresses, host names or serial numbers)."
@@ -2611,25 +2656,25 @@ msgstr ""
 "Paleidžia įskiepio savitikrą ir sukuria ataskaitą GitHub problemai "
 "(be rakto, IP adresų, kompiuterių vardų ar serijos numerių)."
 
-#: webconfig.py:1205
+#: webconfig.py:1221
 msgid "Self-test and report"
 msgstr "Savitikra ir ataskaita"
 
-#: webconfig.py:1226
+#: webconfig.py:1245
 msgid "Forget the token"
 msgstr "Pamiršti raktą"
 
-#: webconfig.py:1256
+#: webconfig.py:1275
 msgid "Copied."
 msgstr "Nukopijuota."
 
-#: webconfig.py:1397
+#: webconfig.py:1416
 msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
 msgstr ""
 "Režimas: pakeitimai taikomi iš karto (OpenWebif autentifikavimas "
 "įjungtas)."
 
-#: webconfig.py:1399
+#: webconfig.py:1418
 msgid ""
 "Mode: changes are applied at once (the QR code screen is open on the "
 "TV)."
@@ -2637,7 +2682,7 @@ msgstr ""
 "Režimas: pakeitimai taikomi iš karto (QR kodo ekranas atidarytas "
 "televizoriuje)."
 
-#: webconfig.py:1400
+#: webconfig.py:1419
 msgid ""
 "Mode: confirm on the TV. Changes to the account, the repository or "
 "the satellites.xml source, and everything that makes the receiver "
@@ -2649,7 +2694,7 @@ msgstr ""
 "ieško ar siunčia, taikomi tik po Taip televizoriuje; kiti pakeitimai "
 "iš karto."
 
-#: webconfig.py:1403
+#: webconfig.py:1422
 msgid ""
 "Turn on OpenWebif authentication to apply these changes without "
 "confirming on the TV."
@@ -2657,30 +2702,30 @@ msgstr ""
 "Įjunkite OpenWebif autentifikavimą, kad šie pakeitimai būtų taikomi "
 "be patvirtinimo televizoriuje."
 
-#: webconfig.py:1408 webconfig.py:1424
+#: webconfig.py:1427 webconfig.py:1443
 #, python-format
 msgid "Waiting for Yes on the TV (%(minutes)d min left)."
 msgstr "Laukiama Taip televizoriuje (liko %(minutes)d min)."
 
-#: webconfig.py:1423
+#: webconfig.py:1442
 msgid "Look at the TV and choose Yes."
 msgstr "Pažiūrėkite į televizorių ir pasirinkite Taip."
 
-#: webconfig.py:1410 webconfig.py:1426
+#: webconfig.py:1429 webconfig.py:1445
 msgid ""
 "The receiver is in standby: the question appears when the TV is "
 "switched on."
 msgstr "Imtuvas budėjimo režime: klausimas pasirodys įjungus televizorių."
 
-#: webconfig.py:1429
+#: webconfig.py:1448
 msgid "This page refreshes itself."
 msgstr "Šis puslapis atsinaujina pats."
 
-#: webconfig.py:1434
+#: webconfig.py:1453
 msgid "Settings"
 msgstr "Nustatymai"
 
-#: webconfig.py:1554
+#: webconfig.py:1573
 msgid ""
 "This form has expired or comes from another page. Reload the page and "
 "try again."
@@ -2688,12 +2733,12 @@ msgstr ""
 "Ši forma nebegalioja arba atėjo iš kito puslapio. Įkelkite puslapį iš "
 "naujo ir bandykite dar kartą."
 
-#: webconfig.py:1613
+#: webconfig.py:1632
 #, python-format
 msgid "Not tested: %(reason)s"
 msgstr "Netikrinta: %(reason)s"
 
-#: webconfig.py:1665 webconfig.py:1667
+#: webconfig.py:1684 webconfig.py:1686
 msgid "Saved."
 msgstr "Išsaugota."
 
@@ -2701,27 +2746,27 @@ msgstr "Išsaugota."
 msgid "unknown dish size"
 msgstr "nežinomas lėkštės dydis"
 
-#: webconfig.py:1032
+#: webconfig.py:1046
 msgid "use auto, all or country codes such as nl,de"
 msgstr "naudokite auto, all arba šalių kodus, pvz. nl,de"
 
-#: webconfig.py:1177
+#: webconfig.py:1193
 msgid "Which token?"
 msgstr "Kuris raktas?"
 
-#: webconfig.py:1280
+#: webconfig.py:1299
 msgid "Open this page and enter the code below:"
 msgstr "Atidarykite šį puslapį ir įveskite žemiau esantį kodą:"
 
-#: webconfig.py:1588
+#: webconfig.py:1607
 msgid "The self-test is not available here."
 msgstr "Savitikra čia nepasiekiama."
 
-#: webconfig.py:1600
+#: webconfig.py:1619
 msgid "Sign in with GitHub is not available."
 msgstr "Prisijungimas per GitHub nepasiekiamas."
 
-#: webconfig.py:1665
+#: webconfig.py:1684
 msgid ""
 "This link no longer works; open the QR code screen on the TV again to "
 "change more."
@@ -2729,28 +2774,28 @@ msgstr ""
 "Ši nuoroda nebeveikia; vėl atidarykite QR kodo ekraną TV, kad "
 "pakeistumėte daugiau."
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "new token"
 msgstr "naujas raktas"
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "will be removed"
 msgstr "bus pašalintas"
 
-#: webconfig.py:1022
+#: webconfig.py:1036
 msgid "unknown choice of satellites"
 msgstr "nežinomas palydovų pasirinkimas"
 
-#: webconfig.py:1276 webconfig.py:1281
+#: webconfig.py:1295 webconfig.py:1300
 #, python-format
 msgid "Waiting for GitHub (%(minutes)d min left) ..."
 msgstr "Laukiama GitHub (liko %(minutes)d min) ..."
 
-#: webconfig.py:1549
+#: webconfig.py:1568
 msgid "This link was already used."
 msgstr "Ši nuoroda jau panaudota."
 
-#: webconfig.py:1583
+#: webconfig.py:1602
 #, python-format
 msgid "Not removed: %(reason)s"
 msgstr "Nepašalinta: %(reason)s"
@@ -2914,14 +2959,14 @@ msgstr ""
 "kabelį naudoja tiesioginė TV (%(live)s); bandykite dar kartą budėjimo "
 "režimu"
 
-#: selftest.py:304
+#: selftest.py:317
 #, python-format
 msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
 msgstr ""
 "Imtuvas %(tuner)s: regionas arba tiekėjas %(old)s dabar vadinasi "
 "%(new)s."
 
-#: selftest.py:305
+#: selftest.py:318
 #, python-format
 msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
 msgstr ""
@@ -2970,7 +3015,7 @@ msgstr ""
 "%(file)s atsisiųstas ir patikrintas pagal SHA256SUMS: sąrašai: "
 "%(networks)d, siųstuvai: %(transponders)d"
 
-#: selftest.py:307
+#: selftest.py:320
 #, python-format
 msgid ""
 "Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
@@ -2979,7 +3024,7 @@ msgstr ""
 "Imtuvas %(tuner)s: %(old)s nėra sąraše. Pasirinkite regioną arba "
 "tiekėją iš naujo imtuvo konfigūracijoje."
 
-#: selftest.py:308
+#: selftest.py:321
 #, python-format
 msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
 msgstr "Imtuvas %(tuner)s: regionas dar nepasirinktas. Pasiūlymas: %(new)s"
@@ -3044,7 +3089,7 @@ msgstr "paskutinis terrestrial.xml atnaujinimas"
 msgid "last atsc.xml update"
 msgstr "paskutinis atsc.xml atnaujinimas"
 
-#: selftest.py:292
+#: selftest.py:292 selftest.py:311
 #, python-format
 msgid "%(label)s: %(when)s OK - %(message)s"
 msgstr "%(label)s: %(when)s OK - %(message)s"
@@ -3072,7 +3117,7 @@ msgstr ""
 "%(wget)s: opkg palieka šaltinių sertifikato tikrinimą wget, o šis "
 "wget gali jo neatlikti (GNU Wget atlieka)"
 
-#: selftest.py:357
+#: selftest.py:370
 msgid ""
 "the scan is on, but no tuner has a satellite set, so every scan stops "
 "at once: set up the tuners in Menu > Setup > Service searching > "
@@ -3084,12 +3129,12 @@ msgstr ""
 "> Nustatymai > Kanalų paieška > Imtuvo konfigūracija arba pasirinkite "
 "šaltinį „Be paieškos: įrenginio kanalų sąrašas“"
 
-#: selftest.py:381
+#: selftest.py:394
 #, python-format
 msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
 msgstr "%(repo)s: satellites.xml atsisiųstas, %(size)d KB"
 
-#: selftest.py:386
+#: selftest.py:399
 #, python-format
 msgid ""
 "the download passes the checks: %(satellites)d satellites, "
@@ -3098,20 +3143,20 @@ msgstr ""
 "atsisiuntimas praeina patikras: palydovai: %(satellites)d, siųstuvai: "
 "%(transponders)d"
 
-#: selftest.py:451
+#: selftest.py:464
 msgid "satellites.xml update"
 msgstr "satellites.xml atnaujinimas"
 
-#: selftest.py:457
+#: selftest.py:470
 #, python-format
 msgid "in the next window (%(chance)s)"
 msgstr "kitame lange (%(chance)s)"
 
-#: selftest.py:458
+#: selftest.py:471
 msgid "as soon as the receiver allows it"
 msgstr "kai tik imtuvas leis"
 
-#: selftest.py:471
+#: selftest.py:484
 msgid ""
 "OpenWebif has no password while an access token is set: anyone on "
 "your network can control this receiver, change its settings and "
@@ -3163,7 +3208,7 @@ msgstr ""
 msgid "%(path)s has no src line"
 msgstr "%(path)s neturi src eilutės"
 
-#: selftest.py:355
+#: selftest.py:368
 #, python-format
 msgid ""
 "\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
@@ -3174,24 +3219,24 @@ msgstr ""
 "todėl kiekviena paieška iškart sustoja: nustatykite imtuvus skiltyje "
 "Meniu > Nustatymai > Kanalų paieška > Imtuvo konfigūracija"
 
-#: selftest.py:379
+#: selftest.py:392
 msgid " (without a token only a public repository can be read)"
 msgstr " (be rakto galima skaityti tik viešą saugyklą)"
 
-#: selftest.py:394
+#: selftest.py:407
 #, python-format
 msgid "the download differs a lot from the file on the box: %(reason)s"
 msgstr "atsisiuntimas labai skiriasi nuo failo imtuve: %(reason)s"
 
-#: selftest.py:428
+#: selftest.py:441
 msgid "connection test"
 msgstr "ryšio testas"
 
-#: selftest.py:453
+#: selftest.py:466
 msgid "scan"
 msgstr "paieška"
 
-#: selftest.py:459
+#: selftest.py:472
 #, python-format
 msgid ""
 "a new satellites.xml is installed but not active yet: the GUI "
@@ -3200,11 +3245,11 @@ msgstr ""
 "įdiegtas naujas satellites.xml, bet dar neaktyvus: sąsaja pasileidžia "
 "iš naujo budėjimo režimu %(when)s, arba paleiskite ją iš naujo patys"
 
-#: selftest.py:470
+#: selftest.py:483
 msgid "OpenWebif asks for a password"
 msgstr "OpenWebif prašo slaptažodžio"
 
-#: selftest.py:556
+#: selftest.py:569
 msgid "contributing scans is off: no account needed"
 msgstr "paieškų bendrinimas išjungtas: paskyros nereikia"
 
@@ -3227,14 +3272,14 @@ msgstr ""
 "maža atsarga paskutinėje paieškoje (dB virš reikiamo SNR): "
 "%(transponders)s%(more)s"
 
-#: selftest.py:420
+#: selftest.py:433
 #, python-format
 msgid ""
 "%(file)s: the download differs a lot from the file on the box: "
 "%(reason)s"
 msgstr "%(file)s: atsisiuntimas labai skiriasi nuo failo imtuve: %(reason)s"
 
-#: selftest.py:385
+#: selftest.py:398
 #, python-format
 msgid "the download would be refused: %(error)s"
 msgstr "atsisiuntimas būtų atmestas: %(error)s"
@@ -3283,11 +3328,11 @@ msgstr ""
 "Kalbos paketo įdiegti nepavyko. Patikrinkite imtuvo interneto ryšį ir "
 "vėliau bandykite dar kartą: „%(line)s“."
 
-#: channel_lists_update.py:1020
+#: channel_lists_update.py:1021
 msgid "Share cable or terrestrial data?"
 msgstr "Bendrinti kabelinės ar antžeminės TV duomenis?"
 
-#: channel_lists_update.py:1021
+#: channel_lists_update.py:1022
 msgid ""
 "This becomes public on GitHub: your account, your country and your "
 "cable provider or transmitter region. From that, others can see "
@@ -3298,7 +3343,7 @@ msgstr ""
 "arba transliavimo sritis. Iš to kiti gali apytiksliai suprasti, kur "
 "gyvenate. Tai lieka istorijoje, net jei vėliau nustosite."
 
-#: channel_lists_update.py:1918
+#: channel_lists_update.py:1919
 #, python-format
 msgid ""
 "fork %(upstream)s on github.com first (the Fork button), give the "
@@ -3323,7 +3368,7 @@ msgstr ""
 "skaitymas ir rašymas; Prisijungti per GitHub: įjungę prisijunkite iš "
 "naujo"
 
-#: channel_lists_update.py:359
+#: channel_lists_update.py:360
 msgid ""
 "the access token is not valid (it holds a space, a line break or "
 "another character a token never has): enter it again"
@@ -3331,7 +3376,7 @@ msgstr ""
 "prieigos raktas netinkamas (jame yra tarpas, eilutės lūžis ar kitas "
 "ženklas, kurio raktas niekada neturi): įveskite jį dar kartą"
 
-#: channel_lists_update.py:1037
+#: channel_lists_update.py:1038
 msgid ""
 "1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
 "letter or digit"
@@ -3339,7 +3384,7 @@ msgstr ""
 "1-40 raidžių, skaitmenų, tarpų ir . & + ' ( ) -, prasidedant raide ar "
 "skaitmeniu"
 
-#: channel_lists_update.py:2049
+#: channel_lists_update.py:2050
 msgid ""
 "no GitHub client_id is set: the OAuth App for the device flow has not "
 "been registered yet (set github_client_id in the settings, see the "
@@ -3349,19 +3394,19 @@ msgstr ""
 "neužregistruota (nustatykite github_client_id nustatymuose, žr. "
 "README)"
 
-#: channel_lists_update.py:375 channel_lists_update.py:379
+#: channel_lists_update.py:376 channel_lists_update.py:380
 msgid "the upstream repository (owner/repo) is needed"
 msgstr "reikia upstream saugyklos (savininkas/repo)"
 
-#: channel_lists_update.py:377 channel_lists_update.py:393
+#: channel_lists_update.py:378 channel_lists_update.py:394
 msgid "owner and repository must not contain slashes or spaces"
 msgstr "savininke ir saugykloje negali būti pasvirųjų brūkšnių ar tarpų"
 
-#: channel_lists_update.py:388
+#: channel_lists_update.py:389
 msgid "mode must be pr or direct"
 msgstr "režimas turi būti pr arba direct"
 
-#: channel_lists_update.py:402
+#: channel_lists_update.py:403
 msgid ""
 "the receiver name must be 2 to 32 lower-case letters, digits or '-', "
 "starting with a letter or digit"
@@ -3369,26 +3414,26 @@ msgstr ""
 "imtuvo pavadinimas turi būti 2-32 mažosios raidės, skaitmenys arba "
 "'-', prasidedantis raide ar skaitmeniu"
 
-#: channel_lists_update.py:404
+#: channel_lists_update.py:405
 #, python-format
 msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
 msgstr "imtuvo šalis nepasirinkta: pasirinkite ją (%(hint)s)"
 
-#: channel_lists_update.py:409
+#: channel_lists_update.py:410
 msgid "the dish must be a size such as 80cm or 1.2m"
 msgstr "antena turi būti tokio dydžio kaip 80cm arba 1.2m"
 
-#: channel_lists_update.py:411
+#: channel_lists_update.py:412
 msgid "the size of a dish is not chosen: choose it in Contribute scans"
 msgstr ""
 "vienos lėkštės dydis nepasirinktas: pasirinkite jį skiltyje Dalintis "
 "paieškomis"
 
-#: channel_lists_update.py:415
+#: channel_lists_update.py:416
 msgid "the access token is missing"
 msgstr "trūksta prieigos rakto"
 
-#: channel_lists_update.py:1603
+#: channel_lists_update.py:1604
 #, python-format
 msgid ""
 "the server did not accept the access token (401)%(more)s. Check the "
@@ -3397,7 +3442,7 @@ msgstr ""
 "serveris nepriėmė prieigos rakto (401)%(more)s. Patikrinkite raktą "
 "nustatymuose."
 
-#: channel_lists_update.py:1605
+#: channel_lists_update.py:1606
 #, python-format
 msgid ""
 "access denied (403)%(more)s: the token needs write access to %(repo)s "
@@ -3408,7 +3453,7 @@ msgstr ""
 "%(repo)s (fine-grained raktas su Contents (ir Pull requests) skaitymu "
 "ir rašymu)."
 
-#: channel_lists_update.py:1608
+#: channel_lists_update.py:1609
 #, python-format
 msgid ""
 "not found (404)%(more)s: check the owner and repository, and that the "
@@ -3417,7 +3462,7 @@ msgstr ""
 "nerasta (404)%(more)s: patikrinkite savininką ir saugyklą bei ar "
 "raktas mato %(repo)s."
 
-#: channel_lists_update.py:1610
+#: channel_lists_update.py:1611
 #, python-format
 msgid ""
 "conflict (409)%(more)s: the file or branch changed during the upload, "
@@ -3426,42 +3471,42 @@ msgstr ""
 "konfliktas (409)%(more)s: failas ar šaka pasikeitė įkėlimo metu, "
 "bandykite dar kartą."
 
-#: channel_lists_update.py:1614
+#: channel_lists_update.py:1615
 #, python-format
 msgid "the server refused the request (422)%(more)s."
 msgstr "serveris atmetė užklausą (422)%(more)s."
 
-#: channel_lists_update.py:2819
+#: channel_lists_update.py:2820
 #, python-format
 msgid "could not reach %(host)s: %(error)s"
 msgstr "nepavyko pasiekti %(host)s: %(error)s"
 
-#: channel_lists_update.py:398
+#: channel_lists_update.py:399
 msgid "the branch is missing"
 msgstr "trūksta šakos"
 
-#: channel_lists_update.py:400
+#: channel_lists_update.py:401
 msgid "the branch name is not valid"
 msgstr "šakos pavadinimas netinkamas"
 
-#: channel_lists_update.py:414
+#: channel_lists_update.py:415
 #, python-format
 msgid "the access token is missing (set token or put it in %(file)s)"
 msgstr "trūksta prieigos rakto (įveskite raktą arba įdėkite jį į %(file)s)"
 
-#: channel_lists_update.py:1882
+#: channel_lists_update.py:1883
 msgid "could not read the user name of the token; set fork_owner"
 msgstr "nepavyko nuskaityti rakto naudotojo vardo; nustatykite fork_owner"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "fine-grained token"
 msgstr "fine-grained raktas"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "token"
 msgstr "raktas"
 
-#: channel_lists_update.py:2045
+#: channel_lists_update.py:2046
 msgid ""
 "the token has no workflow permission: updating your fork "
 "automatically is not possible; when your fork is behind, the plugin "
@@ -3471,27 +3516,27 @@ msgstr ""
 "neįmanoma; kai jūsų fork atsilieka, įskiepis vieną kartą paprašys "
 "paspausti Sync fork svetainėje github.com"
 
-#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#: channel_lists_update.py:2078 channel_lists_update.py:2125
 #, python-format
 msgid "GitHub refused the sign-in: %(reason)s"
 msgstr "GitHub atmetė prisijungimą: %(reason)s"
 
-#: channel_lists_update.py:2081
+#: channel_lists_update.py:2082
 #, python-format
 msgid "GitHub did not start the sign-in (HTTP %(status)s)"
 msgstr "GitHub nepradėjo prisijungimo (HTTP %(status)s)"
 
-#: channel_lists_update.py:2125
+#: channel_lists_update.py:2126
 #, python-format
 msgid "unexpected answer from GitHub (HTTP %(status)s)"
 msgstr "netikėtas GitHub atsakymas (HTTP %(status)s)"
 
-#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#: channel_lists_update.py:2232 channel_lists_update.py:2525
 #, python-format
 msgid "settings not complete: %(problem)s"
 msgstr "nustatymai nepilni: %(problem)s"
 
-#: channel_lists_update.py:2034
+#: channel_lists_update.py:2035
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3504,7 +3549,7 @@ msgstr ""
 "atsilieka, įskiepis vieną kartą paprašys paspausti Sync fork "
 "svetainėje github.com"
 
-#: channel_lists_update.py:2039
+#: channel_lists_update.py:2040
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself (Update my fork automatically is off, so it does "
@@ -3513,7 +3558,7 @@ msgstr ""
 "raktas turi workflow teisę: įskiepis gali pats atnaujinti jūsų fork "
 "(Automatiškai atnaujinti mano fork išjungta, todėl to nedaro)"
 
-#: channel_lists_update.py:2042
+#: channel_lists_update.py:2043
 #, python-format
 msgid ""
 "Update my fork automatically is on, but the token has no workflow "
@@ -3527,7 +3572,7 @@ msgstr ""
 "workflow failai. Suteikite raktui šią teisę (%(hint)s) arba išjunkite "
 "nustatymą ir paprašius paspauskite Sync fork svetainėje github.com"
 
-#: channel_lists_update.py:2076
+#: channel_lists_update.py:2077
 msgid ""
 "the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
 "Device Flow\" in its settings)"
@@ -3535,7 +3580,7 @@ msgstr ""
 "device flow neįjungtas GitHub OAuth programėlei (pažymėkite \"Enable "
 "Device Flow\" jos nustatymuose)"
 
-#: channel_lists_update.py:2080
+#: channel_lists_update.py:2081
 #, python-format
 msgid ""
 "GitHub did not start the sign-in (HTTP %(status)s) - check "
@@ -3544,38 +3589,38 @@ msgstr ""
 "GitHub nepradėjo prisijungimo (HTTP %(status)s) - patikrinkite "
 "github_client_id"
 
-#: channel_lists_update.py:2098
+#: channel_lists_update.py:2099
 msgid "sign-in cancelled"
 msgstr "prisijungimas atšauktas"
 
-#: channel_lists_update.py:2100 channel_lists_update.py:2118
+#: channel_lists_update.py:2101 channel_lists_update.py:2119
 msgid "the code has expired; start the sign-in again"
 msgstr "kodas nebegalioja; pradėkite prisijungimą iš naujo"
 
-#: channel_lists_update.py:2120
+#: channel_lists_update.py:2121
 msgid "the sign-in was denied on GitHub"
 msgstr "prisijungimas atmestas GitHub"
 
-#: channel_lists_update.py:2122
+#: channel_lists_update.py:2123
 msgid "the device flow is not enabled for the GitHub OAuth App"
 msgstr "device flow neįjungtas GitHub OAuth programėlei"
 
-#: channel_lists_update.py:2234
+#: channel_lists_update.py:2235
 #, python-format
 msgid "token accepted (user %(user)s, written as contributor)"
 msgstr "raktas priimtas (naudotojas %(user)s, nurodomas kaip bendraautoris)"
 
-#: channel_lists_update.py:2244
+#: channel_lists_update.py:2245
 #, python-format
 msgid "upstream %(repo)s found (default branch %(branch)s)"
 msgstr "upstream %(repo)s rastas (numatytoji šaka %(branch)s)"
 
-#: channel_lists_update.py:2245
+#: channel_lists_update.py:2246
 #, python-format
 msgid "upstream %(repo)s found (default branch unknown)"
 msgstr "upstream %(repo)s rastas (numatytoji šaka nežinoma)"
 
-#: channel_lists_update.py:2032
+#: channel_lists_update.py:2033
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3586,13 +3631,13 @@ msgstr ""
 "nepraneša); Automatiškai atnaujinti mano fork įjungta: įskiepis bando "
 "ir paprašo Sync fork svetainėje github.com, jei GitHub atsisako"
 
-#: channel_lists_update.py:2038
+#: channel_lists_update.py:2039
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself"
 msgstr "raktas turi workflow teisę: įskiepis gali pats atnaujinti jūsų fork"
 
-#: channel_lists_update.py:2268
+#: channel_lists_update.py:2269
 #, python-format
 msgid ""
 "uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
@@ -3601,12 +3646,12 @@ msgstr ""
 "įkėlimai keliauja į fork šaką %(branch)s, su pull request į %(repo)s "
 "%(base)s"
 
-#: channel_lists_update.py:2257
+#: channel_lists_update.py:2258
 #, python-format
 msgid "no fork %(fork)s yet; the first upload creates it"
 msgstr "fork %(fork)s dar nėra; pirmas įkėlimas jį sukurs"
 
-#: channel_lists_update.py:2272
+#: channel_lists_update.py:2273
 msgid ""
 "fine-grained token: GitHub does not let it open the pull request in "
 "the upstream repository; after the first upload the result gives the "
@@ -3616,47 +3661,47 @@ msgstr ""
 "upstream saugykloje; po pirmo įkėlimo rezultatas pateiks nuorodą, kad "
 "atidarytumėte jį vieną kartą GitHub, vėlesni įkėlimai jį atnaujina"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access"
 msgstr "rašymo teisė"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access could not be checked; the first upload will tell"
 msgstr "rašymo teisės nepavyko patikrinti; parodys pirmas įkėlimas"
 
-#: channel_lists_update.py:2280
+#: channel_lists_update.py:2281
 #, python-format
 msgid "branch %(branch)s exists"
 msgstr "šaka %(branch)s yra"
 
-#: channel_lists_update.py:2281
+#: channel_lists_update.py:2282
 #, python-format
 msgid ""
 "branch %(branch)s does not exist yet; the first upload creates it "
 "from %(base)s"
 msgstr "šakos %(branch)s dar nėra; pirmas įkėlimas ją sukurs iš %(base)s"
 
-#: channel_lists_update.py:2236
+#: channel_lists_update.py:2237
 #, python-format
 msgid "%(error)s (the user of the token is needed as contributor)"
 msgstr "%(error)s (rakto naudotojas reikalingas kaip bendraautoris)"
 
-#: channel_lists_update.py:2251
+#: channel_lists_update.py:2252
 #, python-format
 msgid "the token belongs to the owner of %(repo)s: use mode direct"
 msgstr "raktas priklauso %(repo)s savininkui: naudokite režimą direct"
 
-#: channel_lists_update.py:2254
+#: channel_lists_update.py:2255
 #, python-format
 msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
 msgstr "nėra fork %(fork)s (arba raktas neturi prie jo prieigos): %(advice)s"
 
-#: channel_lists_update.py:2264
+#: channel_lists_update.py:2265
 #, python-format
 msgid "fork %(fork)s found"
 msgstr "fork %(fork)s rastas"
 
-#: channel_lists_update.py:2277
+#: channel_lists_update.py:2278
 #, python-format
 msgid ""
 "the token can read %(repo)s but not write to it (mode direct is for "
@@ -3665,26 +3710,26 @@ msgstr ""
 "raktas gali skaityti %(repo)s, bet negali į jį rašyti (režimas direct "
 "skirtas prižiūrėtojui; naudokite režimą pr)"
 
-#: channel_lists_update.py:2259
+#: channel_lists_update.py:2260
 #, python-format
 msgid "%(fork)s exists but is not a fork of %(repo)s"
 msgstr "%(fork)s yra, bet tai ne %(repo)s fork"
 
-#: channel_lists_update.py:2266
+#: channel_lists_update.py:2267
 #, python-format
 msgid "branch %(branch)s exists in the fork"
 msgstr "šaka %(branch)s yra fork"
 
-#: channel_lists_update.py:2267
+#: channel_lists_update.py:2268
 #, python-format
 msgid "branch %(branch)s does not exist yet in the fork"
 msgstr "šakos %(branch)s fork dar nėra"
 
-#: channel_lists_update.py:2282
+#: channel_lists_update.py:2283
 msgid "the default branch"
 msgstr "numatytoji šaka"
 
-#: channel_lists_update.py:2261
+#: channel_lists_update.py:2262
 #, python-format
 msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "

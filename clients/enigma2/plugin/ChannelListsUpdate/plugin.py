@@ -1084,6 +1084,8 @@ class FullScanJob:
 	first and put back afterwards (also after an abort, and on the next start after a crash); the found transponders
 	of the chosen positions are kept in scan.lamedb5. done(ok, message) is called at the end."""
 
+	name = "full scan"
+
 	def __init__(self, session, positions, settings, done, progress=None, manual=False):
 		self.session = session
 		self.positions = list(positions)
@@ -1118,7 +1120,7 @@ class FullScanJob:
 			names = scanlogic.backup_channel_files(positions=self.positions)
 		except Exception as e:
 			return self.end(False, "no backup of the channel list, full scan not started: %s" % e, restore=False)
-		log("full scan: backup of %d channel files in %s" % (len(names), scanlogic.RESTORE_DIR))
+		log("%s: backup of %d channel files in %s" % (self.name, len(names), scanlogic.RESTORE_DIR))
 		if self.manual and not in_standby():
 			self.old_service = self.session.nav.getCurrentlyPlayingServiceOrGroup()
 			self.session.nav.stopService()
@@ -1129,13 +1131,23 @@ class FullScanJob:
 				Standby.inStandby.onClose.append(self.left_standby)
 				# what Standby plays when the receiver is switched on, kept for replay()
 				self.standby_service = getattr(Standby.inStandby, "prev_running_service", None)
-		# The old transponders of the chosen positions are taken out of the database in memory first, so that the
-		# result holds exactly what this scan found (the scan itself runs without "clear before scan"); the backup
-		# brings everything back.
+		self.clear_memory()
+		self.next_position()
+
+	def clear_memory(self):
+		"""The old transponders of the chosen positions are taken out of the database in memory first, so that the result
+		holds exactly what this scan found (the scan itself runs without "clear before scan"); the backup brings everything
+		back."""
 		db = eDVBDB.getInstance()
 		for pos in self.positions:
 			db.removeServices(-1, -1, -1, pos)
-		self.next_position()
+
+	def transponders(self, pos):
+		"""Where the scan of a position starts from."""
+		return scanlogic.tune_list(pos, nimmanager.getTransponders(pos))
+
+	def flags(self):
+		return eComponentScan.scanNetworkSearch
 
 	@guarded
 	def record_event(self, service, event):
@@ -1188,10 +1200,10 @@ class FullScanJob:
 		self.pos = self.todo.pop(0)
 		slots, rotor, reason = slots_for(self.pos, self.settings)
 		if reason:
-			log("full scan: %s %s" % (scanlogic.format_position(self.pos), reason))
+			log("%s: %s %s" % (self.name, scanlogic.format_position(self.pos), reason))
 			self.skipped.append(self.pos)
 			return self.next_position()
-		transponders = scanlogic.tune_list(self.pos, nimmanager.getTransponders(self.pos))
+		transponders = self.transponders(self.pos)
 		for slot in slots:
 			scan = eComponentScan()
 			for tp in transponders:
@@ -1199,14 +1211,14 @@ class FullScanJob:
 				for key in FE_KEYS:
 					setattr(p, key, tp[key])
 				scan.addInitial(p)
-			if scan.start(slot, eComponentScan.scanNetworkSearch, 0) == 0:
-				log("full scan of %s on tuner %d: %d transponders to start from" % (scanlogic.format_position(self.pos), slot, len(transponders)))
+			if scan.start(slot, self.flags(), 0) == 0:
+				log("%s of %s on tuner %d: %d transponders to start from" % (self.name, scanlogic.format_position(self.pos), slot, len(transponders)))
 				self.scan = scan
 				self.tuners.add(tuner_name(slot))
 				self.start_listening()
 				self.timer.start(1000, True)
 				return
-		log("full scan: no free tuner for %s" % scanlogic.format_position(self.pos))
+		log("%s: no free tuner for %s" % (self.name, scanlogic.format_position(self.pos)))
 		self.failed.append(self.pos)
 		self.next_position()
 
@@ -1215,7 +1227,7 @@ class FullScanJob:
 		if self.finished:
 			return
 		if self.abort_reason is not None:
-			log("full scan aborted: " + self.abort_reason)
+			log(self.name + " aborted: " + self.abort_reason)
 			self.scan = None  # frees the tuner and stops the scan
 			return self.end(False, "aborted: " + self.abort_reason)
 		if self.scan is None:
@@ -1223,7 +1235,7 @@ class FullScanJob:
 		done = self.scan.isDone()
 		if done == 1:
 			if self.scan.getError():
-				log("full scan of %s failed (error %d)" % (scanlogic.format_position(self.pos), self.scan.getError()))
+				log("%s of %s failed (error %d)" % (self.name, scanlogic.format_position(self.pos), self.scan.getError()))
 				self.failed.append(self.pos)
 			else:
 				self.scanned.append(self.pos)
@@ -1282,6 +1294,8 @@ class FullScanJob:
 					message += "; RESTORE FAILED: " + "; ".join(problems)
 				elif notes:
 					message += "; %d changes of others kept" % len(notes)
+				if restored:
+					ok, message = self.put_back(ok, message)
 			# after the restore: the transponders of the service are in memory again
 			replay(self.session, None, self.old_service, self.standby_service)
 		except Exception as e:
@@ -1289,6 +1303,85 @@ class FullScanJob:
 			ok, message = False, message + "; %s" % e
 		finally:
 			call_done(self.done, ok, message)
+
+	def put_back(self, ok, message):
+		"""The channel list of before is back, also in enigma2's memory. -> (ok, message)"""
+		return ok, message
+
+
+class NewChannelsJob(FullScanJob):
+	"""The search for new channels after an update ("Add new channels automatically"): enigma2's service scan of only the
+	new and changed transponders (batch: scanlogic.new_channels_batch), without a network search. The channel list is backed
+	up and put back exactly as with the full scan; then the channels that were not in it are added
+	(scanlogic.add_channels). The channels in memory stay there during the scan."""
+
+	name = "search for new channels"
+
+	def __init__(self, session, batch, settings, done):
+		FullScanJob.__init__(self, session, sorted(batch), settings, done)
+		self.batch = batch
+		self.found = {}
+		self.news = None  # {"names", "moved"} after a search that worked
+
+	def start(self):
+		if not scanlogic.restore_pending():
+			save_channel_list()  # what only enigma2's memory has is in the backup too
+		FullScanJob.start(self)
+
+	def clear_memory(self):
+		pass
+
+	def transponders(self, pos):
+		return self.batch[pos]
+
+	def flags(self):
+		return 0
+
+	def start_listening(self):
+		pass
+
+	def finish(self):
+		if not self.scanned:
+			return self.end(False, "no free tuner")
+		for name in scanlogic.SERVICE_FILES:
+			path = os.path.join(scanlogic.ETC, name)
+			if os.path.isfile(path):
+				with open(path, "rb") as f:
+					self.found[name] = f.read()
+		self.end(True, "%d transponders searched" % sum(len(self.batch[pos]) for pos in self.scanned))
+
+	def put_back(self, ok, message):
+		if not ok:
+			return ok, message
+		try:
+			names, moved, changed = scanlogic.add_channels(self.found, [tp for pos in self.scanned for tp in self.batch[pos]])
+		except Exception as e:  # the channel list is that of before
+			log("adding the new channels failed: %s" % error_text(e))
+			return False, "%s; nothing added: %s" % (message, e)
+		if changed:
+			try:
+				load_channel_list()
+			except Exception as e:  # the files are complete: the next start of enigma2 reads them
+				log("loading the channel list failed: %s" % error_text(e))
+		self.news = {"names": names, "moved": moved}
+		return ok, message + ", %d channels added" % len(names) + (", %d transponders on another frequency left alone" % moved if moved else "")
+
+
+def save_channel_list():
+	"""Has enigma2 write its channel list: it keeps some choices of the user (the audio track of a channel) only in memory
+	until it stops. An image without this function: the files as they are. Not on a full flash: not every image checks
+	whether the file was written completely before it takes the place of the old one."""
+	if scanlogic.free_space(scanlogic.ETC) < scanlogic.backup_space(scanlogic.ETC):
+		raise RuntimeError("not enough free space on the flash")
+	save = getattr(eDVBDB.getInstance(), "saveServicelist", None)
+	if save is not None:
+		save()
+
+
+def load_channel_list():
+	db = eDVBDB.getInstance()
+	db.reloadServicelist()
+	db.reloadBouquets()
 
 
 def unwatch_standby(left):
@@ -1466,6 +1559,86 @@ def scan(session, done, progress=None, manual=False, sections=None):
 	return job
 
 
+def new_channels_batch(state, settings):
+	"""scanlogic.new_channels_batch of what waits in state: only positions that a tuner may be used for."""
+	def listed(pos):
+		slots, _rotor, reason = slots_for(pos, settings)
+		return None if reason or not slots else scanlogic.tune_list(pos, nimmanager.getTransponders(pos))
+	return scanlogic.new_channels_batch((state.get(uploader.NEW_CHANNELS) or {}).get("queue") or [], listed)
+
+
+def update_new_channels(fn):
+	"""Changes the part "new_channels" of state.json: fn(entry)."""
+	def merge(state):
+		entry = state.setdefault(uploader.NEW_CHANNELS, {})
+		fn(entry)
+	uploader.update_json(STATE_FILE, merge)
+
+
+def without_rows(entry, rows, now=None):
+	"""Takes rows out of the queue; now: they were searched then, so they are not searched again."""
+	entry["queue"] = [row for row in entry.get("queue") or [] if row not in rows]
+	if now is not None:
+		entry.setdefault("searched", {}).update((uploader.new_transponder_key(row), int(now)) for row in rows)
+
+
+def search_new_channels(session, batch, rows, settings, done):
+	"""Starts the search for new channels (NewChannelsJob). The try is counted in state.json before it starts, so that a
+	crash of enigma2 or a power cut can not make it start over and over. -> the job, or None (done was called)."""
+	if not active_job.start("the search for new channels"):
+		done(False, "%s is running; try again later" % active_job.name)
+		return None
+
+	def started(entry):
+		entry["tries"] = int(entry.get("tries") or 0) + 1
+		entry["next_at"] = int(time.time()) + scanlogic.new_channels_wait(entry["tries"])
+		entry["running"] = True
+
+	def finished(ok, message):
+		active_job.end()
+
+		def note(entry):
+			now = int(time.time())
+			entry.update(running=False, last={"time": now, "ok": bool(ok), "message": message})
+			if ok:
+				without_rows(entry, [row for row in rows if row[0] % 3600 in job.scanned], now)
+				entry["tries"] = 0
+				entry["next_at"] = now + scanlogic.NEW_CHANNELS_WAIT if entry["queue"] else 0
+				changes.keep_channel_news(entry, job.news, now)
+			elif entry.get("tries", 0) >= scanlogic.NEW_CHANNELS_TRIES:
+				log("the search for new channels was stopped %d times: given up" % entry["tries"])
+				without_rows(entry, rows, now)
+				entry["tries"] = 0
+		try:
+			update_new_channels(note)
+		except Exception as e:
+			log("cannot save the search for new channels: %s" % error_text(e))
+		done(ok, message)
+
+	try:
+		update_new_channels(started)
+		job = NewChannelsJob(session, batch, settings, finished)
+	except Exception:
+		active_job.end()
+		raise
+	try:
+		job.start()
+	except Exception as e:  # ends the job: tuner free, channel list back, done called
+		log("starting the search for new channels failed: " + error_text(e))
+		job.fail("error: " + error_text(e))
+	return job
+
+
+def take_channels_back():
+	"""Takes the channels back that the plugin added, except those in a bouquet or a timer. -> how many."""
+	save_channel_list()
+	count = scanlogic.take_channels_back()
+	load_channel_list()
+	update_new_channels(lambda entry: entry.pop("news", None))
+	log("%d channels taken back" % count)
+	return count
+
+
 def expected_duration(settings):
 	"""Upper bound in seconds of a scan with these [scan] settings (timers within it make a scan wait)."""
 	if settings["source"] == "lamedb":
@@ -1537,6 +1710,7 @@ def update_satellites(done, force=False, source=None, temporary_all=False):
 		sat = layout.sat_settings(sections)
 		kinds = ["satellites"] + layout.network_kinds(sat, box_tuners())
 		results = []
+		search = {"queue_new": True} if sat["new_channels"] else {}  # what the search for new channels has to do
 		# After an installation the tool also saves what changed (changes.json of the repository, or "replaces your
 		# image's satellites.xml" on the first installation) for "what's new".
 		with uploader.JobLock():  # one run at a time, also against the command line
@@ -1545,7 +1719,7 @@ def update_satellites(done, force=False, source=None, temporary_all=False):
 				try:
 					if kind == "satellites":
 						r = uploader.update_satellites(s, source=source or sat["source"], state_path=STATE_FILE,
-							out=lines.append, force=kind in forced, changes_path=CHANGES_FILE, lists=lists)
+							out=lines.append, force=kind in forced, changes_path=CHANGES_FILE, lists=lists, **search)
 					else:
 						r = uploader.update_network(kind, s, source=source or sat["source"], state_path=STATE_FILE,
 							out=lines.append, force=kind in forced, tuners={layout.tuner_for(kind)}, lists=lists)
@@ -1946,8 +2120,12 @@ class Scheduler:
 		try:
 			if scanlogic.restore_pending():  # enigma2 stopped during a full scan: the channel list comes back first
 				ok, problems, notes = restore_channel_list()
-				record("scan", False, "aborted: full scan interrupted; channel list restored" if ok else
-					"aborted: full scan interrupted; RESTORE FAILED: " + "; ".join(problems))
+				if ok and (scanlogic.load_state(STATE_FILE).get(uploader.NEW_CHANNELS) or {}).get("running"):
+					update_new_channels(lambda entry: entry.update(running=False))
+					log("the search for new channels was interrupted; channel list restored")
+				else:
+					record("scan", False, "aborted: full scan interrupted; channel list restored" if ok else
+						"aborted: full scan interrupted; RESTORE FAILED: " + "; ".join(problems))
 			else:
 				removed = scanlogic.clean_backup()  # a backup without a pending restore is no longer needed
 				if removed:
@@ -2031,7 +2209,7 @@ class Scheduler:
 		settings = scanlogic.scan_settings(sections.get("scan"))
 		state = scanlogic.load_state(STATE_FILE)
 		if self.activate_satellites(now) or self.satellites_due(now, sections, state) or self.lists_follow_tuners(now, sections, state) \
-				or self.lists_put_back(now, sections, state):
+				or self.lists_put_back(now, sections, state) or self.new_channels_due(now, sections, state):
 			return
 		if not layout.plugin_settings(sections)["contribute"]:  # without [scan] (a broken file) the schedule is the default
 			return
@@ -2183,6 +2361,42 @@ class Scheduler:
 			update_satellites(lambda *a, **k: self.satellites_done(*a, gen=gen))
 			return True
 		return False
+
+	def new_channels_due(self, now, sections, state):
+		"""With "Add new channels automatically" on: searches the new and changed transponders of the last updates, once
+		enigma2 has read the new list, by the same rules as a scan. -> True when it started."""
+		entry = state.get(uploader.NEW_CHANNELS)
+		if not layout.sat_settings(sections)["new_channels"] or not isinstance(entry, dict) or not entry.get("queue"):
+			return False
+		# a time further away than the longest wait was saved while the clock stood in the future
+		if now < int(entry.get("next_at") or 0) <= now + scanlogic.NEW_CHANNELS_WAIT or uploader.satellites_pending(STATE_FILE):
+			return False
+		reason = unavailable("full")
+		if reason:
+			log("search for new channels: %s" % reason)
+			return False
+		settings = scanlogic.scan_settings(sections.get("scan"))
+		batch, rows, dropped = new_channels_batch(state, settings)
+		if dropped:
+			log("search for new channels: %d transponders left out (no tuner for them, or not in the list any more)" % len(dropped))
+			update_new_channels(lambda current: without_rows(current, dropped))
+		if not batch:
+			return False
+		duration = len(rows) * scanlogic.NEW_CHANNELS_SECONDS + 300
+		if settings["positioner"]:
+			duration += scanlogic.POSITIONER_LOCK_TIMEOUT * len(batch)
+		ok, reason = scanlogic.may_run(now, in_standby(), is_recording(self.session), timer_begins(self.session), duration)
+		if not ok:
+			log("search for new channels waits: " + reason)
+			return False
+		gen = self.start_busy(duration)
+		self.job = search_new_channels(self.session, batch, rows, settings, lambda ok, message: self.new_channels_done(ok, message, gen))
+		return True
+
+	def new_channels_done(self, ok, message, gen):
+		if self.current(gen):
+			log("search for new channels %s: %s" % ("done" if ok else "failed", message))
+			self.idle(gen)
 
 	def retry_satellites(self, started):
 		"""A scheduled download failed for a reason that may pass: due again after a wait, at most
@@ -3061,6 +3275,7 @@ class Settings:
 		c.sat_source = ConfigText(default=layout.SAT_DEFAULTS["source"], fixed_size=False)
 		c.sat_whats_new = ConfigOnOff(default=True)
 		c.sat_report = ConfigOnOff(default=False)  # "Report problems": the notice of a failed self-test after an update
+		c.sat_new_channels = ConfigOnOff(default=False)  # only shown with a satellite set in a tuner
 		c.sat_cables = ConfigOnOff(default=True)  # only shown with a cable tuner
 		c.sat_terrestrial = ConfigOnOff(default=True)  # only shown with a terrestrial tuner
 		c.sat_atsc = ConfigOnOff(default=True)  # only shown with a tuner for ATSC or QAM-B cable
@@ -3182,7 +3397,7 @@ class Settings:
 
 	def elements(self):
 		keys = self.UPLOAD_KEYS + ("contribute", "schedule", "weekday", "time", "source", "upload", "positioner",
-			"sat_schedule", "sat_weekday", "sat_time", "sat_source", "sat_whats_new", "sat_report", "catch_up", "sat_cables",
+			"sat_schedule", "sat_weekday", "sat_time", "sat_source", "sat_whats_new", "sat_report", "sat_new_channels", "catch_up", "sat_cables",
 			"sat_terrestrial", "sat_atsc")
 		return [getattr(self.c, k) for k in keys] + [e for _p, _n, e in self.sats] + [e for _p, e in self.positions] + [
 			e for _k, e in self.dishes] + self.lists_elements()
@@ -3234,6 +3449,7 @@ class Settings:
 		c.sat_source.value = sat["source"]
 		c.sat_whats_new.value = sat["whats_new"]
 		c.sat_report.value = sat["report_problems"]
+		c.sat_new_channels.value = sat["new_channels"]
 		c.sat_cables.value = sat["cables"]
 		c.sat_terrestrial.value = sat["terrestrial"]
 		c.sat_atsc.value = sat["atsc"]
@@ -3327,7 +3543,7 @@ class Settings:
 			"previous_exists": os.path.exists(os.path.join(WORKDIR, uploader.SAT_PREVIOUS)),
 			"ours_exists": os.path.exists(uploader.SATELLITES),
 			"own_exists": os.path.exists(os.path.join(WORKDIR, uploader.SAT_OWN)),
-			"whats_new": "; ".join(news),
+			"channels_added": bool(scanlogic.added_channels()), "whats_new": "; ".join(news),
 			"whats_new_date": whats_new_date(whats_new), "lists": self.lists_values(),
 			"sat_cables": c.sat_cables.value, "sat_terrestrial": c.sat_terrestrial.value,
 			"sat_atsc": c.sat_atsc.value})
@@ -3350,7 +3566,7 @@ class Settings:
 			"tsid_timeout": scanlogic.int_in(self.other_scan.get("tsid_timeout", 4), 0, 30, 4)})
 		sat = {"schedule": c.sat_schedule.value, "weekday": int(c.sat_weekday.value), "time": tuple(c.sat_time.value),
 			"source": c.sat_source.value.strip() or layout.SAT_DEFAULTS["source"], "whats_new": c.sat_whats_new.value,
-			"report_problems": c.sat_report.value, "window": self.window("sat_window"), "cables": c.sat_cables.value, "terrestrial": c.sat_terrestrial.value,
+			"report_problems": c.sat_report.value, "new_channels": c.sat_new_channels.value, "window": self.window("sat_window"), "cables": c.sat_cables.value, "terrestrial": c.sat_terrestrial.value,
 			"atsc": c.sat_atsc.value}
 		sections = dict(self.sections, scan=sc, satellites=layout.sat_section(sat))
 		sections = layout.apply_contribute(sections, c.contribute.value, c.schedule.value)
@@ -3896,7 +4112,9 @@ class SubScreen(ConfigListScreen, Screen):
 			if not choice:
 				return
 			key = choice[1]
-			if key.startswith("sat_"):
+			if key == "channels":
+				self.channels_back()
+			elif key.startswith("sat_"):
 				self.satellites_restore(key[4:])
 			else:
 				kind, which = key.split("_")
@@ -4046,6 +4264,23 @@ class SubScreen(ConfigListScreen, Screen):
 				deviation_question(deviation, ours), MessageBox.TYPE_YESNO, default=False)
 		elif installed:
 			self.ask_restart([x["kind"] for x in results or [] if x.get("ok") and x.get("action") == "installed"])
+
+	def channels_back(self):
+		"""The channels the plugin added after an update ("Add new channels automatically")."""
+		@guarded
+		def go():
+			refused = ((_("The scheduled job is running; try again later."), MessageBox.TYPE_INFO)
+				if active_job.name is not None or scanlogic.restore_pending() else
+				(_("A recording is running; try again when it has finished."), MessageBox.TYPE_ERROR) if is_recording(self.session) else None)
+			if refused:
+				return open_screen(self.session, None, MessageBox, *refused)
+			try:
+				count = take_channels_back()
+			except (OSError, ValueError, KeyError, RuntimeError) as e:
+				return self.show_state(layout.result_line(False, e))
+			self.build()
+			self.show_state(_(layout.CHANNELS_BACK_DONE) % {"count": count})
+		ask(self.session, go, _(layout.CHANNELS_BACK_QUESTION), default=False)
 
 	def satellites_restore(self, which):
 		question = (_("Put the previous satellites.xml back?") if which == "previous" else
@@ -4623,7 +4858,7 @@ class WhatsNewScreen(Screen):
 		state = scanlogic.load_state(STATE_FILE)
 		lines = changes.whats_new_networks(state, changes.whats_new_lines(state, changes.load(CHANGES_FILE)))
 		self["text"] = ScrollLabel("\n".join(lines))
-		if changes.own_entries(state):
+		if changes.own_entries(state) or changes.channel_news(state):
 			uploader.own_changes_told(STATE_FILE)  # the note does not have to tell it any more
 		self["key_red"] = StaticText(_("Close"))
 		self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "DirectionActions"], {

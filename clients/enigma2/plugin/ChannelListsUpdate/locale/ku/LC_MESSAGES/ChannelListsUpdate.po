@@ -8,11 +8,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: plugin.py:4547
+#: plugin.py:4783
 msgid "Contribute scans - step 2 of 2: link to GitHub"
 msgstr "Lêgerînan parve bike – gav 2 ji 2: bi GitHub ve girê bide"
 
-#: plugin.py:4548
+#: plugin.py:4784
 #, python-format
 msgid ""
 "1. Scan the code with your phone, or go to %(url)s\n"
@@ -24,7 +24,7 @@ msgstr ""
 "2. Têkeve GitHub (an belaş hesabek çêke) û koda li jor binivîse.\n"
 "3. Authorize bitikîne."
 
-#: plugin.py:4550
+#: plugin.py:4786
 msgid ""
 "Why? Your scans go into the project as a proposal under your name. "
 "For that the receiver must be able to make a copy (fork) and a "
@@ -33,7 +33,7 @@ msgstr ""
 "Çima? Lêgerînên te wek pêşniyarek bi navê te dikevin projeyê. Ji bo "
 "vê wergir divê li şûna te kopiyek (fork) û pêşniyarek çêke."
 
-#: plugin.py:4552
+#: plugin.py:4788
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories. You can always revoke it: github.com > Settings > "
@@ -43,7 +43,7 @@ msgstr ""
 "yên giştî. Tu her dem dikarî wê betal bikî: github.com > Settings > "
 "Applications."
 
-#: plugin.py:4554
+#: plugin.py:4790
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories, also to their workflow files (to keep your fork up to "
@@ -54,7 +54,7 @@ msgstr ""
 "rojane bimîne). Tu dikarî her dem betal bikî: github.com > Settings > "
 "Applications."
 
-#: plugin.py:4577
+#: plugin.py:4813
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -67,23 +67,23 @@ msgstr ""
 "lîsteya projeyê de be. Dîsa jî saz bike? Tu her dem dikarî bi "
 "'%(restore)s' vegerî."
 
-#: plugin.py:1496
+#: plugin.py:1670 plugin.py:4272
 msgid "The scheduled job is running; try again later."
 msgstr "Karê plankirî dimeşe; paşê dîsa biceribîne."
 
-#: plugin.py:1498
+#: plugin.py:1672 plugin.py:4274
 msgid "A recording is running; try again when it has finished."
 msgstr "Tomarkirinek didome; dema bi dawî bû dîsa biceribîne."
 
-#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+#: layout.py:919 layout.py:933 layout.py:975 plugin.py:3040 plugin.py:4863
 msgid "Close"
 msgstr "Bigire"
 
-#: layout.py:526 plugin.py:2873
+#: layout.py:532 plugin.py:3088
 msgid "Set up from your phone"
 msgstr "Ji telefonê saz bike"
 
-#: plugin.py:2879
+#: plugin.py:3094
 #, python-format
 msgid ""
 "Scan the code with your phone (on the same network as the receiver) "
@@ -102,25 +102,25 @@ msgstr ""
 "Li wir mîhengan tije bike û Tomar bike bitikîne. Girêdan heta ku ev "
 "dîmen vekirî be dixebite, herî zêde 10 deqe."
 
-#: plugin.py:2881 webconfig.py:98
+#: plugin.py:3096 webconfig.py:98
 msgid "The link works for one phone and one save."
 msgstr "Girêdan ji bo yek telefon û yek tomarkirinê dixebite."
 
-#: plugin.py:4014 plugin.py:4023
+#: plugin.py:4233 plugin.py:4242
 msgid "Downloading satellites.xml ..."
 msgstr "satellites.xml tê daxistin ..."
 
-#: plugin.py:4050
+#: plugin.py:4286
 msgid "Put the previous satellites.xml back?"
 msgstr "satellites.xml ya berê vegere?"
 
-#: plugin.py:4090
+#: plugin.py:4326
 msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2 satellites.xml dema GUI dest pê dike dixwîne. GUI niha ji nû "
 "ve dest pê bike?"
 
-#: plugin.py:4098
+#: plugin.py:4334
 msgid ""
 "Remove the access token from this receiver? Uploads stop until you "
 "enter a new one. Revoke it on GitHub too if it may have leaked."
@@ -129,19 +129,19 @@ msgstr ""
 "ku tu yeke nû binivîsî. Ger dibe ku derketibe, li GitHub jî betal "
 "bike."
 
-#: plugin.py:4113 webconfig.py:1585
+#: plugin.py:4349 webconfig.py:1604
 msgid "The token was removed."
 msgstr "Token hate rakirin."
 
-#: plugin.py:4198
+#: plugin.py:4434
 msgid "Testing the connection ..."
 msgstr "Girêdan tê ceribandin ..."
 
-#: plugin.py:4232
+#: plugin.py:4468
 msgid "Uploading ..."
 msgstr "Tê barkirin ..."
 
-#: plugin.py:4337
+#: plugin.py:4573
 msgid ""
 "Run a full scan of the chosen satellites now? The live service is "
 "stopped. The channel list is backed up first and restored when the "
@@ -151,7 +151,7 @@ msgstr ""
 "niha radiweste. Lîsteya kanalan pêşî tê tomarkirin û piştî lêgerînê "
 "tê vegerandin; ev dikare gelek deqeyan bajo."
 
-#: plugin.py:4340
+#: plugin.py:4576
 msgid ""
 "Check the transponders of the chosen satellites now? The live service "
 "is stopped during the check; the channel list is not changed."
@@ -159,19 +159,19 @@ msgstr ""
 "Niha transponderên satelaytên hilbijartî werin kontrolkirin? Kanala "
 "niha di dema kontrolê de radiweste; lîsteya kanalan nayê guhertin."
 
-#: plugin.py:4436
+#: plugin.py:4672
 msgid "Link to GitHub"
 msgstr "Bi GitHub ve girê bide"
 
-#: plugin.py:4458
+#: plugin.py:4694
 msgid "Token on the TV"
 msgstr "Token li ser TV"
 
-#: plugin.py:4286 plugin.py:4459
+#: plugin.py:4522 plugin.py:4695
 msgid "Token via phone"
 msgstr "Token bi telefonê"
 
-#: plugin.py:4569
+#: plugin.py:4805
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now (%(new)d "
@@ -183,7 +183,7 @@ msgstr ""
 "transponder li şûna %(old)d). Dibe ku ev xeletiyek di lîsteya projeyê "
 "de be. Dîsa jî saz bike? Tu her dem dikarî bi '%(restore)s' vegerî."
 
-#: plugin.py:4574
+#: plugin.py:4810
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -196,7 +196,7 @@ msgstr ""
 "lîsteya projeyê de be. Dîsa jî saz bike? Tu her dem dikarî bi "
 "'%(restore)s' vegerî."
 
-#: plugin.py:4606
+#: plugin.py:4842
 #, python-format
 msgid ""
 "Upload the channel list of the box (%(count)d transponders on "
@@ -209,32 +209,32 @@ msgstr ""
 "\n"
 "Ew ê di pull requestekê de ji %(repo)s re gelemperî bibe."
 
-#: layout.py:479 plugin.py:4621 webconfig.py:1146
+#: layout.py:483 plugin.py:4857 webconfig.py:1162
 msgid "What's new"
 msgstr "Nûtî"
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "yes"
 msgstr "erê"
 
-#: plugin.py:5079
+#: plugin.py:5315
 msgid "Running the self-test ..."
 msgstr "Xwe-test dimeşe ..."
 
-#: plugin.py:5163
+#: plugin.py:5399
 #, python-format
 msgid "Plugin version: %(version)s"
 msgstr "Guhertoya pêvekê: %(version)s"
 
-#: plugin.py:5164
+#: plugin.py:5400
 msgid "Details"
 msgstr "Hûrgilî"
 
-#: plugin.py:5176
+#: plugin.py:5412
 msgid "Report a problem"
 msgstr "Pirsgirêkekê ragihîne"
 
-#: plugin.py:5181
+#: plugin.py:5417
 msgid ""
 "Scan the code with your phone. The page shows the report with a "
 "button to open a GitHub issue with it (a GitHub account is needed) "
@@ -246,7 +246,7 @@ msgstr ""
 "bişkokek ji bo kopîkirinê. Di raporê de token, navnîşanên IP an "
 "hejmarên rêzê tune ne."
 
-#: plugin.py:5186
+#: plugin.py:5422
 msgid ""
 "Scan the code to open a new issue on GitHub with a short summary "
 "filled in (a GitHub account is needed). Paste the full report from "
@@ -259,57 +259,57 @@ msgstr ""
 "(Biceribîne û pirsgirêkê ragihîne) têxe nav pirsgirêkê. Tê de token, "
 "navnîşanên IP, navên hostan an hejmarên rêzê tune ne."
 
-#: plugin.py:1501
+#: plugin.py:1675
 #, python-format
 msgid "Not started: %(reason)s."
 msgstr "Nehat destpêkirin: %(reason)s."
 
-#: plugin.py:2883
+#: plugin.py:3098
 msgid "OpenWebif asks for the user name and password of the receiver."
 msgstr "OpenWebif navê bikarhêner û şîfreya wergir dixwaze."
 
-#: plugin.py:2898
+#: plugin.py:3113
 #, python-format
 msgid "Settings saved from the phone (%(time)s)."
 msgstr "Mîheng ji telefonê hatin tomarkirin (%(time)s)."
 
-#: plugin.py:3789
+#: plugin.py:4006
 msgid "Not linked: contributing stays off."
 msgstr "Ne girêdayî: parvekirin girtî dimîne."
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Link again"
 msgstr "Dîsa girê bide"
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Remove the link of this receiver"
 msgstr "Girêdana vî wergirî rake"
 
-#: layout.py:481 plugin.py:3903
+#: layout.py:485 plugin.py:4122
 msgid "Restore"
 msgstr "Vegerîne"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Yes"
 msgstr "Erê"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "No"
 msgstr "Na"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Back"
 msgstr "Vegere"
 
-#: plugin.py:3920 plugin.py:3923
+#: plugin.py:4139 plugin.py:4142
 msgid "Save the changes?"
 msgstr "Guhertin werin tomarkirin?"
 
-#: plugin.py:3995
+#: plugin.py:4214
 msgid "Settings saved from the phone (taken over)."
 msgstr "Mîheng ji telefonê hatin tomarkirin (hatin wergirtin)."
 
-#: plugin.py:4052
+#: plugin.py:4288
 msgid ""
 "Remove the project's satellites.xml, so the one that came with the "
 "box is used again?"
@@ -317,19 +317,19 @@ msgstr ""
 "satellites.xml ya projeyê were rakirin, da ku ya wergirê dîsa were "
 "bikaranîn?"
 
-#: plugin.py:4069
+#: plugin.py:4305
 #, python-format
 msgid "Put the previous %(file)s back?"
 msgstr "%(file)s ya berê vegerîne?"
 
-#: plugin.py:4092
+#: plugin.py:4328
 #, python-format
 msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2 dema GUI dest pê dike %(files)s dixwîne. GUI niha ji nû ve "
 "dest pê bike?"
 
-#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+#: plugin.py:4358 plugin.py:4517 plugin.py:4762
 msgid ""
 "The settings page needs OpenWebif, which is not installed or not "
 "running on this receiver."
@@ -337,7 +337,7 @@ msgstr ""
 "Rûpela mîhengan OpenWebif dixwaze, ku li ser vê wergirê ne sazkirî ye "
 "an naxebite."
 
-#: plugin.py:4566
+#: plugin.py:4802
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now "
@@ -350,16 +350,16 @@ msgstr ""
 "lîsteya projeyê de be. Dîsa jî saz bike? Tu her dem dikarî bi "
 "'%(restore)s' vegerî."
 
-#: plugin.py:4599
+#: plugin.py:4835
 #, python-format
 msgid "Channels: %(services)d"
 msgstr "Kanal: %(services)d"
 
-#: plugin.py:4601
+#: plugin.py:4837
 msgid "Also cable or terrestrial data: it shows roughly where you live."
 msgstr "Daneyên kablo an erdî jî: ew bi qasî nîşan didin ku tu li ku dijî."
 
-#: plugin.py:4604
+#: plugin.py:4840
 #, python-format
 msgid ""
 "Upload the last scan (%(when)s: %(count)d transponders on "
@@ -372,64 +372,64 @@ msgstr ""
 "\n"
 "Ew ê di pull requestekê de ji %(repo)s re gelemperî bibe."
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "no"
 msgstr "na"
 
-#: changes.py:116 plugin.py:4786 selftest.py:173
+#: changes.py:116 plugin.py:5022 selftest.py:173
 msgid "unknown"
 msgstr "nenas"
 
-#: plugin.py:5102
+#: plugin.py:5338
 msgid "No satellites configured for the tuners."
 msgstr "Ji bo tuneran satelayt nehatine sazkirin."
 
-#: plugin.py:5105
+#: plugin.py:5341
 msgid "Tune test: which position?"
 msgstr "Testa ahengê: kîjan cih?"
 
-#: plugin.py:5112
+#: plugin.py:5348
 #, python-format
 msgid "Tuning %(position)s ..."
 msgstr "%(position)s tê ahengkirin ..."
 
-#: plugin.py:5142
+#: plugin.py:5378
 #, python-format
 msgid "Everything OK (%(count)d checks)"
 msgstr "Her tişt baş e (%(count)d kontrol)"
 
-#: plugin.py:5158
+#: plugin.py:5394
 #, python-format
 msgid "Box: %(model)s"
 msgstr "Wergir: %(model)s"
 
-#: plugin.py:5160
+#: plugin.py:5396
 #, python-format
 msgid "Image: %(image)s"
 msgstr "Îmaj: %(image)s"
 
-#: plugin.py:5162
+#: plugin.py:5398
 #, python-format
 msgid "Tuners: %(tuners)s"
 msgstr "Tuner: %(tuners)s"
 
-#: plugin.py:2656
+#: plugin.py:2871
 msgid "Apply these changes made on the web page of Channel Lists Update?"
 msgstr ""
 "Van guhertinên li rûpela webê ya Channel Lists Update hatine kirin "
 "bicîh bînin?"
 
-#: plugin.py:2905
+#: plugin.py:3120
 #, python-format
 msgid "Waiting for the phone ... (%(time)s left)"
 msgstr "Li benda telefonê ... (%(time)s maye)"
 
-#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#: plugin.py:4166 plugin.py:4171 webconfig.py:1557 webconfig.py:1591 webconfig.py:1623 webconfig.py:1632 webconfig.py:1654 webconfig.py:1660
 #, python-format
 msgid "Not saved: %(reason)s"
 msgstr "Nehat tomarkirin: %(reason)s"
 
-#: plugin.py:3955
+#: plugin.py:4174
 msgid ""
 "The settings were changed on the phone page meanwhile. Save the "
 "values of this screen anyway?"
@@ -437,7 +437,7 @@ msgstr ""
 "Di vê navberê de mîheng ji rûpela telefonê hatin guhertin. Dîsa jî "
 "nirxên vê ekranê tomar bike?"
 
-#: plugin.py:3998
+#: plugin.py:4217
 msgid ""
 "The settings were changed on the phone page meanwhile. GREEN asks "
 "before it overwrites them."
@@ -445,7 +445,7 @@ msgstr ""
 "Mîheng di vê navberê de li ser rûpela telefonê hatin guhertin. KESK "
 "berî ku wan binivîse dipirse."
 
-#: plugin.py:4070
+#: plugin.py:4306
 #, python-format
 msgid ""
 "Remove the project's %(file)s, so the one that came with the box is "
@@ -454,7 +454,7 @@ msgstr ""
 "%(file)s ya projeyê were rakirin, da ku ya wergirê dîsa were "
 "bikaranîn?"
 
-#: plugin.py:4181
+#: plugin.py:4417
 msgid ""
 "This image can not scan; uploading the box's lamedb5 and updating "
 "satellites.xml still work."
@@ -462,51 +462,51 @@ msgstr ""
 "Ev îmaj nikare bigere; barkirina lamedb5 û nûkirina satellites.xml "
 "dîsa jî dixebitin."
 
-#: plugin.py:4185
+#: plugin.py:4421
 msgid "No scheduled scan"
 msgstr "Lêgerîna plankirî tune"
 
-#: plugin.py:4492
+#: plugin.py:4728
 #, python-format
 msgid "Waiting for GitHub ... (%(time)s left)"
 msgstr "Li benda GitHub ... (%(time)s maye)"
 
-#: plugin.py:4494 webconfig.py:1283
+#: plugin.py:4730 webconfig.py:1302
 msgid "Asking GitHub for a code ..."
 msgstr "Ji GitHub kod tê xwestin ..."
 
-#: plugin.py:4751 selftest.py:499
+#: plugin.py:4987 selftest.py:512
 msgid "no tuners found"
 msgstr "tu wergirên kanalan nehatin dîtin"
 
-#: plugin.py:4960
+#: plugin.py:5196
 #, python-format
 msgid "no transponders in satellites.xml for %(position)s"
 msgstr "di satellites.xml de ji bo %(position)s transponder tune"
 
-#: plugin.py:5190
+#: plugin.py:5426
 msgid "The self-test after the update found a problem."
 msgstr "Xwe-ceribandina piştî nûvekirinê pirsgirêkek dît."
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "pull request from my fork"
 msgstr "pull request ji forka min"
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "direct (repository maintainer only)"
 msgstr "direct (tenê parêzvanê depoyê)"
 
-#: plugin.py:4185
+#: plugin.py:4421
 #, python-format
 msgid "Next scheduled scan: %(when)s"
 msgstr "Lêgerîna plankirî ya pêş: %(when)s"
 
-#: plugin.py:4480
+#: plugin.py:4716
 #, python-format
 msgid "Sign in with GitHub: %(reason)s"
 msgstr "Têketin bi GitHub: %(reason)s"
 
-#: plugin.py:5054
+#: plugin.py:5290
 #, python-format
 msgid ""
 "The tune test (YELLOW) tunes up to %(count)d transponders of a "
@@ -515,38 +515,38 @@ msgstr ""
 "Testa ahengê (ZER) heta %(count)d transponderên cihekî eyar dike, "
 "tenê li ser tunerekî vala."
 
-#: plugin.py:127 plugin.py:4511
+#: plugin.py:127 plugin.py:4747
 #, python-format
 msgid "Error: %(reason)s"
 msgstr "Çewtî: %(reason)s"
 
-#: plugin.py:4499
+#: plugin.py:4735
 #, python-format
 msgid "Signed in: %(user)s"
 msgstr "Têketî: %(user)s"
 
-#: plugin.py:4507 webconfig.py:1570
+#: plugin.py:4743 webconfig.py:1589
 msgid "Sign-in cancelled."
 msgstr "Têketin hate betalkirin."
 
-#: plugin.py:4759
+#: plugin.py:4995
 msgid "positioner"
 msgstr "motor"
 
-#: plugin.py:4778
+#: plugin.py:5014
 #, python-format
 msgid "a tuner could not be read: %(error)s"
 msgstr "wergirek kanalê nehat xwendin: %(error)s"
 
-#: layout.py:368 plugin.py:5118
+#: layout.py:370 plugin.py:5354
 msgid "OK: "
 msgstr "OK: "
 
-#: plugin.py:5118
+#: plugin.py:5354
 msgid "FAILED: "
 msgstr "SERNEKET: "
 
-#: plugin.py:5094
+#: plugin.py:5330
 #, python-format
 msgid "Self-test failed: %(reason)s"
 msgstr "Xwe-test serneket: %(reason)s"
@@ -673,11 +673,11 @@ msgid ""
 "GitHub."
 msgstr "Ev nivîs wergera makîneyê ne; başkirin li ser GitHub bi xêr hatin."
 
-#: layout.py:287
+#: layout.py:289
 msgid "Access token set"
 msgstr "Tokena gihîştinê hate danîn"
 
-#: layout.py:289
+#: layout.py:291
 msgid ""
 "Not linked to GitHub yet: sign in with GitHub, or paste an access "
 "token."
@@ -685,11 +685,11 @@ msgstr ""
 "Hêj bi GitHub ve ne girêdayî ye: bi GitHub têkeve, an tokeneke "
 "gihîştinê bizeliqîne."
 
-#: layout.py:290
+#: layout.py:292
 msgid "Sign in with GitHub via code/QR"
 msgstr "Bi GitHub têkeve bi kod/QR"
 
-#: layout.py:291
+#: layout.py:293
 msgid ""
 "Only for public repositories: GitHub gives the sign-in write access "
 "to your public repositories."
@@ -697,11 +697,11 @@ msgstr ""
 "Tenê ji bo depoyên giştî: GitHub ji têketinê re mafê nivîsandinê di "
 "depoyên te yên giştî de dide."
 
-#: layout.py:292
+#: layout.py:294
 msgid "Or paste an access token"
 msgstr "An tokeneke gihîştinê bizeliqîne"
 
-#: layout.py:293
+#: layout.py:295
 msgid ""
 "Classic token: scope public_repo (repo for a private repository), "
 "plus workflow to update your fork automatically. Or a fine-grained "
@@ -712,11 +712,11 @@ msgstr ""
 "fine-grained tenê ji bo fork-a te: Contents û Pull requests xwendin û "
 "nivîsandin."
 
-#: layout.py:296
+#: layout.py:298
 msgid "Contributions go as a pull request from your fork."
 msgstr "Beşdarî wekî pull request ji forka te diçin."
 
-#: layout.py:297
+#: layout.py:299
 msgid ""
 "Filled in automatically after linking; only needed when your fork is "
 "under another account."
@@ -724,33 +724,33 @@ msgstr ""
 "Piştî girêdanê bixweber tê dagirtin; tenê pêwîst e ger forka te di "
 "hesabekî din de be."
 
-#: layout.py:298
+#: layout.py:300
 msgid ""
 "The branch of the community repository that receives your pull "
 "requests; leave it as it is."
 msgstr "Şaxa depoya civakê ku pull requestên te werdigire; wekî xwe bihêle."
 
-#: layout.py:299
+#: layout.py:301
 msgid ""
 "The branch that is written to directly; only for repository "
 "maintainers."
 msgstr "Şaxa ku rasterast tê de tê nivîsandin; tenê ji bo parêzvanên depoyê."
 
-#: layout.py:300
+#: layout.py:302
 #, python-format
 msgid "Linked as %(login)s via sign-in"
 msgstr "Wek %(login)s bi têketinê girêdayî"
 
-#: layout.py:301
+#: layout.py:303
 #, python-format
 msgid "Linked as %(login)s via access token"
 msgstr "Wek %(login)s bi tokena gihîştinê girêdayî"
 
-#: layout.py:302
+#: layout.py:304
 msgid "Linked via sign-in"
 msgstr "Bi têketinê girêdayî"
 
-#: layout.py:545
+#: layout.py:551
 #, python-format
 msgid ""
 "%(when)s\n"
@@ -767,17 +767,17 @@ msgstr ""
 "transponderên hatine wergirtin û sînyala wan.\n"
 "Tu carî: tu çi temaşe dikî, tomarkirin, bijare, navnîşana te ya IP."
 
-#: layout.py:549
+#: layout.py:555
 msgid ""
 "Also public: the number of your GitHub account and the name of the "
 "tuner."
 msgstr "Her wiha giştî: hejmara hesabê te yê GitHub û navê tunerê."
 
-#: layout.py:551
+#: layout.py:557
 msgid "Also public: what the providers broadcast about these transponders."
 msgstr "Tiştê ku pêşkêşker li ser van transponderan diweşînin jî giştî ye."
 
-#: layout.py:554
+#: layout.py:560
 msgid ""
 "It also tries frequencies that providers announce and that are not in "
 "the list yet."
@@ -785,7 +785,7 @@ msgstr ""
 "Frekansên ku pêşkêşker radigihînin û hîn ne di lîsteyê de ne jî "
 "diceribîne."
 
-#: layout.py:556
+#: layout.py:562
 msgid ""
 "also tries frequencies that providers announce and that are not in "
 "the list yet"
@@ -793,19 +793,19 @@ msgstr ""
 "frekansên ku pêşkêşker radigihînin û hîn ne di lîsteyê de ne jî "
 "diceribîne"
 
-#: layout.py:624
+#: layout.py:630
 msgid "For developers: only change this if you know what you are doing"
 msgstr "Ji bo pêşdebiran: tenê biguherîne heke tu dizanî tu çi dikî"
 
-#: layout.py:648
+#: layout.py:654
 msgid "Send the channels too"
 msgstr "Kanalan jî bişîne"
 
-#: layout.py:652
+#: layout.py:658
 msgid "Update my fork automatically"
 msgstr "Fork-a min bixweber nû bike"
 
-#: layout.py:654
+#: layout.py:660
 msgid ""
 "On: the plugin keeps your fork up to date itself (with the permission "
 "\"workflow\" that linking asks for). Off: when your fork is behind, the "
@@ -815,7 +815,7 @@ msgstr ""
 "girêdan dixwaze). Girtî: dema fork li paş bimîne, pêvek carekê ji te "
 "dixwaze ku li github.com Sync fork bitikînî."
 
-#: layout.py:656
+#: layout.py:662
 msgid ""
 "Update my fork automatically is on. For it GitHub must give this "
 "receiver the permission \"workflow\": link again now?"
@@ -823,7 +823,7 @@ msgstr ""
 "\"Forka min bixweber nû bike\" vekirî ye. Ji bo vê GitHub divê destûra "
 "\"workflow\" bide vê wergirê: niha dîsa girê bide?"
 
-#: layout.py:658
+#: layout.py:664
 msgid ""
 "sign in with GitHub again (or give your token the permission "
 "\"workflow\"), so that the plugin may update your fork"
@@ -831,7 +831,7 @@ msgstr ""
 "dîsa bi GitHub têkeve (an jî destûra \"workflow\" bide token-a xwe), da "
 "ku pêvek bikaribe fork-a te nû bike"
 
-#: layout.py:661
+#: layout.py:667
 msgid ""
 "Not sent: your fork is behind. The project changed something in its "
 "automatic checks. Your copy (fork) on GitHub must therefore be "
@@ -841,19 +841,19 @@ msgstr ""
 "otomatîk de tiştek guhert. Ji ber vê yekê divê kopiya te (fork) li "
 "GitHub carekê were nûkirin. Wergir niha nikare vê bi xwe bike."
 
-#: layout.py:663
+#: layout.py:669
 msgid "Do it myself"
 msgstr "Ez bi xwe dikim"
 
-#: layout.py:664
+#: layout.py:670
 msgid "Automatically from now on"
 msgstr "Ji niha ve bixweber"
 
-#: layout.py:665
+#: layout.py:671
 msgid "Later"
 msgstr "Paşê"
 
-#: layout.py:666
+#: layout.py:672
 #, python-format
 msgid ""
 "Open your fork on GitHub (scan the code):\n"
@@ -866,11 +866,11 @@ msgstr ""
 "Li wir \"Sync fork\" bitikîne.\n"
 "Paşê OK bitikîne: Dîsa biceribîne."
 
-#: layout.py:667
+#: layout.py:673
 msgid "Try again"
 msgstr "Dîsa biceribîne"
 
-#: layout.py:668
+#: layout.py:674
 msgid ""
 "Your access token may not update your fork: it lacks the permission "
 "\"workflow\" (classic token: tick workflow; fine-grained token: "
@@ -882,19 +882,19 @@ msgstr ""
 "Workflows, xwendin û nivîsîn). Li github.com tokenek bi wê çêke û bi "
 "telefonê bişîne."
 
-#: layout.py:670
+#: layout.py:676
 msgid "your fork on GitHub is behind; press \"Sync fork\" there"
 msgstr "fork-a te li GitHub li paş maye; li wir \"Sync fork\" bitikîne"
 
-#: layout.py:671
+#: layout.py:677
 msgid "Open your fork on GitHub"
 msgstr "Fork-a xwe li GitHub veke"
 
-#: layout.py:672
+#: layout.py:678
 msgid "New access token (with the permission \"workflow\")"
 msgstr "Tokena gihîştinê ya nû (bi destûra \"workflow\")"
 
-#: layout.py:673
+#: layout.py:679
 msgid ""
 "Press \"Sync fork\" there. The receiver sends the scan again at the "
 "next scheduled scan, or at once with Send now on the TV. To have this "
@@ -906,11 +906,11 @@ msgstr ""
 "ku ev bixweber bibe: di bin Pêşketî de \"Fork-a min bixweber nû bike\" "
 "veke û dîsa girê bide."
 
-#: layout.py:696
+#: layout.py:702
 msgid "Cable and terrestrial (opt-in)"
 msgstr "Kablo û erdî (bijarte)"
 
-#: layout.py:700
+#: layout.py:706
 msgid ""
 "Off by default. Provider and region show roughly where you live and "
 "become public; no town is sent."
@@ -918,7 +918,7 @@ msgstr ""
 "Bi pêşdanasînê girtî ye. Pêşkêşker û herêm bi qasî nîşan didin ku tu "
 "li ku dijî û giştî dibin; tu bajar nayê şandin."
 
-#: layout.py:701
+#: layout.py:707
 msgid ""
 "empty = the most common provider of the channels; region level at "
 "most, no town"
@@ -926,7 +926,7 @@ msgstr ""
 "vala = pêşkêşkerê herî gelemperî yê kanalan; herî zêde asta herêmê, "
 "bê bajar"
 
-#: layout.py:702
+#: layout.py:708
 msgid ""
 "Also send the channels (names and IDs) of the uploaded transponders; "
 "nothing of the box itself."
@@ -934,7 +934,7 @@ msgstr ""
 "Kanalên (nav û ID) transponderên barkirî jî bişîne; tiştek ji cîhazê "
 "bi xwe nayê şandin."
 
-#: layout.py:704
+#: layout.py:710
 msgid ""
 "Nothing of cable or terrestrial is sent with this scan type: the full "
 "scan only scans satellites."
@@ -942,37 +942,37 @@ msgstr ""
 "Bi vî cureyê lêgerînê tiştek ji kablo an antenê nayê şandin: lêgerîna "
 "tevahî tenê li satelîtan digere."
 
-#: layout.py:706
+#: layout.py:712
 msgid "I understand this and want to share it"
 msgstr "Ez vê fêm dikim û dixwazim parve bikim"
 
-#: layout.py:728
+#: layout.py:734
 msgid "Country"
 msgstr "Welat"
 
-#: layout.py:731
+#: layout.py:737
 #, python-format
 msgid "Dish %(positions)s"
 msgstr "Çanak %(positions)s"
 
-#: layout.py:732
+#: layout.py:738
 #, python-format
 msgid "Motor dish %(positions)s"
 msgstr "Çanaka motorî %(positions)s"
 
-#: layout.py:733
+#: layout.py:739
 msgid "Choose"
 msgstr "Hilbijêre"
 
-#: layout.py:734
+#: layout.py:740
 msgid "more than 120 cm"
 msgstr "zêdetirî 120 cm"
 
-#: layout.py:735
+#: layout.py:741
 msgid "Don't know"
 msgstr "Nizanim"
 
-#: layout.py:736
+#: layout.py:742
 msgid ""
 "Required: the size of this dish (\"Don't know\" is fine). It goes with "
 "your scans, so that the signal values of receivers can be compared."
@@ -980,7 +980,7 @@ msgstr ""
 "Pêwîst: mezinahiya vê çanakê (\"Nizanim\" jî baş e). Ew bi lêgerînan re "
 "tê şandin, da ku nirxên sînyalê yên wergiran bên berhevdan."
 
-#: layout.py:738
+#: layout.py:744
 msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
@@ -988,29 +988,29 @@ msgstr ""
 "Mezinahiya her çanakê hilbijêre: lêgerîn tenê piştî hilbijartinê tên "
 "barkirin."
 
-#: layout.py:755
+#: layout.py:761
 msgid "Dishes"
 msgstr "Çanak"
 
-#: layout.py:756
+#: layout.py:762
 #, python-format
 msgid "Dish %(number)d"
 msgstr "Çanak %(number)d"
 
-#: layout.py:757
+#: layout.py:763
 #, python-format
 msgid "%(count)d dishes"
 msgstr "%(count)d çanak"
 
-#: layout.py:758
+#: layout.py:764
 msgid "Which dish each satellite is on"
 msgstr "Her satelaytek li ser kîjan çanakê ye"
 
-#: layout.py:759
+#: layout.py:765
 msgid "The size of every dish. Required; \"Don't know\" is fine."
 msgstr "Mezinahiya her çanakê. Pêwîst; \"Nizanim\" jî baş e."
 
-#: layout.py:760
+#: layout.py:766
 msgid ""
 "Satellites with the same number are on the same dish. Change it when "
 "the receiver guessed wrong."
@@ -1018,11 +1018,11 @@ msgstr ""
 "Satelaytên bi heman hejmarê li ser heman çanakê ne. Ger wergir şaş "
 "texmîn kir, biguherîne."
 
-#: layout.py:785
+#: layout.py:791
 msgid "(choose a country)"
 msgstr "(welatekî hilbijêre)"
 
-#: layout.py:786
+#: layout.py:792
 msgid ""
 "Choose the country of the receiver: scans are only uploaded once it "
 "is chosen."
@@ -1030,47 +1030,47 @@ msgstr ""
 "Welatê wergir hilbijêre: şopandin tenê piştî hilbijartinê tên "
 "barkirin."
 
-#: layout.py:795
+#: layout.py:801
 msgid "Restore the previous satellites.xml"
 msgstr "satellites.xml ya berê vegerîne"
 
-#: layout.py:796
+#: layout.py:802
 msgid "Use the list that came with the box again"
 msgstr "Lîsteya wergirê dîsa bi kar bîne"
 
-#: layout.py:797
+#: layout.py:803
 #, python-format
 msgid "Also update %(file)s"
 msgstr "%(file)s jî nû bike"
 
-#: layout.py:798
+#: layout.py:804
 #, python-format
 msgid "Restore the previous %(file)s"
 msgstr "%(file)s ya berê vegerîne"
 
-#: layout.py:799
+#: layout.py:805
 #, python-format
 msgid "Use the %(file)s that came with the box again"
 msgstr "%(file)s ya wergirê dîsa bi kar bîne"
 
-#: layout.py:801
+#: layout.py:807
 #, python-format
 msgid "Put your own %(file)s back"
 msgstr "%(file)s ya xwe vegerîne"
 
-#: layout.py:802
+#: layout.py:808
 #, python-format
 msgid "Put your own %(file)s back (the one of before the first update)?"
 msgstr "%(file)s ya xwe vegerîne (ya beriya nûkirina yekem)?"
 
-#: layout.py:803
+#: layout.py:809
 #, python-format
 msgid "Your own %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "%(file)s ya te vegeriya; piştî ji nû ve destpêkirina navrûyê tê "
 "bikaranîn"
 
-#: layout.py:804
+#: layout.py:810
 msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
@@ -1078,7 +1078,7 @@ msgstr ""
 "Bi têketina GitHub ve girêdayî ye. OK bitikîne da ku dîsa girê bidî "
 "an girêdana vî wergirî rakî."
 
-#: layout.py:805
+#: layout.py:811
 msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
@@ -1086,13 +1086,13 @@ msgstr ""
 "Bi tokeneke gihîştinê ve girêdayî ye. OK bitikîne da ku dîsa girê "
 "bidî an girêdana vî wergirî rakî."
 
-#: layout.py:806
+#: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
 msgstr ""
 "Hîn ne girêdayî ye: OK bitikîne da ku vî wergirî bi hesabê xwe yê "
 "GitHub ve girê bidî."
 
-#: layout.py:807
+#: layout.py:813
 msgid ""
 "Switch on: you first see exactly what happens and what becomes "
 "public, then you link your GitHub account (once)."
@@ -1100,11 +1100,11 @@ msgstr ""
 "Veke: pêşî tu bi rastî dibînî çi diqewime û çi dibe giştî, paşê "
 "hesabê xwe yê GitHub girê didî (carekê)."
 
-#: layout.py:809
+#: layout.py:815
 msgid "Switching off stops scanning and sending; your link stays saved."
 msgstr "Girtin lêgerîn û şandinê radiwestîne; girêdan tê tomarkirin."
 
-#: layout.py:810
+#: layout.py:816
 msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
@@ -1112,19 +1112,50 @@ msgstr ""
 "Token qet nayê nîşandan, tenê xal. Bi bişkokên hejmaran an klavyeyeke "
 "USB binivîse; hêsantir: Token bi telefonê."
 
-#: layout.py:812
+#: layout.py:818
 msgid "The day of the week on which this happens."
 msgstr "Roja hefteyê ya ku ev diqewime."
 
-#: layout.py:813
+#: layout.py:819
 msgid "It starts around this time, only while the receiver is in standby."
 msgstr "Nêzî vê demê dest pê dike, tenê dema wergir di amadebûnê de ye."
 
-#: layout.py:815
+#: layout.py:821
 msgid "Report problems"
 msgstr "Pirsgirêkan ragihîne"
 
-#: layout.py:1250
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Kanalên nû bixweber lê zêde bike"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Piştî nûkirinê wergir di rewşa amadebûnê de li transponderên nû û "
+"guherî yên satelaytên te digere û kanalên dîtî lê zêde dike. Kanal û "
+"bijareyên te wek xwe dimînin."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Kanalên ku bixweber lê zêde bûne rake"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Kanalên ku bixweber lê zêde bûne bên rakirin? Yên di bijare an "
+"demjimêran de dimînin."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Kanalên rakirî: %(count)d"
+
+#: layout.py:1264
 msgid ""
 "incomplete: not every position was scanned; the last complete scan is "
 "kept"
@@ -1132,7 +1163,7 @@ msgstr ""
 "netemam: hemû cih nehatin şopandin; şopandina dawî ya temam tê "
 "parastin"
 
-#: layout.py:1349
+#: layout.py:1363
 #, python-format
 msgid ""
 "%(count)d transponders lock with little margin above the signal they "
@@ -1143,122 +1174,122 @@ msgstr ""
 "tên girtin. Rasttir arastekirina çanakê (an çanakek mezintir) pêşî "
 "alîkariya van dike:"
 
-#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#: changes.py:179 changes.py:227 changes.py:287 changes.py:301 layout.py:1365
 #, python-format
 msgid "and %(count)d more"
 msgstr "û %(count)d yên din"
 
-#: layout.py:1509
+#: layout.py:1523
 #, python-format
 msgid "Default of this box: %(choice)s"
 msgstr "Standarda vê qutiyê: %(choice)s"
 
-#: layout.py:1510
+#: layout.py:1524
 msgid "All satellites"
 msgstr "Hemû satelaît"
 
-#: layout.py:1511
+#: layout.py:1525
 msgid "My positions"
 msgstr "Cihên min"
 
-#: layout.py:1512
+#: layout.py:1526
 #, python-format
 msgid "Visible arc %(range)s"
 msgstr "Kevana xuya %(range)s"
 
-#: layout.py:1513
+#: layout.py:1527
 #, python-format
 msgid "Countries in %(file)s"
 msgstr "Welat di %(file)s de"
 
-#: layout.py:1514
+#: layout.py:1528
 #, python-format
 msgid "Proposal: %(countries)s"
 msgstr "Pêşniyar: %(countries)s"
 
-#: layout.py:1515
+#: layout.py:1529
 msgid "All countries"
 msgstr "Hemû welat"
 
-#: layout.py:1516
+#: layout.py:1530
 msgid "Chosen countries"
 msgstr "Welatên bijartî"
 
-#: layout.py:1517
+#: layout.py:1531
 msgid "Border area"
 msgstr "Herêma sînor"
 
-#: layout.py:1518
+#: layout.py:1532
 #, python-format
 msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
 msgstr ""
 "Nêzî sînorekî? \"Welatên bijartî\" hilbijêre û %(countries)s jî nîşan "
 "bike."
 
-#: layout.py:1519
+#: layout.py:1533
 msgid "no country found"
 msgstr "tu welat nehat dîtin"
 
-#: layout.py:1520
+#: layout.py:1534
 msgid "Search lists for cable"
 msgstr "Lîsteyên lêgerînê yên kabloyê"
 
-#: layout.py:1521
+#: layout.py:1535
 msgid "Short (CableBruteforce Kurz)"
 msgstr "Kurt (CableBruteforce Kurz)"
 
-#: layout.py:1522
+#: layout.py:1536
 msgid "Extended (all search lists)"
 msgstr "Berfireh (hemû lîste)"
 
-#: layout.py:1523
+#: layout.py:1537
 msgid "All lists for now"
 msgstr "Niha hemû lîste"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every %(day)s around %(time)s, in standby:"
 msgstr "Her %(day)s nêzî %(time)s, di amadebûnê de:"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every day around %(time)s, in standby:"
 msgstr "Her roj nêzî %(time)s, di amadebûnê de:"
 
-#: layout.py:558
+#: layout.py:564
 msgid "Only when you start it:"
 msgstr "Tenê dema tu bi xwe dest pê dikî:"
 
-#: layout.py:559
+#: layout.py:565
 #, python-format
 msgid "the receiver checks the known transponders (about %(minutes)d min)"
 msgstr "wergir transponderên naskirî kontrol dike (nêzî %(minutes)d deq)"
 
-#: layout.py:560
+#: layout.py:566
 msgid "the receiver scans the satellites completely (up to 45 min)"
 msgstr "wergir satelîtan bi tevahî digere (heta 45 deq)"
 
-#: layout.py:561
+#: layout.py:567
 msgid "the receiver takes its channel list (no scan)"
 msgstr "wergir lîsteya xwe ya kanalan digire (bê lêgerîn)"
 
-#: layout.py:697
+#: layout.py:703
 msgid "Share cable transponders and channels"
 msgstr "Transponder û kanalên kabloyê parve bike"
 
-#: layout.py:698
+#: layout.py:704
 msgid "Share terrestrial transponders and channels"
 msgstr "Transponder û kanalên erdî parve bike"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Cable provider"
 msgstr "Pêşkêşkerê kabloyê"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Terrestrial region or provider"
 msgstr "Herêm an pêşkêşkerê erdî"
 
-#: layout.py:817
+#: layout.py:830
 msgid ""
 "After every update the plugin runs its self-test. If it finds a "
 "failure, the box shows the report once with a QR code, so you can "
@@ -1268,7 +1299,7 @@ msgstr ""
 "çewtiyekê bibîne, wergir raporê carekê bi koda QR nîşan dide, da ku "
 "tu bi xwe li ser GitHub issue-yekê vekî. Tiştek bi xwe nayê şandin."
 
-#: layout.py:818
+#: layout.py:832
 msgid ""
 "Keeps the satellite list (and the cable or terrestrial list if you "
 "have such a tuner) up to date. No account needed."
@@ -1276,7 +1307,7 @@ msgstr ""
 "Lîsteya satelîtan (û lîsteya kablo an antenê heke tunerekî wisa hebe) "
 "rojane dihêle. Hesab ne pêwîst e."
 
-#: layout.py:819
+#: layout.py:833
 msgid ""
 "Help make the list better for everyone: your receiver sends the "
 "transponders it receives to the project. Free GitHub account needed."
@@ -1285,17 +1316,17 @@ msgstr ""
 "transponderên ku werdigire dişîne projeyê. Hesabeke belaş a GitHub "
 "pêwîst e."
 
-#: layout.py:820
+#: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr ""
 "Kontrol bike ka her tişt dixebite, an ji bo ragihandinekê raporekê "
 "çêke."
 
-#: layout.py:821
+#: layout.py:835
 msgid "Settings you hardly ever need."
 msgstr "Mîhengên ku hema qet ne pêwîst in."
 
-#: layout.py:823
+#: layout.py:837
 msgid ""
 "In standby the receiver checks for a new list. Then only the box's "
 "software restarts; the TV stays off. Choose Not automatically to do "
@@ -1305,7 +1336,7 @@ msgstr ""
 "cîhazê ji nû ve dest pê dike; TV girtî dimîne. Ne bixweber hilbijêre "
 "da ku her tiştî bi xwe bikî."
 
-#: layout.py:824
+#: layout.py:838
 msgid ""
 "When the receiver was busy or switched off at the planned time, the "
 "update or scan is caught up later. Choose how long after the time "
@@ -1314,13 +1345,13 @@ msgstr ""
 "Heke wergir di dema plankirî de girtî an mijûl bû, nûkirin an lêgerîn "
 "paşê tê telafîkirin. Hilbijêre piştî wê demê heta kengî hîn destûr e."
 
-#: layout.py:825
+#: layout.py:839
 msgid ""
 "Go back to the project's previous list, or to the list that came with "
 "your box."
 msgstr "Vegere lîsteya berê ya projeyê, an lîsteya ku bi cîhazê re hat."
 
-#: layout.py:830
+#: layout.py:844
 msgid ""
 "The receiver scans by itself around the chosen time, only in standby. "
 "Not automatically: only when you press Scan now."
@@ -1328,7 +1359,7 @@ msgstr ""
 "Wergir nêzî dema hilbijartî bixwe digere, tenê di amadebûnê de. Ne "
 "bixweber: tenê dema tu Niha bigere bitikînî."
 
-#: layout.py:831
+#: layout.py:845
 msgid ""
 "After an update in standby the TV shows once, for ten seconds after "
 "you switch the receiver on, what changed for your satellites and "
@@ -1338,15 +1369,15 @@ msgstr ""
 "vekirina wergir, nîşan dide ka ji bo satelayt û herêmên te çi "
 "guheriye. Heke ji bo te tiştek neguherî be, agahî tune."
 
-#: layout.py:832 webconfig.py:1220
+#: layout.py:846 webconfig.py:1239
 msgid "Where the file comes from in the repository; leave it as it is."
 msgstr "Pel ji ku derê di depoyê de tê; wekî xwe bihêle."
 
-#: layout.py:833
+#: layout.py:847
 msgid "Shows a QR code; fill in the settings on your phone."
 msgstr "Koda QR nîşan dide; mîhengan li ser telefonê dagire."
 
-#: layout.py:834
+#: layout.py:848
 msgid ""
 "Public. 2 to 32 characters: lower-case letters, digits and -. No room "
 "or personal name."
@@ -1354,23 +1385,23 @@ msgstr ""
 "Giştî. 2 heta 32 tîp: tîpên biçûk, hejmar û -. Bê navê odeyê an "
 "kesekî."
 
-#: layout.py:835
+#: layout.py:849
 msgid "Public. Where the receiver is."
 msgstr "Giştî. Wergir li ku ye."
 
-#: layout.py:836
+#: layout.py:850
 msgid "Off: the scan stays on the receiver until you press Send now."
 msgstr "Girtî: lêgerîn li ser wergir dimîne heta tu Niha bişîne bitikînî."
 
-#: layout.py:837
+#: layout.py:851
 msgid "The community repository (owner/repo); leave it as it is."
 msgstr "Depoya civakê (xwedî/repo); wekî xwe bihêle."
 
-#: layout.py:843
+#: layout.py:857
 msgid "When the receiver scans and which satellites."
 msgstr "Wergir kengî û kîjan satelîtan digere."
 
-#: layout.py:844
+#: layout.py:858
 #, python-format
 msgid ""
 "Quick: about %(minutes)d minutes, your channel list does not change. "
@@ -1381,25 +1412,25 @@ msgstr ""
 "heta 45 deqîqe, lîsteya kanalan paşê tê vegerandin. Bê lêgerîn: "
 "lîsteya kanalan a cîhazê dişîne."
 
-#: layout.py:845
+#: layout.py:859
 msgid "Which satellites are scanned."
 msgstr "Kîjan satelît têne gerandin."
 
-#: layout.py:846
+#: layout.py:860
 msgid ""
 "Also scans positions that only a positioner reaches; this moves the "
 "dish."
 msgstr "Cihên ku tenê motora deşê digihîjê jî dilêgere; deş dizivire."
 
-#: layout.py:847 webconfig.py:1193
+#: layout.py:861 webconfig.py:1209
 msgid "none chosen = all"
 msgstr "tu tişt nehatiye hilbijartin = hemû"
 
-#: layout.py:859 layout.py:860 layout.py:861
+#: layout.py:873 layout.py:874 layout.py:875
 msgid "Same time and checks as the satellite list."
 msgstr "Heman dem û heman kontrol wek lîsteya satelîtan."
 
-#: layout.py:862
+#: layout.py:876
 msgid ""
 "Which satellites and countries the lists hold: smaller lists let an "
 "older receiver start faster."
@@ -1407,17 +1438,17 @@ msgstr ""
 "Lîste kîjan satelaît û welatan dihewînin: lîsteyên piçûktir dihêlin "
 "wergirekî kevn zûtir dest pê bike."
 
-#: layout.py:863
+#: layout.py:877
 msgid "Positions set in a tuner are always in the list."
 msgstr "Cihên ku di tunerekê de hatine danîn her tim di lîsteyê de ne."
 
-#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+#: layout.py:878 layout.py:879 layout.py:880 layout.py:881
 msgid "A region or provider set in a tuner is always in the list."
 msgstr ""
 "Herêm an pêşkêşkerê ku di tunerekê de hatiye danîn her tim di lîsteyê "
 "de ye."
 
-#: layout.py:868
+#: layout.py:882
 msgid ""
 "Short is enough for most receivers; extended adds every brute-force "
 "search list."
@@ -1425,7 +1456,7 @@ msgstr ""
 "Kurt ji bo piraniya wergiran bes e; berfireh hemû lîsteyên lêgerîna "
 "bi hêzê lê zêde dike."
 
-#: layout.py:869
+#: layout.py:883
 msgid ""
 "Installs the full lists once, to set up a new tuner, region or "
 "provider; the next update takes your choice again."
@@ -1433,99 +1464,99 @@ msgstr ""
 "Carekê lîsteyên temam saz dike, da ku tuner, herêm an pêşkêşkerekî nû "
 "saz bikî; nûkirina pêş dîsa bijartina te digire."
 
-#: layout.py:1089
+#: layout.py:1103
 msgid "the satellites.xml that came with the box"
 msgstr "satellites.xml ya wergirê"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "a recording started"
 msgstr "tomarkirinek dest pê kir"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "the receiver was switched on"
 msgstr "wergir hate vêxistin"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "the screen was closed"
 msgstr "ekran hate girtin"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "it did not end in time"
 msgstr "di wextê xwe de neqediya"
 
-#: layout.py:1379
+#: layout.py:1393
 msgid "Failed (details in the self-test)"
 msgstr "Bi ser neket (hûrgilî di xwe-testê de)"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "WARN"
 msgstr "HIŞYARÎ"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "FAIL"
 msgstr "ŞAŞÎ"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "INFO"
 msgstr "AGAHÎ"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "box"
 msgstr "wergir"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "image"
 msgstr "wêne"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "plugin"
 msgstr "pêvek"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "multiboot"
 msgstr "multiboot"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "tuners"
 msgstr "wergirên kanalan"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "schedule"
 msgstr "plan"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "repository"
 msgstr "depo"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "account"
 msgstr "hesab"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "space"
 msgstr "cih"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "state"
 msgstr "rewş"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "signal"
 msgstr "sînyal"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "feed"
 msgstr "çavkanî"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "clock"
 msgstr "demjimêr"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "security"
 msgstr "ewlehî"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "cables/terrestrial"
 msgstr "kablo/erdî"
 
@@ -1533,7 +1564,7 @@ msgstr "kablo/erdî"
 msgid "Update lists"
 msgstr "Lîsteyan nû bike"
 
-#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+#: layout.py:66 layout.py:488 selftest.py:369 webconfig.py:611 webconfig.py:1166
 msgid "Contribute scans"
 msgstr "Lêgerînan parve bike"
 
@@ -1549,7 +1580,7 @@ msgstr "Pêşketî"
 msgid "When and what"
 msgstr "Kengî û çi"
 
-#: layout.py:70 webconfig.py:1193
+#: layout.py:70 webconfig.py:1209
 msgid "Satellites to scan"
 msgstr "Satelaytên ji bo lêgerînê"
 
@@ -1561,7 +1592,7 @@ msgstr "Kablo û antenê parve bike"
 msgid "Contribute scans - step 1 of 2"
 msgstr "Lêgerînan parve bike – gav 1 ji 2"
 
-#: layout.py:73 layout.py:517 webconfig.py:610
+#: layout.py:73 layout.py:521 webconfig.py:619
 msgid "Access token"
 msgstr "Tokena gihîştinê"
 
@@ -1577,140 +1608,140 @@ msgstr "Satelayt li gorî çanakê"
 msgid "Which lists"
 msgstr "Kîjan lîste"
 
-#: layout.py:385 layout.py:392 layout.py:421
+#: layout.py:387 layout.py:394 layout.py:423
 msgid "Off"
 msgstr "Girtî"
 
-#: layout.py:394
+#: layout.py:396
 msgid "On · not linked"
 msgstr "Vekirî · ne girêdayî"
 
-#: layout.py:395 layout.py:421
+#: layout.py:397 layout.py:423
 msgid "On"
 msgstr "Vekirî"
 
-#: layout.py:401
+#: layout.py:403
 msgid "not linked"
 msgstr "ne girêdayî"
 
-#: layout.py:402
+#: layout.py:404
 msgid "linked"
 msgstr "girêdayî"
 
-#: layout.py:415 layout.py:1284 webconfig.py:1197
+#: layout.py:417 layout.py:1298 webconfig.py:1213
 msgid "no satellites configured for the tuners"
 msgstr "ji bo tuneran satelayt nehatine sazkirin"
 
-#: layout.py:603 webconfig.py:626
+#: layout.py:609 webconfig.py:637
 msgid "full scan, channel list restored afterwards"
 msgstr "lêgerîna tevahî, lîsteya kanalan paşê tê vegerandin"
 
-#: layout.py:905
+#: layout.py:919
 msgid "Open"
 msgstr "Veke"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:928 layout.py:929 layout.py:930 layout.py:931 layout.py:932 layout.py:974 webconfig.py:1303 webconfig.py:1448
 msgid "Cancel"
 msgstr "Betal"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:929 layout.py:930 layout.py:931 layout.py:932 webconfig.py:1146 webconfig.py:1149
 msgid "Save"
 msgstr "Tomar bike"
 
-#: layout.py:906
+#: layout.py:920
 msgid "Update now"
 msgstr "Niha nû bike"
 
-#: layout.py:907
+#: layout.py:921
 msgid "Send now"
 msgstr "Niha bişîne"
 
-#: layout.py:907 webconfig.py:1201
+#: layout.py:921 webconfig.py:1217
 msgid "Test connection"
 msgstr "Girêdanê biceribîne"
 
-#: layout.py:908
+#: layout.py:922
 msgid "Scan now"
 msgstr "Niha bigere"
 
-#: layout.py:914
+#: layout.py:928
 msgid "Agree, continue"
 msgstr "Qebûl, berdewam"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Self-test"
 msgstr "Xwe-test"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Tune test"
 msgstr "Testa ahengê"
 
-#: layout.py:537 layout.py:919 webconfig.py:1246
+#: layout.py:543 layout.py:933 webconfig.py:1265
 msgid "Report"
 msgstr "Rapor"
 
-#: layout.py:1086
+#: layout.py:1100
 msgid "community satellites.xml"
 msgstr "satellites.xml ya civakê"
 
-#: layout.py:1088
+#: layout.py:1102
 msgid "own satellites.xml in /etc/enigma2"
 msgstr "satellites.xml ya xwe di /etc/enigma2 de"
 
-#: layout.py:1142
+#: layout.py:1156
 #, python-format
 msgid "%(file)s: own file in /etc/enigma2"
 msgstr "%(file)s: pelê te yê xwe di /etc/enigma2 de"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last scan: never"
 msgstr "Lêgerîna dawî: qet"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last upload: never"
 msgstr "Barkirina dawî: qet"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last scan: %(when)s, failed"
 msgstr "Lêgerîna dawî: %(when)s, serneket"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last upload: %(when)s, failed"
 msgstr "Barkirina dawî: %(when)s, serneket"
 
-#: layout.py:1164 layout.py:1164
+#: layout.py:1178 layout.py:1178
 msgid "uploaded"
 msgstr "hate barkirin"
 
-#: layout.py:1167
+#: layout.py:1181
 #, python-format
 msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
 msgstr "Barkirina dawî: %(when)s, %(count)d transponder, %(outcome)s"
 
-#: layout.py:1189
+#: layout.py:1203
 msgid "No automatic update planned"
 msgstr "Nûkirina xweber nehatiye plankirin"
 
-#: layout.py:1193
+#: layout.py:1207
 #, python-format
 msgid "Next automatic update: %(when)s"
 msgstr "Nûkirina xweber a pêş: %(when)s"
 
-#: layout.py:1226
+#: layout.py:1240
 msgid "a recording is running"
 msgstr "tomarkirinek dimeşe"
 
-#: layout.py:1236
+#: layout.py:1250
 msgid "no space left on the flash of the receiver"
 msgstr "di bîra flash a wergirê de cih nemaye"
 
-#: layout.py:1238
+#: layout.py:1252
 msgid "the flash of the receiver is read-only"
 msgstr "bîra flash a wergirê tenê-xwendinê ye"
 
-#: layout.py:1262
+#: layout.py:1276
 msgid ""
 "repository not found or private (without a token only a public "
 "repository can be read)"
@@ -1718,13 +1749,13 @@ msgstr ""
 "depo nehat dîtin an taybet e (bê token tenê depoyek giştî dikare were "
 "xwendin)"
 
-#: layout.py:1264
+#: layout.py:1278
 msgid "the access token was not accepted (401): check it in the settings"
 msgstr ""
 "tokena gihîştinê nehat pejirandin (401): wê di mîhengan de kontrol "
 "bike"
 
-#: layout.py:1266
+#: layout.py:1280
 msgid ""
 "the clock of the receiver is wrong: set the time (time server) in the "
 "settings of the image"
@@ -1732,7 +1763,7 @@ msgstr ""
 "demjimêra wergirê şaş e: demê (servera demê) di mîhengên wêneyê de "
 "saz bike"
 
-#: layout.py:1268
+#: layout.py:1282
 msgid ""
 "GitHub's limit for this internet connection was reached; it is tried "
 "again later"
@@ -1740,57 +1771,57 @@ msgstr ""
 "sînorê GitHub ji bo vê girêdana înternetê gihîşt; paşê dîsa tê "
 "ceribandin"
 
-#: layout.py:1270
+#: layout.py:1284
 msgid "GitHub has a problem (server error); it is tried again later"
 msgstr "GitHub pirsgirêkek heye (çewtiya serverê); paşê dîsa tê ceribandin"
 
-#: layout.py:1272
+#: layout.py:1286
 msgid "the server could not be reached: check the network connection"
 msgstr "server nayê gihîştin: girêdana torê kontrol bike"
 
-#: layout.py:1274
+#: layout.py:1288
 msgid "another update or upload is running; try again later"
 msgstr "nûkirinek an barkirinek jixwe dimeşe; paşê dîsa biceribîne"
 
-#: layout.py:1276
+#: layout.py:1290
 msgid "not installed: very different from the file in use"
 msgstr "nehat sazkirin: gelek ji pelê tê bikaranîn cuda ye"
 
-#: layout.py:1278
+#: layout.py:1292
 msgid "not installed: very different from the satellites.xml in use"
 msgstr "nehate sazkirin: gelek ji satellites.xml ya tê bikaranîn cuda ye"
 
-#: layout.py:1280
+#: layout.py:1294
 msgid "already uploaded today (at most once a day per receiver)"
 msgstr "îro jixwe hate barkirin (herî zêde rojê carekê ji bo her wergirî)"
 
-#: layout.py:1282
+#: layout.py:1296
 msgid "no satellite transponders to upload; run a scan first"
 msgstr "transponderên satelîtê ji bo barkirinê tune ne; pêşî lêgerînekê bike"
 
-#: layout.py:1288
+#: layout.py:1302
 msgid "the settings for contributing are not complete"
 msgstr "mîhengên parvekirinê ne temam in"
 
-#: layout.py:1296
+#: layout.py:1310
 msgid "no free tuner"
 msgstr "tunerê vala tune"
 
-#: layout.py:1298
+#: layout.py:1312
 msgid "another job is running; try again later"
 msgstr "karekî din dixebite; paşê dîsa biceribîne"
 
-#: layout.py:1316
+#: layout.py:1330
 msgid "satellites.xml is already up to date"
 msgstr "satellites.xml jixwe nûkirî ye"
 
-#: layout.py:1318
+#: layout.py:1332
 msgid "The previous satellites.xml is back; it is used after a GUI restart"
 msgstr ""
 "satellites.xml ya berê vegeriya; piştî destpêkirina nû ya navrûyê tê "
 "bikaranîn"
 
-#: layout.py:1320
+#: layout.py:1334
 msgid ""
 "The satellites.xml that came with the box is used again after a GUI "
 "restart"
@@ -1798,25 +1829,25 @@ msgstr ""
 "satellites.xml ya wergirê piştî ji nû ve destpêkirina GUI dîsa tê "
 "bikaranîn"
 
-#: layout.py:1482
+#: layout.py:1496
 msgid "The project's list may be wrong for now; wait for the next version."
 msgstr "Dibe ku lîsteya projeyê niha xelet be; li benda guhertoya din bimîne."
 
-#: layout.py:1484 layout.py:1488
+#: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
 "Girêdana bi GitHub re kontrol bike (Lêgerînan parve bike > GitHub) an "
 "dîsa girê bide."
 
-#: layout.py:1486
+#: layout.py:1500
 msgid "Check the network connection of the receiver."
 msgstr "Girêdana torê ya wergirê kontrol bike."
 
-#: layout.py:1490
+#: layout.py:1504
 msgid "Free some space on the receiver."
 msgstr "Hinek cih li ser wergirê vala bike."
 
-#: layout.py:1492
+#: layout.py:1506
 msgid ""
 "Plugin updates do not come with the software update: install the "
 "plugin again from the project's feed."
@@ -1824,11 +1855,11 @@ msgstr ""
 "Nûkirinên pêvekê bi nûkirina nermalavê re nayên: pêvekê dîsa ji feeda "
 "projeyê saz bike."
 
-#: layout.py:1494
+#: layout.py:1508
 msgid "Update satellites.xml, or use the file that came with the box again."
 msgstr "satellites.xml nû bike, an pelê wergirê dîsa bi kar bîne."
 
-#: layout.py:1496
+#: layout.py:1510
 msgid ""
 "This image lacks a part the scan needs; updating satellites.xml still "
 "works."
@@ -1836,107 +1867,107 @@ msgstr ""
 "Di vê îmajê de beşek ku lêgerîn pê hewce ye kêm e; nûkirina "
 "satellites.xml dîsa jî dixebite."
 
-#: layout.py:1498
+#: layout.py:1512
 msgid "Restart the GUI, or wait for the restart in standby."
 msgstr ""
 "Navrûyê ji nû ve bide destpêkirin, an li benda destpêkirina nû ya di "
 "rewşa sekinînê de bimîne."
 
-#: layout.py:1500
+#: layout.py:1514
 msgid "Check the tuner setup of the receiver."
 msgstr "Mîhengên tunerên wergirê kontrol bike."
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Not automatically"
 msgstr "Ne bixweber"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Weekly"
 msgstr "Heftane"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Daily"
 msgstr "Rojane"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Quick: known transponders"
 msgstr "Bilez: transponderên naskirî"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Thorough: full scan"
 msgstr "Kûr: lêgerîna tevahî"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "No scan: the box's channel list"
 msgstr "Bê lêgerîn: lîsteya kanalan a cîhazê"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · weekly"
 msgstr "Vekirî · heftane"
 
-#: layout.py:395
+#: layout.py:397
 #, python-format
 msgid "On · %(login)s"
 msgstr "Vekirî · %(login)s"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "all %(count)d"
 msgstr "hemû %(count)d"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "%(chosen)d of %(count)d"
 msgstr "%(chosen)d ji %(count)d"
 
-#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+#: layout.py:500 layout.py:610 webconfig.py:631 webconfig.py:1204
 msgid "Automatic scan"
 msgstr "Lêgerîna bixweber"
 
-#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+#: layout.py:505 layout.py:610 webconfig.py:633 webconfig.py:637 webconfig.py:1207
 msgid "Scan type"
 msgstr "Cureyê lêgerînê"
 
-#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+#: layout.py:491 layout.py:515 layout.py:617 webconfig.py:63
 msgid "Receiver name"
 msgstr "Navê wergir"
 
-#: layout.py:1084
+#: layout.py:1098
 #, python-format
 msgid "community satellites.xml, %(count)d satellites (%(when)s)"
 msgstr "satellites.xml ya civakê, %(count)d satelît (%(when)s)"
 
-#: layout.py:1134
+#: layout.py:1148
 #, python-format
 msgid "%(file)s: the last update failed (%(when)s)"
 msgstr "%(file)s: nûkirina dawî bi ser neket (%(when)s)"
 
-#: layout.py:1136
+#: layout.py:1150
 #, python-format
 msgid "%(file)s: new file after the next GUI restart"
 msgstr "%(file)s: pelê nû piştî destpêkirina GUI ya din"
 
-#: layout.py:1138
+#: layout.py:1152
 #, python-format
 msgid "%(file)s: the file that came with the box"
 msgstr "%(file)s: pelê wergirê"
 
-#: layout.py:1140
+#: layout.py:1154
 #, python-format
 msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
 msgstr "%(file)s: pelê civakê, %(count)d transponder (%(when)s)"
 
-#: layout.py:1161
+#: layout.py:1175
 #, python-format
 msgid "Last scan: %(when)s, %(count)d transponders"
 msgstr "Lêgerîna dawî: %(when)s, %(count)d transponder"
 
-#: layout.py:1166
+#: layout.py:1180
 #, python-format
 msgid "Last upload: %(when)s, %(outcome)s"
 msgstr "Barkirina dawî: %(when)s, %(outcome)s"
 
-#: layout.py:1176
+#: layout.py:1190
 #, python-format
 msgid ""
 "Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
@@ -1951,7 +1982,7 @@ msgstr[1] ""
 "Lêgerîna bilez: %(count)d frekansên %(what)s hatin derbaskirin, tuner "
 "li ser %(type)s ye"
 
-#: layout.py:1179
+#: layout.py:1193
 #, python-format
 msgid ""
 "Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
@@ -1966,72 +1997,72 @@ msgstr[1] ""
 "Lêgerîna bilez: %(count)d frekansên DVB-T2 hatin derbaskirin, DVB-T2 "
 "di tunerê de tune ye"
 
-#: layout.py:1192
+#: layout.py:1206
 #, python-format
 msgid "Not updated yet; next check: %(when)s"
 msgstr "Hîn nehatiye nûkirin; kontrola din: %(when)s"
 
-#: layout.py:1224
+#: layout.py:1238
 #, python-format
 msgid "a timer starts at %(time)s, within the time the scan needs"
 msgstr ""
 "demjimêrek di %(time)s de dest pê dike, di nav dema ku lêgerîn hewce "
 "dike"
 
-#: layout.py:1261
+#: layout.py:1275
 msgid "repository or file not found, or the token cannot read it (404)"
 msgstr "depo an pel nehat dîtin, an token nikare wê bixwîne (404)"
 
-#: layout.py:1294
+#: layout.py:1308
 #, python-format
 msgid "aborted: %(reason)s"
 msgstr "hate betalkirin: %(reason)s"
 
-#: layout.py:1314
+#: layout.py:1328
 #, python-format
 msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
 msgstr "Hate sazkirin: %(satellites)d satelît, %(transponders)d transponder"
 
-#: layout.py:1322
+#: layout.py:1336
 #, python-format
 msgid ""
 "%(file)s installed: %(networks)d networks, %(transponders)d "
 "transponders"
 msgstr "%(file)s hat sazkirin: %(networks)d tor, %(transponders)d transponder"
 
-#: layout.py:1324
+#: layout.py:1338
 #, python-format
 msgid "%(file)s is already up to date"
 msgstr "%(file)s jixwe rojane ye"
 
-#: layout.py:1326
+#: layout.py:1340
 #, python-format
 msgid "The previous %(file)s is back; it is used after a GUI restart"
 msgstr "%(file)s ya berê vegeriya; piştî destpêkirina GUI ya nû tê bikaranîn"
 
-#: layout.py:1330
+#: layout.py:1344
 #, python-format
 msgid "The %(file)s that came with the box is used again after a GUI restart"
 msgstr "%(file)s ya wergirê piştî ji nû ve destpêkirina GUI dîsa tê bikaranîn"
 
-#: layout.py:1336
+#: layout.py:1350
 msgid "Uploaded: pull request opened"
 msgstr "Hate barkirin: pull request hate vekirin"
 
-#: layout.py:1338
+#: layout.py:1352
 msgid "Uploaded: pull request updated"
 msgstr "Hate barkirin: pull request hate nûkirin"
 
-#: layout.py:1340
+#: layout.py:1354
 msgid "Uploaded: open the pull request on GitHub once"
 msgstr "Hate barkirin: pull requestê carekê li GitHubê veke"
 
-#: layout.py:1341
+#: layout.py:1355
 #, python-format
 msgid "Uploaded: %(count)d transponders"
 msgstr "Hate barkirin: %(count)d transponder"
 
-#: layout.py:1343
+#: layout.py:1357
 #, python-format
 msgid ""
 "Scan finished: %(found)d of %(total)d transponders received on "
@@ -2040,195 +2071,195 @@ msgstr ""
 "Lêgerîn qediya: %(found)d ji %(total)d transponderan li ser "
 "%(positions)s hatin wergirtin"
 
-#: layout.py:1345
+#: layout.py:1359
 #, python-format
 msgid "Full scan finished: %(found)d transponders on %(positions)s"
 msgstr "Lêgerîna tevahî qediya: %(found)d transponder li ser %(positions)s"
 
-#: layout.py:1372
+#: layout.py:1386
 msgid "Finished."
 msgstr "Qediya."
 
-#: layout.py:1375 layout.py:1378
+#: layout.py:1389 layout.py:1392
 #, python-format
 msgid "Failed: %(reason)s"
 msgstr "Serneket: %(reason)s"
 
-#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+#: layout.py:507 layout.py:1571 layout.py:1588 webconfig.py:1001
 msgid "Satellites"
 msgstr "Satelît"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · daily"
 msgstr "Vekirî · rojane"
 
-#: layout.py:408
+#: layout.py:410
 msgid "quick"
 msgstr "bilez"
 
-#: layout.py:408
+#: layout.py:410
 msgid "thorough"
 msgstr "kûr"
 
-#: layout.py:408
+#: layout.py:410
 msgid "no scan"
 msgstr "bê lêgerîn"
 
-#: layout.py:471 webconfig.py:1137
+#: layout.py:475 webconfig.py:1153
 msgid "Automatic update"
 msgstr "Nûkirina bixweber"
 
-#: layout.py:520 webconfig.py:1211
+#: layout.py:524 webconfig.py:1227
 msgid "Show what's new after an update"
 msgstr "Piştî nûkirinê nûtiyan nîşan bide"
 
-#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+#: layout.py:529 layout.py:614 webconfig.py:641 webconfig.py:1232
 msgid "Send right after the scan"
 msgstr "Piştî lêgerînê yekser bişîne"
 
-#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+#: layout.py:529 layout.py:612 webconfig.py:639 webconfig.py:1233
 msgid "Also scan behind a positioner"
 msgstr "Li paş pozîsyonerê jî bigere"
 
-#: layout.py:528 webconfig.py:59
+#: layout.py:534 webconfig.py:59
 msgid "Upstream repository"
 msgstr "Depoya sereke"
 
-#: layout.py:529 webconfig.py:58
+#: layout.py:535 webconfig.py:58
 msgid "Upload mode"
 msgstr "Moda barkirinê"
 
-#: layout.py:534 webconfig.py:614 webconfig.py:1220
+#: layout.py:540 webconfig.py:623 webconfig.py:1239
 msgid "Source (branch:path)"
 msgstr "Çavkanî (şax:rê)"
 
-#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+#: layout.py:612 layout.py:614 layout.py:616 layout.py:626 webconfig.py:611 webconfig.py:614 webconfig.py:625 webconfig.py:635 webconfig.py:639 webconfig.py:641
 msgid "on"
 msgstr "vekirî"
 
-#: layout.py:1117 layout.py:1123
+#: layout.py:1131 layout.py:1137
 #, python-format
 msgid "In use now: %(file)s"
 msgstr "Niha tê bikaranîn: %(file)s"
 
-#: layout.py:1125
+#: layout.py:1139
 #, python-format
 msgid "satellites.xml: the last update failed (%(when)s)"
 msgstr "satellites.xml: nûkirina dawî serneket (%(when)s)"
 
-#: layout.py:1155
+#: layout.py:1169
 #, python-format
 msgid "Last upload: %(when)s, not sent: your fork is behind"
 msgstr "Barkirina dawî: %(when)s, nehat şandin: fork-a te li paş maye"
 
-#: layout.py:1160
+#: layout.py:1174
 #, python-format
 msgid "Last scan: %(when)s, done"
 msgstr "Lêgerîna dawî: %(when)s, qediya"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "nothing changed"
 msgstr "tiştek nehat guhertin"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "pull request opened"
 msgstr "pull request hate vekirin"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "pull request updated"
 msgstr "pull request hate nûkirin"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "open the pull request on GitHub"
 msgstr "pull request li ser GitHub veke"
 
-#: layout.py:1210
+#: layout.py:1224
 msgid "Contributing is off: nothing is scanned or uploaded."
 msgstr "Parvekirin girtî ye: tiştek nayê lêgerîn an barkirin."
 
-#: layout.py:1212
+#: layout.py:1226
 msgid "Contributing is off: nothing is scanned."
 msgstr "Parvekirin girtî ye: tiştek nayê lêgerîn."
 
-#: layout.py:1245
+#: layout.py:1259
 #, python-format
 msgid "%(count)d warning"
 msgid_plural "%(count)d warnings"
 msgstr[0] "%(count)d hişyarî"
 msgstr[1] "%(count)d hişyarî"
 
-#: layout.py:1246
+#: layout.py:1260
 #, python-format
 msgid "%(count)d failure"
 msgid_plural "%(count)d failures"
 msgstr[0] "%(count)d çewtî"
 msgstr[1] "%(count)d çewtî"
 
-#: layout.py:1301
+#: layout.py:1315
 msgid "the quick scan is not available on this image"
 msgstr "lêgerîna bilez di vê wêneyê de tune ye"
 
-#: layout.py:1302
+#: layout.py:1316
 msgid "the full scan is not available on this image"
 msgstr "lêgerîna tevahî di vê wêneyê de tune ye"
 
-#: layout.py:1303
+#: layout.py:1317
 msgid "restarting the GUI is not available on this image"
 msgstr "ji nû ve destpêkirina GUI di vê wêneyê de tune ye"
 
-#: layout.py:1334
+#: layout.py:1348
 #, python-format
 msgid ""
 "Nothing changed: the repository already has these %(count)d "
 "transponders"
 msgstr "Tiştek neguherî: depo jixwe van %(count)d transponderan heye"
 
-#: layout.py:526 layout.py:1626
+#: layout.py:532 layout.py:1640
 msgid "Other"
 msgstr "Yên din"
 
-#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#: layout.py:368 webconfig.py:1634 webconfig.py:1662
 #, python-format
 msgid "Note: %(warning)s."
 msgstr "Nîşe: %(warning)s."
 
-#: layout.py:473 layout.py:498
+#: layout.py:477 layout.py:502
 msgid "Day"
 msgstr "Roj"
 
-#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+#: layout.py:479 layout.py:504 webconfig.py:1156 webconfig.py:1206
 msgid "Time"
 msgstr "Dem"
 
-#: layout.py:531
+#: layout.py:537
 msgid "Fork owner"
 msgstr "Xwediyê forkê"
 
-#: layout.py:531 webconfig.py:61
+#: layout.py:537 webconfig.py:61
 msgid "Pull request to branch"
 msgstr "Pull request bo şaxê"
 
-#: layout.py:533 webconfig.py:62
+#: layout.py:539 webconfig.py:62
 msgid "Branch"
 msgstr "Şax"
 
-#: layout.py:1119
+#: layout.py:1133
 #, python-format
 msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
 msgstr ""
 "Piştî destpêkirina nû ya din a navrûyê: %(file)s (destpêkirina nû "
 "%(when)s an ji aliyê te ve)"
 
-#: layout.py:1121
+#: layout.py:1135
 #, python-format
 msgid "After the next GUI restart: %(file)s"
 msgstr "Piştî destpêkirina nû ya din a navrûyê: %(file)s"
 
-#: layout.py:368
+#: layout.py:370
 msgid "ERROR: "
 msgstr "ÇEWTÎ: "
 
-#: layout.py:479
+#: layout.py:483
 #, python-format
 msgid "What's new (%(date)s)"
 msgstr "Nû (%(date)s)"
@@ -2307,7 +2338,7 @@ msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
 msgstr[0] "%(file)s: transponderên zêdekirî: %(added)d, rakirî: %(removed)d"
 msgstr[1] "%(file)s: transponderên zêdekirî: %(added)d, rakirî: %(removed)d"
 
-#: changes.py:259 changes.py:272
+#: changes.py:298 changes.py:311
 msgid "Changed for your satellites and regions:"
 msgstr "Guhertin ji bo satelayt û herêmên te:"
 
@@ -2347,6 +2378,11 @@ msgid ""
 msgstr ""
 "%(file)s şûna pelê wergirê digire (%(networks)d tor, %(transponders)d "
 "transponder)"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Kanalên lêzêdekirî: %(count)d"
 
 #: changes.py:95
 #, python-format
@@ -2393,6 +2429,13 @@ msgstr[1] ""
 #, python-format
 msgid "%(file)s: the list now follows your choice of countries"
 msgstr "%(file)s: lîste niha li gorî hilbijartina te ya welatan e"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr "Transponderên bi frekansa nû: %(count)d. Ji bo wan li kanalan bigere."
 
 #: webconfig.py:94
 msgid ""
@@ -2448,7 +2491,7 @@ msgstr "tokena gihîştinê hîn kêm e"
 msgid "enter the access token again"
 msgstr "tokena gihîştinê dîsa binivîse"
 
-#: webconfig.py:935
+#: webconfig.py:946
 msgid "The proposal, all, or country codes such as nl,de"
 msgstr "Pêşniyar, all an kodên welatan wek nl,de"
 
@@ -2461,7 +2504,7 @@ msgstr "Navê te yê bikarhêner (xwediyê forkê)"
 msgid "the window must be 0 to %(max)d minutes"
 msgstr "pace divê ji 0 heta %(max)d deqîqe be"
 
-#: webconfig.py:870
+#: webconfig.py:881
 #, python-format
 msgid ""
 "From this page, %(signin)s needs OpenWebif authentication; start it "
@@ -2470,11 +2513,11 @@ msgstr ""
 "Ji vê rûpelê, %(signin)s piştrastkirina OpenWebif dixwaze; li şûna wê "
 "li ser TV dest pê bike."
 
-#: webconfig.py:870 webconfig.py:1273
+#: webconfig.py:881 webconfig.py:1292
 msgid "Sign in with GitHub"
 msgstr "Bi GitHub têkeve"
 
-#: channel_lists_update.py:407 webconfig.py:354
+#: channel_lists_update.py:408 webconfig.py:354
 #, python-format
 msgid "the country must be %(hint)s"
 msgstr "welat divê %(hint)s be"
@@ -2503,15 +2546,15 @@ msgstr "bernameya nenas ji bo satellites.xml"
 msgid "the satellites.xml source must be branch:path"
 msgstr "çavkaniya satellites.xml divê şax:rêç be"
 
-#: webconfig.py:598
+#: webconfig.py:607
 msgid "(empty)"
 msgstr "(vala)"
 
-#: webconfig.py:1222
+#: webconfig.py:1241
 msgid "This page is not encrypted: use it only on your own network."
 msgstr "Ev rûpel ne şîfrekirî ye: tenê li ser tora xwe bi kar bîne."
 
-#: webconfig.py:1247
+#: webconfig.py:1266
 msgid ""
 "Copy the report below into a new issue, or open the issue with the "
 "report filled in (a GitHub account is needed)."
@@ -2519,15 +2562,15 @@ msgstr ""
 "Raporta li jêr kopî pirsgirêkeke nû bike, an pirsgirêkê bi raporta "
 "tijekirî veke (hesabê GitHub pêwîst e)."
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Open a GitHub issue with this report"
 msgstr "Bi vê raporê issueyek li GitHubê veke"
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Copy report"
 msgstr "Raporê kopî bike"
 
-#: webconfig.py:1250
+#: webconfig.py:1269
 msgid ""
 "The report is too long for the link: copy it first and paste it into "
 "the issue."
@@ -2535,32 +2578,32 @@ msgstr ""
 "Rapor ji bo girêdanê pir dirêj e: pêşî wê kopî bike û têxe nav "
 "issueyê."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Confirmed on the TV and applied."
 msgstr "Li ser TV hate pejirandin û bicîh kirin."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Refused on the TV; nothing was changed."
 msgstr "Li ser TV hate redkirin; tiştek nehat guhertin."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Not confirmed in time; nothing was changed."
 msgstr "Di wextê de nehat pejirandin; tiştek nehat guhertin."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Withdrawn; nothing was changed."
 msgstr "Hate paşvekişandin; tiştek nehat guhertin."
 
-#: webconfig.py:1512
+#: webconfig.py:1531
 msgid "Wait a minute before running it again."
 msgstr "Berî ku dîsa bimeşînî deqeyekê bisekine."
 
-#: webconfig.py:1655
+#: webconfig.py:1674
 #, python-format
 msgid "Waiting for Yes on the TV: %(changes)s."
 msgstr "Li ser TV-yê li benda pejirandinê ye: %(changes)s."
 
-#: webconfig.py:1578 webconfig.py:1655
+#: webconfig.py:1597 webconfig.py:1674
 #, python-format
 msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
 msgstr "Hat tomarkirin. Li ser TV-yê li benda pejirandinê ye: %(changes)s."
@@ -2582,16 +2625,16 @@ msgstr "hejmara çanakê nenas"
 msgid "the access token must be one line without spaces"
 msgstr "tokena gihîştinê divê rêzek bê valahî be"
 
-#: webconfig.py:794
+#: webconfig.py:805
 #, python-format
 msgid "signed in as %(login)s; the token is saved"
 msgstr "wek %(login)s ketî; token hate tomarkirin"
 
-#: webconfig.py:1139 webconfig.py:1189
+#: webconfig.py:1155 webconfig.py:1205
 msgid "Day (weekly)"
 msgstr "Roj (heftane)"
 
-#: webconfig.py:1179
+#: webconfig.py:1195
 msgid ""
 "The token is stored on the receiver; anyone with root access to the "
 "receiver can read it. Give it as few rights as possible and revoke it "
@@ -2601,7 +2644,7 @@ msgstr ""
 "wergirê heye dikare bixwîne. Kêmtirîn mafan bide wê û dema tu rawestî "
 "li GitHub betal bike."
 
-#: webconfig.py:1204
+#: webconfig.py:1220
 msgid ""
 "Runs the self-test of the plugin and makes a report for a GitHub "
 "issue (no token, IP addresses, host names or serial numbers)."
@@ -2609,25 +2652,25 @@ msgstr ""
 "Xwe-testa pêvekê dimeşîne û ji bo pirsgirêkeke GitHub rapor çêdike "
 "(bê token, navnîşanên IP, navên hostan û hejmarên rêzê)."
 
-#: webconfig.py:1205
+#: webconfig.py:1221
 msgid "Self-test and report"
 msgstr "Xwe-test û rapor"
 
-#: webconfig.py:1226
+#: webconfig.py:1245
 msgid "Forget the token"
 msgstr "Tokenê ji bîr bike"
 
-#: webconfig.py:1256
+#: webconfig.py:1275
 msgid "Copied."
 msgstr "Hate kopîkirin."
 
-#: webconfig.py:1397
+#: webconfig.py:1416
 msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
 msgstr ""
 "Awa: guhertin yekser têne bicîh kirin (piştrastkirina OpenWebif "
 "vekirî ye)."
 
-#: webconfig.py:1399
+#: webconfig.py:1418
 msgid ""
 "Mode: changes are applied at once (the QR code screen is open on the "
 "TV)."
@@ -2635,7 +2678,7 @@ msgstr ""
 "Awa: guhertin yekser têne bicîh kirin (ekrana koda QR li ser TV "
 "vekirî ye)."
 
-#: webconfig.py:1400
+#: webconfig.py:1419
 msgid ""
 "Mode: confirm on the TV. Changes to the account, the repository or "
 "the satellites.xml source, and everything that makes the receiver "
@@ -2646,7 +2689,7 @@ msgstr ""
 "satellites.xml û her tiştê ku dihêle wergir zêdetir bigere an bişîne "
 "tenê piştî Erê li ser TV têne bicîh kirin; yên din yekser."
 
-#: webconfig.py:1403
+#: webconfig.py:1422
 msgid ""
 "Turn on OpenWebif authentication to apply these changes without "
 "confirming on the TV."
@@ -2654,30 +2697,30 @@ msgstr ""
 "Piştrastkirina OpenWebif veke da ku ev guhertin bê pejirandina li ser "
 "TV bicîh bibin."
 
-#: webconfig.py:1408 webconfig.py:1424
+#: webconfig.py:1427 webconfig.py:1443
 #, python-format
 msgid "Waiting for Yes on the TV (%(minutes)d min left)."
 msgstr "Li benda Erê li ser TV (%(minutes)d xulek maye)."
 
-#: webconfig.py:1423
+#: webconfig.py:1442
 msgid "Look at the TV and choose Yes."
 msgstr "Li televizyonê binêre û Erê hilbijêre."
 
-#: webconfig.py:1410 webconfig.py:1426
+#: webconfig.py:1429 webconfig.py:1445
 msgid ""
 "The receiver is in standby: the question appears when the TV is "
 "switched on."
 msgstr "Wergir di amadebûnê de ye: pirs dema TV vebe xuya dibe."
 
-#: webconfig.py:1429
+#: webconfig.py:1448
 msgid "This page refreshes itself."
 msgstr "Ev rûpel bi xwe nû dibe."
 
-#: webconfig.py:1434
+#: webconfig.py:1453
 msgid "Settings"
 msgstr "Mîheng"
 
-#: webconfig.py:1554
+#: webconfig.py:1573
 msgid ""
 "This form has expired or comes from another page. Reload the page and "
 "try again."
@@ -2685,12 +2728,12 @@ msgstr ""
 "Dema vê formê qediya an ji rûpeleke din tê. Rûpelê ji nû ve bar bike "
 "û dîsa biceribîne."
 
-#: webconfig.py:1613
+#: webconfig.py:1632
 #, python-format
 msgid "Not tested: %(reason)s"
 msgstr "Nehat ceribandin: %(reason)s"
 
-#: webconfig.py:1665 webconfig.py:1667
+#: webconfig.py:1684 webconfig.py:1686
 msgid "Saved."
 msgstr "Hate tomarkirin."
 
@@ -2698,27 +2741,27 @@ msgstr "Hate tomarkirin."
 msgid "unknown dish size"
 msgstr "mezinahiya çanakê nenas"
 
-#: webconfig.py:1032
+#: webconfig.py:1046
 msgid "use auto, all or country codes such as nl,de"
 msgstr "auto, all an kodên welatan wek nl,de bi kar bîne"
 
-#: webconfig.py:1177
+#: webconfig.py:1193
 msgid "Which token?"
 msgstr "Kîjan token?"
 
-#: webconfig.py:1280
+#: webconfig.py:1299
 msgid "Open this page and enter the code below:"
 msgstr "Vê rûpelê veke û koda li jêr binivîse:"
 
-#: webconfig.py:1588
+#: webconfig.py:1607
 msgid "The self-test is not available here."
 msgstr "Xwe-test li vir tune ye."
 
-#: webconfig.py:1600
+#: webconfig.py:1619
 msgid "Sign in with GitHub is not available."
 msgstr "Têketin bi GitHub tune ye."
 
-#: webconfig.py:1665
+#: webconfig.py:1684
 msgid ""
 "This link no longer works; open the QR code screen on the TV again to "
 "change more."
@@ -2726,28 +2769,28 @@ msgstr ""
 "Ev girêdan êdî naxebite; ji bo guhertinên din dîmena koda QR li ser "
 "TV dîsa veke."
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "new token"
 msgstr "tokena nû"
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "will be removed"
 msgstr "dê were rakirin"
 
-#: webconfig.py:1022
+#: webconfig.py:1036
 msgid "unknown choice of satellites"
 msgstr "bijartina satelaîtan nenas"
 
-#: webconfig.py:1276 webconfig.py:1281
+#: webconfig.py:1295 webconfig.py:1300
 #, python-format
 msgid "Waiting for GitHub (%(minutes)d min left) ..."
 msgstr "Li benda GitHub (%(minutes)d deq maye) ..."
 
-#: webconfig.py:1549
+#: webconfig.py:1568
 msgid "This link was already used."
 msgstr "Ev girêdan berê hatiye bikaranîn."
 
-#: webconfig.py:1583
+#: webconfig.py:1602
 #, python-format
 msgid "Not removed: %(reason)s"
 msgstr "Nehat rakirin: %(reason)s"
@@ -2913,14 +2956,14 @@ msgstr ""
 "kablo ji aliyê TV ya zindî ve tê bikaranîn (%(live)s); di amadebûnê "
 "de dîsa biceribîne"
 
-#: selftest.py:304
+#: selftest.py:317
 #, python-format
 msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
 msgstr ""
 "Wergira %(tuner)s: herêm an pêşkêşkara %(old)s niha bi navê %(new)s "
 "ye."
 
-#: selftest.py:305
+#: selftest.py:318
 #, python-format
 msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
 msgstr ""
@@ -2969,7 +3012,7 @@ msgstr ""
 "%(file)s hat daxistin û bi SHA256SUMS hat kontrolkirin: lîste: "
 "%(networks)d, transponder: %(transponders)d"
 
-#: selftest.py:307
+#: selftest.py:320
 #, python-format
 msgid ""
 "Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
@@ -2978,7 +3021,7 @@ msgstr ""
 "Wergira %(tuner)s: %(old)s di lîsteyê de nîne. Di mîhengên wergirê de "
 "herêm an pêşkêşkar ji nû ve hilbijêrin."
 
-#: selftest.py:308
+#: selftest.py:321
 #, python-format
 msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
 msgstr "Wergira %(tuner)s: hîn herêm nehatiye hilbijartin. Pêşniyar: %(new)s"
@@ -3043,7 +3086,7 @@ msgstr "nûkirina dawî ya terrestrial.xml"
 msgid "last atsc.xml update"
 msgstr "nûkirina dawî ya atsc.xml"
 
-#: selftest.py:292
+#: selftest.py:292 selftest.py:311
 #, python-format
 msgid "%(label)s: %(when)s OK - %(message)s"
 msgstr "%(label)s: %(when)s BAŞ - %(message)s"
@@ -3071,7 +3114,7 @@ msgstr ""
 "%(wget)s: opkg kontrola sertîfîkaya feedan dihêle ji wget re, û dibe "
 "ku ev wget wê neke (GNU Wget dike)"
 
-#: selftest.py:357
+#: selftest.py:370
 msgid ""
 "the scan is on, but no tuner has a satellite set, so every scan stops "
 "at once: set up the tuners in Menu > Setup > Service searching > "
@@ -3083,12 +3126,12 @@ msgstr ""
 "Lêgerîna kanalan > Veavakirina tunerê de saz bike, an çavkaniya \"Bê "
 "lêgerîn: lîsteya kanalan a cîhazê\" hilbijêre"
 
-#: selftest.py:381
+#: selftest.py:394
 #, python-format
 msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
 msgstr "%(repo)s: satellites.xml hat daxistin, %(size)d KB"
 
-#: selftest.py:386
+#: selftest.py:399
 #, python-format
 msgid ""
 "the download passes the checks: %(satellites)d satellites, "
@@ -3097,20 +3140,20 @@ msgstr ""
 "daxistin ji kontrolan derbas dibe: satelît: %(satellites)d, "
 "transponder: %(transponders)d"
 
-#: selftest.py:451
+#: selftest.py:464
 msgid "satellites.xml update"
 msgstr "nûkirina satellites.xml"
 
-#: selftest.py:457
+#: selftest.py:470
 #, python-format
 msgid "in the next window (%(chance)s)"
 msgstr "di pencereya din de (%(chance)s)"
 
-#: selftest.py:458
+#: selftest.py:471
 msgid "as soon as the receiver allows it"
 msgstr "gava wergir destûr bide"
 
-#: selftest.py:471
+#: selftest.py:484
 msgid ""
 "OpenWebif has no password while an access token is set: anyone on "
 "your network can control this receiver, change its settings and "
@@ -3160,7 +3203,7 @@ msgstr "%(path)s tune: nûkirinên pêvekê bi nûkirina nermalava wêneyê re n
 msgid "%(path)s has no src line"
 msgstr "%(path)s rêzeke src tune"
 
-#: selftest.py:355
+#: selftest.py:368
 #, python-format
 msgid ""
 "\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
@@ -3171,24 +3214,24 @@ msgstr ""
 "danîn, ji ber vê her lêgerîn yekser disekine: tuneran di Menû > "
 "Mîheng > Lêgerîna kanalan > Veavakirina tunerê de saz bike"
 
-#: selftest.py:379
+#: selftest.py:392
 msgid " (without a token only a public repository can be read)"
 msgstr " (bê nîşane tenê depoyeke giştî dikare were xwendin)"
 
-#: selftest.py:394
+#: selftest.py:407
 #, python-format
 msgid "the download differs a lot from the file on the box: %(reason)s"
 msgstr "daxistin ji pelê li ser wergir gelek cuda ye: %(reason)s"
 
-#: selftest.py:428
+#: selftest.py:441
 msgid "connection test"
 msgstr "ceribandina girêdanê"
 
-#: selftest.py:453
+#: selftest.py:466
 msgid "scan"
 msgstr "lêgerîn"
 
-#: selftest.py:459
+#: selftest.py:472
 #, python-format
 msgid ""
 "a new satellites.xml is installed but not active yet: the GUI "
@@ -3198,11 +3241,11 @@ msgstr ""
 "rewşa amadebûnê de %(when)s ji nû ve dest pê dike, an jî bi xwe ji nû "
 "ve dest pê bike"
 
-#: selftest.py:470
+#: selftest.py:483
 msgid "OpenWebif asks for a password"
 msgstr "OpenWebif şîfreyê dixwaze"
 
-#: selftest.py:556
+#: selftest.py:569
 msgid "contributing scans is off: no account needed"
 msgstr "beşdariya lêgerînan girtî ye: hesab ne pêwîst e"
 
@@ -3225,14 +3268,14 @@ msgstr ""
 "marjeke biçûk di lêgerîna dawî de (dB li ser SNR a pêwîst): "
 "%(transponders)s%(more)s"
 
-#: selftest.py:420
+#: selftest.py:433
 #, python-format
 msgid ""
 "%(file)s: the download differs a lot from the file on the box: "
 "%(reason)s"
 msgstr "%(file)s: daxistin ji pelê li ser wergir gelek cuda ye: %(reason)s"
 
-#: selftest.py:385
+#: selftest.py:398
 #, python-format
 msgid "the download would be refused: %(error)s"
 msgstr "daxistin dê were redkirin: %(error)s"
@@ -3282,11 +3325,11 @@ msgstr ""
 "Pakêta zimên nehat sazkirin. Girêdana înternetê ya wergir kontrol "
 "bike û paşê bi \"%(line)s\" dîsa biceribîne."
 
-#: channel_lists_update.py:1020
+#: channel_lists_update.py:1021
 msgid "Share cable or terrestrial data?"
 msgstr "Daneyên kablo an erdî parve bike?"
 
-#: channel_lists_update.py:1021
+#: channel_lists_update.py:1022
 msgid ""
 "This becomes public on GitHub: your account, your country and your "
 "cable provider or transmitter region. From that, others can see "
@@ -3298,7 +3341,7 @@ msgstr ""
 "fêm bikin ku tu li ku dijî. Di dîrokê de dimîne, heke tu paşê "
 "rawestînî jî."
 
-#: channel_lists_update.py:1918
+#: channel_lists_update.py:1919
 #, python-format
 msgid ""
 "fork %(upstream)s on github.com first (the Fork button), give the "
@@ -3322,7 +3365,7 @@ msgstr ""
 "tokena klasîk: scope workflow; tokena fine-grained: Workflows xwendin "
 "û nivîsandin; Bi GitHub têkeve: piştî vêxistinê dîsa têkeve"
 
-#: channel_lists_update.py:359
+#: channel_lists_update.py:360
 msgid ""
 "the access token is not valid (it holds a space, a line break or "
 "another character a token never has): enter it again"
@@ -3330,7 +3373,7 @@ msgstr ""
 "tokena gihîştinê ne derbasdar e (valahiyek, rêzeke nû an tîpeke din a "
 "ku token qet tune tê de heye): dîsa binivîse"
 
-#: channel_lists_update.py:1037
+#: channel_lists_update.py:1038
 msgid ""
 "1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
 "letter or digit"
@@ -3338,7 +3381,7 @@ msgstr ""
 "1-40 tîp, hejmar, valahî û . & + ' ( ) -, ku bi tîpek an hejmarekê "
 "dest pê dike"
 
-#: channel_lists_update.py:2049
+#: channel_lists_update.py:2050
 msgid ""
 "no GitHub client_id is set: the OAuth App for the device flow has not "
 "been registered yet (set github_client_id in the settings, see the "
@@ -3348,19 +3391,19 @@ msgstr ""
 "hêj nehatiye tomarkirin (github_client_id di mîhengan de deyne, li "
 "README binêre)"
 
-#: channel_lists_update.py:375 channel_lists_update.py:379
+#: channel_lists_update.py:376 channel_lists_update.py:380
 msgid "the upstream repository (owner/repo) is needed"
 msgstr "depoya upstream (xwedî/repo) pêwîst e"
 
-#: channel_lists_update.py:377 channel_lists_update.py:393
+#: channel_lists_update.py:378 channel_lists_update.py:394
 msgid "owner and repository must not contain slashes or spaces"
 msgstr "xwedî û depo divê xêzên xwar an valahî nehewînin"
 
-#: channel_lists_update.py:388
+#: channel_lists_update.py:389
 msgid "mode must be pr or direct"
 msgstr "awa divê pr an direct be"
 
-#: channel_lists_update.py:402
+#: channel_lists_update.py:403
 msgid ""
 "the receiver name must be 2 to 32 lower-case letters, digits or '-', "
 "starting with a letter or digit"
@@ -3368,26 +3411,26 @@ msgstr ""
 "navê wergirê divê 2 heta 32 tîpên biçûk, hejmar an '-' be û bi tîpek "
 "an hejmarekê dest pê bike"
 
-#: channel_lists_update.py:404
+#: channel_lists_update.py:405
 #, python-format
 msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
 msgstr "welatê wergirê nehatiye hilbijartin: wê hilbijêre (%(hint)s)"
 
-#: channel_lists_update.py:409
+#: channel_lists_update.py:410
 msgid "the dish must be a size such as 80cm or 1.2m"
 msgstr "firaq divê mezinahiyek wek 80cm an 1.2m be"
 
-#: channel_lists_update.py:411
+#: channel_lists_update.py:412
 msgid "the size of a dish is not chosen: choose it in Contribute scans"
 msgstr ""
 "mezinahiya çanakekê nehatiye hilbijartin: wê di Lêgerînan parve bike "
 "de hilbijêre"
 
-#: channel_lists_update.py:415
+#: channel_lists_update.py:416
 msgid "the access token is missing"
 msgstr "tokena gihîştinê tune ye"
 
-#: channel_lists_update.py:1603
+#: channel_lists_update.py:1604
 #, python-format
 msgid ""
 "the server did not accept the access token (401)%(more)s. Check the "
@@ -3396,7 +3439,7 @@ msgstr ""
 "pêşkêşkarê tokena gihîştinê qebûl nekir (401)%(more)s. Tokenê di "
 "mîhengan de kontrol bike."
 
-#: channel_lists_update.py:1605
+#: channel_lists_update.py:1606
 #, python-format
 msgid ""
 "access denied (403)%(more)s: the token needs write access to %(repo)s "
@@ -3407,7 +3450,7 @@ msgstr ""
 "%(repo)s hewce dike (tokena fine-grained bi Contents (û Pull "
 "requests) xwendin û nivîsandin)."
 
-#: channel_lists_update.py:1608
+#: channel_lists_update.py:1609
 #, python-format
 msgid ""
 "not found (404)%(more)s: check the owner and repository, and that the "
@@ -3416,7 +3459,7 @@ msgstr ""
 "nehate dîtin (404)%(more)s: xwedî û depoyê kontrol bike, û ka token "
 "%(repo)s dibîne."
 
-#: channel_lists_update.py:1610
+#: channel_lists_update.py:1611
 #, python-format
 msgid ""
 "conflict (409)%(more)s: the file or branch changed during the upload, "
@@ -3425,42 +3468,42 @@ msgstr ""
 "nakokî (409)%(more)s: pel an şax di dema barkirinê de guherî, dîsa "
 "biceribîne."
 
-#: channel_lists_update.py:1614
+#: channel_lists_update.py:1615
 #, python-format
 msgid "the server refused the request (422)%(more)s."
 msgstr "pêşkêşkarê daxwaz red kir (422)%(more)s."
 
-#: channel_lists_update.py:2819
+#: channel_lists_update.py:2820
 #, python-format
 msgid "could not reach %(host)s: %(error)s"
 msgstr "negihîşt %(host)s: %(error)s"
 
-#: channel_lists_update.py:398
+#: channel_lists_update.py:399
 msgid "the branch is missing"
 msgstr "şax tune ye"
 
-#: channel_lists_update.py:400
+#: channel_lists_update.py:401
 msgid "the branch name is not valid"
 msgstr "navê şaxê ne derbasdar e"
 
-#: channel_lists_update.py:414
+#: channel_lists_update.py:415
 #, python-format
 msgid "the access token is missing (set token or put it in %(file)s)"
 msgstr "tokena gihîştinê tune ye (tokenê binivîse an wê têxe %(file)s)"
 
-#: channel_lists_update.py:1882
+#: channel_lists_update.py:1883
 msgid "could not read the user name of the token; set fork_owner"
 msgstr "navê bikarhênerê tokenê nehate xwendin; fork_owner deyne"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "fine-grained token"
 msgstr "tokena fine-grained"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "token"
 msgstr "token"
 
-#: channel_lists_update.py:2045
+#: channel_lists_update.py:2046
 msgid ""
 "the token has no workflow permission: updating your fork "
 "automatically is not possible; when your fork is behind, the plugin "
@@ -3470,27 +3513,27 @@ msgstr ""
 "gengaz e; dema fork-a te li paş bimîne, pêvek carekê ji te dixwaze ku "
 "li github.com Sync fork bitikînî"
 
-#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#: channel_lists_update.py:2078 channel_lists_update.py:2125
 #, python-format
 msgid "GitHub refused the sign-in: %(reason)s"
 msgstr "GitHub têketin red kir: %(reason)s"
 
-#: channel_lists_update.py:2081
+#: channel_lists_update.py:2082
 #, python-format
 msgid "GitHub did not start the sign-in (HTTP %(status)s)"
 msgstr "GitHub têketin dest pê nekir (HTTP %(status)s)"
 
-#: channel_lists_update.py:2125
+#: channel_lists_update.py:2126
 #, python-format
 msgid "unexpected answer from GitHub (HTTP %(status)s)"
 msgstr "bersiva nehêvîkirî ji GitHub (HTTP %(status)s)"
 
-#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#: channel_lists_update.py:2232 channel_lists_update.py:2525
 #, python-format
 msgid "settings not complete: %(problem)s"
 msgstr "mîheng ne temam in: %(problem)s"
 
-#: channel_lists_update.py:2034
+#: channel_lists_update.py:2035
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3502,7 +3545,7 @@ msgstr ""
 "nabêje); Fork-a min bixweber nû bike girtî ye: dema fork-a te li paş "
 "bimîne, pêvek carekê ji te dixwaze ku li github.com Sync fork bitikînî"
 
-#: channel_lists_update.py:2039
+#: channel_lists_update.py:2040
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself (Update my fork automatically is off, so it does "
@@ -3511,7 +3554,7 @@ msgstr ""
 "mafê workflow yê tokenê heye: pêvek dikare bi xwe fork-a te nû bike "
 "(Fork-a min bixweber nû bike girtî ye, ji ber vê nake)"
 
-#: channel_lists_update.py:2042
+#: channel_lists_update.py:2043
 #, python-format
 msgid ""
 "Update my fork automatically is on, but the token has no workflow "
@@ -3525,7 +3568,7 @@ msgstr ""
 "li upstream guherîn. Vî mafî bide tokenê (%(hint)s), an mîhengê "
 "bigire û dema tê xwestin li github.com Sync fork bitikîne"
 
-#: channel_lists_update.py:2076
+#: channel_lists_update.py:2077
 msgid ""
 "the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
 "Device Flow\" in its settings)"
@@ -3533,7 +3576,7 @@ msgstr ""
 "device flow ji bo sepana GitHub OAuth ne vekirî ye (di mîhengên wê de "
 "\"Enable Device Flow\" nîşan bike)"
 
-#: channel_lists_update.py:2080
+#: channel_lists_update.py:2081
 #, python-format
 msgid ""
 "GitHub did not start the sign-in (HTTP %(status)s) - check "
@@ -3542,38 +3585,38 @@ msgstr ""
 "GitHub têketin dest pê nekir (HTTP %(status)s) - github_client_id "
 "kontrol bike"
 
-#: channel_lists_update.py:2098
+#: channel_lists_update.py:2099
 msgid "sign-in cancelled"
 msgstr "têketin hate betalkirin"
 
-#: channel_lists_update.py:2100 channel_lists_update.py:2118
+#: channel_lists_update.py:2101 channel_lists_update.py:2119
 msgid "the code has expired; start the sign-in again"
 msgstr "dema kodê derbas bû; têketinê ji nû ve dest pê bike"
 
-#: channel_lists_update.py:2120
+#: channel_lists_update.py:2121
 msgid "the sign-in was denied on GitHub"
 msgstr "têketin li GitHub hate redkirin"
 
-#: channel_lists_update.py:2122
+#: channel_lists_update.py:2123
 msgid "the device flow is not enabled for the GitHub OAuth App"
 msgstr "device flow ji bo sepana GitHub OAuth ne vekirî ye"
 
-#: channel_lists_update.py:2234
+#: channel_lists_update.py:2235
 #, python-format
 msgid "token accepted (user %(user)s, written as contributor)"
 msgstr "token hate qebûlkirin (bikarhêner %(user)s, wek beşdar tê nivîsandin)"
 
-#: channel_lists_update.py:2244
+#: channel_lists_update.py:2245
 #, python-format
 msgid "upstream %(repo)s found (default branch %(branch)s)"
 msgstr "upstream %(repo)s hate dîtin (şaxa standard %(branch)s)"
 
-#: channel_lists_update.py:2245
+#: channel_lists_update.py:2246
 #, python-format
 msgid "upstream %(repo)s found (default branch unknown)"
 msgstr "upstream %(repo)s hate dîtin (şaxa standard nenas)"
 
-#: channel_lists_update.py:2032
+#: channel_lists_update.py:2033
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3584,13 +3627,13 @@ msgstr ""
 "nabêje); Fork-a min bixweber nû bike vekirî ye: pêvek diceribîne, û "
 "heke GitHub red bike li github.com Sync fork dixwaze"
 
-#: channel_lists_update.py:2038
+#: channel_lists_update.py:2039
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself"
 msgstr "mafê workflow yê tokenê heye: pêvek dikare bi xwe fork-a te nû bike"
 
-#: channel_lists_update.py:2268
+#: channel_lists_update.py:2269
 #, python-format
 msgid ""
 "uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
@@ -3599,12 +3642,12 @@ msgstr ""
 "barkirin diçin %(branch)s a fork-ê, bi pull request ber bi %(repo)s "
 "%(base)s"
 
-#: channel_lists_update.py:2257
+#: channel_lists_update.py:2258
 #, python-format
 msgid "no fork %(fork)s yet; the first upload creates it"
 msgstr "hêj fork-a %(fork)s tune ye; barkirina yekem wê çêdike"
 
-#: channel_lists_update.py:2272
+#: channel_lists_update.py:2273
 msgid ""
 "fine-grained token: GitHub does not let it open the pull request in "
 "the upstream repository; after the first upload the result gives the "
@@ -3614,49 +3657,49 @@ msgstr ""
 "de veke; piştî barkirina yekem encam girêdanek dide da ku carekê li "
 "GitHub vebe, barkirinên paşê wê nû dikin"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access"
 msgstr "mafê nivîsandinê"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access could not be checked; the first upload will tell"
 msgstr "mafê nivîsandinê nehate kontrolkirin; barkirina yekem dê nîşan bide"
 
-#: channel_lists_update.py:2280
+#: channel_lists_update.py:2281
 #, python-format
 msgid "branch %(branch)s exists"
 msgstr "şaxa %(branch)s heye"
 
-#: channel_lists_update.py:2281
+#: channel_lists_update.py:2282
 #, python-format
 msgid ""
 "branch %(branch)s does not exist yet; the first upload creates it "
 "from %(base)s"
 msgstr "şaxa %(branch)s hêj tune ye; barkirina yekem wê ji %(base)s çêdike"
 
-#: channel_lists_update.py:2236
+#: channel_lists_update.py:2237
 #, python-format
 msgid "%(error)s (the user of the token is needed as contributor)"
 msgstr "%(error)s (bikarhênerê tokenê wek beşdar pêwîst e)"
 
-#: channel_lists_update.py:2251
+#: channel_lists_update.py:2252
 #, python-format
 msgid "the token belongs to the owner of %(repo)s: use mode direct"
 msgstr "token ya xwediyê %(repo)s ye: awayê direct bi kar bîne"
 
-#: channel_lists_update.py:2254
+#: channel_lists_update.py:2255
 #, python-format
 msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
 msgstr ""
 "fork-a %(fork)s tune ye (an gihîştina tokenê pê re tune ye): "
 "%(advice)s"
 
-#: channel_lists_update.py:2264
+#: channel_lists_update.py:2265
 #, python-format
 msgid "fork %(fork)s found"
 msgstr "fork-a %(fork)s hate dîtin"
 
-#: channel_lists_update.py:2277
+#: channel_lists_update.py:2278
 #, python-format
 msgid ""
 "the token can read %(repo)s but not write to it (mode direct is for "
@@ -3665,26 +3708,26 @@ msgstr ""
 "token dikare %(repo)s bixwîne lê nikare tê de binivîse (awayê direct "
 "ji bo parêzvan e; awayê pr bi kar bîne)"
 
-#: channel_lists_update.py:2259
+#: channel_lists_update.py:2260
 #, python-format
 msgid "%(fork)s exists but is not a fork of %(repo)s"
 msgstr "%(fork)s heye lê ne fork-a %(repo)s e"
 
-#: channel_lists_update.py:2266
+#: channel_lists_update.py:2267
 #, python-format
 msgid "branch %(branch)s exists in the fork"
 msgstr "şaxa %(branch)s di fork-ê de heye"
 
-#: channel_lists_update.py:2267
+#: channel_lists_update.py:2268
 #, python-format
 msgid "branch %(branch)s does not exist yet in the fork"
 msgstr "şaxa %(branch)s hêj di fork-ê de tune ye"
 
-#: channel_lists_update.py:2282
+#: channel_lists_update.py:2283
 msgid "the default branch"
 msgstr "şaxa standard"
 
-#: channel_lists_update.py:2261
+#: channel_lists_update.py:2262
 #, python-format
 msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "

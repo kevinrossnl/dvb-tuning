@@ -8,11 +8,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: plugin.py:4547
+#: plugin.py:4783
 msgid "Contribute scans - step 2 of 2: link to GitHub"
 msgstr "Taramaları paylaş – adım 2/2: GitHub'a bağla"
 
-#: plugin.py:4548
+#: plugin.py:4784
 #, python-format
 msgid ""
 "1. Scan the code with your phone, or go to %(url)s\n"
@@ -25,7 +25,7 @@ msgstr ""
 "girin.\n"
 "3. Authorize'a basın."
 
-#: plugin.py:4550
+#: plugin.py:4786
 msgid ""
 "Why? Your scans go into the project as a proposal under your name. "
 "For that the receiver must be able to make a copy (fork) and a "
@@ -35,7 +35,7 @@ msgstr ""
 "Bunun için alıcının sizin yerinize bir kopya (fork) ve öneri "
 "oluşturabilmesi gerekir."
 
-#: plugin.py:4552
+#: plugin.py:4788
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories. You can always revoke it: github.com > Settings > "
@@ -45,7 +45,7 @@ msgstr ""
 "verir. İstediğiniz zaman iptal edebilirsiniz: github.com > Settings > "
 "Applications."
 
-#: plugin.py:4554
+#: plugin.py:4790
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories, also to their workflow files (to keep your fork up to "
@@ -56,7 +56,7 @@ msgstr ""
 "için). İstediğiniz zaman iptal edebilirsiniz: github.com > Settings > "
 "Applications."
 
-#: plugin.py:4577
+#: plugin.py:4813
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -68,23 +68,23 @@ msgstr ""
 "%(new)d transponder). Bu, projenin listesinde bir hata olabilir. Yine "
 "de kurulsun mu? '%(restore)s' ile her zaman geri dönebilirsiniz."
 
-#: plugin.py:1496
+#: plugin.py:1670 plugin.py:4272
 msgid "The scheduled job is running; try again later."
 msgstr "Zamanlanmış iş çalışıyor; daha sonra yeniden deneyin."
 
-#: plugin.py:1498
+#: plugin.py:1672 plugin.py:4274
 msgid "A recording is running; try again when it has finished."
 msgstr "Bir kayıt sürüyor; bitince yeniden deneyin."
 
-#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+#: layout.py:919 layout.py:933 layout.py:975 plugin.py:3040 plugin.py:4863
 msgid "Close"
 msgstr "Kapat"
 
-#: layout.py:526 plugin.py:2873
+#: layout.py:532 plugin.py:3088
 msgid "Set up from your phone"
 msgstr "Telefondan kur"
 
-#: plugin.py:2879
+#: plugin.py:3094
 #, python-format
 msgid ""
 "Scan the code with your phone (on the same network as the receiver) "
@@ -102,25 +102,25 @@ msgstr ""
 "Ayarları orada doldurup Kaydet'e basın. Bağlantı bu ekran açık olduğu "
 "sürece, en fazla 10 dakika çalışır."
 
-#: plugin.py:2881 webconfig.py:98
+#: plugin.py:3096 webconfig.py:98
 msgid "The link works for one phone and one save."
 msgstr "Bağlantı tek telefon ve tek kayıt için geçerlidir."
 
-#: plugin.py:4014 plugin.py:4023
+#: plugin.py:4233 plugin.py:4242
 msgid "Downloading satellites.xml ..."
 msgstr "satellites.xml indiriliyor ..."
 
-#: plugin.py:4050
+#: plugin.py:4286
 msgid "Put the previous satellites.xml back?"
 msgstr "Önceki satellites.xml geri yüklensin mi?"
 
-#: plugin.py:4090
+#: plugin.py:4326
 msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2, satellites.xml dosyasını arayüz başlarken okur. Arayüz şimdi "
 "yeniden başlatılsın mı?"
 
-#: plugin.py:4098
+#: plugin.py:4334
 msgid ""
 "Remove the access token from this receiver? Uploads stop until you "
 "enter a new one. Revoke it on GitHub too if it may have leaked."
@@ -128,19 +128,19 @@ msgstr ""
 "Erişim belirteci bu alıcıdan kaldırılsın mı? Yeni bir tane girene "
 "kadar yüklemeler durur. Sızmış olabilirse GitHub'da da iptal edin."
 
-#: plugin.py:4113 webconfig.py:1585
+#: plugin.py:4349 webconfig.py:1604
 msgid "The token was removed."
 msgstr "Belirteç kaldırıldı."
 
-#: plugin.py:4198
+#: plugin.py:4434
 msgid "Testing the connection ..."
 msgstr "Bağlantı test ediliyor ..."
 
-#: plugin.py:4232
+#: plugin.py:4468
 msgid "Uploading ..."
 msgstr "Yükleniyor ..."
 
-#: plugin.py:4337
+#: plugin.py:4573
 msgid ""
 "Run a full scan of the chosen satellites now? The live service is "
 "stopped. The channel list is backed up first and restored when the "
@@ -150,7 +150,7 @@ msgstr ""
 "durdurulur. Kanal listesi önce yedeklenir ve tarama bitince geri "
 "yüklenir; bu birçok dakika sürebilir."
 
-#: plugin.py:4340
+#: plugin.py:4576
 msgid ""
 "Check the transponders of the chosen satellites now? The live service "
 "is stopped during the check; the channel list is not changed."
@@ -158,19 +158,19 @@ msgstr ""
 "Seçilen uyduların transponderleri şimdi kontrol edilsin mi? Mevcut "
 "kanal kontrol süresince durdurulur; kanal listesi değişmez."
 
-#: plugin.py:4436
+#: plugin.py:4672
 msgid "Link to GitHub"
 msgstr "GitHub'a bağla"
 
-#: plugin.py:4458
+#: plugin.py:4694
 msgid "Token on the TV"
 msgstr "TV'de belirteç"
 
-#: plugin.py:4286 plugin.py:4459
+#: plugin.py:4522 plugin.py:4695
 msgid "Token via phone"
 msgstr "Telefonla belirteç"
 
-#: plugin.py:4569
+#: plugin.py:4805
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now (%(new)d "
@@ -182,7 +182,7 @@ msgstr ""
 "%(new)d transponder). Bu, projenin listesinde bir hata olabilir. Yine "
 "de kurulsun mu? '%(restore)s' ile her zaman geri dönebilirsiniz."
 
-#: plugin.py:4574
+#: plugin.py:4810
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -195,7 +195,7 @@ msgstr ""
 "olabilir. Yine de kurulsun mu? '%(restore)s' ile her zaman geri "
 "dönebilirsiniz."
 
-#: plugin.py:4606
+#: plugin.py:4842
 #, python-format
 msgid ""
 "Upload the channel list of the box (%(count)d transponders on "
@@ -208,32 +208,32 @@ msgstr ""
 "\n"
 "%(repo)s deposuna bir pull request ile herkese açık olur."
 
-#: layout.py:479 plugin.py:4621 webconfig.py:1146
+#: layout.py:483 plugin.py:4857 webconfig.py:1162
 msgid "What's new"
 msgstr "Yenilikler"
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "yes"
 msgstr "evet"
 
-#: plugin.py:5079
+#: plugin.py:5315
 msgid "Running the self-test ..."
 msgstr "Kendi kendine test çalışıyor ..."
 
-#: plugin.py:5163
+#: plugin.py:5399
 #, python-format
 msgid "Plugin version: %(version)s"
 msgstr "Eklenti sürümü: %(version)s"
 
-#: plugin.py:5164
+#: plugin.py:5400
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: plugin.py:5176
+#: plugin.py:5412
 msgid "Report a problem"
 msgstr "Sorun bildir"
 
-#: plugin.py:5181
+#: plugin.py:5417
 msgid ""
 "Scan the code with your phone. The page shows the report with a "
 "button to open a GitHub issue with it (a GitHub account is needed) "
@@ -245,7 +245,7 @@ msgstr ""
 "bir düğmeyle gösterir. Rapor token, IP adresi veya seri numarası "
 "içermez."
 
-#: plugin.py:5186
+#: plugin.py:5422
 msgid ""
 "Scan the code to open a new issue on GitHub with a short summary "
 "filled in (a GitHub account is needed). Paste the full report from "
@@ -258,57 +258,57 @@ msgstr ""
 "raporu (Test et ve sorun bildir) kayda yapıştırın. Belirteç, IP "
 "adresi, ana bilgisayar adı veya seri numarası içermez."
 
-#: plugin.py:1501
+#: plugin.py:1675
 #, python-format
 msgid "Not started: %(reason)s."
 msgstr "Başlatılmadı: %(reason)s."
 
-#: plugin.py:2883
+#: plugin.py:3098
 msgid "OpenWebif asks for the user name and password of the receiver."
 msgstr "OpenWebif alıcının kullanıcı adını ve parolasını soruyor."
 
-#: plugin.py:2898
+#: plugin.py:3113
 #, python-format
 msgid "Settings saved from the phone (%(time)s)."
 msgstr "Ayarlar telefondan kaydedildi (%(time)s)."
 
-#: plugin.py:3789
+#: plugin.py:4006
 msgid "Not linked: contributing stays off."
 msgstr "Bağlı değil: paylaşım kapalı kalır."
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Link again"
 msgstr "Yeniden bağla"
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Remove the link of this receiver"
 msgstr "Bu alıcının bağlantısını kaldır"
 
-#: layout.py:481 plugin.py:3903
+#: layout.py:485 plugin.py:4122
 msgid "Restore"
 msgstr "Geri yükle"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Yes"
 msgstr "Evet"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "No"
 msgstr "Hayır"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Back"
 msgstr "Geri"
 
-#: plugin.py:3920 plugin.py:3923
+#: plugin.py:4139 plugin.py:4142
 msgid "Save the changes?"
 msgstr "Değişiklikler kaydedilsin mi?"
 
-#: plugin.py:3995
+#: plugin.py:4214
 msgid "Settings saved from the phone (taken over)."
 msgstr "Ayarlar telefondan kaydedildi (alındı)."
 
-#: plugin.py:4052
+#: plugin.py:4288
 msgid ""
 "Remove the project's satellites.xml, so the one that came with the "
 "box is used again?"
@@ -316,19 +316,19 @@ msgstr ""
 "Alıcının dosyası tekrar kullanılsın diye projenin satellites.xml "
 "dosyası kaldırılsın mı?"
 
-#: plugin.py:4069
+#: plugin.py:4305
 #, python-format
 msgid "Put the previous %(file)s back?"
 msgstr "Önceki %(file)s geri konsun mu?"
 
-#: plugin.py:4092
+#: plugin.py:4328
 #, python-format
 msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2, GUI başlarken %(files)s dosyalarını okur. GUI şimdi yeniden "
 "başlatılsın mı?"
 
-#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+#: plugin.py:4358 plugin.py:4517 plugin.py:4762
 msgid ""
 "The settings page needs OpenWebif, which is not installed or not "
 "running on this receiver."
@@ -336,7 +336,7 @@ msgstr ""
 "Ayarlar sayfası OpenWebif gerektirir; bu alıcıda kurulu değil veya "
 "çalışmıyor."
 
-#: plugin.py:4566
+#: plugin.py:4802
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now "
@@ -348,18 +348,18 @@ msgstr ""
 "%(missing)d tanesi eksik). Bu, projenin listesinde bir hata olabilir. "
 "Yine de kurulsun mu? '%(restore)s' ile her zaman geri dönebilirsiniz."
 
-#: plugin.py:4599
+#: plugin.py:4835
 #, python-format
 msgid "Channels: %(services)d"
 msgstr "Kanallar: %(services)d"
 
-#: plugin.py:4601
+#: plugin.py:4837
 msgid "Also cable or terrestrial data: it shows roughly where you live."
 msgstr ""
 "Kablo veya karasal veriler de: yaklaşık olarak nerede yaşadığınızı "
 "gösterir."
 
-#: plugin.py:4604
+#: plugin.py:4840
 #, python-format
 msgid ""
 "Upload the last scan (%(when)s: %(count)d transponders on "
@@ -372,64 +372,64 @@ msgstr ""
 "\n"
 "%(repo)s deposuna bir pull request ile herkese açık olur."
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "no"
 msgstr "hayır"
 
-#: changes.py:116 plugin.py:4786 selftest.py:173
+#: changes.py:116 plugin.py:5022 selftest.py:173
 msgid "unknown"
 msgstr "bilinmiyor"
 
-#: plugin.py:5102
+#: plugin.py:5338
 msgid "No satellites configured for the tuners."
 msgstr "Tunerler için uydu ayarlanmamış."
 
-#: plugin.py:5105
+#: plugin.py:5341
 msgid "Tune test: which position?"
 msgstr "Ayar testi: hangi konum?"
 
-#: plugin.py:5112
+#: plugin.py:5348
 #, python-format
 msgid "Tuning %(position)s ..."
 msgstr "%(position)s ayarlanıyor ..."
 
-#: plugin.py:5142
+#: plugin.py:5378
 #, python-format
 msgid "Everything OK (%(count)d checks)"
 msgstr "Her şey yolunda (%(count)d denetim)"
 
-#: plugin.py:5158
+#: plugin.py:5394
 #, python-format
 msgid "Box: %(model)s"
 msgstr "Alıcı: %(model)s"
 
-#: plugin.py:5160
+#: plugin.py:5396
 #, python-format
 msgid "Image: %(image)s"
 msgstr "İmaj: %(image)s"
 
-#: plugin.py:5162
+#: plugin.py:5398
 #, python-format
 msgid "Tuners: %(tuners)s"
 msgstr "Tunerlar: %(tuners)s"
 
-#: plugin.py:2656
+#: plugin.py:2871
 msgid "Apply these changes made on the web page of Channel Lists Update?"
 msgstr ""
 "Channel Lists Update web sayfasında yapılan bu değişiklikler "
 "uygulansın mı?"
 
-#: plugin.py:2905
+#: plugin.py:3120
 #, python-format
 msgid "Waiting for the phone ... (%(time)s left)"
 msgstr "Telefon bekleniyor ... (%(time)s kaldı)"
 
-#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#: plugin.py:4166 plugin.py:4171 webconfig.py:1557 webconfig.py:1591 webconfig.py:1623 webconfig.py:1632 webconfig.py:1654 webconfig.py:1660
 #, python-format
 msgid "Not saved: %(reason)s"
 msgstr "Kaydedilmedi: %(reason)s"
 
-#: plugin.py:3955
+#: plugin.py:4174
 msgid ""
 "The settings were changed on the phone page meanwhile. Save the "
 "values of this screen anyway?"
@@ -437,7 +437,7 @@ msgstr ""
 "Bu arada ayarlar telefon sayfasında değiştirildi. Bu ekrandaki "
 "değerler yine de kaydedilsin mi?"
 
-#: plugin.py:3998
+#: plugin.py:4217
 msgid ""
 "The settings were changed on the phone page meanwhile. GREEN asks "
 "before it overwrites them."
@@ -445,7 +445,7 @@ msgstr ""
 "Ayarlar bu arada telefon sayfasında değiştirildi. YEŞİL, üzerine "
 "yazmadan önce sorar."
 
-#: plugin.py:4070
+#: plugin.py:4306
 #, python-format
 msgid ""
 "Remove the project's %(file)s, so the one that came with the box is "
@@ -454,7 +454,7 @@ msgstr ""
 "Alıcının dosyası tekrar kullanılsın diye projenin %(file)s dosyası "
 "kaldırılsın mı?"
 
-#: plugin.py:4181
+#: plugin.py:4417
 msgid ""
 "This image can not scan; uploading the box's lamedb5 and updating "
 "satellites.xml still work."
@@ -462,51 +462,51 @@ msgstr ""
 "Bu imaj tarama yapamaz; lamedb5 yükleme ve satellites.xml güncelleme "
 "yine de çalışır."
 
-#: plugin.py:4185
+#: plugin.py:4421
 msgid "No scheduled scan"
 msgstr "Zamanlanmış tarama yok"
 
-#: plugin.py:4492
+#: plugin.py:4728
 #, python-format
 msgid "Waiting for GitHub ... (%(time)s left)"
 msgstr "GitHub bekleniyor ... (%(time)s kaldı)"
 
-#: plugin.py:4494 webconfig.py:1283
+#: plugin.py:4730 webconfig.py:1302
 msgid "Asking GitHub for a code ..."
 msgstr "GitHub'dan kod isteniyor ..."
 
-#: plugin.py:4751 selftest.py:499
+#: plugin.py:4987 selftest.py:512
 msgid "no tuners found"
 msgstr "tuner bulunamadı"
 
-#: plugin.py:4960
+#: plugin.py:5196
 #, python-format
 msgid "no transponders in satellites.xml for %(position)s"
 msgstr "satellites.xml içinde %(position)s için transponder yok"
 
-#: plugin.py:5190
+#: plugin.py:5426
 msgid "The self-test after the update found a problem."
 msgstr "Güncellemeden sonraki kendi kendine test bir sorun buldu."
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "pull request from my fork"
 msgstr "fork'umdan pull request"
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "direct (repository maintainer only)"
 msgstr "direct (yalnızca depo yöneticisi)"
 
-#: plugin.py:4185
+#: plugin.py:4421
 #, python-format
 msgid "Next scheduled scan: %(when)s"
 msgstr "Sonraki zamanlanmış tarama: %(when)s"
 
-#: plugin.py:4480
+#: plugin.py:4716
 #, python-format
 msgid "Sign in with GitHub: %(reason)s"
 msgstr "GitHub ile giriş: %(reason)s"
 
-#: plugin.py:5054
+#: plugin.py:5290
 #, python-format
 msgid ""
 "The tune test (YELLOW) tunes up to %(count)d transponders of a "
@@ -515,38 +515,38 @@ msgstr ""
 "Ayar testi (SARI) bir konumun en fazla %(count)d transponder'ını "
 "ayarlar, yalnızca boş bir tuner'da."
 
-#: plugin.py:127 plugin.py:4511
+#: plugin.py:127 plugin.py:4747
 #, python-format
 msgid "Error: %(reason)s"
 msgstr "Hata: %(reason)s"
 
-#: plugin.py:4499
+#: plugin.py:4735
 #, python-format
 msgid "Signed in: %(user)s"
 msgstr "Giriş yapıldı: %(user)s"
 
-#: plugin.py:4507 webconfig.py:1570
+#: plugin.py:4743 webconfig.py:1589
 msgid "Sign-in cancelled."
 msgstr "Giriş iptal edildi."
 
-#: plugin.py:4759
+#: plugin.py:4995
 msgid "positioner"
 msgstr "motor"
 
-#: plugin.py:4778
+#: plugin.py:5014
 #, python-format
 msgid "a tuner could not be read: %(error)s"
 msgstr "bir tuner okunamadı: %(error)s"
 
-#: layout.py:368 plugin.py:5118
+#: layout.py:370 plugin.py:5354
 msgid "OK: "
 msgstr "OK: "
 
-#: plugin.py:5118
+#: plugin.py:5354
 msgid "FAILED: "
 msgstr "BAŞARISIZ: "
 
-#: plugin.py:5094
+#: plugin.py:5330
 #, python-format
 msgid "Self-test failed: %(reason)s"
 msgstr "Kendi kendine test başarısız: %(reason)s"
@@ -672,11 +672,11 @@ msgstr ""
 "Bu metinler makine çevirisidir; iyileştirmeler GitHub'da memnuniyetle "
 "karşılanır."
 
-#: layout.py:287
+#: layout.py:289
 msgid "Access token set"
 msgstr "Erişim belirteci ayarlı"
 
-#: layout.py:289
+#: layout.py:291
 msgid ""
 "Not linked to GitHub yet: sign in with GitHub, or paste an access "
 "token."
@@ -684,11 +684,11 @@ msgstr ""
 "Henüz GitHub'a bağlı değil: GitHub ile oturum açın veya bir erişim "
 "belirteci yapıştırın."
 
-#: layout.py:290
+#: layout.py:292
 msgid "Sign in with GitHub via code/QR"
 msgstr "Kod/QR ile GitHub'da oturum aç"
 
-#: layout.py:291
+#: layout.py:293
 msgid ""
 "Only for public repositories: GitHub gives the sign-in write access "
 "to your public repositories."
@@ -696,11 +696,11 @@ msgstr ""
 "Yalnızca herkese açık depolar için: GitHub oturum açmaya herkese açık "
 "depolarınıza yazma izni verir."
 
-#: layout.py:292
+#: layout.py:294
 msgid "Or paste an access token"
 msgstr "Veya bir erişim belirteci yapıştırın"
 
-#: layout.py:293
+#: layout.py:295
 msgid ""
 "Classic token: scope public_repo (repo for a private repository), "
 "plus workflow to update your fork automatically. Or a fine-grained "
@@ -711,11 +711,11 @@ msgstr ""
 "fork'unuz için fine-grained belirteç: Contents ve Pull requests okuma "
 "ve yazma."
 
-#: layout.py:296
+#: layout.py:298
 msgid "Contributions go as a pull request from your fork."
 msgstr "Katkılar fork'unuzdan pull request olarak gider."
 
-#: layout.py:297
+#: layout.py:299
 msgid ""
 "Filled in automatically after linking; only needed when your fork is "
 "under another account."
@@ -723,7 +723,7 @@ msgstr ""
 "Bağlamadan sonra otomatik doldurulur; yalnızca fork'unuz başka bir "
 "hesaptaysa gerekir."
 
-#: layout.py:298
+#: layout.py:300
 msgid ""
 "The branch of the community repository that receives your pull "
 "requests; leave it as it is."
@@ -731,27 +731,27 @@ msgstr ""
 "Topluluk deposunun pull request'lerinizi alan dalı; olduğu gibi "
 "bırakın."
 
-#: layout.py:299
+#: layout.py:301
 msgid ""
 "The branch that is written to directly; only for repository "
 "maintainers."
 msgstr "Doğrudan yazılan dal; yalnızca depo bakımcıları için."
 
-#: layout.py:300
+#: layout.py:302
 #, python-format
 msgid "Linked as %(login)s via sign-in"
 msgstr "Oturum açma ile %(login)s olarak bağlı"
 
-#: layout.py:301
+#: layout.py:303
 #, python-format
 msgid "Linked as %(login)s via access token"
 msgstr "Erişim belirteci ile %(login)s olarak bağlı"
 
-#: layout.py:302
+#: layout.py:304
 msgid "Linked via sign-in"
 msgstr "Oturum açma ile bağlı"
 
-#: layout.py:545
+#: layout.py:551
 #, python-format
 msgid ""
 "%(when)s\n"
@@ -768,19 +768,19 @@ msgstr ""
 "alınan transponder'lar ve sinyalleri.\n"
 "Asla: ne izlediğiniz, kayıtlar, favoriler, IP adresiniz."
 
-#: layout.py:549
+#: layout.py:555
 msgid ""
 "Also public: the number of your GitHub account and the name of the "
 "tuner."
 msgstr "Ayrıca herkese açık: GitHub hesabınızın numarası ve tuner adı."
 
-#: layout.py:551
+#: layout.py:557
 msgid "Also public: what the providers broadcast about these transponders."
 msgstr ""
 "Sağlayıcıların bu transponder'lar hakkında yayınladıkları da herkese "
 "açıktır."
 
-#: layout.py:554
+#: layout.py:560
 msgid ""
 "It also tries frequencies that providers announce and that are not in "
 "the list yet."
@@ -788,7 +788,7 @@ msgstr ""
 "Sağlayıcıların bildirdiği ve henüz listede olmayan frekansları da "
 "dener."
 
-#: layout.py:556
+#: layout.py:562
 msgid ""
 "also tries frequencies that providers announce and that are not in "
 "the list yet"
@@ -796,19 +796,19 @@ msgstr ""
 "sağlayıcıların bildirdiği ve henüz listede olmayan frekansları da "
 "dener"
 
-#: layout.py:624
+#: layout.py:630
 msgid "For developers: only change this if you know what you are doing"
 msgstr "Geliştiriciler için: yalnızca ne yaptığınızı biliyorsanız değiştirin"
 
-#: layout.py:648
+#: layout.py:654
 msgid "Send the channels too"
 msgstr "Kanalları da gönder"
 
-#: layout.py:652
+#: layout.py:658
 msgid "Update my fork automatically"
 msgstr "Fork'umu otomatik güncelle"
 
-#: layout.py:654
+#: layout.py:660
 msgid ""
 "On: the plugin keeps your fork up to date itself (with the permission "
 "\"workflow\" that linking asks for). Off: when your fork is behind, the "
@@ -818,7 +818,7 @@ msgstr ""
 "\"workflow\" izniyle). Kapalı: fork'unuz geride kalınca eklenti sizden "
 "bir kez github.com'da Sync fork'a basmanızı ister."
 
-#: layout.py:656
+#: layout.py:662
 msgid ""
 "Update my fork automatically is on. For it GitHub must give this "
 "receiver the permission \"workflow\": link again now?"
@@ -826,7 +826,7 @@ msgstr ""
 "\"Fork'umu otomatik güncelle\" açık. Bunun için GitHub bu alıcıya "
 "\"workflow\" iznini vermeli: şimdi yeniden bağlansın mı?"
 
-#: layout.py:658
+#: layout.py:664
 msgid ""
 "sign in with GitHub again (or give your token the permission "
 "\"workflow\"), so that the plugin may update your fork"
@@ -834,7 +834,7 @@ msgstr ""
 "GitHub ile yeniden oturum açın (veya token'ınıza \"workflow\" izni "
 "verin), böylece eklenti fork'unuzu güncelleyebilir"
 
-#: layout.py:661
+#: layout.py:667
 msgid ""
 "Not sent: your fork is behind. The project changed something in its "
 "automatic checks. Your copy (fork) on GitHub must therefore be "
@@ -844,19 +844,19 @@ msgstr ""
 "şeyi değiştirdi. Bu yüzden GitHub'daki kopyanızın (fork) bir kez "
 "güncellenmesi gerekiyor. Alıcı bunu şu anda kendisi yapamaz."
 
-#: layout.py:663
+#: layout.py:669
 msgid "Do it myself"
 msgstr "Kendim yaparım"
 
-#: layout.py:664
+#: layout.py:670
 msgid "Automatically from now on"
 msgstr "Bundan sonra otomatik"
 
-#: layout.py:665
+#: layout.py:671
 msgid "Later"
 msgstr "Sonra"
 
-#: layout.py:666
+#: layout.py:672
 #, python-format
 msgid ""
 "Open your fork on GitHub (scan the code):\n"
@@ -869,11 +869,11 @@ msgstr ""
 "Orada \"Sync fork\" düğmesine basın.\n"
 "Sonra OK'e basın: Tekrar dene."
 
-#: layout.py:667
+#: layout.py:673
 msgid "Try again"
 msgstr "Tekrar dene"
 
-#: layout.py:668
+#: layout.py:674
 msgid ""
 "Your access token may not update your fork: it lacks the permission "
 "\"workflow\" (classic token: tick workflow; fine-grained token: "
@@ -885,19 +885,19 @@ msgstr ""
 "Workflows, okuma ve yazma). github.com'da bu izinle bir belirteç "
 "oluşturun ve telefonla gönderin."
 
-#: layout.py:670
+#: layout.py:676
 msgid "your fork on GitHub is behind; press \"Sync fork\" there"
 msgstr "GitHub'daki fork'unuz geride; orada \"Sync fork\" düğmesine basın"
 
-#: layout.py:671
+#: layout.py:677
 msgid "Open your fork on GitHub"
 msgstr "GitHub'da fork'unuzu açın"
 
-#: layout.py:672
+#: layout.py:678
 msgid "New access token (with the permission \"workflow\")"
 msgstr "Yeni erişim belirteci (\"workflow\" izniyle)"
 
-#: layout.py:673
+#: layout.py:679
 msgid ""
 "Press \"Sync fork\" there. The receiver sends the scan again at the "
 "next scheduled scan, or at once with Send now on the TV. To have this "
@@ -909,11 +909,11 @@ msgstr ""
 "otomatik olması için: Gelişmiş altında \"Fork'umu otomatik güncelle\" "
 "seçeneğini açın ve yeniden bağlayın."
 
-#: layout.py:696
+#: layout.py:702
 msgid "Cable and terrestrial (opt-in)"
 msgstr "Kablo ve karasal (isteğe bağlı)"
 
-#: layout.py:700
+#: layout.py:706
 msgid ""
 "Off by default. Provider and region show roughly where you live and "
 "become public; no town is sent."
@@ -921,13 +921,13 @@ msgstr ""
 "Varsayılan olarak kapalı. Sağlayıcı ve bölge yaklaşık olarak nerede "
 "yaşadığınızı gösterir ve herkese açık olur; şehir gönderilmez."
 
-#: layout.py:701
+#: layout.py:707
 msgid ""
 "empty = the most common provider of the channels; region level at "
 "most, no town"
 msgstr "boş = kanalların en sık sağlayıcısı; en fazla bölge düzeyi, şehir yok"
 
-#: layout.py:702
+#: layout.py:708
 msgid ""
 "Also send the channels (names and IDs) of the uploaded transponders; "
 "nothing of the box itself."
@@ -935,7 +935,7 @@ msgstr ""
 "Yüklenen transponderlerin kanallarını (adlar ve kimlikler) da gönder; "
 "cihazın kendisine dair hiçbir şey yok."
 
-#: layout.py:704
+#: layout.py:710
 msgid ""
 "Nothing of cable or terrestrial is sent with this scan type: the full "
 "scan only scans satellites."
@@ -943,37 +943,37 @@ msgstr ""
 "Bu tarama türünde kablo veya antenden hiçbir şey gönderilmez: tam "
 "tarama yalnızca uyduları arar."
 
-#: layout.py:706
+#: layout.py:712
 msgid "I understand this and want to share it"
 msgstr "Bunu anlıyorum ve paylaşmak istiyorum"
 
-#: layout.py:728
+#: layout.py:734
 msgid "Country"
 msgstr "Ülke"
 
-#: layout.py:731
+#: layout.py:737
 #, python-format
 msgid "Dish %(positions)s"
 msgstr "Çanak %(positions)s"
 
-#: layout.py:732
+#: layout.py:738
 #, python-format
 msgid "Motor dish %(positions)s"
 msgstr "Motorlu çanak %(positions)s"
 
-#: layout.py:733
+#: layout.py:739
 msgid "Choose"
 msgstr "Seçin"
 
-#: layout.py:734
+#: layout.py:740
 msgid "more than 120 cm"
 msgstr "120 cm'den büyük"
 
-#: layout.py:735
+#: layout.py:741
 msgid "Don't know"
 msgstr "Bilmiyorum"
 
-#: layout.py:736
+#: layout.py:742
 msgid ""
 "Required: the size of this dish (\"Don't know\" is fine). It goes with "
 "your scans, so that the signal values of receivers can be compared."
@@ -981,7 +981,7 @@ msgstr ""
 "Zorunlu: bu çanağın boyutu (\"Bilmiyorum\" da olur). Alıcıların sinyal "
 "değerleri karşılaştırılabilsin diye taramalarla birlikte gönderilir."
 
-#: layout.py:738
+#: layout.py:744
 msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
@@ -989,29 +989,29 @@ msgstr ""
 "Her çanağın boyutunu seçin: taramalar ancak seçildikten sonra "
 "yüklenir."
 
-#: layout.py:755
+#: layout.py:761
 msgid "Dishes"
 msgstr "Çanaklar"
 
-#: layout.py:756
+#: layout.py:762
 #, python-format
 msgid "Dish %(number)d"
 msgstr "Çanak %(number)d"
 
-#: layout.py:757
+#: layout.py:763
 #, python-format
 msgid "%(count)d dishes"
 msgstr "%(count)d çanak"
 
-#: layout.py:758
+#: layout.py:764
 msgid "Which dish each satellite is on"
 msgstr "Her uydu hangi çanakta"
 
-#: layout.py:759
+#: layout.py:765
 msgid "The size of every dish. Required; \"Don't know\" is fine."
 msgstr "Her çanağın boyutu. Zorunlu; \"Bilmiyorum\" da olur."
 
-#: layout.py:760
+#: layout.py:766
 msgid ""
 "Satellites with the same number are on the same dish. Change it when "
 "the receiver guessed wrong."
@@ -1019,11 +1019,11 @@ msgstr ""
 "Aynı numaralı uydular aynı çanaktadır. Alıcı yanlış tahmin ettiyse "
 "değiştirin."
 
-#: layout.py:785
+#: layout.py:791
 msgid "(choose a country)"
 msgstr "(bir ülke seçin)"
 
-#: layout.py:786
+#: layout.py:792
 msgid ""
 "Choose the country of the receiver: scans are only uploaded once it "
 "is chosen."
@@ -1031,47 +1031,47 @@ msgstr ""
 "Alıcının ülkesini seçin: taramalar ancak ülke seçildikten sonra "
 "yüklenir."
 
-#: layout.py:795
+#: layout.py:801
 msgid "Restore the previous satellites.xml"
 msgstr "Önceki satellites.xml dosyasını geri yükle"
 
-#: layout.py:796
+#: layout.py:802
 msgid "Use the list that came with the box again"
 msgstr "Alıcının listesini yeniden kullan"
 
-#: layout.py:797
+#: layout.py:803
 #, python-format
 msgid "Also update %(file)s"
 msgstr "%(file)s dosyasını da güncelle"
 
-#: layout.py:798
+#: layout.py:804
 #, python-format
 msgid "Restore the previous %(file)s"
 msgstr "Önceki %(file)s dosyasını geri yükle"
 
-#: layout.py:799
+#: layout.py:805
 #, python-format
 msgid "Use the %(file)s that came with the box again"
 msgstr "Alıcının %(file)s dosyasını yeniden kullan"
 
-#: layout.py:801
+#: layout.py:807
 #, python-format
 msgid "Put your own %(file)s back"
 msgstr "Kendi %(file)s dosyanızı geri koyun"
 
-#: layout.py:802
+#: layout.py:808
 #, python-format
 msgid "Put your own %(file)s back (the one of before the first update)?"
 msgstr "Kendi %(file)s dosyanız (ilk güncellemeden önceki) geri konsun mu?"
 
-#: layout.py:803
+#: layout.py:809
 #, python-format
 msgid "Your own %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "Kendi %(file)s dosyanız geri geldi; arayüz yeniden başlatıldıktan "
 "sonra kullanılır"
 
-#: layout.py:804
+#: layout.py:810
 msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
@@ -1079,7 +1079,7 @@ msgstr ""
 "GitHub girişi ile bağlandı. Yeniden bağlamak veya bu alıcının "
 "bağlantısını kaldırmak için OK'a basın."
 
-#: layout.py:805
+#: layout.py:811
 msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
@@ -1087,13 +1087,13 @@ msgstr ""
 "Erişim belirteciyle bağlandı. Yeniden bağlamak veya bu alıcının "
 "bağlantısını kaldırmak için OK'a basın."
 
-#: layout.py:806
+#: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
 msgstr ""
 "Henüz bağlı değil: bu alıcıyı GitHub hesabınıza bağlamak için OK'a "
 "basın."
 
-#: layout.py:807
+#: layout.py:813
 msgid ""
 "Switch on: you first see exactly what happens and what becomes "
 "public, then you link your GitHub account (once)."
@@ -1101,11 +1101,11 @@ msgstr ""
 "Açın: önce tam olarak ne olduğunu ve neyin herkese açık olacağını "
 "görürsünüz, sonra GitHub hesabınızı bağlarsınız (bir kez)."
 
-#: layout.py:809
+#: layout.py:815
 msgid "Switching off stops scanning and sending; your link stays saved."
 msgstr "Kapatmak taramayı ve göndermeyi durdurur; bağlantınız kayıtlı kalır."
 
-#: layout.py:810
+#: layout.py:816
 msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
@@ -1113,25 +1113,56 @@ msgstr ""
 "Belirteç asla gösterilmez, yalnızca noktalar. Sayı tuşlarıyla veya "
 "USB klavyeyle yazın; daha kolay: Telefonla belirteç."
 
-#: layout.py:812
+#: layout.py:818
 msgid "The day of the week on which this happens."
 msgstr "Bunun yapıldığı haftanın günü."
 
-#: layout.py:813
+#: layout.py:819
 msgid "It starts around this time, only while the receiver is in standby."
 msgstr "Bu saat civarında, yalnızca alıcı beklemedeyken başlar."
 
-#: layout.py:815
+#: layout.py:821
 msgid "Report problems"
 msgstr "Sorunları bildir"
 
-#: layout.py:1250
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Yeni kanalları otomatik ekle"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Güncellemeden sonra alıcı, beklemedeyken uydularınızın yeni ve "
+"değişen transponderlerini tarar ve bulduğu kanalları ekler. "
+"Kanallarınız ve favorileriniz olduğu gibi kalır."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Otomatik eklenen kanalları kaldır"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Otomatik eklenen kanallar kaldırılsın mı? Favorilerinizde veya "
+"zamanlayıcılarda olanlar kalır."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Kaldırılan kanallar: %(count)d"
+
+#: layout.py:1264
 msgid ""
 "incomplete: not every position was scanned; the last complete scan is "
 "kept"
 msgstr "eksik: her konum taranmadı; son tam tarama korunur"
 
-#: layout.py:1349
+#: layout.py:1363
 #, python-format
 msgid ""
 "%(count)d transponders lock with little margin above the signal they "
@@ -1142,122 +1173,122 @@ msgstr ""
 "üzerinde kilitleniyor. Çanağı daha hassas yönlendirmek (veya daha "
 "büyük bir çanak) önce bunlara yardımcı olur:"
 
-#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#: changes.py:179 changes.py:227 changes.py:287 changes.py:301 layout.py:1365
 #, python-format
 msgid "and %(count)d more"
 msgstr "ve %(count)d tane daha"
 
-#: layout.py:1509
+#: layout.py:1523
 #, python-format
 msgid "Default of this box: %(choice)s"
 msgstr "Bu kutunun varsayılanı: %(choice)s"
 
-#: layout.py:1510
+#: layout.py:1524
 msgid "All satellites"
 msgstr "Tüm uydular"
 
-#: layout.py:1511
+#: layout.py:1525
 msgid "My positions"
 msgstr "Konumlarım"
 
-#: layout.py:1512
+#: layout.py:1526
 #, python-format
 msgid "Visible arc %(range)s"
 msgstr "Görünür yay %(range)s"
 
-#: layout.py:1513
+#: layout.py:1527
 #, python-format
 msgid "Countries in %(file)s"
 msgstr "%(file)s içindeki ülkeler"
 
-#: layout.py:1514
+#: layout.py:1528
 #, python-format
 msgid "Proposal: %(countries)s"
 msgstr "Öneri: %(countries)s"
 
-#: layout.py:1515
+#: layout.py:1529
 msgid "All countries"
 msgstr "Tüm ülkeler"
 
-#: layout.py:1516
+#: layout.py:1530
 msgid "Chosen countries"
 msgstr "Seçilen ülkeler"
 
-#: layout.py:1517
+#: layout.py:1531
 msgid "Border area"
 msgstr "Sınır bölgesi"
 
-#: layout.py:1518
+#: layout.py:1532
 #, python-format
 msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
 msgstr ""
 "Sınıra yakın mısınız? \"Seçilen ülkeler\"i seçin ve %(countries)s "
 "ülkelerini de işaretleyin."
 
-#: layout.py:1519
+#: layout.py:1533
 msgid "no country found"
 msgstr "ülke bulunamadı"
 
-#: layout.py:1520
+#: layout.py:1534
 msgid "Search lists for cable"
 msgstr "Kablo arama listeleri"
 
-#: layout.py:1521
+#: layout.py:1535
 msgid "Short (CableBruteforce Kurz)"
 msgstr "Kısa (CableBruteforce Kurz)"
 
-#: layout.py:1522
+#: layout.py:1536
 msgid "Extended (all search lists)"
 msgstr "Geniş (tüm arama listeleri)"
 
-#: layout.py:1523
+#: layout.py:1537
 msgid "All lists for now"
 msgstr "Şimdilik tüm listeler"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every %(day)s around %(time)s, in standby:"
 msgstr "Her %(day)s saat %(time)s civarında, beklemede:"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every day around %(time)s, in standby:"
 msgstr "Her gün saat %(time)s civarında, beklemede:"
 
-#: layout.py:558
+#: layout.py:564
 msgid "Only when you start it:"
 msgstr "Yalnızca siz başlattığınızda:"
 
-#: layout.py:559
+#: layout.py:565
 #, python-format
 msgid "the receiver checks the known transponders (about %(minutes)d min)"
 msgstr "alıcı bilinen transponder'ları kontrol eder (yaklaşık %(minutes)d dk)"
 
-#: layout.py:560
+#: layout.py:566
 msgid "the receiver scans the satellites completely (up to 45 min)"
 msgstr "alıcı uyduları tamamen tarar (45 dk'ya kadar)"
 
-#: layout.py:561
+#: layout.py:567
 msgid "the receiver takes its channel list (no scan)"
 msgstr "alıcı kendi kanal listesini alır (tarama yok)"
 
-#: layout.py:697
+#: layout.py:703
 msgid "Share cable transponders and channels"
 msgstr "Kablo transponder ve kanallarını paylaş"
 
-#: layout.py:698
+#: layout.py:704
 msgid "Share terrestrial transponders and channels"
 msgstr "Karasal transponder ve kanallarını paylaş"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Cable provider"
 msgstr "Kablo sağlayıcısı"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Terrestrial region or provider"
 msgstr "Karasal bölge veya sağlayıcı"
 
-#: layout.py:817
+#: layout.py:830
 msgid ""
 "After every update the plugin runs its self-test. If it finds a "
 "failure, the box shows the report once with a QR code, so you can "
@@ -1268,7 +1299,7 @@ msgstr ""
 "GitHub'da kendiniz bir issue açabilirsiniz. Hiçbir şey kendiliğinden "
 "gönderilmez."
 
-#: layout.py:818
+#: layout.py:832
 msgid ""
 "Keeps the satellite list (and the cable or terrestrial list if you "
 "have such a tuner) up to date. No account needed."
@@ -1276,7 +1307,7 @@ msgstr ""
 "Uydu listesini (ve böyle bir tuner'ınız varsa kablo veya anten "
 "listesini) güncel tutar. Hesap gerekmez."
 
-#: layout.py:819
+#: layout.py:833
 msgid ""
 "Help make the list better for everyone: your receiver sends the "
 "transponders it receives to the project. Free GitHub account needed."
@@ -1284,17 +1315,17 @@ msgstr ""
 "Listeyi herkes için daha iyi yapmaya yardım edin: alıcınız aldığı "
 "transponder'ları projeye gönderir. Ücretsiz GitHub hesabı gerekir."
 
-#: layout.py:820
+#: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr ""
 "Her şeyin çalışıp çalışmadığını kontrol edin veya bir bildirim için "
 "rapor oluşturun."
 
-#: layout.py:821
+#: layout.py:835
 msgid "Settings you hardly ever need."
 msgstr "Neredeyse hiç ihtiyaç duymadığınız ayarlar."
 
-#: layout.py:823
+#: layout.py:837
 msgid ""
 "In standby the receiver checks for a new list. Then only the box's "
 "software restarts; the TV stays off. Choose Not automatically to do "
@@ -1304,7 +1335,7 @@ msgstr ""
 "yazılımı yeniden başlar; TV kapalı kalır. Her şeyi kendiniz yapmak "
 "için Otomatik değil'i seçin."
 
-#: layout.py:824
+#: layout.py:838
 msgid ""
 "When the receiver was busy or switched off at the planned time, the "
 "update or scan is caught up later. Choose how long after the time "
@@ -1314,13 +1345,13 @@ msgstr ""
 "daha sonra telafi edilir. Bunun zamandan ne kadar sonra hâlâ "
 "olabileceğini seçin."
 
-#: layout.py:825
+#: layout.py:839
 msgid ""
 "Go back to the project's previous list, or to the list that came with "
 "your box."
 msgstr "Projenin önceki listesine veya cihazınızla gelen listeye geri dönün."
 
-#: layout.py:830
+#: layout.py:844
 msgid ""
 "The receiver scans by itself around the chosen time, only in standby. "
 "Not automatically: only when you press Scan now."
@@ -1328,7 +1359,7 @@ msgstr ""
 "Alıcı seçilen saat civarında, yalnızca beklemede, kendisi tarar. "
 "Otomatik değil: yalnızca Şimdi tara düğmesine bastığınızda."
 
-#: layout.py:831
+#: layout.py:845
 msgid ""
 "After an update in standby the TV shows once, for ten seconds after "
 "you switch the receiver on, what changed for your satellites and "
@@ -1338,15 +1369,15 @@ msgstr ""
 "kez on saniye boyunca uydularınız ve bölgeleriniz için neyin "
 "değiştiğini gösterir. Sizin için bir şey değişmediyse not çıkmaz."
 
-#: layout.py:832 webconfig.py:1220
+#: layout.py:846 webconfig.py:1239
 msgid "Where the file comes from in the repository; leave it as it is."
 msgstr "Dosyanın depoda nereden geldiği; olduğu gibi bırakın."
 
-#: layout.py:833
+#: layout.py:847
 msgid "Shows a QR code; fill in the settings on your phone."
 msgstr "Bir QR kodu gösterir; ayarları telefonunuzda doldurun."
 
-#: layout.py:834
+#: layout.py:848
 msgid ""
 "Public. 2 to 32 characters: lower-case letters, digits and -. No room "
 "or personal name."
@@ -1354,23 +1385,23 @@ msgstr ""
 "Herkese açık. 2 ila 32 karakter: küçük harf, rakam ve -. Oda veya "
 "kişi adı yok."
 
-#: layout.py:835
+#: layout.py:849
 msgid "Public. Where the receiver is."
 msgstr "Herkese açık. Alıcının bulunduğu yer."
 
-#: layout.py:836
+#: layout.py:850
 msgid "Off: the scan stays on the receiver until you press Send now."
 msgstr "Kapalı: tarama siz Şimdi gönder'e basana kadar alıcıda kalır."
 
-#: layout.py:837
+#: layout.py:851
 msgid "The community repository (owner/repo); leave it as it is."
 msgstr "Topluluk deposu (sahip/repo); olduğu gibi bırakın."
 
-#: layout.py:843
+#: layout.py:857
 msgid "When the receiver scans and which satellites."
 msgstr "Alıcının ne zaman ve hangi uyduları taradığı."
 
-#: layout.py:844
+#: layout.py:858
 #, python-format
 msgid ""
 "Quick: about %(minutes)d minutes, your channel list does not change. "
@@ -1381,11 +1412,11 @@ msgstr ""
 "Kapsamlı: 45 dakikaya kadar, kanal listesi sonra geri yüklenir. "
 "Tarama yok: cihazın kanal listesini gönderir."
 
-#: layout.py:845
+#: layout.py:859
 msgid "Which satellites are scanned."
 msgstr "Hangi uyduların tarandığı."
 
-#: layout.py:846
+#: layout.py:860
 msgid ""
 "Also scans positions that only a positioner reaches; this moves the "
 "dish."
@@ -1393,15 +1424,15 @@ msgstr ""
 "Yalnızca bir konumlandırıcının ulaştığı konumları da tarar; çanak "
 "döner."
 
-#: layout.py:847 webconfig.py:1193
+#: layout.py:861 webconfig.py:1209
 msgid "none chosen = all"
 msgstr "seçim yok = tümü"
 
-#: layout.py:859 layout.py:860 layout.py:861
+#: layout.py:873 layout.py:874 layout.py:875
 msgid "Same time and checks as the satellite list."
 msgstr "Uydu listesiyle aynı zaman ve aynı kontroller."
 
-#: layout.py:862
+#: layout.py:876
 msgid ""
 "Which satellites and countries the lists hold: smaller lists let an "
 "older receiver start faster."
@@ -1409,15 +1440,15 @@ msgstr ""
 "Listelerin içerdiği uydular ve ülkeler: daha küçük listeler eski bir "
 "alıcının daha hızlı açılmasını sağlar."
 
-#: layout.py:863
+#: layout.py:877
 msgid "Positions set in a tuner are always in the list."
 msgstr "Bir tunerda ayarlanan konumlar her zaman listededir."
 
-#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+#: layout.py:878 layout.py:879 layout.py:880 layout.py:881
 msgid "A region or provider set in a tuner is always in the list."
 msgstr "Bir tunerda ayarlanan bölge veya sağlayıcı her zaman listededir."
 
-#: layout.py:868
+#: layout.py:882
 msgid ""
 "Short is enough for most receivers; extended adds every brute-force "
 "search list."
@@ -1425,7 +1456,7 @@ msgstr ""
 "Kısa çoğu alıcı için yeterlidir; geniş tüm kaba kuvvet arama "
 "listelerini ekler."
 
-#: layout.py:869
+#: layout.py:883
 msgid ""
 "Installs the full lists once, to set up a new tuner, region or "
 "provider; the next update takes your choice again."
@@ -1433,99 +1464,99 @@ msgstr ""
 "Yeni bir tuner, bölge veya sağlayıcı ayarlamak için tam listeleri bir "
 "kez kurar; sonraki güncelleme yine seçiminizi kullanır."
 
-#: layout.py:1089
+#: layout.py:1103
 msgid "the satellites.xml that came with the box"
 msgstr "alıcının satellites.xml dosyası"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "a recording started"
 msgstr "bir kayıt başladı"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "the receiver was switched on"
 msgstr "alıcı açıldı"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "the screen was closed"
 msgstr "ekran kapatıldı"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "it did not end in time"
 msgstr "zamanında bitmedi"
 
-#: layout.py:1379
+#: layout.py:1393
 msgid "Failed (details in the self-test)"
 msgstr "Başarısız (ayrıntılar kendi testinde)"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "WARN"
 msgstr "UYARI"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "FAIL"
 msgstr "HATA"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "INFO"
 msgstr "BİLGİ"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "box"
 msgstr "alıcı"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "image"
 msgstr "imaj"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "plugin"
 msgstr "eklenti"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "multiboot"
 msgstr "çoklu önyükleme"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "tuners"
 msgstr "tunerlar"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "schedule"
 msgstr "zamanlama"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "repository"
 msgstr "depo"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "account"
 msgstr "hesap"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "space"
 msgstr "alan"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "state"
 msgstr "durum"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "signal"
 msgstr "sinyal"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "feed"
 msgstr "kaynak"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "clock"
 msgstr "saat"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "security"
 msgstr "güvenlik"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "cables/terrestrial"
 msgstr "kablo/karasal"
 
@@ -1533,7 +1564,7 @@ msgstr "kablo/karasal"
 msgid "Update lists"
 msgstr "Listeleri güncelle"
 
-#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+#: layout.py:66 layout.py:488 selftest.py:369 webconfig.py:611 webconfig.py:1166
 msgid "Contribute scans"
 msgstr "Taramaları paylaş"
 
@@ -1549,7 +1580,7 @@ msgstr "Gelişmiş"
 msgid "When and what"
 msgstr "Ne zaman ve ne"
 
-#: layout.py:70 webconfig.py:1193
+#: layout.py:70 webconfig.py:1209
 msgid "Satellites to scan"
 msgstr "Taranacak uydular"
 
@@ -1561,7 +1592,7 @@ msgstr "Kablo ve anteni paylaş"
 msgid "Contribute scans - step 1 of 2"
 msgstr "Taramaları paylaş – adım 1/2"
 
-#: layout.py:73 layout.py:517 webconfig.py:610
+#: layout.py:73 layout.py:521 webconfig.py:619
 msgid "Access token"
 msgstr "Erişim belirteci"
 
@@ -1577,140 +1608,140 @@ msgstr "Çanak başına uydular"
 msgid "Which lists"
 msgstr "Hangi listeler"
 
-#: layout.py:385 layout.py:392 layout.py:421
+#: layout.py:387 layout.py:394 layout.py:423
 msgid "Off"
 msgstr "Kapalı"
 
-#: layout.py:394
+#: layout.py:396
 msgid "On · not linked"
 msgstr "Açık · bağlı değil"
 
-#: layout.py:395 layout.py:421
+#: layout.py:397 layout.py:423
 msgid "On"
 msgstr "Açık"
 
-#: layout.py:401
+#: layout.py:403
 msgid "not linked"
 msgstr "bağlı değil"
 
-#: layout.py:402
+#: layout.py:404
 msgid "linked"
 msgstr "bağlı"
 
-#: layout.py:415 layout.py:1284 webconfig.py:1197
+#: layout.py:417 layout.py:1298 webconfig.py:1213
 msgid "no satellites configured for the tuners"
 msgstr "tunerler için uydu ayarlanmamış"
 
-#: layout.py:603 webconfig.py:626
+#: layout.py:609 webconfig.py:637
 msgid "full scan, channel list restored afterwards"
 msgstr "tam tarama, kanal listesi sonra geri yüklenir"
 
-#: layout.py:905
+#: layout.py:919
 msgid "Open"
 msgstr "Aç"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:928 layout.py:929 layout.py:930 layout.py:931 layout.py:932 layout.py:974 webconfig.py:1303 webconfig.py:1448
 msgid "Cancel"
 msgstr "İptal"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:929 layout.py:930 layout.py:931 layout.py:932 webconfig.py:1146 webconfig.py:1149
 msgid "Save"
 msgstr "Kaydet"
 
-#: layout.py:906
+#: layout.py:920
 msgid "Update now"
 msgstr "Şimdi güncelle"
 
-#: layout.py:907
+#: layout.py:921
 msgid "Send now"
 msgstr "Şimdi gönder"
 
-#: layout.py:907 webconfig.py:1201
+#: layout.py:921 webconfig.py:1217
 msgid "Test connection"
 msgstr "Bağlantıyı test et"
 
-#: layout.py:908
+#: layout.py:922
 msgid "Scan now"
 msgstr "Şimdi tara"
 
-#: layout.py:914
+#: layout.py:928
 msgid "Agree, continue"
 msgstr "Kabul, devam"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Self-test"
 msgstr "Kendi testi"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Tune test"
 msgstr "Ayar testi"
 
-#: layout.py:537 layout.py:919 webconfig.py:1246
+#: layout.py:543 layout.py:933 webconfig.py:1265
 msgid "Report"
 msgstr "Rapor"
 
-#: layout.py:1086
+#: layout.py:1100
 msgid "community satellites.xml"
 msgstr "topluluk satellites.xml dosyası"
 
-#: layout.py:1088
+#: layout.py:1102
 msgid "own satellites.xml in /etc/enigma2"
 msgstr "/etc/enigma2 içindeki kendi satellites.xml dosyası"
 
-#: layout.py:1142
+#: layout.py:1156
 #, python-format
 msgid "%(file)s: own file in /etc/enigma2"
 msgstr "%(file)s: /etc/enigma2 içinde kendi dosyanız"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last scan: never"
 msgstr "Son tarama: hiç"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last upload: never"
 msgstr "Son yükleme: hiç"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last scan: %(when)s, failed"
 msgstr "Son tarama: %(when)s, başarısız"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last upload: %(when)s, failed"
 msgstr "Son yükleme: %(when)s, başarısız"
 
-#: layout.py:1164 layout.py:1164
+#: layout.py:1178 layout.py:1178
 msgid "uploaded"
 msgstr "yüklendi"
 
-#: layout.py:1167
+#: layout.py:1181
 #, python-format
 msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
 msgstr "Son yükleme: %(when)s, %(count)d transponder, %(outcome)s"
 
-#: layout.py:1189
+#: layout.py:1203
 msgid "No automatic update planned"
 msgstr "Planlanmış otomatik güncelleme yok"
 
-#: layout.py:1193
+#: layout.py:1207
 #, python-format
 msgid "Next automatic update: %(when)s"
 msgstr "Sonraki otomatik güncelleme: %(when)s"
 
-#: layout.py:1226
+#: layout.py:1240
 msgid "a recording is running"
 msgstr "bir kayıt sürüyor"
 
-#: layout.py:1236
+#: layout.py:1250
 msgid "no space left on the flash of the receiver"
 msgstr "alıcının flaş belleğinde yer kalmadı"
 
-#: layout.py:1238
+#: layout.py:1252
 msgid "the flash of the receiver is read-only"
 msgstr "alıcının flaş belleği salt okunur"
 
-#: layout.py:1262
+#: layout.py:1276
 msgid ""
 "repository not found or private (without a token only a public "
 "repository can be read)"
@@ -1718,11 +1749,11 @@ msgstr ""
 "depo bulunamadı veya özel (belirteç olmadan yalnızca herkese açık bir "
 "depo okunabilir)"
 
-#: layout.py:1264
+#: layout.py:1278
 msgid "the access token was not accepted (401): check it in the settings"
 msgstr "erişim belirteci kabul edilmedi (401): ayarlardan kontrol edin"
 
-#: layout.py:1266
+#: layout.py:1280
 msgid ""
 "the clock of the receiver is wrong: set the time (time server) in the "
 "settings of the image"
@@ -1730,7 +1761,7 @@ msgstr ""
 "alıcının saati yanlış: imajın ayarlarından saati (zaman sunucusu) "
 "ayarlayın"
 
-#: layout.py:1268
+#: layout.py:1282
 msgid ""
 "GitHub's limit for this internet connection was reached; it is tried "
 "again later"
@@ -1738,57 +1769,57 @@ msgstr ""
 "bu internet bağlantısı için GitHub sınırına ulaşıldı; daha sonra "
 "yeniden denenecek"
 
-#: layout.py:1270
+#: layout.py:1284
 msgid "GitHub has a problem (server error); it is tried again later"
 msgstr "GitHub'da bir sorun var (sunucu hatası); daha sonra yeniden denenecek"
 
-#: layout.py:1272
+#: layout.py:1286
 msgid "the server could not be reached: check the network connection"
 msgstr "sunucuya ulaşılamıyor: ağ bağlantısını kontrol edin"
 
-#: layout.py:1274
+#: layout.py:1288
 msgid "another update or upload is running; try again later"
 msgstr "zaten bir güncelleme veya yükleme sürüyor; daha sonra deneyin"
 
-#: layout.py:1276
+#: layout.py:1290
 msgid "not installed: very different from the file in use"
 msgstr "kurulmadı: kullanılan dosyadan çok farklı"
 
-#: layout.py:1278
+#: layout.py:1292
 msgid "not installed: very different from the satellites.xml in use"
 msgstr "kurulmadı: kullanılan satellites.xml dosyasından çok farklı"
 
-#: layout.py:1280
+#: layout.py:1294
 msgid "already uploaded today (at most once a day per receiver)"
 msgstr "bugün zaten yüklendi (alıcı başına günde en çok bir kez)"
 
-#: layout.py:1282
+#: layout.py:1296
 msgid "no satellite transponders to upload; run a scan first"
 msgstr "yüklenecek uydu transponderı yok; önce bir tarama yapın"
 
-#: layout.py:1288
+#: layout.py:1302
 msgid "the settings for contributing are not complete"
 msgstr "paylaşma ayarları eksik"
 
-#: layout.py:1296
+#: layout.py:1310
 msgid "no free tuner"
 msgstr "boş tuner yok"
 
-#: layout.py:1298
+#: layout.py:1312
 msgid "another job is running; try again later"
 msgstr "başka bir görev çalışıyor; daha sonra yeniden deneyin"
 
-#: layout.py:1316
+#: layout.py:1330
 msgid "satellites.xml is already up to date"
 msgstr "satellites.xml zaten güncel"
 
-#: layout.py:1318
+#: layout.py:1332
 msgid "The previous satellites.xml is back; it is used after a GUI restart"
 msgstr ""
 "Önceki satellites.xml geri geldi; arayüz yeniden başladıktan sonra "
 "kullanılır"
 
-#: layout.py:1320
+#: layout.py:1334
 msgid ""
 "The satellites.xml that came with the box is used again after a GUI "
 "restart"
@@ -1796,25 +1827,25 @@ msgstr ""
 "Alıcının satellites.xml dosyası GUI yeniden başlatıldıktan sonra "
 "tekrar kullanılır"
 
-#: layout.py:1482
+#: layout.py:1496
 msgid "The project's list may be wrong for now; wait for the next version."
 msgstr "Projenin listesi şu an hatalı olabilir; sonraki sürümü bekleyin."
 
-#: layout.py:1484 layout.py:1488
+#: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
 "GitHub bağlantısını kontrol edin (Taramaları paylaş > GitHub) veya "
 "yeniden bağlayın."
 
-#: layout.py:1486
+#: layout.py:1500
 msgid "Check the network connection of the receiver."
 msgstr "Alıcının ağ bağlantısını denetleyin."
 
-#: layout.py:1490
+#: layout.py:1504
 msgid "Free some space on the receiver."
 msgstr "Alıcıda biraz yer açın."
 
-#: layout.py:1492
+#: layout.py:1506
 msgid ""
 "Plugin updates do not come with the software update: install the "
 "plugin again from the project's feed."
@@ -1822,13 +1853,13 @@ msgstr ""
 "Eklenti güncellemeleri yazılım güncellemesiyle gelmez: eklentiyi "
 "projenin beslemesinden yeniden kurun."
 
-#: layout.py:1494
+#: layout.py:1508
 msgid "Update satellites.xml, or use the file that came with the box again."
 msgstr ""
 "satellites.xml dosyasını güncelleyin veya alıcının dosyasını yeniden "
 "kullanın."
 
-#: layout.py:1496
+#: layout.py:1510
 msgid ""
 "This image lacks a part the scan needs; updating satellites.xml still "
 "works."
@@ -1836,107 +1867,107 @@ msgstr ""
 "Bu imajda taramanın gerektirdiği bir parça eksik; satellites.xml "
 "güncellemesi yine de çalışır."
 
-#: layout.py:1498
+#: layout.py:1512
 msgid "Restart the GUI, or wait for the restart in standby."
 msgstr ""
 "Arayüzü yeniden başlatın veya bekleme modunda yeniden başlatmayı "
 "bekleyin."
 
-#: layout.py:1500
+#: layout.py:1514
 msgid "Check the tuner setup of the receiver."
 msgstr "Alıcının tuner ayarlarını denetleyin."
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Not automatically"
 msgstr "Otomatik değil"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Weekly"
 msgstr "Haftalık"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Daily"
 msgstr "Günlük"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Quick: known transponders"
 msgstr "Hızlı: bilinen transponder'lar"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Thorough: full scan"
 msgstr "Kapsamlı: tam tarama"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "No scan: the box's channel list"
 msgstr "Tarama yok: cihazın kanal listesi"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · weekly"
 msgstr "Açık · haftalık"
 
-#: layout.py:395
+#: layout.py:397
 #, python-format
 msgid "On · %(login)s"
 msgstr "Açık · %(login)s"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "all %(count)d"
 msgstr "tümü (%(count)d)"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "%(chosen)d of %(count)d"
 msgstr "%(chosen)d / %(count)d"
 
-#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+#: layout.py:500 layout.py:610 webconfig.py:631 webconfig.py:1204
 msgid "Automatic scan"
 msgstr "Otomatik tarama"
 
-#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+#: layout.py:505 layout.py:610 webconfig.py:633 webconfig.py:637 webconfig.py:1207
 msgid "Scan type"
 msgstr "Tarama türü"
 
-#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+#: layout.py:491 layout.py:515 layout.py:617 webconfig.py:63
 msgid "Receiver name"
 msgstr "Alıcı adı"
 
-#: layout.py:1084
+#: layout.py:1098
 #, python-format
 msgid "community satellites.xml, %(count)d satellites (%(when)s)"
 msgstr "topluluk satellites.xml dosyası, %(count)d uydu (%(when)s)"
 
-#: layout.py:1134
+#: layout.py:1148
 #, python-format
 msgid "%(file)s: the last update failed (%(when)s)"
 msgstr "%(file)s: son güncelleme başarısız oldu (%(when)s)"
 
-#: layout.py:1136
+#: layout.py:1150
 #, python-format
 msgid "%(file)s: new file after the next GUI restart"
 msgstr "%(file)s: bir sonraki GUI yeniden başlatmasından sonra yeni dosya"
 
-#: layout.py:1138
+#: layout.py:1152
 #, python-format
 msgid "%(file)s: the file that came with the box"
 msgstr "%(file)s: alıcının dosyası"
 
-#: layout.py:1140
+#: layout.py:1154
 #, python-format
 msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
 msgstr "%(file)s: topluluk dosyası, %(count)d transponder (%(when)s)"
 
-#: layout.py:1161
+#: layout.py:1175
 #, python-format
 msgid "Last scan: %(when)s, %(count)d transponders"
 msgstr "Son tarama: %(when)s, %(count)d transponder"
 
-#: layout.py:1166
+#: layout.py:1180
 #, python-format
 msgid "Last upload: %(when)s, %(outcome)s"
 msgstr "Son yükleme: %(when)s, %(outcome)s"
 
-#: layout.py:1176
+#: layout.py:1190
 #, python-format
 msgid ""
 "Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
@@ -1951,7 +1982,7 @@ msgstr[1] ""
 "Hızlı tarama: %(count)d %(what)s frekansı atlandı, tuner %(type)s "
 "olarak ayarlı"
 
-#: layout.py:1179
+#: layout.py:1193
 #, python-format
 msgid ""
 "Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
@@ -1962,76 +1993,76 @@ msgid_plural ""
 msgstr[0] "Hızlı tarama: %(count)d DVB-T2 frekansı atlandı, tunerde DVB-T2 yok"
 msgstr[1] "Hızlı tarama: %(count)d DVB-T2 frekansı atlandı, tunerde DVB-T2 yok"
 
-#: layout.py:1192
+#: layout.py:1206
 #, python-format
 msgid "Not updated yet; next check: %(when)s"
 msgstr "Henüz güncellenmedi; sonraki kontrol: %(when)s"
 
-#: layout.py:1224
+#: layout.py:1238
 #, python-format
 msgid "a timer starts at %(time)s, within the time the scan needs"
 msgstr ""
 "%(time)s saatinde, taramanın gerektirdiği süre içinde bir zamanlayıcı "
 "başlıyor"
 
-#: layout.py:1261
+#: layout.py:1275
 msgid "repository or file not found, or the token cannot read it (404)"
 msgstr "depo veya dosya bulunamadı ya da belirteç onu okuyamıyor (404)"
 
-#: layout.py:1294
+#: layout.py:1308
 #, python-format
 msgid "aborted: %(reason)s"
 msgstr "iptal edildi: %(reason)s"
 
-#: layout.py:1314
+#: layout.py:1328
 #, python-format
 msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
 msgstr "Kuruldu: %(satellites)d uydu, %(transponders)d transponder"
 
-#: layout.py:1322
+#: layout.py:1336
 #, python-format
 msgid ""
 "%(file)s installed: %(networks)d networks, %(transponders)d "
 "transponders"
 msgstr "%(file)s kuruldu: %(networks)d ağ, %(transponders)d transponder"
 
-#: layout.py:1324
+#: layout.py:1338
 #, python-format
 msgid "%(file)s is already up to date"
 msgstr "%(file)s zaten güncel"
 
-#: layout.py:1326
+#: layout.py:1340
 #, python-format
 msgid "The previous %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "Önceki %(file)s geri geldi; GUI yeniden başlatıldıktan sonra "
 "kullanılır"
 
-#: layout.py:1330
+#: layout.py:1344
 #, python-format
 msgid "The %(file)s that came with the box is used again after a GUI restart"
 msgstr ""
 "Alıcının %(file)s dosyası GUI yeniden başlatıldıktan sonra tekrar "
 "kullanılır"
 
-#: layout.py:1336
+#: layout.py:1350
 msgid "Uploaded: pull request opened"
 msgstr "Yüklendi: pull request açıldı"
 
-#: layout.py:1338
+#: layout.py:1352
 msgid "Uploaded: pull request updated"
 msgstr "Yüklendi: pull request güncellendi"
 
-#: layout.py:1340
+#: layout.py:1354
 msgid "Uploaded: open the pull request on GitHub once"
 msgstr "Yüklendi: pull request'i bir kez GitHub'da açın"
 
-#: layout.py:1341
+#: layout.py:1355
 #, python-format
 msgid "Uploaded: %(count)d transponders"
 msgstr "Yüklendi: %(count)d transponder"
 
-#: layout.py:1343
+#: layout.py:1357
 #, python-format
 msgid ""
 "Scan finished: %(found)d of %(total)d transponders received on "
@@ -2040,195 +2071,195 @@ msgstr ""
 "Tarama bitti: %(positions)s üzerinde %(total)d transponderdan "
 "%(found)d tanesi alındı"
 
-#: layout.py:1345
+#: layout.py:1359
 #, python-format
 msgid "Full scan finished: %(found)d transponders on %(positions)s"
 msgstr "Tam tarama bitti: %(positions)s üzerinde %(found)d transponder"
 
-#: layout.py:1372
+#: layout.py:1386
 msgid "Finished."
 msgstr "Bitti."
 
-#: layout.py:1375 layout.py:1378
+#: layout.py:1389 layout.py:1392
 #, python-format
 msgid "Failed: %(reason)s"
 msgstr "Başarısız: %(reason)s"
 
-#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+#: layout.py:507 layout.py:1571 layout.py:1588 webconfig.py:1001
 msgid "Satellites"
 msgstr "Uydular"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · daily"
 msgstr "Açık · günlük"
 
-#: layout.py:408
+#: layout.py:410
 msgid "quick"
 msgstr "hızlı"
 
-#: layout.py:408
+#: layout.py:410
 msgid "thorough"
 msgstr "kapsamlı"
 
-#: layout.py:408
+#: layout.py:410
 msgid "no scan"
 msgstr "tarama yok"
 
-#: layout.py:471 webconfig.py:1137
+#: layout.py:475 webconfig.py:1153
 msgid "Automatic update"
 msgstr "Otomatik güncelleme"
 
-#: layout.py:520 webconfig.py:1211
+#: layout.py:524 webconfig.py:1227
 msgid "Show what's new after an update"
 msgstr "Güncellemeden sonra yenilikleri göster"
 
-#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+#: layout.py:529 layout.py:614 webconfig.py:641 webconfig.py:1232
 msgid "Send right after the scan"
 msgstr "Taramadan hemen sonra gönder"
 
-#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+#: layout.py:529 layout.py:612 webconfig.py:639 webconfig.py:1233
 msgid "Also scan behind a positioner"
 msgstr "Positioner arkasında da tara"
 
-#: layout.py:528 webconfig.py:59
+#: layout.py:534 webconfig.py:59
 msgid "Upstream repository"
 msgstr "Üst depo"
 
-#: layout.py:529 webconfig.py:58
+#: layout.py:535 webconfig.py:58
 msgid "Upload mode"
 msgstr "Yükleme modu"
 
-#: layout.py:534 webconfig.py:614 webconfig.py:1220
+#: layout.py:540 webconfig.py:623 webconfig.py:1239
 msgid "Source (branch:path)"
 msgstr "Kaynak (dal:yol)"
 
-#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+#: layout.py:612 layout.py:614 layout.py:616 layout.py:626 webconfig.py:611 webconfig.py:614 webconfig.py:625 webconfig.py:635 webconfig.py:639 webconfig.py:641
 msgid "on"
 msgstr "açık"
 
-#: layout.py:1117 layout.py:1123
+#: layout.py:1131 layout.py:1137
 #, python-format
 msgid "In use now: %(file)s"
 msgstr "Şu an kullanılan: %(file)s"
 
-#: layout.py:1125
+#: layout.py:1139
 #, python-format
 msgid "satellites.xml: the last update failed (%(when)s)"
 msgstr "satellites.xml: son güncelleme başarısız (%(when)s)"
 
-#: layout.py:1155
+#: layout.py:1169
 #, python-format
 msgid "Last upload: %(when)s, not sent: your fork is behind"
 msgstr "Son yükleme: %(when)s, gönderilmedi: fork'unuz geride"
 
-#: layout.py:1160
+#: layout.py:1174
 #, python-format
 msgid "Last scan: %(when)s, done"
 msgstr "Son tarama: %(when)s, tamam"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "nothing changed"
 msgstr "değişiklik yok"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "pull request opened"
 msgstr "pull request açıldı"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "pull request updated"
 msgstr "pull request güncellendi"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "open the pull request on GitHub"
 msgstr "pull request'i GitHub'da açın"
 
-#: layout.py:1210
+#: layout.py:1224
 msgid "Contributing is off: nothing is scanned or uploaded."
 msgstr "Paylaşım kapalı: hiçbir şey taranmaz veya yüklenmez."
 
-#: layout.py:1212
+#: layout.py:1226
 msgid "Contributing is off: nothing is scanned."
 msgstr "Paylaşım kapalı: hiçbir şey taranmaz."
 
-#: layout.py:1245
+#: layout.py:1259
 #, python-format
 msgid "%(count)d warning"
 msgid_plural "%(count)d warnings"
 msgstr[0] "%(count)d uyarı"
 msgstr[1] "%(count)d uyarı"
 
-#: layout.py:1246
+#: layout.py:1260
 #, python-format
 msgid "%(count)d failure"
 msgid_plural "%(count)d failures"
 msgstr[0] "%(count)d hata"
 msgstr[1] "%(count)d hata"
 
-#: layout.py:1301
+#: layout.py:1315
 msgid "the quick scan is not available on this image"
 msgstr "hızlı tarama bu imajda kullanılamıyor"
 
-#: layout.py:1302
+#: layout.py:1316
 msgid "the full scan is not available on this image"
 msgstr "tam tarama bu imajda kullanılamıyor"
 
-#: layout.py:1303
+#: layout.py:1317
 msgid "restarting the GUI is not available on this image"
 msgstr "GUI yeniden başlatma bu imajda kullanılamıyor"
 
-#: layout.py:1334
+#: layout.py:1348
 #, python-format
 msgid ""
 "Nothing changed: the repository already has these %(count)d "
 "transponders"
 msgstr "Hiçbir şey değişmedi: depoda bu %(count)d transponder zaten var"
 
-#: layout.py:526 layout.py:1626
+#: layout.py:532 layout.py:1640
 msgid "Other"
 msgstr "Diğer"
 
-#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#: layout.py:368 webconfig.py:1634 webconfig.py:1662
 #, python-format
 msgid "Note: %(warning)s."
 msgstr "Not: %(warning)s."
 
-#: layout.py:473 layout.py:498
+#: layout.py:477 layout.py:502
 msgid "Day"
 msgstr "Gün"
 
-#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+#: layout.py:479 layout.py:504 webconfig.py:1156 webconfig.py:1206
 msgid "Time"
 msgstr "Saat"
 
-#: layout.py:531
+#: layout.py:537
 msgid "Fork owner"
 msgstr "Fork sahibi"
 
-#: layout.py:531 webconfig.py:61
+#: layout.py:537 webconfig.py:61
 msgid "Pull request to branch"
 msgstr "Pull request hedef dalı"
 
-#: layout.py:533 webconfig.py:62
+#: layout.py:539 webconfig.py:62
 msgid "Branch"
 msgstr "Dal"
 
-#: layout.py:1119
+#: layout.py:1133
 #, python-format
 msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
 msgstr ""
 "Arayüzün bir sonraki yeniden başlatılmasından sonra: %(file)s "
 "(yeniden başlatma %(when)s veya sizin tarafınızdan)"
 
-#: layout.py:1121
+#: layout.py:1135
 #, python-format
 msgid "After the next GUI restart: %(file)s"
 msgstr "Arayüzün bir sonraki yeniden başlatılmasından sonra: %(file)s"
 
-#: layout.py:368
+#: layout.py:370
 msgid "ERROR: "
 msgstr "HATA: "
 
-#: layout.py:479
+#: layout.py:483
 #, python-format
 msgid "What's new (%(date)s)"
 msgstr "Yenilikler (%(date)s)"
@@ -2307,7 +2338,7 @@ msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
 msgstr[0] "%(file)s: %(added)d transponder eklendi, %(removed)d kaldırıldı"
 msgstr[1] "%(file)s: %(added)d transponder eklendi, %(removed)d kaldırıldı"
 
-#: changes.py:259 changes.py:272
+#: changes.py:298 changes.py:311
 msgid "Changed for your satellites and regions:"
 msgstr "Uydularınız ve bölgeleriniz için değişenler:"
 
@@ -2347,6 +2378,11 @@ msgid ""
 msgstr ""
 "%(file)s alıcının dosyasının yerini alır (%(networks)d ağ, "
 "%(transponders)d transponder)"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Eklenen kanallar: %(count)d"
 
 #: changes.py:95
 #, python-format
@@ -2393,6 +2429,15 @@ msgstr[1] ""
 #, python-format
 msgid "%(file)s: the list now follows your choice of countries"
 msgstr "%(file)s: liste artık ülke seçiminize uyuyor"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Frekansı değişen transponderler: %(count)d. Onlar için kanal araması "
+"yapın."
 
 #: webconfig.py:94
 msgid ""
@@ -2446,7 +2491,7 @@ msgstr "erişim belirteci hâlâ eksik"
 msgid "enter the access token again"
 msgstr "erişim belirtecini yeniden girin"
 
-#: webconfig.py:935
+#: webconfig.py:946
 msgid "The proposal, all, or country codes such as nl,de"
 msgstr "Öneri, all veya nl,de gibi ülke kodları"
 
@@ -2459,7 +2504,7 @@ msgstr "Kullanıcı adınız (fork sahibi)"
 msgid "the window must be 0 to %(max)d minutes"
 msgstr "pencere 0 ile %(max)d dakika arasında olmalı"
 
-#: webconfig.py:870
+#: webconfig.py:881
 #, python-format
 msgid ""
 "From this page, %(signin)s needs OpenWebif authentication; start it "
@@ -2468,11 +2513,11 @@ msgstr ""
 "Bu sayfadan «%(signin)s» OpenWebif kimlik doğrulaması gerektirir; "
 "bunun yerine televizyonda başlatın."
 
-#: webconfig.py:870 webconfig.py:1273
+#: webconfig.py:881 webconfig.py:1292
 msgid "Sign in with GitHub"
 msgstr "GitHub ile giriş"
 
-#: channel_lists_update.py:407 webconfig.py:354
+#: channel_lists_update.py:408 webconfig.py:354
 #, python-format
 msgid "the country must be %(hint)s"
 msgstr "ülke %(hint)s olmalı"
@@ -2501,15 +2546,15 @@ msgstr "bilinmeyen satellites.xml zamanlaması"
 msgid "the satellites.xml source must be branch:path"
 msgstr "satellites.xml kaynağı dal:yol biçiminde olmalı"
 
-#: webconfig.py:598
+#: webconfig.py:607
 msgid "(empty)"
 msgstr "(boş)"
 
-#: webconfig.py:1222
+#: webconfig.py:1241
 msgid "This page is not encrypted: use it only on your own network."
 msgstr "Bu sayfa şifreli değil: yalnızca kendi ağınızda kullanın."
 
-#: webconfig.py:1247
+#: webconfig.py:1266
 msgid ""
 "Copy the report below into a new issue, or open the issue with the "
 "report filled in (a GitHub account is needed)."
@@ -2517,46 +2562,46 @@ msgstr ""
 "Aşağıdaki raporu yeni bir sorun kaydına kopyalayın veya raporu "
 "doldurulmuş olarak kaydı açın (GitHub hesabı gerekir)."
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Open a GitHub issue with this report"
 msgstr "Bu raporla GitHub'da issue aç"
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Copy report"
 msgstr "Raporu kopyala"
 
-#: webconfig.py:1250
+#: webconfig.py:1269
 msgid ""
 "The report is too long for the link: copy it first and paste it into "
 "the issue."
 msgstr "Rapor bağlantı için çok uzun: önce kopyalayın ve issue'ya yapıştırın."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Confirmed on the TV and applied."
 msgstr "Televizyonda onaylandı ve uygulandı."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Refused on the TV; nothing was changed."
 msgstr "Televizyonda reddedildi; hiçbir şey değişmedi."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Not confirmed in time; nothing was changed."
 msgstr "Zamanında onaylanmadı; hiçbir şey değişmedi."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Withdrawn; nothing was changed."
 msgstr "Geri çekildi; hiçbir şey değiştirilmedi."
 
-#: webconfig.py:1512
+#: webconfig.py:1531
 msgid "Wait a minute before running it again."
 msgstr "Yeniden çalıştırmadan önce bir dakika bekleyin."
 
-#: webconfig.py:1655
+#: webconfig.py:1674
 #, python-format
 msgid "Waiting for Yes on the TV: %(changes)s."
 msgstr "Televizyonda onay bekleniyor: %(changes)s."
 
-#: webconfig.py:1578 webconfig.py:1655
+#: webconfig.py:1597 webconfig.py:1674
 #, python-format
 msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
 msgstr "Kaydedildi. Televizyonda onay bekleniyor: %(changes)s."
@@ -2578,16 +2623,16 @@ msgstr "bilinmeyen çanak numarası"
 msgid "the access token must be one line without spaces"
 msgstr "erişim belirteci boşluksuz tek satır olmalı"
 
-#: webconfig.py:794
+#: webconfig.py:805
 #, python-format
 msgid "signed in as %(login)s; the token is saved"
 msgstr "%(login)s olarak oturum açıldı; belirteç kaydedildi"
 
-#: webconfig.py:1139 webconfig.py:1189
+#: webconfig.py:1155 webconfig.py:1205
 msgid "Day (weekly)"
 msgstr "Gün (haftalık)"
 
-#: webconfig.py:1179
+#: webconfig.py:1195
 msgid ""
 "The token is stored on the receiver; anyone with root access to the "
 "receiver can read it. Give it as few rights as possible and revoke it "
@@ -2597,7 +2642,7 @@ msgstr ""
 "okuyabilir. Ona olabildiğince az yetki verin ve bıraktığınızda "
 "GitHub'da iptal edin."
 
-#: webconfig.py:1204
+#: webconfig.py:1220
 msgid ""
 "Runs the self-test of the plugin and makes a report for a GitHub "
 "issue (no token, IP addresses, host names or serial numbers)."
@@ -2606,31 +2651,31 @@ msgstr ""
 "için rapor oluşturur (belirteç, IP adresi, ana bilgisayar adı veya "
 "seri numarası olmadan)."
 
-#: webconfig.py:1205
+#: webconfig.py:1221
 msgid "Self-test and report"
 msgstr "Kendi testi ve rapor"
 
-#: webconfig.py:1226
+#: webconfig.py:1245
 msgid "Forget the token"
 msgstr "Belirteci unut"
 
-#: webconfig.py:1256
+#: webconfig.py:1275
 msgid "Copied."
 msgstr "Kopyalandı."
 
-#: webconfig.py:1397
+#: webconfig.py:1416
 msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
 msgstr ""
 "Mod: değişiklikler hemen uygulanır (OpenWebif kimlik doğrulaması "
 "açık)."
 
-#: webconfig.py:1399
+#: webconfig.py:1418
 msgid ""
 "Mode: changes are applied at once (the QR code screen is open on the "
 "TV)."
 msgstr "Mod: değişiklikler hemen uygulanır (QR kod ekranı televizyonda açık)."
 
-#: webconfig.py:1400
+#: webconfig.py:1419
 msgid ""
 "Mode: confirm on the TV. Changes to the account, the repository or "
 "the satellites.xml source, and everything that makes the receiver "
@@ -2642,7 +2687,7 @@ msgstr ""
 "açan her şey ancak televizyonda Evet sonrası uygulanır; diğer "
 "değişiklikler hemen."
 
-#: webconfig.py:1403
+#: webconfig.py:1422
 msgid ""
 "Turn on OpenWebif authentication to apply these changes without "
 "confirming on the TV."
@@ -2650,30 +2695,30 @@ msgstr ""
 "Bu değişiklikleri televizyonda onaylamadan uygulamak için OpenWebif "
 "kimlik doğrulamasını açın."
 
-#: webconfig.py:1408 webconfig.py:1424
+#: webconfig.py:1427 webconfig.py:1443
 #, python-format
 msgid "Waiting for Yes on the TV (%(minutes)d min left)."
 msgstr "Televizyonda Evet bekleniyor (%(minutes)d dk kaldı)."
 
-#: webconfig.py:1423
+#: webconfig.py:1442
 msgid "Look at the TV and choose Yes."
 msgstr "Televizyona bakın ve Evet'i seçin."
 
-#: webconfig.py:1410 webconfig.py:1426
+#: webconfig.py:1429 webconfig.py:1445
 msgid ""
 "The receiver is in standby: the question appears when the TV is "
 "switched on."
 msgstr "Alıcı bekleme modunda: soru televizyon açıldığında görünür."
 
-#: webconfig.py:1429
+#: webconfig.py:1448
 msgid "This page refreshes itself."
 msgstr "Bu sayfa kendini yeniler."
 
-#: webconfig.py:1434
+#: webconfig.py:1453
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: webconfig.py:1554
+#: webconfig.py:1573
 msgid ""
 "This form has expired or comes from another page. Reload the page and "
 "try again."
@@ -2681,12 +2726,12 @@ msgstr ""
 "Bu formun süresi doldu ya da başka bir sayfadan geliyor. Sayfayı "
 "yeniden yükleyip tekrar deneyin."
 
-#: webconfig.py:1613
+#: webconfig.py:1632
 #, python-format
 msgid "Not tested: %(reason)s"
 msgstr "Test edilmedi: %(reason)s"
 
-#: webconfig.py:1665 webconfig.py:1667
+#: webconfig.py:1684 webconfig.py:1686
 msgid "Saved."
 msgstr "Kaydedildi."
 
@@ -2694,27 +2739,27 @@ msgstr "Kaydedildi."
 msgid "unknown dish size"
 msgstr "bilinmeyen çanak boyutu"
 
-#: webconfig.py:1032
+#: webconfig.py:1046
 msgid "use auto, all or country codes such as nl,de"
 msgstr "auto, all veya nl,de gibi ülke kodları kullanın"
 
-#: webconfig.py:1177
+#: webconfig.py:1193
 msgid "Which token?"
 msgstr "Hangi belirteç?"
 
-#: webconfig.py:1280
+#: webconfig.py:1299
 msgid "Open this page and enter the code below:"
 msgstr "Bu sayfayı açın ve aşağıdaki kodu girin:"
 
-#: webconfig.py:1588
+#: webconfig.py:1607
 msgid "The self-test is not available here."
 msgstr "Kendi kendine test burada kullanılamıyor."
 
-#: webconfig.py:1600
+#: webconfig.py:1619
 msgid "Sign in with GitHub is not available."
 msgstr "GitHub ile giriş kullanılamıyor."
 
-#: webconfig.py:1665
+#: webconfig.py:1684
 msgid ""
 "This link no longer works; open the QR code screen on the TV again to "
 "change more."
@@ -2722,28 +2767,28 @@ msgstr ""
 "Bu bağlantı artık çalışmıyor; daha fazla değişiklik için TV'deki QR "
 "kod ekranını yeniden açın."
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "new token"
 msgstr "yeni belirteç"
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "will be removed"
 msgstr "kaldırılacak"
 
-#: webconfig.py:1022
+#: webconfig.py:1036
 msgid "unknown choice of satellites"
 msgstr "bilinmeyen uydu seçimi"
 
-#: webconfig.py:1276 webconfig.py:1281
+#: webconfig.py:1295 webconfig.py:1300
 #, python-format
 msgid "Waiting for GitHub (%(minutes)d min left) ..."
 msgstr "GitHub bekleniyor (%(minutes)d dk kaldı) ..."
 
-#: webconfig.py:1549
+#: webconfig.py:1568
 msgid "This link was already used."
 msgstr "Bu bağlantı zaten kullanıldı."
 
-#: webconfig.py:1583
+#: webconfig.py:1602
 #, python-format
 msgid "Not removed: %(reason)s"
 msgstr "Kaldırılmadı: %(reason)s"
@@ -2909,14 +2954,14 @@ msgstr ""
 "kablo canlı TV tarafından kullanılıyor (%(live)s); bekleme modunda "
 "tekrar deneyin"
 
-#: selftest.py:304
+#: selftest.py:317
 #, python-format
 msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
 msgstr ""
 "Tuner %(tuner)s: %(old)s bölgesinin veya sağlayıcısının adı artık "
 "%(new)s."
 
-#: selftest.py:305
+#: selftest.py:318
 #, python-format
 msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
 msgstr "Tuner %(tuner)s: %(old)s bu listede yok; şimdi %(new)s kullanılıyor."
@@ -2963,7 +3008,7 @@ msgstr ""
 "%(file)s indirildi ve SHA256SUMS ile denetlendi: listeler: "
 "%(networks)d, transponderlar: %(transponders)d"
 
-#: selftest.py:307
+#: selftest.py:320
 #, python-format
 msgid ""
 "Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
@@ -2972,7 +3017,7 @@ msgstr ""
 "Tuner %(tuner)s: %(old)s listede yok. Bölgeyi veya sağlayıcıyı tuner "
 "yapılandırmasında yeniden seçin."
 
-#: selftest.py:308
+#: selftest.py:321
 #, python-format
 msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
 msgstr "Tuner %(tuner)s: henüz bölge seçilmedi. Öneri: %(new)s"
@@ -3037,7 +3082,7 @@ msgstr "son terrestrial.xml güncellemesi"
 msgid "last atsc.xml update"
 msgstr "son atsc.xml güncellemesi"
 
-#: selftest.py:292
+#: selftest.py:292 selftest.py:311
 #, python-format
 msgid "%(label)s: %(when)s OK - %(message)s"
 msgstr "%(label)s: %(when)s OK - %(message)s"
@@ -3065,7 +3110,7 @@ msgstr ""
 "%(wget)s: opkg beslemelerin sertifika denetimini wget'e bırakır ve bu "
 "wget bunu yapmayabilir (GNU Wget yapar)"
 
-#: selftest.py:357
+#: selftest.py:370
 msgid ""
 "the scan is on, but no tuner has a satellite set, so every scan stops "
 "at once: set up the tuners in Menu > Setup > Service searching > "
@@ -3077,12 +3122,12 @@ msgstr ""
 "yapılandırması bölümünden ayarlayın veya \"Tarama yok: cihazın kanal "
 "listesi\" kaynağını seçin"
 
-#: selftest.py:381
+#: selftest.py:394
 #, python-format
 msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
 msgstr "%(repo)s: satellites.xml indirildi, %(size)d KB"
 
-#: selftest.py:386
+#: selftest.py:399
 #, python-format
 msgid ""
 "the download passes the checks: %(satellites)d satellites, "
@@ -3091,20 +3136,20 @@ msgstr ""
 "indirme denetimleri geçiyor: uydular: %(satellites)d, transponderlar: "
 "%(transponders)d"
 
-#: selftest.py:451
+#: selftest.py:464
 msgid "satellites.xml update"
 msgstr "satellites.xml güncellemesi"
 
-#: selftest.py:457
+#: selftest.py:470
 #, python-format
 msgid "in the next window (%(chance)s)"
 msgstr "bir sonraki pencerede (%(chance)s)"
 
-#: selftest.py:458
+#: selftest.py:471
 msgid "as soon as the receiver allows it"
 msgstr "alıcı izin verir vermez"
 
-#: selftest.py:471
+#: selftest.py:484
 msgid ""
 "OpenWebif has no password while an access token is set: anyone on "
 "your network can control this receiver, change its settings and "
@@ -3156,7 +3201,7 @@ msgstr ""
 msgid "%(path)s has no src line"
 msgstr "%(path)s içinde src satırı yok"
 
-#: selftest.py:355
+#: selftest.py:368
 #, python-format
 msgid ""
 "\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
@@ -3167,24 +3212,24 @@ msgstr ""
 "her tarama hemen durur: tunerları Menü > Ayarlar > Kanal arama > "
 "Tuner yapılandırması bölümünden ayarlayın"
 
-#: selftest.py:379
+#: selftest.py:392
 msgid " (without a token only a public repository can be read)"
 msgstr " (belirteç olmadan yalnızca herkese açık bir depo okunabilir)"
 
-#: selftest.py:394
+#: selftest.py:407
 #, python-format
 msgid "the download differs a lot from the file on the box: %(reason)s"
 msgstr "indirme, alıcıdaki dosyadan çok farklı: %(reason)s"
 
-#: selftest.py:428
+#: selftest.py:441
 msgid "connection test"
 msgstr "bağlantı testi"
 
-#: selftest.py:453
+#: selftest.py:466
 msgid "scan"
 msgstr "tarama"
 
-#: selftest.py:459
+#: selftest.py:472
 #, python-format
 msgid ""
 "a new satellites.xml is installed but not active yet: the GUI "
@@ -3194,11 +3239,11 @@ msgstr ""
 "bekleme modunda %(when)s yeniden başlar ya da kendiniz yeniden "
 "başlatın"
 
-#: selftest.py:470
+#: selftest.py:483
 msgid "OpenWebif asks for a password"
 msgstr "OpenWebif parola istiyor"
 
-#: selftest.py:556
+#: selftest.py:569
 msgid "contributing scans is off: no account needed"
 msgstr "taramalara katkı kapalı: hesap gerekmez"
 
@@ -3221,14 +3266,14 @@ msgstr ""
 "son taramada az pay (gereken SNR'nin üzerindeki dB): "
 "%(transponders)s%(more)s"
 
-#: selftest.py:420
+#: selftest.py:433
 #, python-format
 msgid ""
 "%(file)s: the download differs a lot from the file on the box: "
 "%(reason)s"
 msgstr "%(file)s: indirme, alıcıdaki dosyadan çok farklı: %(reason)s"
 
-#: selftest.py:385
+#: selftest.py:398
 #, python-format
 msgid "the download would be refused: %(error)s"
 msgstr "indirme reddedilirdi: %(error)s"
@@ -3277,11 +3322,11 @@ msgstr ""
 "Dil paketi kurulamadı. Alıcının internet bağlantısını kontrol edin ve "
 "daha sonra \"%(line)s\" ile yeniden deneyin."
 
-#: channel_lists_update.py:1020
+#: channel_lists_update.py:1021
 msgid "Share cable or terrestrial data?"
 msgstr "Kablo veya karasal veriler paylaşılsın mı?"
 
-#: channel_lists_update.py:1021
+#: channel_lists_update.py:1022
 msgid ""
 "This becomes public on GitHub: your account, your country and your "
 "cable provider or transmitter region. From that, others can see "
@@ -3293,7 +3338,7 @@ msgstr ""
 "nerede yaşadığınızı anlayabilir. Daha sonra bıraksanız bile geçmişte "
 "kalır."
 
-#: channel_lists_update.py:1918
+#: channel_lists_update.py:1919
 #, python-format
 msgid ""
 "fork %(upstream)s on github.com first (the Fork button), give the "
@@ -3317,7 +3362,7 @@ msgstr ""
 "okuma ve yazma; GitHub'da oturum aç: açtıktan sonra yeniden oturum "
 "açın"
 
-#: channel_lists_update.py:359
+#: channel_lists_update.py:360
 msgid ""
 "the access token is not valid (it holds a space, a line break or "
 "another character a token never has): enter it again"
@@ -3325,13 +3370,13 @@ msgstr ""
 "erişim belirteci geçersiz (bir boşluk, satır sonu veya bir belirteçte "
 "hiç olmayan başka bir karakter içeriyor): yeniden girin"
 
-#: channel_lists_update.py:1037
+#: channel_lists_update.py:1038
 msgid ""
 "1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
 "letter or digit"
 msgstr "1-40 harf, rakam, boşluk ve . & + ' ( ) -, harf veya rakamla başlayan"
 
-#: channel_lists_update.py:2049
+#: channel_lists_update.py:2050
 msgid ""
 "no GitHub client_id is set: the OAuth App for the device flow has not "
 "been registered yet (set github_client_id in the settings, see the "
@@ -3341,19 +3386,19 @@ msgstr ""
 "henüz kaydedilmedi (ayarlarda github_client_id belirleyin, README'ye "
 "bakın)"
 
-#: channel_lists_update.py:375 channel_lists_update.py:379
+#: channel_lists_update.py:376 channel_lists_update.py:380
 msgid "the upstream repository (owner/repo) is needed"
 msgstr "upstream deposu (sahip/repo) gerekli"
 
-#: channel_lists_update.py:377 channel_lists_update.py:393
+#: channel_lists_update.py:378 channel_lists_update.py:394
 msgid "owner and repository must not contain slashes or spaces"
 msgstr "sahip ve depo eğik çizgi veya boşluk içermemeli"
 
-#: channel_lists_update.py:388
+#: channel_lists_update.py:389
 msgid "mode must be pr or direct"
 msgstr "mod pr veya direct olmalı"
 
-#: channel_lists_update.py:402
+#: channel_lists_update.py:403
 msgid ""
 "the receiver name must be 2 to 32 lower-case letters, digits or '-', "
 "starting with a letter or digit"
@@ -3361,24 +3406,24 @@ msgstr ""
 "alıcı adı 2 ile 32 arasında küçük harf, rakam veya '-' olmalı ve harf "
 "veya rakamla başlamalı"
 
-#: channel_lists_update.py:404
+#: channel_lists_update.py:405
 #, python-format
 msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
 msgstr "alıcının ülkesi seçilmedi: seçin (%(hint)s)"
 
-#: channel_lists_update.py:409
+#: channel_lists_update.py:410
 msgid "the dish must be a size such as 80cm or 1.2m"
 msgstr "çanak 80cm veya 1.2m gibi bir boyut olmalı"
 
-#: channel_lists_update.py:411
+#: channel_lists_update.py:412
 msgid "the size of a dish is not chosen: choose it in Contribute scans"
 msgstr "bir çanağın boyutu seçilmedi: Taramaları paylaş bölümünde seçin"
 
-#: channel_lists_update.py:415
+#: channel_lists_update.py:416
 msgid "the access token is missing"
 msgstr "erişim belirteci eksik"
 
-#: channel_lists_update.py:1603
+#: channel_lists_update.py:1604
 #, python-format
 msgid ""
 "the server did not accept the access token (401)%(more)s. Check the "
@@ -3387,7 +3432,7 @@ msgstr ""
 "sunucu erişim belirtecini kabul etmedi (401)%(more)s. Ayarlardaki "
 "belirteci denetleyin."
 
-#: channel_lists_update.py:1605
+#: channel_lists_update.py:1606
 #, python-format
 msgid ""
 "access denied (403)%(more)s: the token needs write access to %(repo)s "
@@ -3398,7 +3443,7 @@ msgstr ""
 "izni olmalı (Contents (ve Pull requests) okuma ve yazma izinli "
 "fine-grained belirteç)."
 
-#: channel_lists_update.py:1608
+#: channel_lists_update.py:1609
 #, python-format
 msgid ""
 "not found (404)%(more)s: check the owner and repository, and that the "
@@ -3407,7 +3452,7 @@ msgstr ""
 "bulunamadı (404)%(more)s: sahibi ve depoyu, ayrıca belirtecin "
 "%(repo)s deposunu görüp görmediğini denetleyin."
 
-#: channel_lists_update.py:1610
+#: channel_lists_update.py:1611
 #, python-format
 msgid ""
 "conflict (409)%(more)s: the file or branch changed during the upload, "
@@ -3416,42 +3461,42 @@ msgstr ""
 "çakışma (409)%(more)s: dosya veya dal yükleme sırasında değişti, "
 "yeniden deneyin."
 
-#: channel_lists_update.py:1614
+#: channel_lists_update.py:1615
 #, python-format
 msgid "the server refused the request (422)%(more)s."
 msgstr "sunucu isteği reddetti (422)%(more)s."
 
-#: channel_lists_update.py:2819
+#: channel_lists_update.py:2820
 #, python-format
 msgid "could not reach %(host)s: %(error)s"
 msgstr "%(host)s adresine ulaşılamadı: %(error)s"
 
-#: channel_lists_update.py:398
+#: channel_lists_update.py:399
 msgid "the branch is missing"
 msgstr "dal eksik"
 
-#: channel_lists_update.py:400
+#: channel_lists_update.py:401
 msgid "the branch name is not valid"
 msgstr "dal adı geçersiz"
 
-#: channel_lists_update.py:414
+#: channel_lists_update.py:415
 #, python-format
 msgid "the access token is missing (set token or put it in %(file)s)"
 msgstr "erişim belirteci eksik (belirteci girin veya %(file)s dosyasına koyun)"
 
-#: channel_lists_update.py:1882
+#: channel_lists_update.py:1883
 msgid "could not read the user name of the token; set fork_owner"
 msgstr "belirtecin kullanıcı adı okunamadı; fork_owner belirleyin"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "fine-grained token"
 msgstr "fine-grained belirteç"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "token"
 msgstr "belirteç"
 
-#: channel_lists_update.py:2045
+#: channel_lists_update.py:2046
 msgid ""
 "the token has no workflow permission: updating your fork "
 "automatically is not possible; when your fork is behind, the plugin "
@@ -3461,27 +3506,27 @@ msgstr ""
 "değil; fork'unuz geride kaldığında eklenti sizden bir kez "
 "github.com'da Sync fork'a basmanızı ister"
 
-#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#: channel_lists_update.py:2078 channel_lists_update.py:2125
 #, python-format
 msgid "GitHub refused the sign-in: %(reason)s"
 msgstr "GitHub oturum açmayı reddetti: %(reason)s"
 
-#: channel_lists_update.py:2081
+#: channel_lists_update.py:2082
 #, python-format
 msgid "GitHub did not start the sign-in (HTTP %(status)s)"
 msgstr "GitHub oturum açmayı başlatmadı (HTTP %(status)s)"
 
-#: channel_lists_update.py:2125
+#: channel_lists_update.py:2126
 #, python-format
 msgid "unexpected answer from GitHub (HTTP %(status)s)"
 msgstr "GitHub'dan beklenmeyen yanıt (HTTP %(status)s)"
 
-#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#: channel_lists_update.py:2232 channel_lists_update.py:2525
 #, python-format
 msgid "settings not complete: %(problem)s"
 msgstr "ayarlar eksik: %(problem)s"
 
-#: channel_lists_update.py:2034
+#: channel_lists_update.py:2035
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3494,7 +3539,7 @@ msgstr ""
 "fork'unuz geride kaldığında eklenti sizden bir kez github.com'da Sync "
 "fork'a basmanızı ister"
 
-#: channel_lists_update.py:2039
+#: channel_lists_update.py:2040
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself (Update my fork automatically is off, so it does "
@@ -3504,7 +3549,7 @@ msgstr ""
 "güncelleyebilir (Fork'umu otomatik güncelle kapalı, bu yüzden "
 "yapmıyor)"
 
-#: channel_lists_update.py:2042
+#: channel_lists_update.py:2043
 #, python-format
 msgid ""
 "Update my fork automatically is on, but the token has no workflow "
@@ -3518,7 +3563,7 @@ msgstr ""
 "güncellemeyi reddediyor. Belirtece bu izni verin (%(hint)s) veya "
 "ayarı kapatıp istendiğinde github.com'da Sync fork'a basın"
 
-#: channel_lists_update.py:2076
+#: channel_lists_update.py:2077
 msgid ""
 "the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
 "Device Flow\" in its settings)"
@@ -3526,7 +3571,7 @@ msgstr ""
 "device flow GitHub OAuth uygulaması için açık değil (ayarlarında "
 "\"Enable Device Flow\" seçeneğini işaretleyin)"
 
-#: channel_lists_update.py:2080
+#: channel_lists_update.py:2081
 #, python-format
 msgid ""
 "GitHub did not start the sign-in (HTTP %(status)s) - check "
@@ -3535,40 +3580,40 @@ msgstr ""
 "GitHub oturum açmayı başlatmadı (HTTP %(status)s) - "
 "github_client_id'yi denetleyin"
 
-#: channel_lists_update.py:2098
+#: channel_lists_update.py:2099
 msgid "sign-in cancelled"
 msgstr "oturum açma iptal edildi"
 
-#: channel_lists_update.py:2100 channel_lists_update.py:2118
+#: channel_lists_update.py:2101 channel_lists_update.py:2119
 msgid "the code has expired; start the sign-in again"
 msgstr "kodun süresi doldu; oturum açmayı yeniden başlatın"
 
-#: channel_lists_update.py:2120
+#: channel_lists_update.py:2121
 msgid "the sign-in was denied on GitHub"
 msgstr "oturum açma GitHub'da reddedildi"
 
-#: channel_lists_update.py:2122
+#: channel_lists_update.py:2123
 msgid "the device flow is not enabled for the GitHub OAuth App"
 msgstr "device flow GitHub OAuth uygulaması için açık değil"
 
-#: channel_lists_update.py:2234
+#: channel_lists_update.py:2235
 #, python-format
 msgid "token accepted (user %(user)s, written as contributor)"
 msgstr ""
 "belirteç kabul edildi (kullanıcı %(user)s, katkıda bulunan olarak "
 "yazılır)"
 
-#: channel_lists_update.py:2244
+#: channel_lists_update.py:2245
 #, python-format
 msgid "upstream %(repo)s found (default branch %(branch)s)"
 msgstr "upstream %(repo)s bulundu (varsayılan dal %(branch)s)"
 
-#: channel_lists_update.py:2245
+#: channel_lists_update.py:2246
 #, python-format
 msgid "upstream %(repo)s found (default branch unknown)"
 msgstr "upstream %(repo)s bulundu (varsayılan dal bilinmiyor)"
 
-#: channel_lists_update.py:2032
+#: channel_lists_update.py:2033
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3579,7 +3624,7 @@ msgstr ""
 "bilinmiyor (GitHub bildirmiyor); Fork'umu otomatik güncelle açık: "
 "eklenti dener ve GitHub reddederse github.com'da Sync fork ister"
 
-#: channel_lists_update.py:2038
+#: channel_lists_update.py:2039
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself"
@@ -3587,7 +3632,7 @@ msgstr ""
 "belirtecin workflow izni var: eklenti fork'unuzu kendisi "
 "güncelleyebilir"
 
-#: channel_lists_update.py:2268
+#: channel_lists_update.py:2269
 #, python-format
 msgid ""
 "uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
@@ -3596,12 +3641,12 @@ msgstr ""
 "yüklemeler fork'un %(branch)s dalına gider, %(repo)s %(base)s "
 "hedefine pull request ile"
 
-#: channel_lists_update.py:2257
+#: channel_lists_update.py:2258
 #, python-format
 msgid "no fork %(fork)s yet; the first upload creates it"
 msgstr "henüz %(fork)s fork'u yok; ilk yükleme onu oluşturur"
 
-#: channel_lists_update.py:2272
+#: channel_lists_update.py:2273
 msgid ""
 "fine-grained token: GitHub does not let it open the pull request in "
 "the upstream repository; after the first upload the result gives the "
@@ -3611,47 +3656,47 @@ msgstr ""
 "açmasına izin vermiyor; ilk yüklemeden sonra sonuç, onu GitHub'da bir "
 "kez açmak için bağlantıyı verir, sonraki yüklemeler onu günceller"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access"
 msgstr "yazma izni"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access could not be checked; the first upload will tell"
 msgstr "yazma izni denetlenemedi; ilk yükleme gösterecek"
 
-#: channel_lists_update.py:2280
+#: channel_lists_update.py:2281
 #, python-format
 msgid "branch %(branch)s exists"
 msgstr "%(branch)s dalı var"
 
-#: channel_lists_update.py:2281
+#: channel_lists_update.py:2282
 #, python-format
 msgid ""
 "branch %(branch)s does not exist yet; the first upload creates it "
 "from %(base)s"
 msgstr "%(branch)s dalı henüz yok; ilk yükleme onu %(base)s dalından oluşturur"
 
-#: channel_lists_update.py:2236
+#: channel_lists_update.py:2237
 #, python-format
 msgid "%(error)s (the user of the token is needed as contributor)"
 msgstr "%(error)s (belirtecin kullanıcısı katkıda bulunan olarak gerekli)"
 
-#: channel_lists_update.py:2251
+#: channel_lists_update.py:2252
 #, python-format
 msgid "the token belongs to the owner of %(repo)s: use mode direct"
 msgstr "belirteç %(repo)s sahibine ait: direct modunu kullanın"
 
-#: channel_lists_update.py:2254
+#: channel_lists_update.py:2255
 #, python-format
 msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
 msgstr "%(fork)s fork'u yok (veya belirtecin ona erişimi yok): %(advice)s"
 
-#: channel_lists_update.py:2264
+#: channel_lists_update.py:2265
 #, python-format
 msgid "fork %(fork)s found"
 msgstr "%(fork)s fork'u bulundu"
 
-#: channel_lists_update.py:2277
+#: channel_lists_update.py:2278
 #, python-format
 msgid ""
 "the token can read %(repo)s but not write to it (mode direct is for "
@@ -3660,26 +3705,26 @@ msgstr ""
 "belirteç %(repo)s deposunu okuyabilir ama yazamaz (direct modu "
 "bakımcı içindir; pr modunu kullanın)"
 
-#: channel_lists_update.py:2259
+#: channel_lists_update.py:2260
 #, python-format
 msgid "%(fork)s exists but is not a fork of %(repo)s"
 msgstr "%(fork)s var ama %(repo)s deposunun fork'u değil"
 
-#: channel_lists_update.py:2266
+#: channel_lists_update.py:2267
 #, python-format
 msgid "branch %(branch)s exists in the fork"
 msgstr "%(branch)s dalı fork'ta var"
 
-#: channel_lists_update.py:2267
+#: channel_lists_update.py:2268
 #, python-format
 msgid "branch %(branch)s does not exist yet in the fork"
 msgstr "%(branch)s dalı fork'ta henüz yok"
 
-#: channel_lists_update.py:2282
+#: channel_lists_update.py:2283
 msgid "the default branch"
 msgstr "varsayılan dal"
 
-#: channel_lists_update.py:2261
+#: channel_lists_update.py:2262
 #, python-format
 msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "

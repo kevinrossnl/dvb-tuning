@@ -251,16 +251,55 @@ def own_counts(entry):
 	return ", ".join(count_texts(_count(entry.get("added")), _count(entry.get("removed")), _count(entry.get("changed"))))
 
 
+# The channels that "Add new channels automatically" added (plugin.NewChannelsJob): state.json, "new_channels", "news".
+
+def keep_channel_news(entry, found, now):
+	"""Adds the result of a search to entry, the part "new_channels" of state.json. found: {"names", "moved"}. What the user
+	was not told yet is added up."""
+	names, moved = found["names"], found["moved"]
+	if not names and not moved:
+		return
+	old = entry.get("news") or {}
+	if old.get("told"):
+		old = {}
+	entry["news"] = {"time": int(now), "count": _count(old.get("count")) + len(names), "moved": _count(old.get("moved")) + moved,
+		"names": (list(old.get("names") or []) + names)[:scanlogic.NEW_CHANNELS_NAMES], "told": False}
+
+
+def channel_news(state, untold=False):
+	"""The news of the added channels as saved, {} when there is none."""
+	entry = state.get(uploader.NEW_CHANNELS) if isinstance(state, dict) else None
+	news = entry.get("news") if isinstance(entry, dict) else None
+	return news if isinstance(news, dict) and not (untold and news.get("told")) else {}
+
+
+def channel_line(news):
+	return _("Channels added: %(count)d") % {"count": _count(news.get("count"))} if _count(news.get("count")) else ""
+
+
+def channel_details(state):
+	"""The part of "What's new" about the added channels."""
+	news = channel_news(state)
+	out = [channel_line(news)] if channel_line(news) else []
+	names = _lines(news.get("names"))
+	out += ["  " + name for name in names]
+	if out and _count(news.get("count")) > len(names):
+		out.append("  " + _("and %(count)d more") % {"count": _count(news.get("count")) - len(names)})
+	if _count(news.get("moved")):
+		out.append(_("Transponders with a new frequency: %(count)d. Run a channel search for them.") % {"count": _count(news.get("moved"))})
+	return out
+
+
 def own_note(state):
 	"""The text of the note after switching on; '' when there is nothing (new) for this box."""
-	entries = own_entries(state, untold=True)
+	entries, added = own_entries(state, untold=True), channel_line(channel_news(state, untold=True))
 	if not entries:
-		return ""
+		return added
 	lines = [_("Changed for your satellites and regions:")]
 	lines += ["%s: %s" % (_text(e.get("short"), OWN_NOTE_NAME), own_counts(e)) for e in entries[:OWN_NOTE_ENTRIES]]
 	if len(entries) > OWN_NOTE_ENTRIES:
 		lines.append(_("and %(count)d more") % {"count": len(entries) - OWN_NOTE_ENTRIES})
-	return "\n".join(lines)
+	return "\n".join(lines + ([added] if added else []))
 
 
 def own_details(state):
@@ -275,7 +314,8 @@ def own_details(state):
 def whats_new_lines(state, c):
 	"""satellites.xml in "What's new", on the TV and on the phone page: first this box, then the newest version of the list
 	(c: changes.json). When something changed for this box, "no changes" in that version says nothing and only confuses."""
-	own = own_details(state)
+	added = channel_details(state)
+	own = added + ([""] if added and own_entries(state) else []) + own_details(state)
 	if own and (not c or _nothing(c)):
 		return own
 	return (own + [""] if own else []) + details(c)
@@ -291,6 +331,7 @@ def whats_new_networks(state, lines):
 def whats_new_news(state, c):
 	"""The same in short, for the grey line of the screen Update lists -> list of texts."""
 	own = ["%s: %s" % (e.get("short"), own_counts(e)) for e in own_entries(state)[:OWN_NOTE_ENTRIES]]
+	own += [line for line in [channel_line(channel_news(state))] if line]
 	return own if not c or (own and _nothing(c)) else own + [_about_the_list(c, summary_text(c))]
 
 

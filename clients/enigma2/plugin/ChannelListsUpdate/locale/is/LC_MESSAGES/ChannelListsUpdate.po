@@ -8,11 +8,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n%10!=1 || n%100==11);\n"
 
-#: plugin.py:4547
+#: plugin.py:4783
 msgid "Contribute scans - step 2 of 2: link to GitHub"
 msgstr "Senda inn leitir – skref 2 af 2: tengja við GitHub"
 
-#: plugin.py:4548
+#: plugin.py:4784
 #, python-format
 msgid ""
 "1. Scan the code with your phone, or go to %(url)s\n"
@@ -25,7 +25,7 @@ msgstr ""
 "kóðann hér fyrir ofan.\n"
 "3. Ýttu á Authorize."
 
-#: plugin.py:4550
+#: plugin.py:4786
 msgid ""
 "Why? Your scans go into the project as a proposal under your name. "
 "For that the receiver must be able to make a copy (fork) and a "
@@ -35,7 +35,7 @@ msgstr ""
 "þínu nafni. Til þess þarf móttakarinn að geta gert afrit (fork) og "
 "tillögu fyrir þig."
 
-#: plugin.py:4552
+#: plugin.py:4788
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories. You can always revoke it: github.com > Settings > "
@@ -45,7 +45,7 @@ msgstr ""
 "geymslunum þínum. Þú getur alltaf afturkallað hana: github.com > "
 "Settings > Applications."
 
-#: plugin.py:4554
+#: plugin.py:4790
 msgid ""
 "Note: GitHub gives this link write access to all your public "
 "repositories, also to their workflow files (to keep your fork up to "
@@ -56,7 +56,7 @@ msgstr ""
 "fork-inu uppfærðu). Þú getur alltaf afturkallað hana: github.com > "
 "Settings > Applications."
 
-#: plugin.py:4577
+#: plugin.py:4813
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -68,23 +68,23 @@ msgstr ""
 "sendar í stað %(old)d). Þetta gæti verið villa í lista verkefnisins. "
 "Setja upp samt? Þú getur alltaf farið til baka með '%(restore)s'."
 
-#: plugin.py:1496
+#: plugin.py:1670 plugin.py:4272
 msgid "The scheduled job is running; try again later."
 msgstr "Áætlað verk er í gangi; reyndu aftur síðar."
 
-#: plugin.py:1498
+#: plugin.py:1672 plugin.py:4274
 msgid "A recording is running; try again when it has finished."
 msgstr "Upptaka er í gangi; reyndu aftur þegar henni lýkur."
 
-#: layout.py:905 layout.py:919 layout.py:961 plugin.py:2825 plugin.py:4627
+#: layout.py:919 layout.py:933 layout.py:975 plugin.py:3040 plugin.py:4863
 msgid "Close"
 msgstr "Loka"
 
-#: layout.py:526 plugin.py:2873
+#: layout.py:532 plugin.py:3088
 msgid "Set up from your phone"
 msgstr "Stilla úr símanum"
 
-#: plugin.py:2879
+#: plugin.py:3094
 #, python-format
 msgid ""
 "Scan the code with your phone (on the same network as the receiver) "
@@ -103,25 +103,25 @@ msgstr ""
 "Fylltu þar út stillingarnar og ýttu á Vista. Hlekkurinn virkar meðan "
 "þessi skjár er opinn, mest 10 mínútur."
 
-#: plugin.py:2881 webconfig.py:98
+#: plugin.py:3096 webconfig.py:98
 msgid "The link works for one phone and one save."
 msgstr "Tengillinn gildir fyrir einn síma og eina vistun."
 
-#: plugin.py:4014 plugin.py:4023
+#: plugin.py:4233 plugin.py:4242
 msgid "Downloading satellites.xml ..."
 msgstr "Sæki satellites.xml ..."
 
-#: plugin.py:4050
+#: plugin.py:4286
 msgid "Put the previous satellites.xml back?"
 msgstr "Setja fyrri satellites.xml aftur inn?"
 
-#: plugin.py:4090
+#: plugin.py:4326
 msgid "enigma2 reads satellites.xml when the GUI starts. Restart the GUI now?"
 msgstr ""
 "enigma2 les satellites.xml þegar viðmótið ræsist. Endurræsa viðmótið "
 "núna?"
 
-#: plugin.py:4098
+#: plugin.py:4334
 msgid ""
 "Remove the access token from this receiver? Uploads stop until you "
 "enter a new one. Revoke it on GitHub too if it may have leaked."
@@ -130,19 +130,19 @@ msgstr ""
 "þar til þú slærð inn nýjan. Afturkallaðu hann líka á GitHub ef hann "
 "gæti hafa lekið."
 
-#: plugin.py:4113 webconfig.py:1585
+#: plugin.py:4349 webconfig.py:1604
 msgid "The token was removed."
 msgstr "Lykillinn var fjarlægður."
 
-#: plugin.py:4198
+#: plugin.py:4434
 msgid "Testing the connection ..."
 msgstr "Prófa tenginguna ..."
 
-#: plugin.py:4232
+#: plugin.py:4468
 msgid "Uploading ..."
 msgstr "Hleð upp ..."
 
-#: plugin.py:4337
+#: plugin.py:4573
 msgid ""
 "Run a full scan of the chosen satellites now? The live service is "
 "stopped. The channel list is backed up first and restored when the "
@@ -152,7 +152,7 @@ msgstr ""
 "stöðvuð. Rásalistinn er vistaður fyrst og settur aftur þegar leitinni "
 "lýkur; þetta getur tekið margar mínútur."
 
-#: plugin.py:4340
+#: plugin.py:4576
 msgid ""
 "Check the transponders of the chosen satellites now? The live service "
 "is stopped during the check; the channel list is not changed."
@@ -160,19 +160,19 @@ msgstr ""
 "Athuga sendana á völdum gervihnöttum núna? Núverandi rás er stöðvuð á "
 "meðan; rásalistanum er ekki breytt."
 
-#: plugin.py:4436
+#: plugin.py:4672
 msgid "Link to GitHub"
 msgstr "Tengja við GitHub"
 
-#: plugin.py:4458
+#: plugin.py:4694
 msgid "Token on the TV"
 msgstr "Tákn á sjónvarpinu"
 
-#: plugin.py:4286 plugin.py:4459
+#: plugin.py:4522 plugin.py:4695
 msgid "Token via phone"
 msgstr "Tákn í gegnum síma"
 
-#: plugin.py:4569
+#: plugin.py:4805
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now (%(new)d "
@@ -184,7 +184,7 @@ msgstr ""
 "stað %(old)d). Þetta gæti verið villa í lista verkefnisins. Setja upp "
 "samt? Þú getur alltaf farið til baka með '%(restore)s'."
 
-#: plugin.py:4574
+#: plugin.py:4810
 #, python-format
 msgid ""
 "The new satellites.xml is very different from the one you use now "
@@ -197,7 +197,7 @@ msgstr ""
 "villa í lista verkefnisins. Setja upp samt? Þú getur alltaf farið til "
 "baka með '%(restore)s'."
 
-#: plugin.py:4606
+#: plugin.py:4842
 #, python-format
 msgid ""
 "Upload the channel list of the box (%(count)d transponders on "
@@ -210,32 +210,32 @@ msgstr ""
 "\n"
 "Hann verður opinber í pull request til %(repo)s."
 
-#: layout.py:479 plugin.py:4621 webconfig.py:1146
+#: layout.py:483 plugin.py:4857 webconfig.py:1162
 msgid "What's new"
 msgstr "Nýtt"
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "yes"
 msgstr "já"
 
-#: plugin.py:5079
+#: plugin.py:5315
 msgid "Running the self-test ..."
 msgstr "Keyri sjálfsprófun ..."
 
-#: plugin.py:5163
+#: plugin.py:5399
 #, python-format
 msgid "Plugin version: %(version)s"
 msgstr "Útgáfa viðbótar: %(version)s"
 
-#: plugin.py:5164
+#: plugin.py:5400
 msgid "Details"
 msgstr "Nánar"
 
-#: plugin.py:5176
+#: plugin.py:5412
 msgid "Report a problem"
 msgstr "Tilkynna vandamál"
 
-#: plugin.py:5181
+#: plugin.py:5417
 msgid ""
 "Scan the code with your phone. The page shows the report with a "
 "button to open a GitHub issue with it (a GitHub account is needed) "
@@ -246,7 +246,7 @@ msgstr ""
 "opna GitHub-mál með henni (GitHub-aðgangur þarf) og hnappi til að "
 "afrita hana. Skýrslan inniheldur engan lykil, IP-tölur eða raðnúmer."
 
-#: plugin.py:5186
+#: plugin.py:5422
 msgid ""
 "Scan the code to open a new issue on GitHub with a short summary "
 "filled in (a GitHub account is needed). Paste the full report from "
@@ -259,57 +259,57 @@ msgstr ""
 "viðbótarinnar (Prófa og tilkynna vandamál) inn í beiðnina. Hún "
 "inniheldur engan lykil, IP-tölur, vélarheiti né raðnúmer."
 
-#: plugin.py:1501
+#: plugin.py:1675
 #, python-format
 msgid "Not started: %(reason)s."
 msgstr "Ekki ræst: %(reason)s."
 
-#: plugin.py:2883
+#: plugin.py:3098
 msgid "OpenWebif asks for the user name and password of the receiver."
 msgstr "OpenWebif biður um notandanafn og lykilorð móttakarans."
 
-#: plugin.py:2898
+#: plugin.py:3113
 #, python-format
 msgid "Settings saved from the phone (%(time)s)."
 msgstr "Stillingar vistaðar úr símanum (%(time)s)."
 
-#: plugin.py:3789
+#: plugin.py:4006
 msgid "Not linked: contributing stays off."
 msgstr "Ekki tengt: innsending helst slökkt."
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Link again"
 msgstr "Tengja aftur"
 
-#: plugin.py:3881
+#: plugin.py:4098
 msgid "Remove the link of this receiver"
 msgstr "Fjarlægja tengingu þessa móttakara"
 
-#: layout.py:481 plugin.py:3903
+#: layout.py:485 plugin.py:4122
 msgid "Restore"
 msgstr "Endurheimta"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Yes"
 msgstr "Já"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "No"
 msgstr "Nei"
 
-#: plugin.py:3918
+#: plugin.py:4137
 msgid "Back"
 msgstr "Til baka"
 
-#: plugin.py:3920 plugin.py:3923
+#: plugin.py:4139 plugin.py:4142
 msgid "Save the changes?"
 msgstr "Vista breytingarnar?"
 
-#: plugin.py:3995
+#: plugin.py:4214
 msgid "Settings saved from the phone (taken over)."
 msgstr "Stillingar vistaðar úr símanum (teknar yfir)."
 
-#: plugin.py:4052
+#: plugin.py:4288
 msgid ""
 "Remove the project's satellites.xml, so the one that came with the "
 "box is used again?"
@@ -317,17 +317,17 @@ msgstr ""
 "Fjarlægja satellites.xml verkefnisins svo að skrá móttakarans sé "
 "notuð aftur?"
 
-#: plugin.py:4069
+#: plugin.py:4305
 #, python-format
 msgid "Put the previous %(file)s back?"
 msgstr "Setja fyrri %(file)s aftur inn?"
 
-#: plugin.py:4092
+#: plugin.py:4328
 #, python-format
 msgid "enigma2 reads %(files)s when the GUI starts. Restart the GUI now?"
 msgstr "enigma2 les %(files)s þegar viðmótið ræsist. Endurræsa viðmótið núna?"
 
-#: plugin.py:4122 plugin.py:4281 plugin.py:4526
+#: plugin.py:4358 plugin.py:4517 plugin.py:4762
 msgid ""
 "The settings page needs OpenWebif, which is not installed or not "
 "running on this receiver."
@@ -335,7 +335,7 @@ msgstr ""
 "Stillingasíðan þarf OpenWebif, sem er ekki uppsett eða keyrir ekki á "
 "þessum móttakara."
 
-#: plugin.py:4566
+#: plugin.py:4802
 #, python-format
 msgid ""
 "The new %(file)s is very different from the one you use now "
@@ -347,16 +347,16 @@ msgstr ""
 "%(total)d netum vantar). Þetta gæti verið villa í lista verkefnisins. "
 "Setja upp samt? Þú getur alltaf farið til baka með '%(restore)s'."
 
-#: plugin.py:4599
+#: plugin.py:4835
 #, python-format
 msgid "Channels: %(services)d"
 msgstr "Rásir: %(services)d"
 
-#: plugin.py:4601
+#: plugin.py:4837
 msgid "Also cable or terrestrial data: it shows roughly where you live."
 msgstr "Einnig kapal- eða loftnetsgögn: þau sýna nokkurn veginn hvar þú býrð."
 
-#: plugin.py:4604
+#: plugin.py:4840
 #, python-format
 msgid ""
 "Upload the last scan (%(when)s: %(count)d transponders on "
@@ -369,62 +369,62 @@ msgstr ""
 "\n"
 "Hún verður opinber í pull request til %(repo)s."
 
-#: plugin.py:4786
+#: plugin.py:5022
 msgid "no"
 msgstr "nei"
 
-#: changes.py:116 plugin.py:4786 selftest.py:173
+#: changes.py:116 plugin.py:5022 selftest.py:173
 msgid "unknown"
 msgstr "óþekkt"
 
-#: plugin.py:5102
+#: plugin.py:5338
 msgid "No satellites configured for the tuners."
 msgstr "Engir gervihnettir stilltir fyrir móttökurásirnar."
 
-#: plugin.py:5105
+#: plugin.py:5341
 msgid "Tune test: which position?"
 msgstr "Stillipróf: hvaða staða?"
 
-#: plugin.py:5112
+#: plugin.py:5348
 #, python-format
 msgid "Tuning %(position)s ..."
 msgstr "Stilli á %(position)s ..."
 
-#: plugin.py:5142
+#: plugin.py:5378
 #, python-format
 msgid "Everything OK (%(count)d checks)"
 msgstr "Allt í lagi (%(count)d prófanir)"
 
-#: plugin.py:5158
+#: plugin.py:5394
 #, python-format
 msgid "Box: %(model)s"
 msgstr "Móttakari: %(model)s"
 
-#: plugin.py:5160
+#: plugin.py:5396
 #, python-format
 msgid "Image: %(image)s"
 msgstr "Mynd: %(image)s"
 
-#: plugin.py:5162
+#: plugin.py:5398
 #, python-format
 msgid "Tuners: %(tuners)s"
 msgstr "Móttökurásir: %(tuners)s"
 
-#: plugin.py:2656
+#: plugin.py:2871
 msgid "Apply these changes made on the web page of Channel Lists Update?"
 msgstr "Nota þessar breytingar af vefsíðu Channel Lists Update?"
 
-#: plugin.py:2905
+#: plugin.py:3120
 #, python-format
 msgid "Waiting for the phone ... (%(time)s left)"
 msgstr "Bíð eftir símanum ... (%(time)s eftir)"
 
-#: plugin.py:3947 plugin.py:3952 webconfig.py:1538 webconfig.py:1572 webconfig.py:1604 webconfig.py:1613 webconfig.py:1635 webconfig.py:1641
+#: plugin.py:4166 plugin.py:4171 webconfig.py:1557 webconfig.py:1591 webconfig.py:1623 webconfig.py:1632 webconfig.py:1654 webconfig.py:1660
 #, python-format
 msgid "Not saved: %(reason)s"
 msgstr "Ekki vistað: %(reason)s"
 
-#: plugin.py:3955
+#: plugin.py:4174
 msgid ""
 "The settings were changed on the phone page meanwhile. Save the "
 "values of this screen anyway?"
@@ -432,7 +432,7 @@ msgstr ""
 "Stillingunum var breytt á símasíðunni á meðan. Vista samt gildin á "
 "þessum skjá?"
 
-#: plugin.py:3998
+#: plugin.py:4217
 msgid ""
 "The settings were changed on the phone page meanwhile. GREEN asks "
 "before it overwrites them."
@@ -440,7 +440,7 @@ msgstr ""
 "Stillingunum var breytt á símasíðunni í millitíðinni. GRÆNT spyr áður "
 "en þeim er skrifað yfir."
 
-#: plugin.py:4070
+#: plugin.py:4306
 #, python-format
 msgid ""
 "Remove the project's %(file)s, so the one that came with the box is "
@@ -449,7 +449,7 @@ msgstr ""
 "Fjarlægja %(file)s verkefnisins svo að skrá móttakarans sé notuð "
 "aftur?"
 
-#: plugin.py:4181
+#: plugin.py:4417
 msgid ""
 "This image can not scan; uploading the box's lamedb5 and updating "
 "satellites.xml still work."
@@ -457,51 +457,51 @@ msgstr ""
 "Þessi mynd getur ekki leitað; upphleðsla lamedb5 og uppfærsla "
 "satellites.xml virka samt."
 
-#: plugin.py:4185
+#: plugin.py:4421
 msgid "No scheduled scan"
 msgstr "Engin áætluð leit"
 
-#: plugin.py:4492
+#: plugin.py:4728
 #, python-format
 msgid "Waiting for GitHub ... (%(time)s left)"
 msgstr "Bíð eftir GitHub ... (%(time)s eftir)"
 
-#: plugin.py:4494 webconfig.py:1283
+#: plugin.py:4730 webconfig.py:1302
 msgid "Asking GitHub for a code ..."
 msgstr "Bið GitHub um kóða ..."
 
-#: plugin.py:4751 selftest.py:499
+#: plugin.py:4987 selftest.py:512
 msgid "no tuners found"
 msgstr "engir móttakarar fundust"
 
-#: plugin.py:4960
+#: plugin.py:5196
 #, python-format
 msgid "no transponders in satellites.xml for %(position)s"
 msgstr "engir sendar í satellites.xml fyrir %(position)s"
 
-#: plugin.py:5190
+#: plugin.py:5426
 msgid "The self-test after the update found a problem."
 msgstr "Sjálfsprófið eftir uppfærsluna fann vandamál."
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "pull request from my fork"
 msgstr "pull request úr gafflinum mínum"
 
-#: plugin.py:3036
+#: plugin.py:3251
 msgid "direct (repository maintainer only)"
 msgstr "direct (aðeins umsjónarmaður safnsins)"
 
-#: plugin.py:4185
+#: plugin.py:4421
 #, python-format
 msgid "Next scheduled scan: %(when)s"
 msgstr "Næsta áætlaða leit: %(when)s"
 
-#: plugin.py:4480
+#: plugin.py:4716
 #, python-format
 msgid "Sign in with GitHub: %(reason)s"
 msgstr "Innskráning með GitHub: %(reason)s"
 
-#: plugin.py:5054
+#: plugin.py:5290
 #, python-format
 msgid ""
 "The tune test (YELLOW) tunes up to %(count)d transponders of a "
@@ -510,38 +510,38 @@ msgstr ""
 "Stilliprófið (GULUR) stillir allt að %(count)d sendum einnar "
 "staðsetningar, aðeins á lausum móttökurás."
 
-#: plugin.py:127 plugin.py:4511
+#: plugin.py:127 plugin.py:4747
 #, python-format
 msgid "Error: %(reason)s"
 msgstr "Villa: %(reason)s"
 
-#: plugin.py:4499
+#: plugin.py:4735
 #, python-format
 msgid "Signed in: %(user)s"
 msgstr "Innskráð(ur): %(user)s"
 
-#: plugin.py:4507 webconfig.py:1570
+#: plugin.py:4743 webconfig.py:1589
 msgid "Sign-in cancelled."
 msgstr "Innskráningu hætt."
 
-#: plugin.py:4759
+#: plugin.py:4995
 msgid "positioner"
 msgstr "mótor"
 
-#: plugin.py:4778
+#: plugin.py:5014
 #, python-format
 msgid "a tuner could not be read: %(error)s"
 msgstr "ekki tókst að lesa móttakara: %(error)s"
 
-#: layout.py:368 plugin.py:5118
+#: layout.py:370 plugin.py:5354
 msgid "OK: "
 msgstr "OK: "
 
-#: plugin.py:5118
+#: plugin.py:5354
 msgid "FAILED: "
 msgstr "MISTÓKST: "
 
-#: plugin.py:5094
+#: plugin.py:5330
 #, python-format
 msgid "Self-test failed: %(reason)s"
 msgstr "Sjálfsprófun mistókst: %(reason)s"
@@ -665,11 +665,11 @@ msgid ""
 "GitHub."
 msgstr "Þessir textar eru vélþýðing; endurbætur eru vel þegnar á GitHub."
 
-#: layout.py:287
+#: layout.py:289
 msgid "Access token set"
 msgstr "Aðgangslykill stilltur"
 
-#: layout.py:289
+#: layout.py:291
 msgid ""
 "Not linked to GitHub yet: sign in with GitHub, or paste an access "
 "token."
@@ -677,11 +677,11 @@ msgstr ""
 "Ekki enn tengt við GitHub: skráðu þig inn með GitHub eða límdu inn "
 "aðgangslykil."
 
-#: layout.py:290
+#: layout.py:292
 msgid "Sign in with GitHub via code/QR"
 msgstr "Innskráning með GitHub með kóða/QR"
 
-#: layout.py:291
+#: layout.py:293
 msgid ""
 "Only for public repositories: GitHub gives the sign-in write access "
 "to your public repositories."
@@ -689,11 +689,11 @@ msgstr ""
 "Aðeins fyrir opinberar geymslur: GitHub gefur innskráningunni "
 "skrifaðgang að opinberum geymslum þínum."
 
-#: layout.py:292
+#: layout.py:294
 msgid "Or paste an access token"
 msgstr "Eða límdu inn aðgangslykil"
 
-#: layout.py:293
+#: layout.py:295
 msgid ""
 "Classic token: scope public_repo (repo for a private repository), "
 "plus workflow to update your fork automatically. Or a fine-grained "
@@ -704,11 +704,11 @@ msgstr ""
 "lykill eingöngu fyrir fork-ið þitt: Contents og Pull requests lesa og "
 "skrifa."
 
-#: layout.py:296
+#: layout.py:298
 msgid "Contributions go as a pull request from your fork."
 msgstr "Framlög fara sem pull request úr forkinu þínu."
 
-#: layout.py:297
+#: layout.py:299
 msgid ""
 "Filled in automatically after linking; only needed when your fork is "
 "under another account."
@@ -716,7 +716,7 @@ msgstr ""
 "Fyllt út sjálfkrafa eftir tengingu; aðeins þörf ef forkið þitt er "
 "undir öðrum aðgangi."
 
-#: layout.py:298
+#: layout.py:300
 msgid ""
 "The branch of the community repository that receives your pull "
 "requests; leave it as it is."
@@ -724,27 +724,27 @@ msgstr ""
 "Grein samfélagsgeymslunnar sem tekur við pull requests þínum; láttu "
 "hana vera."
 
-#: layout.py:299
+#: layout.py:301
 msgid ""
 "The branch that is written to directly; only for repository "
 "maintainers."
 msgstr "Greinin sem skrifað er beint í; aðeins fyrir umsjónarmenn geymslunnar."
 
-#: layout.py:300
+#: layout.py:302
 #, python-format
 msgid "Linked as %(login)s via sign-in"
 msgstr "Tengt sem %(login)s með innskráningu"
 
-#: layout.py:301
+#: layout.py:303
 #, python-format
 msgid "Linked as %(login)s via access token"
 msgstr "Tengt sem %(login)s með aðgangslykli"
 
-#: layout.py:302
+#: layout.py:304
 msgid "Linked via sign-in"
 msgstr "Tengt með innskráningu"
 
-#: layout.py:545
+#: layout.py:551
 #, python-format
 msgid ""
 "%(when)s\n"
@@ -762,7 +762,7 @@ msgstr ""
 "diskanna, mótteknir sendar og merki þeirra.\n"
 "Aldrei: hvað þú horfir á, upptökur, eftirlæti, IP-talan þín."
 
-#: layout.py:549
+#: layout.py:555
 msgid ""
 "Also public: the number of your GitHub account and the name of the "
 "tuner."
@@ -770,11 +770,11 @@ msgstr ""
 "Einnig opinbert: númer GitHub-aðgangsins þíns og heiti "
 "móttökurásarinnar."
 
-#: layout.py:551
+#: layout.py:557
 msgid "Also public: what the providers broadcast about these transponders."
 msgstr "Einnig opinbert: það sem þjónustuveitendur senda út um þessa senda."
 
-#: layout.py:554
+#: layout.py:560
 msgid ""
 "It also tries frequencies that providers announce and that are not in "
 "the list yet."
@@ -782,7 +782,7 @@ msgstr ""
 "Prófar líka tíðnir sem þjónustuveitendur tilkynna og eru ekki enn á "
 "listanum."
 
-#: layout.py:556
+#: layout.py:562
 msgid ""
 "also tries frequencies that providers announce and that are not in "
 "the list yet"
@@ -790,19 +790,19 @@ msgstr ""
 "prófar líka tíðnir sem þjónustuveitendur tilkynna og eru ekki enn á "
 "listanum"
 
-#: layout.py:624
+#: layout.py:630
 msgid "For developers: only change this if you know what you are doing"
 msgstr "Fyrir forritara: breyttu aðeins ef þú veist hvað þú ert að gera"
 
-#: layout.py:648
+#: layout.py:654
 msgid "Send the channels too"
 msgstr "Senda rásirnar líka"
 
-#: layout.py:652
+#: layout.py:658
 msgid "Update my fork automatically"
 msgstr "Uppfæra fork-ið mitt sjálfkrafa"
 
-#: layout.py:654
+#: layout.py:660
 msgid ""
 "On: the plugin keeps your fork up to date itself (with the permission "
 "\"workflow\" that linking asks for). Off: when your fork is behind, the "
@@ -812,7 +812,7 @@ msgstr ""
 "\"workflow\" sem tengingin biður um). Slökkt: ef fork-ið er á eftir "
 "biður viðbótin þig einu sinni að ýta á Sync fork á github.com."
 
-#: layout.py:656
+#: layout.py:662
 msgid ""
 "Update my fork automatically is on. For it GitHub must give this "
 "receiver the permission \"workflow\": link again now?"
@@ -820,7 +820,7 @@ msgstr ""
 "\"Uppfæra forkinn minn sjálfkrafa\" er á. Til þess verður GitHub að "
 "gefa þessum móttakara heimildina \"workflow\": tengja aftur núna?"
 
-#: layout.py:658
+#: layout.py:664
 msgid ""
 "sign in with GitHub again (or give your token the permission "
 "\"workflow\"), so that the plugin may update your fork"
@@ -828,7 +828,7 @@ msgstr ""
 "skráðu þig aftur inn með GitHub (eða gefðu aðgangslyklinum heimildina "
 "\"workflow\") svo viðbótin megi uppfæra fork-ið þitt"
 
-#: layout.py:661
+#: layout.py:667
 msgid ""
 "Not sent: your fork is behind. The project changed something in its "
 "automatic checks. Your copy (fork) on GitHub must therefore be "
@@ -838,19 +838,19 @@ msgstr ""
 "sjálfvirkum prófunum sínum. Því þarf að uppfæra afritið þitt (fork) á "
 "GitHub einu sinni. Móttakarinn má ekki gera það sjálfur núna."
 
-#: layout.py:663
+#: layout.py:669
 msgid "Do it myself"
 msgstr "Gera það sjálf(ur)"
 
-#: layout.py:664
+#: layout.py:670
 msgid "Automatically from now on"
 msgstr "Sjálfvirkt héðan í frá"
 
-#: layout.py:665
+#: layout.py:671
 msgid "Later"
 msgstr "Seinna"
 
-#: layout.py:666
+#: layout.py:672
 #, python-format
 msgid ""
 "Open your fork on GitHub (scan the code):\n"
@@ -863,11 +863,11 @@ msgstr ""
 "Ýttu þar á \"Sync fork\".\n"
 "Ýttu svo á OK: Reyna aftur."
 
-#: layout.py:667
+#: layout.py:673
 msgid "Try again"
 msgstr "Reyna aftur"
 
-#: layout.py:668
+#: layout.py:674
 msgid ""
 "Your access token may not update your fork: it lacks the permission "
 "\"workflow\" (classic token: tick workflow; fine-grained token: "
@@ -879,19 +879,19 @@ msgstr ""
 "fine-grained lykill: Workflows, lesa og skrifa). Búðu til lykil með "
 "henni á github.com og sendu hann í gegnum símann."
 
-#: layout.py:670
+#: layout.py:676
 msgid "your fork on GitHub is behind; press \"Sync fork\" there"
 msgstr "fork-ið þitt á GitHub er á eftir; ýttu þar á \"Sync fork\""
 
-#: layout.py:671
+#: layout.py:677
 msgid "Open your fork on GitHub"
 msgstr "Opna fork-ið þitt á GitHub"
 
-#: layout.py:672
+#: layout.py:678
 msgid "New access token (with the permission \"workflow\")"
 msgstr "Nýr aðgangslykill (með heimildinni \"workflow\")"
 
-#: layout.py:673
+#: layout.py:679
 msgid ""
 "Press \"Sync fork\" there. The receiver sends the scan again at the "
 "next scheduled scan, or at once with Send now on the TV. To have this "
@@ -903,11 +903,11 @@ msgstr ""
 "þetta gerist sjálfkrafa: kveiktu á \"Uppfæra fork-ið mitt sjálfkrafa\" "
 "undir Ítarlegt og tengdu aftur."
 
-#: layout.py:696
+#: layout.py:702
 msgid "Cable and terrestrial (opt-in)"
 msgstr "Kapall og loftnet (val)"
 
-#: layout.py:700
+#: layout.py:706
 msgid ""
 "Off by default. Provider and region show roughly where you live and "
 "become public; no town is sent."
@@ -915,13 +915,13 @@ msgstr ""
 "Slökkt sjálfgefið. Þjónustuaðili og svæði sýna nokkurn veginn hvar þú "
 "býrð og verða opinber; enginn bær er sendur."
 
-#: layout.py:701
+#: layout.py:707
 msgid ""
 "empty = the most common provider of the channels; region level at "
 "most, no town"
 msgstr "autt = algengasti þjónustuaðili rásanna; mest svæði, enginn bær"
 
-#: layout.py:702
+#: layout.py:708
 msgid ""
 "Also send the channels (names and IDs) of the uploaded transponders; "
 "nothing of the box itself."
@@ -929,7 +929,7 @@ msgstr ""
 "Senda líka rásirnar (nöfn og auðkenni) sendanna sem hlaðið er upp; "
 "ekkert um tækið sjálft."
 
-#: layout.py:704
+#: layout.py:710
 msgid ""
 "Nothing of cable or terrestrial is sent with this scan type: the full "
 "scan only scans satellites."
@@ -937,37 +937,37 @@ msgstr ""
 "Með þessari leitargerð er ekkert sent um kapal eða loftnet: full leit "
 "leitar aðeins að gervihnöttum."
 
-#: layout.py:706
+#: layout.py:712
 msgid "I understand this and want to share it"
 msgstr "Ég skil þetta og vil deila"
 
-#: layout.py:728
+#: layout.py:734
 msgid "Country"
 msgstr "Land"
 
-#: layout.py:731
+#: layout.py:737
 #, python-format
 msgid "Dish %(positions)s"
 msgstr "Diskur %(positions)s"
 
-#: layout.py:732
+#: layout.py:738
 #, python-format
 msgid "Motor dish %(positions)s"
 msgstr "Mótordiskur %(positions)s"
 
-#: layout.py:733
+#: layout.py:739
 msgid "Choose"
 msgstr "Veldu"
 
-#: layout.py:734
+#: layout.py:740
 msgid "more than 120 cm"
 msgstr "meira en 120 cm"
 
-#: layout.py:735
+#: layout.py:741
 msgid "Don't know"
 msgstr "Veit ekki"
 
-#: layout.py:736
+#: layout.py:742
 msgid ""
 "Required: the size of this dish (\"Don't know\" is fine). It goes with "
 "your scans, so that the signal values of receivers can be compared."
@@ -975,35 +975,35 @@ msgstr ""
 "Skylda: stærð þessa disks (\"Veit ekki\" er líka í lagi). Hún fer með "
 "leitunum svo hægt sé að bera saman merkjagildi móttakara."
 
-#: layout.py:738
+#: layout.py:744
 msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
 msgstr "Veldu stærð hvers disks: leitir eru aðeins sendar þegar hún er valin."
 
-#: layout.py:755
+#: layout.py:761
 msgid "Dishes"
 msgstr "Diskar"
 
-#: layout.py:756
+#: layout.py:762
 #, python-format
 msgid "Dish %(number)d"
 msgstr "Diskur %(number)d"
 
-#: layout.py:757
+#: layout.py:763
 #, python-format
 msgid "%(count)d dishes"
 msgstr "%(count)d diskar"
 
-#: layout.py:758
+#: layout.py:764
 msgid "Which dish each satellite is on"
 msgstr "Á hvaða diski hver gervihnöttur er"
 
-#: layout.py:759
+#: layout.py:765
 msgid "The size of every dish. Required; \"Don't know\" is fine."
 msgstr "Stærð hvers disks. Skylda; \"Veit ekki\" er líka í lagi."
 
-#: layout.py:760
+#: layout.py:766
 msgid ""
 "Satellites with the same number are on the same dish. Change it when "
 "the receiver guessed wrong."
@@ -1011,11 +1011,11 @@ msgstr ""
 "Gervihnettir með sama númer eru á sama diski. Breyttu ef móttakarinn "
 "giskaði rangt."
 
-#: layout.py:785
+#: layout.py:791
 msgid "(choose a country)"
 msgstr "(veldu land)"
 
-#: layout.py:786
+#: layout.py:792
 msgid ""
 "Choose the country of the receiver: scans are only uploaded once it "
 "is chosen."
@@ -1023,47 +1023,47 @@ msgstr ""
 "Veldu land móttakarans: skannanir eru ekki sendar fyrr en það hefur "
 "verið valið."
 
-#: layout.py:795
+#: layout.py:801
 msgid "Restore the previous satellites.xml"
 msgstr "Endurheimta fyrri satellites.xml"
 
-#: layout.py:796
+#: layout.py:802
 msgid "Use the list that came with the box again"
 msgstr "Nota aftur lista móttakarans"
 
-#: layout.py:797
+#: layout.py:803
 #, python-format
 msgid "Also update %(file)s"
 msgstr "Uppfæra líka %(file)s"
 
-#: layout.py:798
+#: layout.py:804
 #, python-format
 msgid "Restore the previous %(file)s"
 msgstr "Endurheimta fyrri %(file)s"
 
-#: layout.py:799
+#: layout.py:805
 #, python-format
 msgid "Use the %(file)s that came with the box again"
 msgstr "Nota aftur %(file)s móttakarans"
 
-#: layout.py:801
+#: layout.py:807
 #, python-format
 msgid "Put your own %(file)s back"
 msgstr "Setja þína eigin %(file)s aftur"
 
-#: layout.py:802
+#: layout.py:808
 #, python-format
 msgid "Put your own %(file)s back (the one of before the first update)?"
 msgstr "Setja þína eigin %(file)s aftur (þá frá því fyrir fyrstu uppfærslu)?"
 
-#: layout.py:803
+#: layout.py:809
 #, python-format
 msgid "Your own %(file)s is back; it is used after a GUI restart"
 msgstr ""
 "Þín eigin %(file)s er komin aftur; hún er notuð eftir endurræsingu "
 "viðmótsins"
 
-#: layout.py:804
+#: layout.py:810
 msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
@@ -1071,7 +1071,7 @@ msgstr ""
 "Tengt með innskráningu á GitHub. Ýttu á OK til að tengja aftur eða "
 "fjarlægja tengingu þessa móttakara."
 
-#: layout.py:805
+#: layout.py:811
 msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
@@ -1079,13 +1079,13 @@ msgstr ""
 "Tengt með aðgangstákni. Ýttu á OK til að tengja aftur eða fjarlægja "
 "tengingu þessa móttakara."
 
-#: layout.py:806
+#: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
 msgstr ""
 "Ekki tengt enn: ýttu á OK til að tengja þennan móttakara við "
 "GitHub-aðganginn þinn."
 
-#: layout.py:807
+#: layout.py:813
 msgid ""
 "Switch on: you first see exactly what happens and what becomes "
 "public, then you link your GitHub account (once)."
@@ -1093,11 +1093,11 @@ msgstr ""
 "Kveikja: þú sérð fyrst nákvæmlega hvað gerist og hvað verður "
 "opinbert, síðan tengirðu GitHub-aðganginn (einu sinni)."
 
-#: layout.py:809
+#: layout.py:815
 msgid "Switching off stops scanning and sending; your link stays saved."
 msgstr "Að slökkva stöðvar leit og sendingu; tengingin er vistuð."
 
-#: layout.py:810
+#: layout.py:816
 msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
@@ -1105,19 +1105,50 @@ msgstr ""
 "Táknið er aldrei sýnt, aðeins punktar. Sláðu það inn með "
 "talnahnöppunum eða USB-lyklaborði; auðveldara: Tákn í gegnum síma."
 
-#: layout.py:812
+#: layout.py:818
 msgid "The day of the week on which this happens."
 msgstr "Vikudagurinn þegar þetta gerist."
 
-#: layout.py:813
+#: layout.py:819
 msgid "It starts around this time, only while the receiver is in standby."
 msgstr "Byrjar um þetta leyti, aðeins meðan móttakarinn er í biðstöðu."
 
-#: layout.py:815
+#: layout.py:821
 msgid "Report problems"
 msgstr "Tilkynna vandamál"
 
-#: layout.py:1250
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Bæta nýjum rásum við sjálfkrafa"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Eftir uppfærslu leitar móttakarinn í biðstöðu á nýjum og breyttum "
+"sendum gervihnattanna þinna og bætir við rásunum sem finnast. "
+"Stöðvarnar þínar og eftirlæti haldast óbreytt."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Fjarlægja rásir sem var bætt við sjálfkrafa"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Fjarlægja rásir sem var bætt við sjálfkrafa? Þær sem eru í eftirlæti "
+"eða tímastillingum haldast."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Rásir fjarlægðar: %(count)d"
+
+#: layout.py:1264
 msgid ""
 "incomplete: not every position was scanned; the last complete scan is "
 "kept"
@@ -1125,7 +1156,7 @@ msgstr ""
 "ófullgert: ekki var leitað á öllum stöðum; síðasta heila leitin er "
 "geymd"
 
-#: layout.py:1349
+#: layout.py:1363
 #, python-format
 msgid ""
 "%(count)d transponders lock with little margin above the signal they "
@@ -1136,122 +1167,122 @@ msgstr ""
 "þurfa. Nákvæmari stilling disksins (eða stærri diskur) hjálpar þeim "
 "fyrst:"
 
-#: changes.py:179 changes.py:227 changes.py:262 layout.py:1351
+#: changes.py:179 changes.py:227 changes.py:287 changes.py:301 layout.py:1365
 #, python-format
 msgid "and %(count)d more"
 msgstr "og %(count)d í viðbót"
 
-#: layout.py:1509
+#: layout.py:1523
 #, python-format
 msgid "Default of this box: %(choice)s"
 msgstr "Sjálfgefið fyrir þennan móttakara: %(choice)s"
 
-#: layout.py:1510
+#: layout.py:1524
 msgid "All satellites"
 msgstr "Öll gervitungl"
 
-#: layout.py:1511
+#: layout.py:1525
 msgid "My positions"
 msgstr "Mínar staðsetningar"
 
-#: layout.py:1512
+#: layout.py:1526
 #, python-format
 msgid "Visible arc %(range)s"
 msgstr "Sýnilegur bogi %(range)s"
 
-#: layout.py:1513
+#: layout.py:1527
 #, python-format
 msgid "Countries in %(file)s"
 msgstr "Lönd í %(file)s"
 
-#: layout.py:1514
+#: layout.py:1528
 #, python-format
 msgid "Proposal: %(countries)s"
 msgstr "Tillaga: %(countries)s"
 
-#: layout.py:1515
+#: layout.py:1529
 msgid "All countries"
 msgstr "Öll lönd"
 
-#: layout.py:1516
+#: layout.py:1530
 msgid "Chosen countries"
 msgstr "Valin lönd"
 
-#: layout.py:1517
+#: layout.py:1531
 msgid "Border area"
 msgstr "Landamærasvæði"
 
-#: layout.py:1518
+#: layout.py:1532
 #, python-format
 msgid "Near a border? Choose \"Chosen countries\" and tick %(countries)s too."
 msgstr ""
 "Nálægt landamærum? Veldu \"Valin lönd\" og hakaðu líka við "
 "%(countries)s."
 
-#: layout.py:1519
+#: layout.py:1533
 msgid "no country found"
 msgstr "ekkert land fannst"
 
-#: layout.py:1520
+#: layout.py:1534
 msgid "Search lists for cable"
 msgstr "Leitarlistar fyrir kapal"
 
-#: layout.py:1521
+#: layout.py:1535
 msgid "Short (CableBruteforce Kurz)"
 msgstr "Stutt (CableBruteforce Kurz)"
 
-#: layout.py:1522
+#: layout.py:1536
 msgid "Extended (all search lists)"
 msgstr "Ítarlegt (allir leitarlistar)"
 
-#: layout.py:1523
+#: layout.py:1537
 msgid "All lists for now"
 msgstr "Allir listar í bili"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every %(day)s around %(time)s, in standby:"
 msgstr "Alla %(day)s um kl. %(time)s, í biðstöðu:"
 
-#: layout.py:557
+#: layout.py:563
 #, python-format
 msgid "Every day around %(time)s, in standby:"
 msgstr "Alla daga um kl. %(time)s, í biðstöðu:"
 
-#: layout.py:558
+#: layout.py:564
 msgid "Only when you start it:"
 msgstr "Aðeins þegar þú ræsir það sjálf/ur:"
 
-#: layout.py:559
+#: layout.py:565
 #, python-format
 msgid "the receiver checks the known transponders (about %(minutes)d min)"
 msgstr "athugar móttakarinn þekkta senda (um %(minutes)d mín)"
 
-#: layout.py:560
+#: layout.py:566
 msgid "the receiver scans the satellites completely (up to 45 min)"
 msgstr "leitar móttakarinn alveg í gervihnöttunum (allt að 45 mín)"
 
-#: layout.py:561
+#: layout.py:567
 msgid "the receiver takes its channel list (no scan)"
 msgstr "tekur móttakarinn stöðvalistann sinn (engin leit)"
 
-#: layout.py:697
+#: layout.py:703
 msgid "Share cable transponders and channels"
 msgstr "Deila kapalsendum og rásum"
 
-#: layout.py:698
+#: layout.py:704
 msgid "Share terrestrial transponders and channels"
 msgstr "Deila loftnetssendum og rásum"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Cable provider"
 msgstr "Kapalþjónusta"
 
-#: layout.py:699
+#: layout.py:705
 msgid "Terrestrial region or provider"
 msgstr "Loftnetssvæði eða þjónusta"
 
-#: layout.py:817
+#: layout.py:830
 msgid ""
 "After every update the plugin runs its self-test. If it finds a "
 "failure, the box shows the report once with a QR code, so you can "
@@ -1261,7 +1292,7 @@ msgstr ""
 "villu sýnir móttakarinn skýrsluna einu sinni með QR-kóða, svo að þú "
 "getir opnað issue á GitHub. Ekkert er sent sjálfkrafa."
 
-#: layout.py:818
+#: layout.py:832
 msgid ""
 "Keeps the satellite list (and the cable or terrestrial list if you "
 "have such a tuner) up to date. No account needed."
@@ -1269,7 +1300,7 @@ msgstr ""
 "Heldur gervihnattalistanum (og kapal- eða loftnetslistanum ef þú ert "
 "með slíkan móttökurás) uppfærðum. Enginn aðgangur nauðsynlegur."
 
-#: layout.py:819
+#: layout.py:833
 msgid ""
 "Help make the list better for everyone: your receiver sends the "
 "transponders it receives to the project. Free GitHub account needed."
@@ -1278,15 +1309,15 @@ msgstr ""
 "verkefninu sendana sem hann tekur á móti. Ókeypis GitHub-aðgangur "
 "nauðsynlegur."
 
-#: layout.py:820
+#: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr "Athugaðu hvort allt virkar eða búðu til skýrslu fyrir tilkynningu."
 
-#: layout.py:821
+#: layout.py:835
 msgid "Settings you hardly ever need."
 msgstr "Stillingar sem þú þarft nánast aldrei."
 
-#: layout.py:823
+#: layout.py:837
 msgid ""
 "In standby the receiver checks for a new list. Then only the box's "
 "software restarts; the TV stays off. Choose Not automatically to do "
@@ -1296,7 +1327,7 @@ msgstr ""
 "aðeins hugbúnaður tækisins; sjónvarpið helst slökkt. Veldu Ekki "
 "sjálfvirkt til að gera allt sjálf/ur."
 
-#: layout.py:824
+#: layout.py:838
 msgid ""
 "When the receiver was busy or switched off at the planned time, the "
 "update or scan is caught up later. Choose how long after the time "
@@ -1306,13 +1337,13 @@ msgstr ""
 "uppfærslan eða leitin unnin upp síðar. Veldu hversu löngu eftir "
 "tímann það má enn gerast."
 
-#: layout.py:825
+#: layout.py:839
 msgid ""
 "Go back to the project's previous list, or to the list that came with "
 "your box."
 msgstr "Fara aftur í fyrri lista verkefnisins eða í listann sem fylgdi tækinu."
 
-#: layout.py:830
+#: layout.py:844
 msgid ""
 "The receiver scans by itself around the chosen time, only in standby. "
 "Not automatically: only when you press Scan now."
@@ -1320,7 +1351,7 @@ msgstr ""
 "Móttakarinn leitar sjálfur um valinn tíma, aðeins í biðstöðu. Ekki "
 "sjálfvirkt: aðeins þegar þú ýtir á Leita núna."
 
-#: layout.py:831
+#: layout.py:845
 msgid ""
 "After an update in standby the TV shows once, for ten seconds after "
 "you switch the receiver on, what changed for your satellites and "
@@ -1331,15 +1362,15 @@ msgstr ""
 "gervihnetti þín og svæði. Ef ekkert breyttist hjá þér birtist engin "
 "tilkynning."
 
-#: layout.py:832 webconfig.py:1220
+#: layout.py:846 webconfig.py:1239
 msgid "Where the file comes from in the repository; leave it as it is."
 msgstr "Hvaðan skráin kemur í safninu; láttu það vera."
 
-#: layout.py:833
+#: layout.py:847
 msgid "Shows a QR code; fill in the settings on your phone."
 msgstr "Sýnir QR-kóða; fylltu út stillingarnar í símanum."
 
-#: layout.py:834
+#: layout.py:848
 msgid ""
 "Public. 2 to 32 characters: lower-case letters, digits and -. No room "
 "or personal name."
@@ -1347,23 +1378,23 @@ msgstr ""
 "Opinbert. 2 til 32 stafir: lágstafir, tölustafir og -. Ekkert "
 "herbergis- eða mannsnafn."
 
-#: layout.py:835
+#: layout.py:849
 msgid "Public. Where the receiver is."
 msgstr "Opinbert. Hvar móttakarinn er."
 
-#: layout.py:836
+#: layout.py:850
 msgid "Off: the scan stays on the receiver until you press Send now."
 msgstr "Slökkt: leitin bíður á móttakaranum þar til þú ýtir á Senda núna."
 
-#: layout.py:837
+#: layout.py:851
 msgid "The community repository (owner/repo); leave it as it is."
 msgstr "Safn samfélagsins (eigandi/safn); láttu það vera."
 
-#: layout.py:843
+#: layout.py:857
 msgid "When the receiver scans and which satellites."
 msgstr "Hvenær móttakarinn leitar og hvaða gervihnetti."
 
-#: layout.py:844
+#: layout.py:858
 #, python-format
 msgid ""
 "Quick: about %(minutes)d minutes, your channel list does not change. "
@@ -1374,11 +1405,11 @@ msgstr ""
 "Ítarlega: allt að 45 mínútur, stöðvalistinn er endurheimtur á eftir. "
 "Engin leit: sendir stöðvalista tækisins."
 
-#: layout.py:845
+#: layout.py:859
 msgid "Which satellites are scanned."
 msgstr "Hvaða gervihnettir eru leitaðir."
 
-#: layout.py:846
+#: layout.py:860
 msgid ""
 "Also scans positions that only a positioner reaches; this moves the "
 "dish."
@@ -1386,15 +1417,15 @@ msgstr ""
 "Leitar líka á staðsetningum sem aðeins snúningsbúnaður nær; diskurinn "
 "snýst."
 
-#: layout.py:847 webconfig.py:1193
+#: layout.py:861 webconfig.py:1209
 msgid "none chosen = all"
 msgstr "ekkert valið = allir"
 
-#: layout.py:859 layout.py:860 layout.py:861
+#: layout.py:873 layout.py:874 layout.py:875
 msgid "Same time and checks as the satellite list."
 msgstr "Sami tími og sömu athuganir og gervihnattalistinn."
 
-#: layout.py:862
+#: layout.py:876
 msgid ""
 "Which satellites and countries the lists hold: smaller lists let an "
 "older receiver start faster."
@@ -1402,17 +1433,17 @@ msgstr ""
 "Hvaða gervitungl og lönd listarnir innihalda: minni listar láta eldri "
 "móttakara ræsa hraðar."
 
-#: layout.py:863
+#: layout.py:877
 msgid "Positions set in a tuner are always in the list."
 msgstr "Staðsetningar sem stilltar eru í móttakara eru alltaf á listanum."
 
-#: layout.py:864 layout.py:865 layout.py:866 layout.py:867
+#: layout.py:878 layout.py:879 layout.py:880 layout.py:881
 msgid "A region or provider set in a tuner is always in the list."
 msgstr ""
 "Svæði eða þjónustuaðili sem stilltur er í móttakara er alltaf á "
 "listanum."
 
-#: layout.py:868
+#: layout.py:882
 msgid ""
 "Short is enough for most receivers; extended adds every brute-force "
 "search list."
@@ -1420,7 +1451,7 @@ msgstr ""
 "Stutt dugar flestum móttökurum; ítarlegt bætir við öllum brute-force "
 "leitarlistum."
 
-#: layout.py:869
+#: layout.py:883
 msgid ""
 "Installs the full lists once, to set up a new tuner, region or "
 "provider; the next update takes your choice again."
@@ -1428,99 +1459,99 @@ msgstr ""
 "Setur upp heila listana einu sinni, til að stilla nýjan móttakara, "
 "svæði eða þjónustuaðila; næsta uppfærsla notar aftur þitt val."
 
-#: layout.py:1089
+#: layout.py:1103
 msgid "the satellites.xml that came with the box"
 msgstr "satellites.xml móttakarans"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "a recording started"
 msgstr "upptaka hófst"
 
-#: layout.py:1216
+#: layout.py:1230
 msgid "the receiver was switched on"
 msgstr "kveikt var á móttakaranum"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "the screen was closed"
 msgstr "skjánum var lokað"
 
-#: layout.py:1217
+#: layout.py:1231
 msgid "it did not end in time"
 msgstr "því lauk ekki í tæka tíð"
 
-#: layout.py:1379
+#: layout.py:1393
 msgid "Failed (details in the self-test)"
 msgstr "Mistókst (nánar í sjálfsprófinu)"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "WARN"
 msgstr "VIÐVÖRUN"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "FAIL"
 msgstr "VILLA"
 
-#: layout.py:1395
+#: layout.py:1409
 msgid "INFO"
 msgstr "UPPL."
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "box"
 msgstr "tæki"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "image"
 msgstr "kerfismynd"
 
-#: layout.py:1396
+#: layout.py:1410
 msgid "plugin"
 msgstr "viðbót"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "multiboot"
 msgstr "fjölræsing"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "tuners"
 msgstr "móttakarar"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "schedule"
 msgstr "tímaáætlun"
 
-#: layout.py:1397
+#: layout.py:1411
 msgid "repository"
 msgstr "gagnasafn"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "account"
 msgstr "aðgangur"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "space"
 msgstr "pláss"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "state"
 msgstr "staða"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "signal"
 msgstr "merki"
 
-#: layout.py:1398
+#: layout.py:1412
 msgid "feed"
 msgstr "straumur"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "clock"
 msgstr "klukka"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "security"
 msgstr "öryggi"
 
-#: layout.py:1399
+#: layout.py:1413
 msgid "cables/terrestrial"
 msgstr "kapall/jarðnet"
 
@@ -1528,7 +1559,7 @@ msgstr "kapall/jarðnet"
 msgid "Update lists"
 msgstr "Uppfæra lista"
 
-#: layout.py:66 layout.py:484 selftest.py:356 webconfig.py:602 webconfig.py:1150
+#: layout.py:66 layout.py:488 selftest.py:369 webconfig.py:611 webconfig.py:1166
 msgid "Contribute scans"
 msgstr "Senda inn leitir"
 
@@ -1544,7 +1575,7 @@ msgstr "Ítarlegt"
 msgid "When and what"
 msgstr "Hvenær og hvað"
 
-#: layout.py:70 webconfig.py:1193
+#: layout.py:70 webconfig.py:1209
 msgid "Satellites to scan"
 msgstr "Gervihnettir til að leita"
 
@@ -1556,7 +1587,7 @@ msgstr "Deila kapli og loftneti"
 msgid "Contribute scans - step 1 of 2"
 msgstr "Senda inn leitir – skref 1 af 2"
 
-#: layout.py:73 layout.py:517 webconfig.py:610
+#: layout.py:73 layout.py:521 webconfig.py:619
 msgid "Access token"
 msgstr "Aðgangslykill"
 
@@ -1572,140 +1603,140 @@ msgstr "Gervihnettir á disk"
 msgid "Which lists"
 msgstr "Hvaða listar"
 
-#: layout.py:385 layout.py:392 layout.py:421
+#: layout.py:387 layout.py:394 layout.py:423
 msgid "Off"
 msgstr "Slökkt"
 
-#: layout.py:394
+#: layout.py:396
 msgid "On · not linked"
 msgstr "Kveikt · ekki tengt"
 
-#: layout.py:395 layout.py:421
+#: layout.py:397 layout.py:423
 msgid "On"
 msgstr "Kveikt"
 
-#: layout.py:401
+#: layout.py:403
 msgid "not linked"
 msgstr "ekki tengt"
 
-#: layout.py:402
+#: layout.py:404
 msgid "linked"
 msgstr "tengt"
 
-#: layout.py:415 layout.py:1284 webconfig.py:1197
+#: layout.py:417 layout.py:1298 webconfig.py:1213
 msgid "no satellites configured for the tuners"
 msgstr "engir gervihnettir stilltir fyrir móttökurásirnar"
 
-#: layout.py:603 webconfig.py:626
+#: layout.py:609 webconfig.py:637
 msgid "full scan, channel list restored afterwards"
 msgstr "full leit, rásalisti settur aftur á eftir"
 
-#: layout.py:905
+#: layout.py:919
 msgid "Open"
 msgstr "Opna"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:914 layout.py:915 layout.py:916 layout.py:917 layout.py:918 layout.py:960 webconfig.py:1284 webconfig.py:1429
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:928 layout.py:929 layout.py:930 layout.py:931 layout.py:932 layout.py:974 webconfig.py:1303 webconfig.py:1448
 msgid "Cancel"
 msgstr "Hætta við"
 
-#: layout.py:906 layout.py:907 layout.py:908 layout.py:909 layout.py:910 layout.py:911 layout.py:912 layout.py:913 layout.py:915 layout.py:916 layout.py:917 layout.py:918 webconfig.py:1130 webconfig.py:1133
+#: layout.py:920 layout.py:921 layout.py:922 layout.py:923 layout.py:924 layout.py:925 layout.py:926 layout.py:927 layout.py:929 layout.py:930 layout.py:931 layout.py:932 webconfig.py:1146 webconfig.py:1149
 msgid "Save"
 msgstr "Vista"
 
-#: layout.py:906
+#: layout.py:920
 msgid "Update now"
 msgstr "Uppfæra núna"
 
-#: layout.py:907
+#: layout.py:921
 msgid "Send now"
 msgstr "Senda núna"
 
-#: layout.py:907 webconfig.py:1201
+#: layout.py:921 webconfig.py:1217
 msgid "Test connection"
 msgstr "Prófa tengingu"
 
-#: layout.py:908
+#: layout.py:922
 msgid "Scan now"
 msgstr "Leita núna"
 
-#: layout.py:914
+#: layout.py:928
 msgid "Agree, continue"
 msgstr "Samþykkja, áfram"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Self-test"
 msgstr "Sjálfspróf"
 
-#: layout.py:537 layout.py:919
+#: layout.py:543 layout.py:933
 msgid "Tune test"
 msgstr "Stillipróf"
 
-#: layout.py:537 layout.py:919 webconfig.py:1246
+#: layout.py:543 layout.py:933 webconfig.py:1265
 msgid "Report"
 msgstr "Skýrsla"
 
-#: layout.py:1086
+#: layout.py:1100
 msgid "community satellites.xml"
 msgstr "satellites.xml samfélagsins"
 
-#: layout.py:1088
+#: layout.py:1102
 msgid "own satellites.xml in /etc/enigma2"
 msgstr "eigin satellites.xml í /etc/enigma2"
 
-#: layout.py:1142
+#: layout.py:1156
 #, python-format
 msgid "%(file)s: own file in /etc/enigma2"
 msgstr "%(file)s: eigin skrá í /etc/enigma2"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last scan: never"
 msgstr "Síðasta leit: aldrei"
 
-#: layout.py:1148
+#: layout.py:1162
 msgid "Last upload: never"
 msgstr "Síðasta upphleðsla: aldrei"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last scan: %(when)s, failed"
 msgstr "Síðasta leit: %(when)s, mistókst"
 
-#: layout.py:1149
+#: layout.py:1163
 #, python-format
 msgid "Last upload: %(when)s, failed"
 msgstr "Síðasta upphleðsla: %(when)s, mistókst"
 
-#: layout.py:1164 layout.py:1164
+#: layout.py:1178 layout.py:1178
 msgid "uploaded"
 msgstr "hlaðið upp"
 
-#: layout.py:1167
+#: layout.py:1181
 #, python-format
 msgid "Last upload: %(when)s, %(count)d transponders, %(outcome)s"
 msgstr "Síðasta upphleðsla: %(when)s, %(count)d sendar, %(outcome)s"
 
-#: layout.py:1189
+#: layout.py:1203
 msgid "No automatic update planned"
 msgstr "Engin sjálfvirk uppfærsla áætluð"
 
-#: layout.py:1193
+#: layout.py:1207
 #, python-format
 msgid "Next automatic update: %(when)s"
 msgstr "Næsta sjálfvirka uppfærsla: %(when)s"
 
-#: layout.py:1226
+#: layout.py:1240
 msgid "a recording is running"
 msgstr "upptaka er í gangi"
 
-#: layout.py:1236
+#: layout.py:1250
 msgid "no space left on the flash of the receiver"
 msgstr "ekkert pláss eftir í flassminni móttakarans"
 
-#: layout.py:1238
+#: layout.py:1252
 msgid "the flash of the receiver is read-only"
 msgstr "flassminni móttakarans er skrifvarið"
 
-#: layout.py:1262
+#: layout.py:1276
 msgid ""
 "repository not found or private (without a token only a public "
 "repository can be read)"
@@ -1713,13 +1744,13 @@ msgstr ""
 "upprunasafn fannst ekki eða er lokað (án aðgangslykils er aðeins hægt "
 "að lesa opið upprunasafn)"
 
-#: layout.py:1264
+#: layout.py:1278
 msgid "the access token was not accepted (401): check it in the settings"
 msgstr ""
 "aðgangslykillinn var ekki samþykktur (401): athugaðu hann í "
 "stillingunum"
 
-#: layout.py:1266
+#: layout.py:1280
 msgid ""
 "the clock of the receiver is wrong: set the time (time server) in the "
 "settings of the image"
@@ -1727,7 +1758,7 @@ msgstr ""
 "klukka móttakarans er röng: stilltu tímann (tímaþjón) í stillingum "
 "myndarinnar"
 
-#: layout.py:1268
+#: layout.py:1282
 msgid ""
 "GitHub's limit for this internet connection was reached; it is tried "
 "again later"
@@ -1735,81 +1766,81 @@ msgstr ""
 "hámarki GitHub fyrir þessa nettengingu er náð; reynt verður aftur "
 "síðar"
 
-#: layout.py:1270
+#: layout.py:1284
 msgid "GitHub has a problem (server error); it is tried again later"
 msgstr "GitHub á í vandræðum (villa á þjóni); reynt verður aftur síðar"
 
-#: layout.py:1272
+#: layout.py:1286
 msgid "the server could not be reached: check the network connection"
 msgstr "ekki næst samband við þjóninn: athugaðu nettenginguna"
 
-#: layout.py:1274
+#: layout.py:1288
 msgid "another update or upload is running; try again later"
 msgstr "uppfærsla eða sending er þegar í gangi; reyndu aftur síðar"
 
-#: layout.py:1276
+#: layout.py:1290
 msgid "not installed: very different from the file in use"
 msgstr "ekki sett upp: mjög ólík skránni í notkun"
 
-#: layout.py:1278
+#: layout.py:1292
 msgid "not installed: very different from the satellites.xml in use"
 msgstr "ekki sett upp: mjög ólík satellites.xml sem er í notkun"
 
-#: layout.py:1280
+#: layout.py:1294
 msgid "already uploaded today (at most once a day per receiver)"
 msgstr "þegar sent í dag (í mesta lagi einu sinni á dag á móttakara)"
 
-#: layout.py:1282
+#: layout.py:1296
 msgid "no satellite transponders to upload; run a scan first"
 msgstr "engir gervihnattasendar til að senda; leitaðu fyrst"
 
-#: layout.py:1288
+#: layout.py:1302
 msgid "the settings for contributing are not complete"
 msgstr "stillingarnar fyrir innsendingu eru ekki fullgerðar"
 
-#: layout.py:1296
+#: layout.py:1310
 msgid "no free tuner"
 msgstr "engin laus móttökurás"
 
-#: layout.py:1298
+#: layout.py:1312
 msgid "another job is running; try again later"
 msgstr "annað verk er í gangi; reyndu aftur síðar"
 
-#: layout.py:1316
+#: layout.py:1330
 msgid "satellites.xml is already up to date"
 msgstr "satellites.xml er þegar uppfærð"
 
-#: layout.py:1318
+#: layout.py:1332
 msgid "The previous satellites.xml is back; it is used after a GUI restart"
 msgstr ""
 "Fyrri satellites.xml er komin aftur; hún er notuð eftir endurræsingu "
 "viðmótsins"
 
-#: layout.py:1320
+#: layout.py:1334
 msgid ""
 "The satellites.xml that came with the box is used again after a GUI "
 "restart"
 msgstr "satellites.xml móttakarans er notuð aftur eftir endurræsingu GUI"
 
-#: layout.py:1482
+#: layout.py:1496
 msgid "The project's list may be wrong for now; wait for the next version."
 msgstr "Listi verkefnisins gæti verið rangur í bili; bíddu eftir næstu útgáfu."
 
-#: layout.py:1484 layout.py:1488
+#: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
 "Athugaðu tenginguna við GitHub (Senda inn leitir > GitHub) eða tengdu "
 "aftur."
 
-#: layout.py:1486
+#: layout.py:1500
 msgid "Check the network connection of the receiver."
 msgstr "Athugaðu nettengingu móttakarans."
 
-#: layout.py:1490
+#: layout.py:1504
 msgid "Free some space on the receiver."
 msgstr "Losaðu smá pláss á móttakaranum."
 
-#: layout.py:1492
+#: layout.py:1506
 msgid ""
 "Plugin updates do not come with the software update: install the "
 "plugin again from the project's feed."
@@ -1817,11 +1848,11 @@ msgstr ""
 "Uppfærslur viðbótarinnar koma ekki með hugbúnaðaruppfærslunni: settu "
 "viðbótina upp aftur úr straumi verkefnisins."
 
-#: layout.py:1494
+#: layout.py:1508
 msgid "Update satellites.xml, or use the file that came with the box again."
 msgstr "Uppfærðu satellites.xml eða notaðu aftur skrá móttakarans."
 
-#: layout.py:1496
+#: layout.py:1510
 msgid ""
 "This image lacks a part the scan needs; updating satellites.xml still "
 "works."
@@ -1829,105 +1860,105 @@ msgstr ""
 "Þessa mynd vantar hluta sem leitin þarf; uppfærsla satellites.xml "
 "virkar samt."
 
-#: layout.py:1498
+#: layout.py:1512
 msgid "Restart the GUI, or wait for the restart in standby."
 msgstr "Endurræstu viðmótið eða bíddu eftir endurræsingunni í biðstöðu."
 
-#: layout.py:1500
+#: layout.py:1514
 msgid "Check the tuner setup of the receiver."
 msgstr "Athugaðu stillingar móttökurása móttakarans."
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Not automatically"
 msgstr "Ekki sjálfvirkt"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Weekly"
 msgstr "Vikulega"
 
-#: layout.py:374 webconfig.py:74
+#: layout.py:376 webconfig.py:74
 msgid "Daily"
 msgstr "Daglega"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Quick: known transponders"
 msgstr "Fljótt: þekktir sendar"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "Thorough: full scan"
 msgstr "Ítarlega: full leit"
 
-#: layout.py:379 webconfig.py:73
+#: layout.py:381 webconfig.py:73
 msgid "No scan: the box's channel list"
 msgstr "Engin leit: stöðvalisti tækisins"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · weekly"
 msgstr "Kveikt · vikulega"
 
-#: layout.py:395
+#: layout.py:397
 #, python-format
 msgid "On · %(login)s"
 msgstr "Kveikt · %(login)s"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "all %(count)d"
 msgstr "allir %(count)d"
 
-#: layout.py:417
+#: layout.py:419
 #, python-format
 msgid "%(chosen)d of %(count)d"
 msgstr "%(chosen)d af %(count)d"
 
-#: layout.py:496 layout.py:604 webconfig.py:620 webconfig.py:1188
+#: layout.py:500 layout.py:610 webconfig.py:631 webconfig.py:1204
 msgid "Automatic scan"
 msgstr "Sjálfvirk leit"
 
-#: layout.py:501 layout.py:604 webconfig.py:622 webconfig.py:626 webconfig.py:1191
+#: layout.py:505 layout.py:610 webconfig.py:633 webconfig.py:637 webconfig.py:1207
 msgid "Scan type"
 msgstr "Leitargerð"
 
-#: layout.py:487 layout.py:511 layout.py:611 webconfig.py:63
+#: layout.py:491 layout.py:515 layout.py:617 webconfig.py:63
 msgid "Receiver name"
 msgstr "Heiti móttakara"
 
-#: layout.py:1084
+#: layout.py:1098
 #, python-format
 msgid "community satellites.xml, %(count)d satellites (%(when)s)"
 msgstr "satellites.xml samfélagsins, %(count)d gervihnettir (%(when)s)"
 
-#: layout.py:1134
+#: layout.py:1148
 #, python-format
 msgid "%(file)s: the last update failed (%(when)s)"
 msgstr "%(file)s: síðasta uppfærsla mistókst (%(when)s)"
 
-#: layout.py:1136
+#: layout.py:1150
 #, python-format
 msgid "%(file)s: new file after the next GUI restart"
 msgstr "%(file)s: ný skrá eftir næstu endurræsingu viðmóts"
 
-#: layout.py:1138
+#: layout.py:1152
 #, python-format
 msgid "%(file)s: the file that came with the box"
 msgstr "%(file)s: skrá móttakarans"
 
-#: layout.py:1140
+#: layout.py:1154
 #, python-format
 msgid "%(file)s: community file, %(count)d transponders (%(when)s)"
 msgstr "%(file)s: skrá samfélagsins, %(count)d sendar (%(when)s)"
 
-#: layout.py:1161
+#: layout.py:1175
 #, python-format
 msgid "Last scan: %(when)s, %(count)d transponders"
 msgstr "Síðasta leit: %(when)s, %(count)d sendar"
 
-#: layout.py:1166
+#: layout.py:1180
 #, python-format
 msgid "Last upload: %(when)s, %(outcome)s"
 msgstr "Síðasta upphleðsla: %(when)s, %(outcome)s"
 
-#: layout.py:1176
+#: layout.py:1190
 #, python-format
 msgid ""
 "Quick scan: %(count)d %(what)s frequency skipped, the tuner is set to "
@@ -1942,7 +1973,7 @@ msgstr[1] ""
 "Fljótleg leit: %(count)d %(what)s tíðnum sleppt, móttakarinn er "
 "stilltur á %(type)s"
 
-#: layout.py:1179
+#: layout.py:1193
 #, python-format
 msgid ""
 "Quick scan: %(count)d DVB-T2 frequency skipped, the tuner has no "
@@ -1957,267 +1988,267 @@ msgstr[1] ""
 "Fljótleg leit: %(count)d DVB-T2 tíðnum sleppt, móttakarinn hefur ekki "
 "DVB-T2"
 
-#: layout.py:1192
+#: layout.py:1206
 #, python-format
 msgid "Not updated yet; next check: %(when)s"
 msgstr "Ekki uppfært enn; næsta athugun: %(when)s"
 
-#: layout.py:1224
+#: layout.py:1238
 #, python-format
 msgid "a timer starts at %(time)s, within the time the scan needs"
 msgstr "tímastilling hefst kl. %(time)s, innan þess tíma sem leitin þarf"
 
-#: layout.py:1261
+#: layout.py:1275
 msgid "repository or file not found, or the token cannot read it (404)"
 msgstr ""
 "upprunasafn eða skrá fannst ekki, eða aðgangslykillinn getur ekki "
 "lesið hana (404)"
 
-#: layout.py:1294
+#: layout.py:1308
 #, python-format
 msgid "aborted: %(reason)s"
 msgstr "hætt við: %(reason)s"
 
-#: layout.py:1314
+#: layout.py:1328
 #, python-format
 msgid "Installed: %(satellites)d satellites, %(transponders)d transponders"
 msgstr "Uppsett: %(satellites)d gervihnettir, %(transponders)d sendar"
 
-#: layout.py:1322
+#: layout.py:1336
 #, python-format
 msgid ""
 "%(file)s installed: %(networks)d networks, %(transponders)d "
 "transponders"
 msgstr "%(file)s sett upp: %(networks)d net, %(transponders)d sendar"
 
-#: layout.py:1324
+#: layout.py:1338
 #, python-format
 msgid "%(file)s is already up to date"
 msgstr "%(file)s er þegar uppfærð"
 
-#: layout.py:1326
+#: layout.py:1340
 #, python-format
 msgid "The previous %(file)s is back; it is used after a GUI restart"
 msgstr "Fyrri %(file)s er komin aftur; hún er notuð eftir endurræsingu viðmóts"
 
-#: layout.py:1330
+#: layout.py:1344
 #, python-format
 msgid "The %(file)s that came with the box is used again after a GUI restart"
 msgstr "%(file)s móttakarans er notuð aftur eftir endurræsingu GUI"
 
-#: layout.py:1336
+#: layout.py:1350
 msgid "Uploaded: pull request opened"
 msgstr "Sent: pull request opnað"
 
-#: layout.py:1338
+#: layout.py:1352
 msgid "Uploaded: pull request updated"
 msgstr "Sent: pull request uppfært"
 
-#: layout.py:1340
+#: layout.py:1354
 msgid "Uploaded: open the pull request on GitHub once"
 msgstr "Sent: opnaðu pull request einu sinni á GitHub"
 
-#: layout.py:1341
+#: layout.py:1355
 #, python-format
 msgid "Uploaded: %(count)d transponders"
 msgstr "Sent: %(count)d sendar"
 
-#: layout.py:1343
+#: layout.py:1357
 #, python-format
 msgid ""
 "Scan finished: %(found)d of %(total)d transponders received on "
 "%(positions)s"
 msgstr "Leit lokið: %(found)d af %(total)d sendum mótteknir á %(positions)s"
 
-#: layout.py:1345
+#: layout.py:1359
 #, python-format
 msgid "Full scan finished: %(found)d transponders on %(positions)s"
 msgstr "Fullri leit lokið: %(found)d sendar á %(positions)s"
 
-#: layout.py:1372
+#: layout.py:1386
 msgid "Finished."
 msgstr "Lokið."
 
-#: layout.py:1375 layout.py:1378
+#: layout.py:1389 layout.py:1392
 #, python-format
 msgid "Failed: %(reason)s"
 msgstr "Mistókst: %(reason)s"
 
-#: layout.py:503 layout.py:1557 layout.py:1574 webconfig.py:987
+#: layout.py:507 layout.py:1571 layout.py:1588 webconfig.py:1001
 msgid "Satellites"
 msgstr "Gervihnettir"
 
-#: layout.py:385
+#: layout.py:387
 msgid "On · daily"
 msgstr "Kveikt · daglega"
 
-#: layout.py:408
+#: layout.py:410
 msgid "quick"
 msgstr "fljótt"
 
-#: layout.py:408
+#: layout.py:410
 msgid "thorough"
 msgstr "ítarlega"
 
-#: layout.py:408
+#: layout.py:410
 msgid "no scan"
 msgstr "engin leit"
 
-#: layout.py:471 webconfig.py:1137
+#: layout.py:475 webconfig.py:1153
 msgid "Automatic update"
 msgstr "Sjálfvirk uppfærsla"
 
-#: layout.py:520 webconfig.py:1211
+#: layout.py:524 webconfig.py:1227
 msgid "Show what's new after an update"
 msgstr "Sýna nýjungar eftir uppfærslu"
 
-#: layout.py:523 layout.py:608 webconfig.py:630 webconfig.py:1213
+#: layout.py:529 layout.py:614 webconfig.py:641 webconfig.py:1232
 msgid "Send right after the scan"
 msgstr "Senda strax eftir leit"
 
-#: layout.py:523 layout.py:606 webconfig.py:628 webconfig.py:1214
+#: layout.py:529 layout.py:612 webconfig.py:639 webconfig.py:1233
 msgid "Also scan behind a positioner"
 msgstr "Leita líka á bak við snúningsbúnað"
 
-#: layout.py:528 webconfig.py:59
+#: layout.py:534 webconfig.py:59
 msgid "Upstream repository"
 msgstr "Upprunasafn"
 
-#: layout.py:529 webconfig.py:58
+#: layout.py:535 webconfig.py:58
 msgid "Upload mode"
 msgstr "Upphleðsluhamur"
 
-#: layout.py:534 webconfig.py:614 webconfig.py:1220
+#: layout.py:540 webconfig.py:623 webconfig.py:1239
 msgid "Source (branch:path)"
 msgstr "Uppruni (grein:slóð)"
 
-#: layout.py:606 layout.py:608 layout.py:610 layout.py:620 webconfig.py:602 webconfig.py:605 webconfig.py:624 webconfig.py:628 webconfig.py:630
+#: layout.py:612 layout.py:614 layout.py:616 layout.py:626 webconfig.py:611 webconfig.py:614 webconfig.py:625 webconfig.py:635 webconfig.py:639 webconfig.py:641
 msgid "on"
 msgstr "á"
 
-#: layout.py:1117 layout.py:1123
+#: layout.py:1131 layout.py:1137
 #, python-format
 msgid "In use now: %(file)s"
 msgstr "Í notkun núna: %(file)s"
 
-#: layout.py:1125
+#: layout.py:1139
 #, python-format
 msgid "satellites.xml: the last update failed (%(when)s)"
 msgstr "satellites.xml: síðasta uppfærsla mistókst (%(when)s)"
 
-#: layout.py:1155
+#: layout.py:1169
 #, python-format
 msgid "Last upload: %(when)s, not sent: your fork is behind"
 msgstr "Síðasta upphleðsla: %(when)s, ekki sent: fork-ið þitt er á eftir"
 
-#: layout.py:1160
+#: layout.py:1174
 #, python-format
 msgid "Last scan: %(when)s, done"
 msgstr "Síðasta leit: %(when)s, lokið"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "nothing changed"
 msgstr "engu breytt"
 
-#: layout.py:1162
+#: layout.py:1176
 msgid "pull request opened"
 msgstr "pull request opnuð"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "pull request updated"
 msgstr "pull request uppfærð"
 
-#: layout.py:1163
+#: layout.py:1177
 msgid "open the pull request on GitHub"
 msgstr "opnaðu pull request á GitHub"
 
-#: layout.py:1210
+#: layout.py:1224
 msgid "Contributing is off: nothing is scanned or uploaded."
 msgstr "Innsending er af: ekkert er leitað né hlaðið upp."
 
-#: layout.py:1212
+#: layout.py:1226
 msgid "Contributing is off: nothing is scanned."
 msgstr "Innsending er af: ekkert er leitað."
 
-#: layout.py:1245
+#: layout.py:1259
 #, python-format
 msgid "%(count)d warning"
 msgid_plural "%(count)d warnings"
 msgstr[0] "%(count)d viðvörun"
 msgstr[1] "%(count)d viðvaranir"
 
-#: layout.py:1246
+#: layout.py:1260
 #, python-format
 msgid "%(count)d failure"
 msgid_plural "%(count)d failures"
 msgstr[0] "%(count)d villa"
 msgstr[1] "%(count)d villur"
 
-#: layout.py:1301
+#: layout.py:1315
 msgid "the quick scan is not available on this image"
 msgstr "fljótleg leit er ekki í boði í þessari mynd"
 
-#: layout.py:1302
+#: layout.py:1316
 msgid "the full scan is not available on this image"
 msgstr "full leit er ekki í boði í þessari mynd"
 
-#: layout.py:1303
+#: layout.py:1317
 msgid "restarting the GUI is not available on this image"
 msgstr "endurræsing GUI er ekki í boði í þessari mynd"
 
-#: layout.py:1334
+#: layout.py:1348
 #, python-format
 msgid ""
 "Nothing changed: the repository already has these %(count)d "
 "transponders"
 msgstr "Ekkert breyttist: safnið hefur þegar þessa %(count)d senda"
 
-#: layout.py:526 layout.py:1626
+#: layout.py:532 layout.py:1640
 msgid "Other"
 msgstr "Annað"
 
-#: layout.py:366 webconfig.py:1615 webconfig.py:1643
+#: layout.py:368 webconfig.py:1634 webconfig.py:1662
 #, python-format
 msgid "Note: %(warning)s."
 msgstr "Athugið: %(warning)s."
 
-#: layout.py:473 layout.py:498
+#: layout.py:477 layout.py:502
 msgid "Day"
 msgstr "Dagur"
 
-#: layout.py:475 layout.py:500 webconfig.py:1140 webconfig.py:1190
+#: layout.py:479 layout.py:504 webconfig.py:1156 webconfig.py:1206
 msgid "Time"
 msgstr "Tími"
 
-#: layout.py:531
+#: layout.py:537
 msgid "Fork owner"
 msgstr "Eigandi forksins"
 
-#: layout.py:531 webconfig.py:61
+#: layout.py:537 webconfig.py:61
 msgid "Pull request to branch"
 msgstr "Pull request á grein"
 
-#: layout.py:533 webconfig.py:62
+#: layout.py:539 webconfig.py:62
 msgid "Branch"
 msgstr "Grein"
 
-#: layout.py:1119
+#: layout.py:1133
 #, python-format
 msgid "After the next GUI restart: %(file)s (GUI restart %(when)s or by you)"
 msgstr ""
 "Eftir næstu endurræsingu viðmótsins: %(file)s (endurræsing %(when)s "
 "eða af þér)"
 
-#: layout.py:1121
+#: layout.py:1135
 #, python-format
 msgid "After the next GUI restart: %(file)s"
 msgstr "Eftir næstu endurræsingu viðmótsins: %(file)s"
 
-#: layout.py:368
+#: layout.py:370
 msgid "ERROR: "
 msgstr "VILLA: "
 
-#: layout.py:479
+#: layout.py:483
 #, python-format
 msgid "What's new (%(date)s)"
 msgstr "Nýtt (%(date)s)"
@@ -2296,7 +2327,7 @@ msgid_plural "%(file)s: %(added)d transponders added, %(removed)d removed"
 msgstr[0] "%(file)s: nýir sendar: %(added)d, fjarlægðir: %(removed)d"
 msgstr[1] "%(file)s: nýir sendar: %(added)d, fjarlægðir: %(removed)d"
 
-#: changes.py:259 changes.py:272
+#: changes.py:298 changes.py:311
 msgid "Changed for your satellites and regions:"
 msgstr "Breytt fyrir gervihnetti þín og svæði:"
 
@@ -2336,6 +2367,11 @@ msgid ""
 msgstr ""
 "%(file)s kemur í stað skrár móttakarans (%(networks)d net, "
 "%(transponders)d sendar)"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Rásum bætt við: %(count)d"
 
 #: changes.py:95
 #, python-format
@@ -2382,6 +2418,13 @@ msgstr[1] ""
 #, python-format
 msgid "%(file)s: the list now follows your choice of countries"
 msgstr "%(file)s: listinn fylgir nú vali þínu á löndum"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr "Sendar með nýja tíðni: %(count)d. Keyrðu rásaleit fyrir þá."
 
 #: webconfig.py:94
 msgid ""
@@ -2435,7 +2478,7 @@ msgstr "aðgangslykilinn vantar enn"
 msgid "enter the access token again"
 msgstr "sláðu aðgangslykilinn inn aftur"
 
-#: webconfig.py:935
+#: webconfig.py:946
 msgid "The proposal, all, or country codes such as nl,de"
 msgstr "Tillagan, all eða landskóðar eins og nl,de"
 
@@ -2448,7 +2491,7 @@ msgstr "Notandanafn þitt (eigandi gaffals)"
 msgid "the window must be 0 to %(max)d minutes"
 msgstr "glugginn verður að vera 0 til %(max)d mínútur"
 
-#: webconfig.py:870
+#: webconfig.py:881
 #, python-format
 msgid ""
 "From this page, %(signin)s needs OpenWebif authentication; start it "
@@ -2457,11 +2500,11 @@ msgstr ""
 "Af þessari síðu þarf %(signin)s auðkenningu OpenWebif; byrjaðu hana "
 "frekar í sjónvarpinu."
 
-#: webconfig.py:870 webconfig.py:1273
+#: webconfig.py:881 webconfig.py:1292
 msgid "Sign in with GitHub"
 msgstr "Skrá inn með GitHub"
 
-#: channel_lists_update.py:407 webconfig.py:354
+#: channel_lists_update.py:408 webconfig.py:354
 #, python-format
 msgid "the country must be %(hint)s"
 msgstr "landið verður að vera %(hint)s"
@@ -2490,15 +2533,15 @@ msgstr "óþekkt tímaáætlun fyrir satellites.xml"
 msgid "the satellites.xml source must be branch:path"
 msgstr "uppruni satellites.xml verður að vera grein:slóð"
 
-#: webconfig.py:598
+#: webconfig.py:607
 msgid "(empty)"
 msgstr "(tómt)"
 
-#: webconfig.py:1222
+#: webconfig.py:1241
 msgid "This page is not encrypted: use it only on your own network."
 msgstr "Þessi síða er ekki dulkóðuð: notaðu hana aðeins á eigin neti."
 
-#: webconfig.py:1247
+#: webconfig.py:1266
 msgid ""
 "Copy the report below into a new issue, or open the issue with the "
 "report filled in (a GitHub account is needed)."
@@ -2506,15 +2549,15 @@ msgstr ""
 "Afritaðu skýrsluna hér fyrir neðan í nýja verkbeiðni, eða opnaðu "
 "beiðnina með skýrslunni útfylltri (GitHub-aðgangur þarf)."
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Open a GitHub issue with this report"
 msgstr "Opna GitHub-mál með þessari skýrslu"
 
-#: webconfig.py:1248
+#: webconfig.py:1267
 msgid "Copy report"
 msgstr "Afrita skýrslu"
 
-#: webconfig.py:1250
+#: webconfig.py:1269
 msgid ""
 "The report is too long for the link: copy it first and paste it into "
 "the issue."
@@ -2522,32 +2565,32 @@ msgstr ""
 "Skýrslan er of löng fyrir tengilinn: afritaðu hana fyrst og límdu "
 "hana inn í málið."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Confirmed on the TV and applied."
 msgstr "Staðfest í sjónvarpinu og notað."
 
-#: webconfig.py:1412
+#: webconfig.py:1431
 msgid "Refused on the TV; nothing was changed."
 msgstr "Hafnað í sjónvarpinu; engu var breytt."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Not confirmed in time; nothing was changed."
 msgstr "Ekki staðfest í tæka tíð; engu var breytt."
 
-#: webconfig.py:1413
+#: webconfig.py:1432
 msgid "Withdrawn; nothing was changed."
 msgstr "Dregið til baka; engu var breytt."
 
-#: webconfig.py:1512
+#: webconfig.py:1531
 msgid "Wait a minute before running it again."
 msgstr "Bíddu í mínútu áður en þú keyrir það aftur."
 
-#: webconfig.py:1655
+#: webconfig.py:1674
 #, python-format
 msgid "Waiting for Yes on the TV: %(changes)s."
 msgstr "Bíður staðfestingar í sjónvarpinu: %(changes)s."
 
-#: webconfig.py:1578 webconfig.py:1655
+#: webconfig.py:1597 webconfig.py:1674
 #, python-format
 msgid "Saved. Waiting for confirmation on the TV: %(changes)s."
 msgstr "Vistað. Bíður staðfestingar í sjónvarpinu: %(changes)s."
@@ -2569,16 +2612,16 @@ msgstr "óþekkt númer disks"
 msgid "the access token must be one line without spaces"
 msgstr "aðgangslykillinn verður að vera ein lína án bila"
 
-#: webconfig.py:794
+#: webconfig.py:805
 #, python-format
 msgid "signed in as %(login)s; the token is saved"
 msgstr "innskráð sem %(login)s; lykillinn er vistaður"
 
-#: webconfig.py:1139 webconfig.py:1189
+#: webconfig.py:1155 webconfig.py:1205
 msgid "Day (weekly)"
 msgstr "Dagur (vikulega)"
 
-#: webconfig.py:1179
+#: webconfig.py:1195
 msgid ""
 "The token is stored on the receiver; anyone with root access to the "
 "receiver can read it. Give it as few rights as possible and revoke it "
@@ -2588,7 +2631,7 @@ msgstr ""
 "móttakaranum getur lesið hann. Gefðu honum eins fá réttindi og hægt "
 "er og afturkallaðu hann á GitHub þegar þú hættir."
 
-#: webconfig.py:1204
+#: webconfig.py:1220
 msgid ""
 "Runs the self-test of the plugin and makes a report for a GitHub "
 "issue (no token, IP addresses, host names or serial numbers)."
@@ -2596,23 +2639,23 @@ msgstr ""
 "Keyrir sjálfsprófun viðbótarinnar og býr til skýrslu fyrir "
 "GitHub-verkbeiðni (enginn lykill, IP-tölur, vélarheiti né raðnúmer)."
 
-#: webconfig.py:1205
+#: webconfig.py:1221
 msgid "Self-test and report"
 msgstr "Sjálfsprófun og skýrsla"
 
-#: webconfig.py:1226
+#: webconfig.py:1245
 msgid "Forget the token"
 msgstr "Gleyma lyklinum"
 
-#: webconfig.py:1256
+#: webconfig.py:1275
 msgid "Copied."
 msgstr "Afritað."
 
-#: webconfig.py:1397
+#: webconfig.py:1416
 msgid "Mode: changes are applied at once (OpenWebif authentication is on)."
 msgstr "Hamur: breytingar eru notaðar strax (auðkenning OpenWebif er á)."
 
-#: webconfig.py:1399
+#: webconfig.py:1418
 msgid ""
 "Mode: changes are applied at once (the QR code screen is open on the "
 "TV)."
@@ -2620,7 +2663,7 @@ msgstr ""
 "Hamur: breytingar eru notaðar strax (QR-kóðaskjárinn er opinn í "
 "sjónvarpinu)."
 
-#: webconfig.py:1400
+#: webconfig.py:1419
 msgid ""
 "Mode: confirm on the TV. Changes to the account, the repository or "
 "the satellites.xml source, and everything that makes the receiver "
@@ -2632,7 +2675,7 @@ msgstr ""
 "meira eru aðeins notaðar eftir Já í sjónvarpinu; aðrar breytingar "
 "strax."
 
-#: webconfig.py:1403
+#: webconfig.py:1422
 msgid ""
 "Turn on OpenWebif authentication to apply these changes without "
 "confirming on the TV."
@@ -2640,16 +2683,16 @@ msgstr ""
 "Kveiktu á auðkenningu OpenWebif til að nota þessar breytingar án "
 "staðfestingar í sjónvarpinu."
 
-#: webconfig.py:1408 webconfig.py:1424
+#: webconfig.py:1427 webconfig.py:1443
 #, python-format
 msgid "Waiting for Yes on the TV (%(minutes)d min left)."
 msgstr "Bíður eftir Já í sjónvarpinu (%(minutes)d mín. eftir)."
 
-#: webconfig.py:1423
+#: webconfig.py:1442
 msgid "Look at the TV and choose Yes."
 msgstr "Horfðu á sjónvarpið og veldu Já."
 
-#: webconfig.py:1410 webconfig.py:1426
+#: webconfig.py:1429 webconfig.py:1445
 msgid ""
 "The receiver is in standby: the question appears when the TV is "
 "switched on."
@@ -2657,15 +2700,15 @@ msgstr ""
 "Móttakarinn er í biðstöðu: spurningin birtist þegar kveikt er á "
 "sjónvarpinu."
 
-#: webconfig.py:1429
+#: webconfig.py:1448
 msgid "This page refreshes itself."
 msgstr "Þessi síða uppfærist sjálf."
 
-#: webconfig.py:1434
+#: webconfig.py:1453
 msgid "Settings"
 msgstr "Stillingar"
 
-#: webconfig.py:1554
+#: webconfig.py:1573
 msgid ""
 "This form has expired or comes from another page. Reload the page and "
 "try again."
@@ -2673,12 +2716,12 @@ msgstr ""
 "Þetta eyðublað er útrunnið eða kemur af annarri síðu. Endurhladdu "
 "síðuna og reyndu aftur."
 
-#: webconfig.py:1613
+#: webconfig.py:1632
 #, python-format
 msgid "Not tested: %(reason)s"
 msgstr "Ekki prófað: %(reason)s"
 
-#: webconfig.py:1665 webconfig.py:1667
+#: webconfig.py:1684 webconfig.py:1686
 msgid "Saved."
 msgstr "Vistað."
 
@@ -2686,27 +2729,27 @@ msgstr "Vistað."
 msgid "unknown dish size"
 msgstr "óþekkt stærð disks"
 
-#: webconfig.py:1032
+#: webconfig.py:1046
 msgid "use auto, all or country codes such as nl,de"
 msgstr "notaðu auto, all eða landskóða eins og nl,de"
 
-#: webconfig.py:1177
+#: webconfig.py:1193
 msgid "Which token?"
 msgstr "Hvaða lykil?"
 
-#: webconfig.py:1280
+#: webconfig.py:1299
 msgid "Open this page and enter the code below:"
 msgstr "Opnaðu þessa síðu og sláðu inn kóðann hér að neðan:"
 
-#: webconfig.py:1588
+#: webconfig.py:1607
 msgid "The self-test is not available here."
 msgstr "Sjálfsprófun er ekki í boði hér."
 
-#: webconfig.py:1600
+#: webconfig.py:1619
 msgid "Sign in with GitHub is not available."
 msgstr "Innskráning með GitHub er ekki í boði."
 
-#: webconfig.py:1665
+#: webconfig.py:1684
 msgid ""
 "This link no longer works; open the QR code screen on the TV again to "
 "change more."
@@ -2714,28 +2757,28 @@ msgstr ""
 "Þessi hlekkur virkar ekki lengur; opnaðu QR-kóðaskjáinn í sjónvarpinu "
 "aftur til að breyta meiru."
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "new token"
 msgstr "nýr aðgangslykill"
 
-#: webconfig.py:610
+#: webconfig.py:619
 msgid "will be removed"
 msgstr "verður fjarlægður"
 
-#: webconfig.py:1022
+#: webconfig.py:1036
 msgid "unknown choice of satellites"
 msgstr "óþekkt val á gervitunglum"
 
-#: webconfig.py:1276 webconfig.py:1281
+#: webconfig.py:1295 webconfig.py:1300
 #, python-format
 msgid "Waiting for GitHub (%(minutes)d min left) ..."
 msgstr "Bíð eftir GitHub (%(minutes)d mín eftir) ..."
 
-#: webconfig.py:1549
+#: webconfig.py:1568
 msgid "This link was already used."
 msgstr "Þessi tengill hefur þegar verið notaður."
 
-#: webconfig.py:1583
+#: webconfig.py:1602
 #, python-format
 msgid "Not removed: %(reason)s"
 msgstr "Ekki fjarlægt: %(reason)s"
@@ -2901,14 +2944,14 @@ msgstr ""
 "kapallinn er í notkun fyrir beina útsendingu (%(live)s); reyndu aftur "
 "í biðstöðu"
 
-#: selftest.py:304
+#: selftest.py:317
 #, python-format
 msgid "Tuner %(tuner)s: the region or provider %(old)s is now called %(new)s."
 msgstr ""
 "Móttakari %(tuner)s: svæðið eða þjónustuaðilinn %(old)s heitir nú "
 "%(new)s."
 
-#: selftest.py:305
+#: selftest.py:318
 #, python-format
 msgid "Tuner %(tuner)s: %(old)s is not in this list; %(new)s is used now."
 msgstr ""
@@ -2957,7 +3000,7 @@ msgstr ""
 "%(file)s sótt og athugað með SHA256SUMS: %(networks)d listar, "
 "%(transponders)d sendar"
 
-#: selftest.py:307
+#: selftest.py:320
 #, python-format
 msgid ""
 "Tuner %(tuner)s: %(old)s is not in the list. Choose the region or "
@@ -2966,7 +3009,7 @@ msgstr ""
 "Móttakari %(tuner)s: %(old)s er ekki á listanum. Veldu svæðið eða "
 "þjónustuaðilann aftur í stillingum móttakara."
 
-#: selftest.py:308
+#: selftest.py:321
 #, python-format
 msgid "Tuner %(tuner)s: no region chosen yet. Suggestion: %(new)s"
 msgstr "Móttakari %(tuner)s: ekkert svæði valið enn. Tillaga: %(new)s"
@@ -3031,7 +3074,7 @@ msgstr "síðasta uppfærsla á terrestrial.xml"
 msgid "last atsc.xml update"
 msgstr "síðasta uppfærsla á atsc.xml"
 
-#: selftest.py:292
+#: selftest.py:292 selftest.py:311
 #, python-format
 msgid "%(label)s: %(when)s OK - %(message)s"
 msgstr "%(label)s: %(when)s Í LAGI - %(message)s"
@@ -3059,7 +3102,7 @@ msgstr ""
 "%(wget)s: opkg lætur wget um að athuga skilríki strauma, og þetta "
 "wget gerir það kannski ekki (GNU Wget gerir það)"
 
-#: selftest.py:357
+#: selftest.py:370
 msgid ""
 "the scan is on, but no tuner has a satellite set, so every scan stops "
 "at once: set up the tuners in Menu > Setup > Service searching > "
@@ -3071,12 +3114,12 @@ msgstr ""
 "> Stöðvaleit > Stillingar móttakara, eða veldu upprunann „Engin leit: "
 "stöðvalisti tækisins“"
 
-#: selftest.py:381
+#: selftest.py:394
 #, python-format
 msgid "%(repo)s: satellites.xml downloaded, %(size)d KB"
 msgstr "%(repo)s: satellites.xml sótt, %(size)d KB"
 
-#: selftest.py:386
+#: selftest.py:399
 #, python-format
 msgid ""
 "the download passes the checks: %(satellites)d satellites, "
@@ -3085,20 +3128,20 @@ msgstr ""
 "niðurhalið stenst athuganirnar: %(satellites)d gervihnettir, "
 "%(transponders)d sendar"
 
-#: selftest.py:451
+#: selftest.py:464
 msgid "satellites.xml update"
 msgstr "uppfærsla á satellites.xml"
 
-#: selftest.py:457
+#: selftest.py:470
 #, python-format
 msgid "in the next window (%(chance)s)"
 msgstr "í næsta glugga (%(chance)s)"
 
-#: selftest.py:458
+#: selftest.py:471
 msgid "as soon as the receiver allows it"
 msgstr "um leið og móttakarinn leyfir"
 
-#: selftest.py:471
+#: selftest.py:484
 msgid ""
 "OpenWebif has no password while an access token is set: anyone on "
 "your network can control this receiver, change its settings and "
@@ -3150,7 +3193,7 @@ msgstr ""
 msgid "%(path)s has no src line"
 msgstr "%(path)s er ekki með src-línu"
 
-#: selftest.py:355
+#: selftest.py:368
 #, python-format
 msgid ""
 "\"%(setting)s\" is on, but no tuner has a satellite set, so every scan "
@@ -3161,24 +3204,24 @@ msgstr ""
 "stilltan, svo hver leit stöðvast strax: stilltu móttakarana í Valmynd "
 "> Stillingar > Stöðvaleit > Stillingar móttakara"
 
-#: selftest.py:379
+#: selftest.py:392
 msgid " (without a token only a public repository can be read)"
 msgstr " (án aðgangslykils er aðeins hægt að lesa opinbert gagnasafn)"
 
-#: selftest.py:394
+#: selftest.py:407
 #, python-format
 msgid "the download differs a lot from the file on the box: %(reason)s"
 msgstr "niðurhalið er mjög frábrugðið skránni á tækinu: %(reason)s"
 
-#: selftest.py:428
+#: selftest.py:441
 msgid "connection test"
 msgstr "tengingarpróf"
 
-#: selftest.py:453
+#: selftest.py:466
 msgid "scan"
 msgstr "leit"
 
-#: selftest.py:459
+#: selftest.py:472
 #, python-format
 msgid ""
 "a new satellites.xml is installed but not active yet: the GUI "
@@ -3187,11 +3230,11 @@ msgstr ""
 "nýtt satellites.xml er uppsett en ekki virkt ennþá: viðmótið "
 "endurræsir sig í biðstöðu %(when)s, eða endurræstu það sjálf(ur)"
 
-#: selftest.py:470
+#: selftest.py:483
 msgid "OpenWebif asks for a password"
 msgstr "OpenWebif biður um lykilorð"
 
-#: selftest.py:556
+#: selftest.py:569
 msgid "contributing scans is off: no account needed"
 msgstr "framlag leita er af: enginn aðgangur nauðsynlegur"
 
@@ -3214,14 +3257,14 @@ msgstr ""
 "lítil framlegð í síðustu leit (dB yfir nauðsynlegu SNR): "
 "%(transponders)s%(more)s"
 
-#: selftest.py:420
+#: selftest.py:433
 #, python-format
 msgid ""
 "%(file)s: the download differs a lot from the file on the box: "
 "%(reason)s"
 msgstr "%(file)s: niðurhalið er mjög frábrugðið skránni á tækinu: %(reason)s"
 
-#: selftest.py:385
+#: selftest.py:398
 #, python-format
 msgid "the download would be refused: %(error)s"
 msgstr "niðurhalinu yrði hafnað: %(error)s"
@@ -3272,11 +3315,11 @@ msgstr ""
 "Ekki tókst að setja upp tungumálapakkann. Athugaðu nettengingu "
 "móttakarans og reyndu aftur síðar með „%(line)s“."
 
-#: channel_lists_update.py:1020
+#: channel_lists_update.py:1021
 msgid "Share cable or terrestrial data?"
 msgstr "Deila kapal- eða loftnetsgögnum?"
 
-#: channel_lists_update.py:1021
+#: channel_lists_update.py:1022
 msgid ""
 "This becomes public on GitHub: your account, your country and your "
 "cable provider or transmitter region. From that, others can see "
@@ -3288,7 +3331,7 @@ msgstr ""
 "veginn hvar þú býrð. Það verður áfram í sögunni, líka ef þú hættir "
 "síðar."
 
-#: channel_lists_update.py:1918
+#: channel_lists_update.py:1919
 #, python-format
 msgid ""
 "fork %(upstream)s on github.com first (the Fork button), give the "
@@ -3312,7 +3355,7 @@ msgstr ""
 "lesa og skrifa; Innskráning með GitHub: skráðu þig aftur inn eftir að "
 "kveikt er á því"
 
-#: channel_lists_update.py:359
+#: channel_lists_update.py:360
 msgid ""
 "the access token is not valid (it holds a space, a line break or "
 "another character a token never has): enter it again"
@@ -3320,7 +3363,7 @@ msgstr ""
 "aðgangslykillinn er ógildur (hann inniheldur bil, línuskil eða annað "
 "tákn sem lykill hefur aldrei): sláðu hann inn aftur"
 
-#: channel_lists_update.py:1037
+#: channel_lists_update.py:1038
 msgid ""
 "1-40 letters, digits, spaces and . & + ' ( ) -, starting with a "
 "letter or digit"
@@ -3328,7 +3371,7 @@ msgstr ""
 "1-40 stafir, tölustafir, bil og . & + ' ( ) -, sem byrja á staf eða "
 "tölustaf"
 
-#: channel_lists_update.py:2049
+#: channel_lists_update.py:2050
 msgid ""
 "no GitHub client_id is set: the OAuth App for the device flow has not "
 "been registered yet (set github_client_id in the settings, see the "
@@ -3337,19 +3380,19 @@ msgstr ""
 "ekkert GitHub client_id er stillt: OAuth-forritið fyrir device flow "
 "er ekki enn skráð (stilltu github_client_id í stillingum, sjá README)"
 
-#: channel_lists_update.py:375 channel_lists_update.py:379
+#: channel_lists_update.py:376 channel_lists_update.py:380
 msgid "the upstream repository (owner/repo) is needed"
 msgstr "upstream-geymslan (eigandi/repo) er nauðsynleg"
 
-#: channel_lists_update.py:377 channel_lists_update.py:393
+#: channel_lists_update.py:378 channel_lists_update.py:394
 msgid "owner and repository must not contain slashes or spaces"
 msgstr "eigandi og geymsla mega ekki innihalda skástrik eða bil"
 
-#: channel_lists_update.py:388
+#: channel_lists_update.py:389
 msgid "mode must be pr or direct"
 msgstr "hamurinn verður að vera pr eða direct"
 
-#: channel_lists_update.py:402
+#: channel_lists_update.py:403
 msgid ""
 "the receiver name must be 2 to 32 lower-case letters, digits or '-', "
 "starting with a letter or digit"
@@ -3357,24 +3400,24 @@ msgstr ""
 "heiti móttakarans verður að vera 2 til 32 lágstafir, tölustafir eða "
 "'-' og byrja á staf eða tölustaf"
 
-#: channel_lists_update.py:404
+#: channel_lists_update.py:405
 #, python-format
 msgid "the country of the receiver is not chosen: choose it (%(hint)s)"
 msgstr "land móttakarans er ekki valið: veldu það (%(hint)s)"
 
-#: channel_lists_update.py:409
+#: channel_lists_update.py:410
 msgid "the dish must be a size such as 80cm or 1.2m"
 msgstr "diskurinn verður að vera stærð eins og 80cm eða 1.2m"
 
-#: channel_lists_update.py:411
+#: channel_lists_update.py:412
 msgid "the size of a dish is not chosen: choose it in Contribute scans"
 msgstr "stærð eins disks er ekki valin: veldu hana í Senda inn leitir"
 
-#: channel_lists_update.py:415
+#: channel_lists_update.py:416
 msgid "the access token is missing"
 msgstr "aðgangslykil vantar"
 
-#: channel_lists_update.py:1603
+#: channel_lists_update.py:1604
 #, python-format
 msgid ""
 "the server did not accept the access token (401)%(more)s. Check the "
@@ -3383,7 +3426,7 @@ msgstr ""
 "þjónninn samþykkti ekki aðgangslykilinn (401)%(more)s. Athugaðu "
 "lykilinn í stillingum."
 
-#: channel_lists_update.py:1605
+#: channel_lists_update.py:1606
 #, python-format
 msgid ""
 "access denied (403)%(more)s: the token needs write access to %(repo)s "
@@ -3393,7 +3436,7 @@ msgstr ""
 "aðgangi hafnað (403)%(more)s: lykillinn þarf skrifaðgang að %(repo)s "
 "(fine-grained lykill með Contents (og Pull requests) lesa og skrifa)."
 
-#: channel_lists_update.py:1608
+#: channel_lists_update.py:1609
 #, python-format
 msgid ""
 "not found (404)%(more)s: check the owner and repository, and that the "
@@ -3402,7 +3445,7 @@ msgstr ""
 "fannst ekki (404)%(more)s: athugaðu eiganda og geymslu, og að "
 "lykillinn sjái %(repo)s."
 
-#: channel_lists_update.py:1610
+#: channel_lists_update.py:1611
 #, python-format
 msgid ""
 "conflict (409)%(more)s: the file or branch changed during the upload, "
@@ -3411,42 +3454,42 @@ msgstr ""
 "árekstur (409)%(more)s: skráin eða greinin breyttist meðan á "
 "upphleðslu stóð, reyndu aftur."
 
-#: channel_lists_update.py:1614
+#: channel_lists_update.py:1615
 #, python-format
 msgid "the server refused the request (422)%(more)s."
 msgstr "þjónninn hafnaði beiðninni (422)%(more)s."
 
-#: channel_lists_update.py:2819
+#: channel_lists_update.py:2820
 #, python-format
 msgid "could not reach %(host)s: %(error)s"
 msgstr "náði ekki í %(host)s: %(error)s"
 
-#: channel_lists_update.py:398
+#: channel_lists_update.py:399
 msgid "the branch is missing"
 msgstr "greinina vantar"
 
-#: channel_lists_update.py:400
+#: channel_lists_update.py:401
 msgid "the branch name is not valid"
 msgstr "heiti greinarinnar er ógilt"
 
-#: channel_lists_update.py:414
+#: channel_lists_update.py:415
 #, python-format
 msgid "the access token is missing (set token or put it in %(file)s)"
 msgstr "aðgangslykil vantar (sláðu inn lykilinn eða settu hann í %(file)s)"
 
-#: channel_lists_update.py:1882
+#: channel_lists_update.py:1883
 msgid "could not read the user name of the token; set fork_owner"
 msgstr "gat ekki lesið notandanafn lykilsins; stilltu fork_owner"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "fine-grained token"
 msgstr "fine-grained lykill"
 
-#: channel_lists_update.py:2030
+#: channel_lists_update.py:2031
 msgid "token"
 msgstr "lykill"
 
-#: channel_lists_update.py:2045
+#: channel_lists_update.py:2046
 msgid ""
 "the token has no workflow permission: updating your fork "
 "automatically is not possible; when your fork is behind, the plugin "
@@ -3456,27 +3499,27 @@ msgstr ""
 "fork-ið þitt sjálfkrafa; þegar fork-ið þitt er á eftir biður viðbótin "
 "þig einu sinni að ýta á Sync fork á github.com"
 
-#: channel_lists_update.py:2077 channel_lists_update.py:2124
+#: channel_lists_update.py:2078 channel_lists_update.py:2125
 #, python-format
 msgid "GitHub refused the sign-in: %(reason)s"
 msgstr "GitHub hafnaði innskráningunni: %(reason)s"
 
-#: channel_lists_update.py:2081
+#: channel_lists_update.py:2082
 #, python-format
 msgid "GitHub did not start the sign-in (HTTP %(status)s)"
 msgstr "GitHub hóf ekki innskráninguna (HTTP %(status)s)"
 
-#: channel_lists_update.py:2125
+#: channel_lists_update.py:2126
 #, python-format
 msgid "unexpected answer from GitHub (HTTP %(status)s)"
 msgstr "óvænt svar frá GitHub (HTTP %(status)s)"
 
-#: channel_lists_update.py:2231 channel_lists_update.py:2524
+#: channel_lists_update.py:2232 channel_lists_update.py:2525
 #, python-format
 msgid "settings not complete: %(problem)s"
 msgstr "stillingar ófullgerðar: %(problem)s"
 
-#: channel_lists_update.py:2034
+#: channel_lists_update.py:2035
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3489,7 +3532,7 @@ msgstr ""
 "þitt er á eftir biður viðbótin þig einu sinni að ýta á Sync fork á "
 "github.com"
 
-#: channel_lists_update.py:2039
+#: channel_lists_update.py:2040
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself (Update my fork automatically is off, so it does "
@@ -3499,7 +3542,7 @@ msgstr ""
 "sjálf (Uppfæra fork-ið mitt sjálfkrafa er slökkt, svo hún gerir það "
 "ekki)"
 
-#: channel_lists_update.py:2042
+#: channel_lists_update.py:2043
 #, python-format
 msgid ""
 "Update my fork automatically is on, but the token has no workflow "
@@ -3514,7 +3557,7 @@ msgstr ""
 "(%(hint)s), eða slökktu á stillingunni og ýttu á Sync fork á "
 "github.com þegar beðið er um það"
 
-#: channel_lists_update.py:2076
+#: channel_lists_update.py:2077
 msgid ""
 "the device flow is not enabled for the GitHub OAuth App (tick \"Enable "
 "Device Flow\" in its settings)"
@@ -3522,7 +3565,7 @@ msgstr ""
 "device flow er ekki virkt fyrir GitHub OAuth-forritið (hakaðu við "
 "\"Enable Device Flow\" í stillingum þess)"
 
-#: channel_lists_update.py:2080
+#: channel_lists_update.py:2081
 #, python-format
 msgid ""
 "GitHub did not start the sign-in (HTTP %(status)s) - check "
@@ -3531,38 +3574,38 @@ msgstr ""
 "GitHub hóf ekki innskráninguna (HTTP %(status)s) - athugaðu "
 "github_client_id"
 
-#: channel_lists_update.py:2098
+#: channel_lists_update.py:2099
 msgid "sign-in cancelled"
 msgstr "innskráning hætt"
 
-#: channel_lists_update.py:2100 channel_lists_update.py:2118
+#: channel_lists_update.py:2101 channel_lists_update.py:2119
 msgid "the code has expired; start the sign-in again"
 msgstr "kóðinn er útrunninn; byrjaðu innskráninguna aftur"
 
-#: channel_lists_update.py:2120
+#: channel_lists_update.py:2121
 msgid "the sign-in was denied on GitHub"
 msgstr "innskráningunni var hafnað á GitHub"
 
-#: channel_lists_update.py:2122
+#: channel_lists_update.py:2123
 msgid "the device flow is not enabled for the GitHub OAuth App"
 msgstr "device flow er ekki virkt fyrir GitHub OAuth-forritið"
 
-#: channel_lists_update.py:2234
+#: channel_lists_update.py:2235
 #, python-format
 msgid "token accepted (user %(user)s, written as contributor)"
 msgstr "lykill samþykktur (notandi %(user)s, skráður sem framlagsaðili)"
 
-#: channel_lists_update.py:2244
+#: channel_lists_update.py:2245
 #, python-format
 msgid "upstream %(repo)s found (default branch %(branch)s)"
 msgstr "upstream %(repo)s fannst (sjálfgefin grein %(branch)s)"
 
-#: channel_lists_update.py:2245
+#: channel_lists_update.py:2246
 #, python-format
 msgid "upstream %(repo)s found (default branch unknown)"
 msgstr "upstream %(repo)s fannst (sjálfgefin grein óþekkt)"
 
-#: channel_lists_update.py:2032
+#: channel_lists_update.py:2033
 #, python-format
 msgid ""
 "%(kind)s: whether it may change workflow files is unknown (GitHub "
@@ -3573,7 +3616,7 @@ msgstr ""
 "það ekki); Uppfæra fork-ið mitt sjálfkrafa er kveikt: viðbótin reynir "
 "það og biður um Sync fork á github.com ef GitHub neitar"
 
-#: channel_lists_update.py:2038
+#: channel_lists_update.py:2039
 msgid ""
 "the token has the workflow permission: the plugin can bring your fork "
 "up to date itself"
@@ -3581,7 +3624,7 @@ msgstr ""
 "lykillinn hefur workflow-heimild: viðbótin getur uppfært fork-ið þitt "
 "sjálf"
 
-#: channel_lists_update.py:2268
+#: channel_lists_update.py:2269
 #, python-format
 msgid ""
 "uploads go to %(branch)s of the fork, with a pull request to %(repo)s "
@@ -3590,12 +3633,12 @@ msgstr ""
 "upphleðslur fara í %(branch)s í fork-inu, með pull request til "
 "%(repo)s %(base)s"
 
-#: channel_lists_update.py:2257
+#: channel_lists_update.py:2258
 #, python-format
 msgid "no fork %(fork)s yet; the first upload creates it"
 msgstr "ekkert fork %(fork)s enn; fyrsta upphleðslan býr það til"
 
-#: channel_lists_update.py:2272
+#: channel_lists_update.py:2273
 msgid ""
 "fine-grained token: GitHub does not let it open the pull request in "
 "the upstream repository; after the first upload the result gives the "
@@ -3605,20 +3648,20 @@ msgstr ""
 "upstream-geymslunni; eftir fyrstu upphleðslu gefur niðurstaðan tengil "
 "til að opna hana einu sinni á GitHub, síðari upphleðslur uppfæra hana"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access"
 msgstr "skrifaðgangur"
 
-#: channel_lists_update.py:2278
+#: channel_lists_update.py:2279
 msgid "write access could not be checked; the first upload will tell"
 msgstr "ekki tókst að athuga skrifaðgang; fyrsta upphleðslan sýnir það"
 
-#: channel_lists_update.py:2280
+#: channel_lists_update.py:2281
 #, python-format
 msgid "branch %(branch)s exists"
 msgstr "greinin %(branch)s er til"
 
-#: channel_lists_update.py:2281
+#: channel_lists_update.py:2282
 #, python-format
 msgid ""
 "branch %(branch)s does not exist yet; the first upload creates it "
@@ -3627,29 +3670,29 @@ msgstr ""
 "greinin %(branch)s er ekki enn til; fyrsta upphleðslan býr hana til "
 "úr %(base)s"
 
-#: channel_lists_update.py:2236
+#: channel_lists_update.py:2237
 #, python-format
 msgid "%(error)s (the user of the token is needed as contributor)"
 msgstr "%(error)s (notandi lykilsins er nauðsynlegur sem framlagsaðili)"
 
-#: channel_lists_update.py:2251
+#: channel_lists_update.py:2252
 #, python-format
 msgid "the token belongs to the owner of %(repo)s: use mode direct"
 msgstr "lykillinn tilheyrir eiganda %(repo)s: notaðu haminn direct"
 
-#: channel_lists_update.py:2254
+#: channel_lists_update.py:2255
 #, python-format
 msgid "no fork %(fork)s (or the token has no access to it): %(advice)s"
 msgstr ""
 "ekkert fork %(fork)s (eða lykillinn hefur ekki aðgang að því): "
 "%(advice)s"
 
-#: channel_lists_update.py:2264
+#: channel_lists_update.py:2265
 #, python-format
 msgid "fork %(fork)s found"
 msgstr "fork %(fork)s fannst"
 
-#: channel_lists_update.py:2277
+#: channel_lists_update.py:2278
 #, python-format
 msgid ""
 "the token can read %(repo)s but not write to it (mode direct is for "
@@ -3658,26 +3701,26 @@ msgstr ""
 "lykillinn getur lesið %(repo)s en ekki skrifað í það (hamurinn direct "
 "er fyrir umsjónaraðila; notaðu haminn pr)"
 
-#: channel_lists_update.py:2259
+#: channel_lists_update.py:2260
 #, python-format
 msgid "%(fork)s exists but is not a fork of %(repo)s"
 msgstr "%(fork)s er til en er ekki fork af %(repo)s"
 
-#: channel_lists_update.py:2266
+#: channel_lists_update.py:2267
 #, python-format
 msgid "branch %(branch)s exists in the fork"
 msgstr "greinin %(branch)s er til í fork-inu"
 
-#: channel_lists_update.py:2267
+#: channel_lists_update.py:2268
 #, python-format
 msgid "branch %(branch)s does not exist yet in the fork"
 msgstr "greinin %(branch)s er ekki enn til í fork-inu"
 
-#: channel_lists_update.py:2282
+#: channel_lists_update.py:2283
 msgid "the default branch"
 msgstr "sjálfgefna greinin"
 
-#: channel_lists_update.py:2261
+#: channel_lists_update.py:2262
 #, python-format
 msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "
