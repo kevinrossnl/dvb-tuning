@@ -189,7 +189,7 @@ MAX_PARAGRAPH = 100
 # Pages with longer paragraphs. A page that is not here has none: take a page out when it is rewritten, add none.
 LONG = {f"docs/{p}.md" for p in ("how-it-works/atsc",
 	"maintainers/adding-a-format", "maintainers/names", "maintainers/privacy",
-	"maintainers/runbook", "maintainers/repository-settings",
+	"maintainers/runbook",
 	"sources/attribution")}
 REWRITTEN = ("docs/how-it-works/", "docs/maintainers/", "docs/sources/", "tests/README.md", "scripts/README.md", "curated/README.md", "inputs/")
 
