@@ -1,7 +1,7 @@
 # Languages
 
 The screens of the plugin and the phone page follow the language of enigma2. Translations exist for the languages
-enigma2 images offer: Arabic, Bulgarian, Catalan, Chinese (simplified, zh_CN; traditional, zh_HK), Croatian, Czech,
+enigma2 images offer: Albanian, Arabic, Bulgarian, Catalan, Chinese (simplified, zh_CN; traditional, zh_HK), Croatian, Czech,
 Danish, Dutch, Estonian, Finnish, French, Frisian, Galician, German, Greek, Hebrew, Hungarian, Icelandic, Indonesian,
 Italian, Kurdish, Latvian, Lithuanian, Macedonian, Norwegian (nb, nn, no), Persian, Polish, Portuguese (pt, pt_BR),
 Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Tamil, Thai, Turkish, Ukrainian and Vietnamese.
