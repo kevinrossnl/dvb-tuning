@@ -1,4 +1,4 @@
-{"format": "dvb-tuning-network-feed", "version": 1, "source": "au-acma", "generated": "2026-12-26", "weight_hint": 1.0, "schema_version": 4, "source_fetched": "2026-12-26T18:09:15Z", "delivery": "terrestrial", "attribution": "Source: ACMA", "terms": "CC BY 2.5 AU (ACMA page) / CC BY 3.0 AU (data.gov.au); only facts are taken",
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "au-acma", "generated": "2026-12-28", "weight_hint": 1.0, "schema_version": 4, "source_fetched": "2026-12-28T01:18:14Z", "delivery": "terrestrial", "attribution": "Source: ACMA", "terms": "CC BY 2.5 AU (ACMA page) / CC BY 3.0 AU (data.gov.au); only facts are taken",
  "observations": [
   {"delivery": "terrestrial", "network": "AU-actonroad", "name": "Acton Road", "centre_frequency": 571500000, "bandwidth": 1, "area": "TAS"},
   {"delivery": "terrestrial", "network": "AU-actonroad", "name": "Acton Road", "centre_frequency": 578500000, "bandwidth": 1, "area": "TAS"},
