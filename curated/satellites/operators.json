@@ -202,12 +202,6 @@
 					"position": 68.5
 				},
 				{
-					"name": "Intelsat 36",
-					"position": 68.5,
-					"uncertain": true,
-					"uncertain_reason": "on the fleet page (2026-12-17); possibly out of service: not in place at CelesTrak, drifting or in an eccentric orbit (INTELSAT 36 (IS-36), elements 2026-12-17)"
-				},
-				{
 					"name": "Intelsat 901",
 					"position": -27.5,
 					"uncertain": true,
