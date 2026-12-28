@@ -27,6 +27,8 @@ One list per provider, unless the second column says something else. No cable fe
 | `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-ziggo`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
 | `at-magenta` | one start frequency per Magenta region | as the row above it |
 | `ch-leucom` | one start frequency for each of two networks | the same |
+| `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
+| `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
 | `at-kabelplus` | the television transponders | none with radio only; the open lists have more lines |
 | `at-rkm`, `de-dachau` | the frequencies of the listed programmes | the frequencies with only programmes of Sky are not in it |
 | `at-salzburgag` | the frequencies of the listed programmes | only for Tennengau and the city of Salzburg |

@@ -48,9 +48,9 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
-| AiNet | [www.ainet.at](https://www.ainet.at/download) | ok | unknown | 2026‑12‑14 |
+| AiNet | [www.ainet.at](https://www.ainet.at/download) | ok | unknown | 2026‑12‑28 |
 | Cable-Net Imst | [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/) | script page | unknown | not yet |
-| HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑14 |
+| HiWay | [www.hiway.at](https://www.hiway.at/programmlisten.html) | ok | unknown | 2026‑12‑28 |
 | kabelplus | [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf) | ok | unknown | 2026‑12‑23 |
 | KarrerNet | [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv) | ok | no | 2026‑12‑28 |
 | Kaufmann Kabel-TV | [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf) | ok | unknown | 2026‑12‑14 |
@@ -62,9 +62,9 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Salzburg AG | [www.salzburg-ag.at](https://www.salzburg-ag.at/internet-tv-telefon/fuer-privat/tv/senderliste.html) | ok | unknown | 2026‑12‑23 |
 | Stadtwerke Judenburg | [stadtwerke.co.at](https://stadtwerke.co.at/tv-internet/) | ok | unknown | 2026‑12‑14 |
 
-- **AiNet**: [www.ainet.at](https://www.ainet.at/download): download centre with the cable TV frequency list (PDF). Terms: not checked. Key: `AT-ainet`, also `AT-ainettelekommunikationsnetzwerk`.
+- **AiNet**: [www.ainet.at](https://www.ainet.at/download): download centre with the cable TV frequency list: channel and frequency per programme, start frequency 474 MHz, symbol rate 6900, 256-QAM, network ID 1 (PDF, dated). Terms: no terms of use stated (© AiNet); only facts are taken. Key: `AT-ainet`, also `AT-ainettelekommunikationsnetzwerk`.
 - **Cable-Net Imst**: Stadtwerke Imst. [www.stwimst.at](https://www.stwimst.at/cable-net-imst/service/downloads/): downloads with the cable TV programme list (PDF). Terms: not checked. Note: a script answers with a cookie page only; read by hand. Key: `AT-cablenetimst`, also `AT-cni`.
-- **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: not checked. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
+- **HiWay**: the cable network of Stadtwerke Kapfenberg. [www.hiway.at](https://www.hiway.at/programmlisten.html): programme lists per network (Kapfenberg, Frohnleiten, Fölz, Vordernberg) with frequencies; Kapfenberg and Frohnleiten: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF). Terms: the imprint calls the content free to use ("frei nutzbar"), without a licence; only facts are taken. Key: `AT-hiway`, also `AT-stadtwerkekapfenberghiway`.
 - **kabelplus**: Kabelsignal AG became kabelplus. [www.kabelplus.at](https://www.kabelplus.at/kabelplus/media/Drucksorten/Programmlisten/Programme-digital_Sendeplatz.pdf): digital programme list with frequency per channel; 256-QAM, symbol rate 6900, network ID 222 (PDF, dated). Terms: no licence stated (© kabelplus GmbH); only facts are taken. Key: `AT-kabelplus`, also `AT-kabelsignal`.
 - **KarrerNet**: [www.karrernet.at](https://www.karrernet.at/service/downloadmenue/kabel-tv): digital cable channels: channel, frequency, 256-QAM, symbol rate 6900 (PDF "Digitalkabelfernsehkanäle", version January 2025). Terms: the imprint asks for written consent before the texts and works are reused; only facts are taken. Note: robots.txt answers with an error page (HTTP 404/500) instead of rules. Key: `AT-karrernet`.
 - **Kaufmann Kabel-TV**: KTV Krems. [www.ktv-krems.at](https://www.ktv-krems.at/pdf/digitaltv/Programmliste.pdf): programme list (PDF; images, frequencies not readable as text). Terms: not checked. Key: `AT-kaufmannkabeltv`, also `AT-ktvkrems`.

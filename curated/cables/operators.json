@@ -11,11 +11,11 @@
 				"pages": [
 					{
 						"url": "https://www.ainet.at/download",
-						"content": "download centre with the cable TV frequency list (PDF)",
-						"terms": "not checked",
+						"content": "download centre with the cable TV frequency list: channel and frequency per programme, start frequency 474 MHz, symbol rate 6900, 256-QAM, network ID 1 (PDF, dated)",
+						"terms": "no terms of use stated (© AiNet); only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"checked": "2026-12-28"
 					}
 				]
 			},
@@ -47,11 +47,11 @@
 				"pages": [
 					{
 						"url": "https://www.hiway.at/programmlisten.html",
-						"content": "programme lists per network (Kapfenberg, Frohnleiten, ...) with frequencies; Kapfenberg: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF)",
-						"terms": "not checked",
+						"content": "programme lists per network (Kapfenberg, Frohnleiten, Fölz, Vordernberg) with frequencies; Kapfenberg and Frohnleiten: network frequency 306 MHz, symbol rate 6900, network ID 111, 256-QAM (PDF)",
+						"terms": "the imprint calls the content free to use (\"frei nutzbar\"), without a licence; only facts are taken",
 						"access": "ok",
 						"reachable_from_actions": "unknown",
-						"checked": "2026-12-14"
+						"checked": "2026-12-28"
 					}
 				],
 				"note": "the cable network of Stadtwerke Kapfenberg"

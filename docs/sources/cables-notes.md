@@ -56,6 +56,12 @@ lines the symbol rate confirms nothing; the frequencies do.
 
 ## Austria and Åland
 
+- **AiNet** (`at-ainet`): the network keeps the name of the open lists, AiNet Telekommunikations-Netzwerk. Three rows of the list of
+  September 2026 have the channel of one frequency and the number of another. They are not read; other rows have those frequencies.
+- **HiWay** (`at-hiway`): the lists of Kapfenberg and Frohnleiten have the same frequencies and values, so they are one network, with the
+  name of the open lists. When they differ, the feed stops: then they need two names. The lists of Fölz and Vordernberg have other
+  frequencies and no symbol rate or network ID, so they are not used. The [imprint](https://www.hiway.at/impressum-2.html) calls the
+  content free to use.
 - **kabelplus** (`at-kabelplus`): the television table. The network keeps the name of the open lists, Kabelsignal Austria.
 - **RKM Mölltal** (`at-rkm`): the PDF leaves the programmes of Sky out, so a frequency with only those is not in it. The imprint says nothing
   about re-use.

@@ -8,6 +8,8 @@
 		"atsc/mx-ine.json": {"transponders": 816, "networks": 32},
 		"atsc/us-fcc.json": {"transponders": 1184, "networks": 54},
 		"atsc/us-fcctvq.json": {"transponders": 1534, "networks": 56},
+		"cables/at-ainet.json": {"transponders": 51, "networks": 1},
+		"cables/at-hiway.json": {"transponders": 22, "networks": 1},
 		"cables/at-kabelplus.json": {"transponders": 23, "networks": 1},
 		"cables/at-kufnet.json": {"transponders": 1, "networks": 1},
 		"cables/at-magenta.json": {"transponders": 9, "networks": 9},

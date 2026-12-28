@@ -81,6 +81,8 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | MTDFP | `terrestrial_es_mtdfp.py` | `terrestrial/es-mtdfp.json`, check ES | the ministry's contact page (digital.gob.es) |
 | DVB-T2 HD | `terrestrial_de_dvbt2hd.py` | `terrestrial/de-dvbt2hd.json` | the imprint of dvb-t2hd.de (ARD Digital) |
 | Teracom | `terrestrial_se_teracom.py` | `terrestrial/se-teracom.json` | Teracom customer service (teracom.se) |
+| AiNet | `cables_at_ainet.py` | `cables/at-ainet.json` | the imprint of ainet.at |
+| HiWay (Stadtwerke Kapfenberg) | `cables_at_hiway.py` | `cables/at-hiway.json` | the imprint of hiway.at |
 | kabelplus | `cables_at_kabelplus.py` | `cables/at-kabelplus.json` | the imprint of kabelplus.at |
 | Stadtwerke Kufstein | `cables_at_kufnet.py` | `cables/at-kufnet.json` (maintainers) and `curated/cables/start-values.json` | the contact page of kufnet.at |
 | RKM | `cables_at_rkm.py` | `cables/at-rkm.json` | the imprint of rkm.at |
