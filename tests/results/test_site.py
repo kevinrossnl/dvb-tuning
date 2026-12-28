@@ -183,11 +183,32 @@ def test_the_download_of_every_format(built):
 		assert f'formats/{fmt.name}/{fmt.archive}">{fmt.archive}</a>: {fmt.use}' in text, fmt.name
 
 
+def test_the_meters_have_a_page_that_can_be_found(built):
+	"""The title and the description say what people look for, and the text is that of docs/users/."""
+	out = built[2]
+	text = (out / "meters" / "satlook.html").read_text()
+	assert "<title>Satlook Micro+, G2 and HD: update the satellite list" in text and '<meta name="description" content="New satellite' in text
+	assert "smG2HD-132-EU" in text and "EXPERIMENTAL" in text and "results/formats/satlook/europe.smd" in text
+	assert 'href="https://github.com/owner/name/blob/main/docs/data/formats/satlook.md"' in text
+	assert 'href="#check-your-backup"' in (out / "meters" / "satlink.html").read_text()
+	assert 'href="meters/index.html"' in (out / "how-to-use.html").read_text()
+
+
+def test_a_receiver_named_after_a_word_in_a_guide_does_not_stop_the_site(tmp_path):
+	(tmp_path / "meters").mkdir()
+	(tmp_path / "meters" / "satlink.html").write_text("<p>Make a backup</p>")
+	site.check(str(tmp_path), {"backup"})
+	(tmp_path / "index.html").write_text("<p>backup</p>")
+	with pytest.raises(ValueError, match="index.html"):
+		site.check(str(tmp_path), {"backup"})
+
+
 def test_the_site_builds_offline_from_the_fixtures(built):
 	_, _, out, stats = built
 	for page in ("index.html", "how-to-use.html", "history.html", "satellites/index.html", "satellites/19.2e-ku.html",
 			"satellites/177.0w-c.html", "cables/index.html", "cables/de.html", "terrestrial/index.html", "terrestrial/gb.html",
 			"atsc/index.html", "atsc/us.html",
+			"meters/index.html", "meters/satlook.html", "meters/satlink.html",
 			"site.css", "feeds/all.atom", "feeds/satellites/19.2e-ku.atom", "feeds/countries/de.atom",
 			"sources/index.html", "search/index.html", "search/dvb-tuning.sqlite", "search/sqljs/sql-wasm.wasm", "json-draft/index.json",
 			"json-draft/satellites/19.2e.json", "data/transponders.csv", "data/positions.csv", "data/changes-per-week.csv", "data/series.json"):

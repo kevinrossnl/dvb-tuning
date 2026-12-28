@@ -5,7 +5,7 @@
 
 Built by .github/workflows/site.yml from a copy of the results branch and the history branch; nothing it writes is
 committed. Pages (English, no scripts but on the search page, one local CSS file, charts as inline SVG): a start page, one page per satellite
-position, one per country for cable and terrestrial, the history and how to use the files. Feeds (Atom, dvbgen/atom.py):
+position, one per country for cable and terrestrial, one per satellite meter (of docs/users/), the history and how to use the files. Feeds (Atom, dvbgen/atom.py):
 all changes, one per satellite position and one per country (cable and terrestrial together). Data: the series of
 dvbgen/history.py as CSV and JSON. dvbgen/site_data.py adds the pages per source (sources/), the JSON lists (json-draft/,
 a draft) and the search page with its data set (search/).
@@ -20,6 +20,7 @@ What the site never shows: service names (services only as counts), receiver acc
 import html
 import json
 import os
+import posixpath
 import re
 import shutil
 import sys
@@ -28,7 +29,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from urllib.parse import quote
 
-from . import atom, changes, deliveries, history, provenance
+from . import atom, changes, deliveries, history, markdown_html, provenance
 from .formats import satxml
 from .checks import degrees
 from .countries import NO_COUNTRY
@@ -50,6 +51,15 @@ DELIVERY_TITLE = deliveries.values("title")
 FOLDER = deliveries.values("folder", networks=True)
 WHAT = {d.key: (d.unit, d.units) for d in deliveries.NETWORKS}
 FILE = deliveries.values("filename")
+DOCS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "users")
+# The satellite meters: page in docs/users/ = page in meters/ -> (name, what a search engine shows below its title). The text is
+# that of docs/users/, so there is one text to keep right.
+METERS = {
+	"satlook": ("Satlook Micro+, G2 and HD", "New satellite and transponder list (.smd) for the Emitor Satlook Micro+, Micro G2 and Micro HD: "
+		"download, load it with Emitor Editor, update the firmware and solve problems."),
+	"satlink": ("Satlink ST-6986", "New satellite and transponder list (user_db.bin) for the satellite meter Satlink ST-6986: download, "
+		"make a backup, load it from a USB stick and go back."),
+}
 
 
 def esc(text):
@@ -205,7 +215,7 @@ def entries(data, runs, base):
 
 NAV = (("index.html", "Home"), ("satellites/index.html", "Satellites"),
 	*((f"{d.folder}/index.html", d.title) for d in deliveries.NETWORKS), ("sources/index.html", "Sources"),
-	("search/index.html", "Search"), ("history.html", "History"), ("how-to-use.html", "How to use"))
+	("meters/index.html", "Meters"), ("search/index.html", "Search"), ("history.html", "History"), ("how-to-use.html", "How to use"))
 
 
 def nav(root):
@@ -213,8 +223,10 @@ def nav(root):
 	return " ".join(f'<a href="{root}{href}">{esc(name)}</a>' for href, name in NAV)
 
 
-def page(title, root, body, feed=None):
+def page(title, root, body, feed=None, about=None):
+	"""about: the description of the page for search engines."""
 	alt = f'\n<link rel="alternate" type="application/atom+xml" title="Changes" href="{root}{feed}">' if feed else ""
+	alt = (f'\n<meta name="description" content="{esc(about)}">' if about else "") + alt
 	return (f'<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
 		f'<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{esc(title)} · {TITLE}</title>\n'
 		f'<link rel="stylesheet" href="{root}site.css">{alt}\n</head>\n<body>\n<header><nav>{nav(root)}</nav></header>\n<main>\n'
@@ -605,8 +617,9 @@ class Builder:
 			"<p>The same for <code>cables.xml</code> and <code>terrestrial.xml</code>.</p>\n"
 			'<h2 id="formats">For other programs</h2>\n<p>The same lines in the format of other programs, one archive per '
 			f"format with a README; ProgDVB reads <code>satellites.xml</code> itself.</p>\n<ul>{downloads}</ul>\n"
+			'<p>For satellite meters: <a href="meters/index.html">how to load the list in a Satlook Micro or a Satlink ST-6986</a>.</p>\n'
 			"<p>Do you have another satellite meter or receiver that saves its list as <code>user_db.bin</code> on a USB stick? We can try to "
-			f'add it, if you want to test: <a href="https://github.com/{esc(self.repo)}/blob/main/docs/users/satlink.md#other-receivers-and-meters">other '
+			'add it, if you want to test: <a href="meters/satlink.html#other-receivers-and-meters">other '
 			"receivers and meters</a>.</p>\n"
 			'<h2 id="feeds">Change feeds</h2>\n<p>Atom feeds: <a href="feeds/all.atom">all changes</a>, and one per '
 			"orbital position and per country, linked on their pages.</p>\n"
@@ -621,6 +634,31 @@ class Builder:
 			f'terms: <a href="{esc(raw)}SOURCES.md">SOURCES.md</a>. Services appear on this site only as counts; '
 			"receiver scans only as a number.</p>")
 		self.write("how-to-use.html", page("How to use", "", body))
+
+	def doc_link(self, target):
+		"""A link of a page in docs/users/ on its page in meters/: to the page here when there is one, else to GitHub."""
+		if re.match(r"[a-z]+:|#", target):
+			return target
+		path, _, anchor = target.partition("#")
+		anchor = anchor and "#" + anchor
+		if path.endswith(".md") and path[:-3] in METERS:
+			return path[:-3] + ".html" + anchor
+		return f"https://github.com/{self.repo}/blob/main/{posixpath.normpath('docs/users/' + path)}{anchor}"
+
+	def meters(self):
+		"""The pages of the satellite meters, of docs/users/<meter>.md."""
+		for name, (title, about) in METERS.items():
+			with open(os.path.join(DOCS, name + ".md"), encoding="utf-8") as f:
+				body = markdown_html.convert(f.read(), self.doc_link)
+			self.write(f"meters/{name}.html", page(f"{title}: update the satellite list", "../", body, about=about))
+		rows = [[f'<a href="{name}.html">{esc(title)}</a>', esc(about)] for name, (title, about) in METERS.items()]
+		self.write("meters/index.html", page("Satellite meters: new transponder lists", "../", "<h1>New lists for satellite meters</h1>\n"
+			"<p>A meter to align a dish has a list of satellites and transponders in its memory, and an old list no longer finds a "
+			"signal. These lists are made again with every run. They are <strong>experimental</strong>: read the page of your meter first, "
+			f"and make a backup.</p>\n{table(('Meter', 'What is on its page'), rows)}\n"
+			"<p>Do you have another meter? See "
+			'<a href="satlink.html#other-receivers-and-meters">other receivers and meters</a>.</p>',
+			about="Up-to-date satellite and transponder lists for the satellite meters Satlook Micro+, G2 and HD and Satlink ST-6986."))
 
 	def feeds(self):
 		empty = self.runs[-1].time if self.runs else datetime(1970, 1, 1, tzinfo=timezone.utc)
@@ -664,6 +702,7 @@ class Builder:
 			self.countries(delivery)
 		self.history_page()
 		self.how_to()
+		self.meters()
 		self.data_files()
 		self.feeds()
 
@@ -747,7 +786,9 @@ def leaks(out, names):
 
 
 def check(out, names):
-	hits = leaks(out, names)
+	"""ValueError when a name is in a file of the site. Not in meters/: those pages have only the text of docs/users/ and nothing of
+	the results, so a receiver that is called after a word in a guide does not stop the site."""
+	hits = [(file, name) for file, name in leaks(out, names) if not file.startswith("meters/")]
 	if hits:
 		raise ValueError("names that must not be on the site: " + "; ".join(f"{f}: {n!r}" for f, n in hits[:20]))
 

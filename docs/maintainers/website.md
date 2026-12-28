@@ -21,6 +21,8 @@ Nothing it builds is committed to a branch. Standard library only; the reference
   page with scripts, all of them from the site itself. It needs a web server: opened as a file it says so;
 - `json-draft/`: the JSON lists for receivers and programs, a draft, with the sources of every line and the latest changes
   ([tuning-list.md](../data/tuning-list.md)). Not there when the lists have no IDs;
+- `meters/index.html` and one page per satellite meter (`meters/satlook.html`, `meters/satlink.html`): the text of the page in
+  `docs/users/`, so change it there. Another meter: a line in `METERS` of `dvbgen/site.py`;
 - `how-to-use.html`: the plugin, the files by hand, the feeds and the data;
 - `feeds/all.atom` (every change), `feeds/satellites/<position>.atom` and `feeds/countries/<country>.atom` (cable and
   terrestrial of one country): Atom 1.0, at most the newest 100 entries each.
