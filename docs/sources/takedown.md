@@ -167,6 +167,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | komro | `cables_de_komro.py` | `cables/de-komro.json` (maintainers) | the imprint of komro.net |
 | Oschatzer Wohnstätten | `cables_de_oschatz.py` | `cables/de-oschatz.json` (maintainers) | the imprint of oschatz-wohnen.de |
 | R-KOM | `cables_de_rkom.py` | `cables/de-rkom.json` (maintainers) | the imprint of r-kom.de |
+| KarrerNet | `cables_at_karrernet.py` | `cables/at-karrernet.json` (maintainers) | the imprint of karrernet.at |
 | Kaisanet | `cables_fi_kaisanet.py` | `cables/fi-kaisanet.json` (maintainers) | Kaisanet customer service (kaisanet.fi) |
 | One | `cables_hu_one.py` | `cables/hu-one.json` (maintainers) | One customer service (one.hu) |
 | Digi | `cables_ro_digi.py` | `cables/ro-digi.json` (maintainers) | Digi customer service (digi.ro) |

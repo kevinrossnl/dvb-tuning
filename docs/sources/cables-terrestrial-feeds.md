@@ -30,6 +30,7 @@ One list per provider, unless the second column says something else. No cable fe
 | `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
 | `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
 | `at-kabelplus` | the television transponders | none with radio only; the open lists have more lines |
+| `at-karrernet` | the frequencies of the listed programmes | first a sample of the lines that would leave: the open lists have other frequencies and modulations |
 | `at-rkm`, `de-dachau` | the frequencies of the listed programmes | the frequencies with only programmes of Sky are not in it |
 | `at-salzburgag` | the frequencies of the listed programmes | only for Tennengau and the city of Salzburg |
 | `ax-alcom`, `de-barmstedt`, `de-engen`, `de-oschatz`, `fi-mpy`, `pl-zwmedia` | every frequency | not in the open lists, so there is nothing to remove |
@@ -139,6 +140,7 @@ same as for the other feeds.
 | monthly | `tn-ont` | robots.txt itself answers with HTTP 403 |
 | monthly | `nl-ziggo` | robots.txt disallows automated requests |
 | monthly | `ch-bakom`, `de-oschatz`, `de-rkom`, `fi-kaisanet` | every edition has another address |
+| monthly | `at-karrernet` | robots.txt answers with an error page |
 | monthly | `be-telenetcompact`, `ch-leucom`, `cy-cybc`, `de-barmstedt`, `de-komro`, `hu-one`, `no-ntv`, `ro-digi`, `si-telemach` | a page, a map or a document that the maintainers read |
 | monthly, a comparison with the overview of OIV | `hr-hakom` | no list a program may read |
 | by hand | `us-fcctvq` | HTTP 403 for automated requests, also for robots.txt |
