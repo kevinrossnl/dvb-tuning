@@ -296,7 +296,7 @@ def line_chart(title, series, unit="transponders"):
 
 	def y(v):
 		return top + (1 - v / ymax) * (h - top - bottom)
-	parts = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">']
+	parts = [f'<div class="scroll"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">']
 	for i in range(5):
 		v = ymax * i / 4
 		parts.append(f'<line class="grid" x1="{left}" x2="{w - right}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>'
@@ -328,7 +328,7 @@ def bar_chart(title, bars, unit="changes"):
 	ymax = _nice(max(v for _, v in bars))
 	slot = (w - left - 8) / len(bars)
 	bw = max(4, min(48, slot - 6))
-	parts = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">']
+	parts = [f'<div class="scroll"><svg viewBox="0 0 {w} {h}" role="img" aria-label="{esc(title)}">']
 	for i in range(5):
 		v = ymax * i / 4
 		yy = top + (1 - v / ymax) * (h - top - bottom)
