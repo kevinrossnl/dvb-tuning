@@ -10,38 +10,38 @@ and worked, the last one on that day, and that the code changed after those test
 wrote down which version ran. "In a container" means the software of the image on a PC: no screens, no tuner.
 
 <!-- BEGIN generated: python3 scripts/docs/testing_matrix.py -->
-Of the 908 combinations of a function with an image, tuner, receiver or program, 439 ran on a real receiver or in a real run: 361 with the code of today, 59 with older code, 14 with a version that was not written down and 5 with a known problem. Another 118 ran only in a container of the image (5 with older or unknown code), 192 only in automated tests, and 159 not at all.
+Of the 908 combinations of a function with an image, tuner, receiver or program, 439 ran on a real receiver or in a real run: 3 with the code of today, 411 with older code, 20 with a version that was not written down and 5 with a known problem. Another 118 ran only in a container of the image (118 with older or unknown code), 192 only in automated tests, and 159 not at all.
 
 | Image | Plugin | Script | Lite plugin |
 |---|---|---|---|
-| OpenATV 8.0 | 46 of 51: 31 code of today, 14 older code, 1 version unknown; last 2026-12-28 | 17 of 21, code of today; last 2026-12-28 | Not yet; 8 of 9 in a container |
-| OpenATV 7.x | 28 of 51: 26 code of today, 2 older code; last 2026-12-28 | 19 of 21, code of today; last 2026-12-28 | 8 of 9, code of today; last 2026-12-28 |
-| OpenPLi 9.2 | 26 of 51, code of today; last 2026-12-28 | 18 of 21, code of today; last 2026-12-28 | 8 of 9: 7 code of today, 1 known problem; last 2026-12-28 |
-| OpenViX 6.9 | 25 of 51, code of today; last 2026-12-28 | 18 of 21, code of today; last 2026-12-28 | 8 of 9, code of today; last 2026-12-28 |
-| OpenBH | 25 of 51, code of today; last 2026-12-28 | 18 of 21, code of today; last 2026-12-28 | 8 of 9, code of today; last 2026-12-28 |
-| Egami | 25 of 51, code of today; last 2026-12-28 | 18 of 21, code of today; last 2026-12-28 | 8 of 9, code of today; last 2026-12-28 |
+| OpenATV 8.0 | 46 of 51: 40 older code, 6 version unknown; last 2026-12-28 | 17 of 21, older code; last 2026-12-28 | Not yet; 8 of 9 in a container |
+| OpenATV 7.x | 28 of 51, older code; last 2026-12-28 | 19 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| OpenPLi 9.2 | 26 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9: 7 older code, 1 known problem; last 2026-12-28 |
+| OpenViX 6.9 | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| OpenBH | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| Egami | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
 | VTi 15/16 | Does not run there | 15 of 20, older code; last 2026-12-20 | 5 of 9, older code; last 2026-12-20 |
-| Another image with Python 2 | Does not run there | 17 of 21: 16 code of today, 1 older code; last 2026-12-28 | 9 of 10: 6 code of today, 2 older code, 1 known problem; last 2026-12-28 |
-| Original Vu+ image | Does not run there | 19 of 21, code of today; last 2026-12-28 | 8 of 9: 7 code of today, 1 known problem; last 2026-12-28 |
+| Another image with Python 2 | Does not run there | 17 of 21, older code; last 2026-12-28 | 9 of 10: 8 older code, 1 known problem; last 2026-12-28 |
+| Original Vu+ image | Does not run there | 19 of 21, older code; last 2026-12-28 | 8 of 9: 7 older code, 1 known problem; last 2026-12-28 |
 | DreamOS | Does not run there | Not yet | Does not run there |
 
 | Neutrino | Neutrino client |
 |---|---|
-| NI-Neutrino | 13 of 15, code of today; last 2026-12-28 |
+| NI-Neutrino | 13 of 15: 2 code of today, 11 older code; last 2026-12-28 |
 | neutrino-tangos | 4 of 15, older code; last 2026-12-20 |
 | neutrino-ddt | 5 of 14: 3 older code, 2 known problem; last 2026-12-20 |
 | gui-neutrino (Tuxbox, also for Neutrino-HD) | 2 of 15, older code; last 2026-12-20 |
 
 | Tuner | Plugin |
 |---|---|
-| DVB-S2 FBC | 5 of 6: 3 code of today, 2 older code; last 2026-12-28 |
+| DVB-S2 FBC | 5 of 6, older code; last 2026-12-28 |
 | DVB-S2, not FBC | Not yet |
 | Unicable / JESS | Not yet |
 | Positioner | Not yet |
 | Multistream / PLS | Not yet |
 | T2MI | Not yet |
-| DVB-C | 1 of 2, code of today; last 2026-12-28 |
-| DVB-T/T2 | 1 of 2, code of today; last 2026-12-28 |
+| DVB-C | 1 of 2, older code; last 2026-12-28 |
+| DVB-T/T2 | 1 of 2, older code; last 2026-12-28 |
 | No tuner for it | 2 of 3, version unknown; last 2026-12-19 |
 
 | List | Read by a program |

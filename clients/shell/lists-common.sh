@@ -144,21 +144,23 @@ ca_opts() {
 # BusyBox from 1.30) or `timeout -t N` (older BusyBox); without timeout COMMAND runs as it is (its own -T still holds).
 # coreutils gets --foreground: else timeout runs COMMAND in a process group of its own and Ctrl-C would wait for it.
 # The form is found once per shell (the exit status of a stopped command: 124, or 143 for a TERM).
+# 9>&-: without the lock of the plugin (fd 9 of channel-lists-update.sh). BusyBox timeout leaves a process that looks once
+# a second whether COMMAND still runs; it has the open files of the script, and kept the lock for up to a second after it.
 DL_TIMEOUT=${SATUPD_DL_TIMEOUT:-150}
 time_limit() {
 	if [ -z "$TIMEOUT_FORM" ]; then
-		if timeout --foreground 5 sh -c : >/dev/null 2>&1; then TIMEOUT_FORM=foreground
-		elif timeout 5 sh -c : >/dev/null 2>&1; then TIMEOUT_FORM=new
-		elif timeout -t 5 sh -c : >/dev/null 2>&1; then TIMEOUT_FORM=old
+		if timeout --foreground 5 sh -c : >/dev/null 2>&1 9>&-; then TIMEOUT_FORM=foreground
+		elif timeout 5 sh -c : >/dev/null 2>&1 9>&-; then TIMEOUT_FORM=new
+		elif timeout -t 5 sh -c : >/dev/null 2>&1 9>&-; then TIMEOUT_FORM=old
 		else TIMEOUT_FORM=none
 		fi
 	fi
 	tl_secs=$1
 	shift
 	case $TIMEOUT_FORM in
-		foreground) timeout --foreground "$tl_secs" "$@" ;;
-		new) timeout "$tl_secs" "$@" ;;
-		old) timeout -t "$tl_secs" "$@" ;;
+		foreground) timeout --foreground "$tl_secs" "$@" 9>&- ;;
+		new) timeout "$tl_secs" "$@" 9>&- ;;
+		old) timeout -t "$tl_secs" "$@" 9>&- ;;
 		*) "$@" ;;
 	esac
 }

@@ -3,9 +3,12 @@ screen with satellites, countries per kind and the search lists, the border area
 choice saved in /etc/channel-lists-update.conf (shared with channel-lists-update.sh and the lite plugin), and the same
 fields on the phone page."""
 import json
+import sys
+from pathlib import Path
 
 from test_setup_ux import tv, write_conf  # noqa: F401  (tv: fixture)
 from test_screen_names import openatv7  # noqa: F401  (fixture)
+from test_region_choice import MAP, REGIONS
 from test_receiver_web import body, box, full_form, post, wc  # noqa: F401  (box: fixture)
 
 import layout  # noqa: E402  (path set by test_setup_ux)
@@ -169,6 +172,46 @@ def test_tv_without_an_index_offers_the_countries_of_europe(tv, tmp_path, monkey
 	s = tv.Settings()
 	available = s.lists_info["kinds"]["terrestrial"]["available"]
 	assert "nl" in available and "de" in available and s.lists_info["kinds"]["terrestrial"]["proposal"] == ["nl"]
+
+
+def test_the_first_visit_proposes_the_country_of_the_region_in_the_tuner_not_of_the_time_zone(tv, tmp_path, monkeypatch):
+	"""Before the first update there is no index. The screen then showed the country of the time zone, while the update took
+	that of the region set in the tuner: DE on the screen, NL installed."""
+	settings(tv, tmp_path, monkeypatch)
+	lists_read(tv, monkeypatch, tmp_path)  # Region X is of NLD; the time zone is that of Brussels
+	for with_index in (True, False):
+		if not with_index:
+			(tmp_path / "index.json").unlink()
+		for kind in ("terrestrial", "cables"):
+			item = tv.Settings().lists_info["kinds"][kind]
+			assert (item["proposal"], item["why"]) == (["nl"], "tuner"), (with_index, kind)
+	assert item["neighbours"] == ["be", "de"]
+
+
+def test_after_the_update_a_region_under_its_old_name_still_has_its_country(tv, tmp_path, monkeypatch):
+	"""Until the GUI starts again the tuner has the name of the image's list, which the new list does not have: the update looks it
+	up in the table of old and new names, the TV, the phone page and `suggest` went back to the time zone."""
+	settings(tv, tmp_path, monkeypatch)
+	lists_read(tv, monkeypatch, tmp_path, names=("Hill (Oldland)",))
+	table = tv.uploader.regionchoice.build(MAP, REGIONS)
+	for folder in (tmp_path, tmp_path / "work"):
+		(folder / tv.uploader.regionchoice.table_file("terrestrial")).write_text(json.dumps(table.to_json()))
+	monkeypatch.setattr(tv.webconfig, "LISTS_INDEX", str(tmp_path / "work" / "index.json"))
+	monkeypatch.setattr(tv.uploader, "SAT_WORKDIR", str(tmp_path))
+	item = tv.Settings().lists_info["kinds"]["terrestrial"]
+	assert (item["proposal"], item["why"]) == (["nl"], "tuner")
+	assert "Proposal: NL" in tv.webconfig.lists_html({"terrestrial"})
+	proposal = tv.uploader.lists_proposal(tv.uploader.lists_context(), INDEX, ("terrestrial",))["terrestrial"]["proposal"]
+	assert (proposal["codes"], proposal["unknown"]) == (["nl"], [])
+
+
+def test_every_country_of_the_first_visit_is_found_by_its_code_in_the_lists(tv):
+	"""The lists of the images name a country with its alpha-3 code; dvbgen has the table of all of them."""
+	sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
+	from dvbgen.countries import ALPHA3_OF
+	parts = tv.fallback_index()["parts"]
+	assert {p["code"].upper() for p in parts} == set(tv.countries.TIMEZONES.values()) | set(tv.countries.NEIGHBOURS)
+	assert [p for p in parts if p["alpha3"] != ALPHA3_OF[p["code"].upper()]] == []
 
 
 def lists_read(module, monkeypatch, tmp_path, names=("Region X",), tuners=("satellite", "cable", "terrestrial")):

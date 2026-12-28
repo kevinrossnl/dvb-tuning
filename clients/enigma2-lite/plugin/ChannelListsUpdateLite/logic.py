@@ -17,6 +17,9 @@ SCRIPT = os.path.join(HERE, "channel-lists-update.sh")
 OUTPUT = "/tmp/channellistsupdate-lite.out"  # NOSONAR - single-user box: only root writes /tmp; the menu reads the output back
 # The last line of a run that changed a list (channel-lists-update.sh); enigma2 reads the lists only when it starts.
 RESTART_LINE = "restart the GUI to read the lists again"
+# Why the script refuses to download (lists-common.sh): BusyBox wget can not check the certificate of the server. The menu
+# then offers curl from the feed of the image; it never runs the script with -k, which skips that check.
+NO_SAFE_DOWNLOAD = "this image has only BusyBox wget"
 # The weekly job of the script ends in this marker, whatever the path of the script.
 CRON_MARK = "# channel-lists-update.sh"
 COMMANDS = ("update", "status", "restore", "previous", "cron", "uncron", "proposal")
@@ -133,6 +136,17 @@ def set_line(key, value, script=SCRIPT, output=OUTPUT):
 def all_lists_line(script=SCRIPT, output=OUTPUT):
 	"""The full lists this once, whatever the choice (to set up a new tuner, region or provider)."""
 	return "/bin/sh %s -c all -p all update 2>&1 | tee %s" % (shell_quote(script), shell_quote(output))
+
+
+def can_not_download(text):
+	"""True when the script refused the download because only BusyBox wget is there."""
+	return NO_SAFE_DOWNLOAD in error_in(text)
+
+
+def install_curl_line(output=OUTPUT):
+	"""The shell line that installs curl from the feed of the image, as every other package of it (`opkg update` also
+	fails when only one of several feeds does not answer, so its result does not decide)."""
+	return "(opkg update; opkg install curl) 2>&1 | tee %s" % shell_quote(output)
 
 
 def parse_proposal(text):

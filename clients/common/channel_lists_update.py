@@ -5296,7 +5296,7 @@ def lists_proposal(ctx, index, kinds=PART_KINDS):
 			proposal = suggest_positions(index, ctx.get("tuners"))
 		else:
 			proposal = suggest_networks(kind, index, ctx["settings"].get(kind) or [], _read(network_target(kind))
-				or _read(network_image(kind)), ctx.get("timezone"), ctx.get("zone_tab"))
+				or _read(network_image(kind)), ctx.get("timezone"), ctx.get("zone_tab"), regionchoice.load_table(SAT_WORKDIR, kind))
 		out[kind] = {"choice": raw or default_selection(kind, ctx["strength"]), "default": not raw, "proposal": proposal}
 	return out
 

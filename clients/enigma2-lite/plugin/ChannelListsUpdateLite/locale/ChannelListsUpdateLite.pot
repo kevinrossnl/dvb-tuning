@@ -21,182 +21,199 @@ msgstr ""
 msgid "Terrestrial"
 msgstr ""
 
-#: plugin.py:78
+#: plugin.py:79
 msgid "Weekly update: not available on this image"
 msgstr ""
 
-#: plugin.py:75
+#: plugin.py:76
 msgid "Weekly update: on (select to switch it off)"
 msgstr ""
 
-#: plugin.py:77
+#: plugin.py:78
 msgid "Weekly update: off (select to switch it on)"
 msgstr ""
 
-#: plugin.py:137 plugin.py:181 plugin.py:186
+#: plugin.py:138 plugin.py:182 plugin.py:187
 msgid "All"
 msgstr ""
 
-#: plugin.py:162
+#: plugin.py:163
 #, python-format
 msgid "Satellites: %s"
 msgstr ""
 
-#: plugin.py:162
+#: plugin.py:163
 #, python-format
 msgid "Cable: %s"
 msgstr ""
 
-#: plugin.py:162
+#: plugin.py:163
 #, python-format
 msgid "Terrestrial: %s"
 msgstr ""
 
-#: plugin.py:186 plugin.py:223
+#: plugin.py:187 plugin.py:224
 msgid "Choose countries"
 msgstr ""
 
-#: plugin.py:260
+#: plugin.py:261
 msgid "Saved. Update the lists now with this choice?"
 msgstr ""
 
-#: plugin.py:83
+#: plugin.py:84
 msgid "Update the lists now (for the tuners of this receiver)"
 msgstr ""
 
-#: plugin.py:85 plugin.py:105
+#: plugin.py:86 plugin.py:106
 msgid "Restore the lists"
 msgstr ""
 
-#: plugin.py:86
+#: plugin.py:87
 msgid "Status: what is installed, backups, weekly update"
 msgstr ""
 
-#: plugin.py:164
+#: plugin.py:165
 msgid "Search lists for cable: short or extended"
 msgstr ""
 
-#: plugin.py:165
+#: plugin.py:166
 msgid "All lists for now"
 msgstr ""
 
-#: plugin.py:176
+#: plugin.py:177
 msgid "Search lists for cable"
 msgstr ""
 
-#: plugin.py:231
+#: plugin.py:232
 msgid "Choose at least one country."
 msgstr ""
 
-#: plugin.py:273
+#: plugin.py:274
 msgid ""
 "The weekly update is not available on this image: it has no crontab. "
 "Update the lists by hand now and then, for example after an image "
 "update."
 msgstr ""
 
-#: plugin.py:296
+#: plugin.py:297
 msgid "Updating the lists"
 msgstr ""
 
-#: plugin.py:297
+#: plugin.py:298
 msgid "Status"
 msgstr ""
 
-#: plugin.py:298
+#: plugin.py:299
 msgid "Restoring the original lists"
 msgstr ""
 
-#: plugin.py:299
+#: plugin.py:300
 msgid "Restoring the previous version"
 msgstr ""
 
-#: plugin.py:300
+#: plugin.py:301
 msgid "Switching the weekly update on"
 msgstr ""
 
-#: plugin.py:301
+#: plugin.py:302
 msgid "Switching the weekly update off"
 msgstr ""
 
-#: plugin.py:311
+#: plugin.py:303
+msgid "Installing curl"
+msgstr ""
+
+#: plugin.py:313
 #, python-format
 msgid "The script %s is missing: install the plugin again."
 msgstr ""
 
-#: plugin.py:338
+#: plugin.py:346
 msgid "Finished with an error, see above. Exit closes this window."
 msgstr ""
 
-#: plugin.py:339
+#: plugin.py:347
 msgid "Finished. Exit closes this window."
 msgstr ""
 
-#: plugin.py:350
+#: plugin.py:380
 msgid ""
-"The lists were changed. enigma2 reads them only when it starts: "
-"restart the GUI now?"
+"curl could not be installed: the feed of this image does not have it "
+"or does not answer. The lists were not changed."
 msgstr ""
 
-#: plugin.py:84
+#: plugin.py:85
 #, python-format
 msgid "Which lists: %s"
 msgstr ""
 
-#: plugin.py:141
+#: plugin.py:142
 msgid "My positions"
 msgstr ""
 
-#: plugin.py:142 plugin.py:185
+#: plugin.py:143 plugin.py:186
 #, python-format
 msgid "Proposal (%s)"
 msgstr ""
 
-#: plugin.py:181
+#: plugin.py:182
 msgid "Default of this box"
 msgstr ""
 
-#: plugin.py:222
+#: plugin.py:223
 msgid "Done"
 msgstr ""
 
-#: plugin.py:257
+#: plugin.py:258
 #, python-format
 msgid "Not saved: %s"
 msgstr ""
 
-#: plugin.py:278
+#: plugin.py:279
 msgid "The lists are updated once a week. Switch the weekly update off?"
 msgstr ""
 
-#: plugin.py:281
+#: plugin.py:282
 msgid ""
 "Update the lists once a week, at a moment of its own between 01:00 "
 "and 06:00 at night?"
 msgstr ""
 
-#: plugin.py:106
-msgid "The previous version (before the last update)"
+#: plugin.py:362
+msgid ""
+"This image can not check that the lists really come from the project: "
+"for that it needs the program curl. Install curl from the feed of the "
+"image and update the lists?"
 msgstr ""
 
 #: plugin.py:107
+msgid "The previous version (before the last update)"
+msgstr ""
+
+#: plugin.py:108
 msgid "The lists of before the first update (the image's)"
 msgstr ""
 
-#: plugin.py:141 plugin.py:182
+#: plugin.py:142 plugin.py:183
 #, python-format
 msgid "My positions (%s)"
 msgstr ""
 
-#: plugin.py:177
+#: plugin.py:178
 msgid "Short (CableBruteforce Kurz)"
 msgstr ""
 
-#: plugin.py:177
+#: plugin.py:178
 msgid "Extended (all search lists)"
 msgstr ""
 
-#: plugin.py:188
+#: plugin.py:366
+msgid ""
+"The lists were changed. enigma2 reads them only when it starts: "
+"restart the GUI now?"
+msgstr ""
+
+#: plugin.py:189
 #, python-format
 msgid "Border area: also %s"
 msgstr ""

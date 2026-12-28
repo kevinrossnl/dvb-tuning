@@ -64,8 +64,9 @@ class LiteMenu(object):
 		self.session = session
 		self.script = script
 		self.output = output
-		self.path = path  # the PATH to look for crontab in (None: the environment's)
+		self.path = path  # the PATH to look for crontab, opkg and curl in (None: the environment's)
 		self.command = self.console = None
+		self.refused = None  # the command line to run again once curl is installed
 		self.menu_at = self.lists_at = None  # the entry chosen last: the cursor stands on it when the menu opens again
 
 	# --- the menu ---------------------------------------------------------------------------------------------
@@ -299,6 +300,7 @@ class LiteMenu(object):
 			"previous": _("Restoring the previous version"),
 			"cron": _("Switching the weekly update on"),
 			"uncron": _("Switching the weekly update off"),
+			"curl": _("Installing curl"),
 		}[command]
 
 	def run(self, command):
@@ -323,9 +325,15 @@ class LiteMenu(object):
 		if self.no_script():
 			return
 		self.forget_output()
-		self.command = command
+		self.command, self.line = command, line
 		self.console = self.session.openWithCallback(self.ran, Console, self.title(command), [line],
 			finishedCallback=self.finished)
+
+	def failed(self):
+		"""The run that just ended: an error line of the script, or no curl after its installation."""
+		if self.command == "curl":
+			return logic.find_program("curl", self.path) is None
+		return bool(logic.error_in(logic.read_output(self.output)))
 
 	def finished(self):
 		"""The run is over and the console still open: a last line of our own instead of enigma2's CONSOLE_END. A console
@@ -335,7 +343,7 @@ class LiteMenu(object):
 			text = self.console["text"].getText()
 			if not text.endswith(end):
 				return
-			own = (_("Finished with an error, see above. Exit closes this window.") if logic.error_in(logic.read_output(self.output))
+			own = (_("Finished with an error, see above. Exit closes this window.") if self.failed()
 				else _("Finished. Exit closes this window."))
 			self.console["text"].setText(text[:-len(end)])
 			self.console["text"].appendText(own)
@@ -345,12 +353,34 @@ class LiteMenu(object):
 			print("[ChannelListsUpdateLite] end of the console: %s" % e)
 
 	def ran(self, *args):
-		"""The console was closed: offer the restart when the run changed a list, else back to the menu."""
-		if self.command in CHANGING and logic.needs_restart(logic.read_output(self.output)):
+		"""The console was closed: offer the restart when the run changed a list, or curl when the script could not download
+		safely; else back to the menu."""
+		if self.command == "curl":
+			self.curl_ran()
+		elif logic.can_not_download(logic.read_output(self.output)) and logic.find_program("opkg", self.path):
+			self.refused = self.line
+			self.session.openWithCallback(self.curl_answer, MessageBox, _("This image can not check that the lists really "
+				"come from the project: for that it needs the program curl. Install curl from the feed of the image and "
+				"update the lists?"), MessageBox.TYPE_YESNO)
+		elif self.command in CHANGING and logic.needs_restart(logic.read_output(self.output)):
 			self.session.openWithCallback(self.restart_answer, MessageBox, _("The lists were changed. enigma2 reads them "
 				"only when it starts: restart the GUI now?"), MessageBox.TYPE_YESNO)
 		else:
 			self.open()
+
+	def curl_answer(self, yes=False):
+		if yes:
+			self.run_line("curl", logic.install_curl_line(self.output))
+		else:
+			self.open()
+
+	def curl_ran(self):
+		"""After the installation: the update that was refused, or why it still can not run."""
+		if self.failed():
+			self.session.openWithCallback(self.back, MessageBox, _("curl could not be installed: the feed of this image "
+				"does not have it or does not answer. The lists were not changed."), MessageBox.TYPE_ERROR)
+		else:
+			self.run_line("update", self.refused)
 
 	def restart_answer(self, yes=False):
 		if yes:

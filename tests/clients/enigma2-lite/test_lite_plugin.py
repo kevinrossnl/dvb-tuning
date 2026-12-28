@@ -290,6 +290,92 @@ class TestAfterARun(Folder):
 		self.assertEqual(QUIT[-1], 3)
 
 
+class TestAnImageWithOnlyBusyboxWget(Folder):
+	"""OpenPLi and the original Vu+ image have only BusyBox wget, which can not check the certificate of the server: the
+	script refuses the download. The menu then offers curl from the image's own feed; it never skips the check (-k)."""
+
+	REFUSED = "ERROR: this image has only BusyBox wget, which can not check the certificate of the server; install curl\n"
+
+	def program(self, name):
+		path = os.path.join(self.withcron, name)
+		with open(path, "w") as f:
+			f.write("#!/bin/sh\n")
+		os.chmod(path, 0o755)
+
+	def refused(self, opkg=True, start=lambda menu: menu.chosen(("Update", "update"))):
+		"""An update the script refused, after its console closed."""
+		if opkg:
+			self.program("opkg")
+		session, menu = self.menu(self.withcron)
+		start(menu)
+		self.close(session, self.REFUSED)
+		return session, menu
+
+	def close(self, session, text):
+		with open(self.output, "w") as f:
+			f.write(text)
+		session.last[0]()
+
+	def test_the_reason_is_the_one_of_the_script(self):
+		with open(os.path.join(os.path.dirname(SCRIPT), "lists-common.sh")) as f:
+			self.assertIn('fail "%s, which' % logic.NO_SAFE_DOWNLOAD, f.read())
+		self.assertIn(logic.NO_SAFE_DOWNLOAD, self.REFUSED)
+
+	def test_it_asks_before_it_installs_curl(self):
+		session, _menu = self.refused()
+		self.assertIs(session.last[1], MessageBox)
+		self.assertEqual(session.last[2][1], MessageBox.TYPE_YESNO)
+		self.assertIn("curl", session.last[2][0])
+		session.last[0](False)
+		self.assertIs(session.last[1], ChoiceBox)
+		self.assertFalse([o for o in session.opened if o[1] is Console and "opkg" in o[2][1][0]])
+
+	def test_yes_installs_curl_from_the_feed_and_updates_the_lists(self):
+		session, _menu = self.refused()
+		session.last[0](True)
+		self.assertIs(session.last[1], Console)
+		self.assertEqual(session.last[2][1], ["(opkg update; opkg install curl) 2>&1 | tee '%s'" % self.output])
+		self.program("curl")
+		self.close(session, "Configuring curl.\n")
+		self.assertIs(session.last[1], Console)
+		self.assertIn("' update 2>&1", session.last[2][1][0])
+
+	def test_the_update_that_was_refused_is_the_one_that_runs_again(self):
+		session, menu = self.refused(start=lambda menu: menu.lists_chosen(("All lists for now", "all_lists")))
+		session.last[0](True)
+		self.program("curl")
+		self.close(session, "")
+		self.assertEqual(session.last[2][1], [logic.all_lists_line(self.script, self.output)])
+
+	def test_a_feed_without_curl_is_said_and_not_tried_again(self):
+		session, menu = self.refused()
+		session.last[0](True)
+		menu.console = {"text": Text("Unknown package 'curl'.\nExecution finished!!")}
+		session.last[3]["finishedCallback"]()
+		self.assertIn("Finished with an error", menu.console["text"].text)
+		self.close(session, "Unknown package 'curl'.\n")
+		self.assertIs(session.last[1], MessageBox)
+		self.assertEqual(session.last[2][1], MessageBox.TYPE_ERROR)
+		session.last[0]()
+		self.assertIs(session.last[1], ChoiceBox)
+
+	def test_without_opkg_nothing_is_offered(self):
+		"""DreamOS has no opkg: the console said what is missing."""
+		session, _menu = self.refused(opkg=False)
+		self.assertIs(session.last[1], ChoiceBox)
+
+	def test_another_error_offers_nothing(self):
+		self.program("opkg")
+		session, menu = self.menu(self.withcron)
+		menu.run("update")
+		self.close(session, "ERROR: no network connection (wget)\n")
+		self.assertIs(session.last[1], ChoiceBox)
+
+	def test_the_menu_never_skips_the_certificate_check(self):
+		for line in [logic.command_line(c) for c in logic.COMMANDS] + [logic.all_lists_line(), logic.install_curl_line()]:
+			self.assertNotIn(" -k", line)
+
+
 class Text(object):
 	"""The ScrollLabel and the StaticText of the console."""
 

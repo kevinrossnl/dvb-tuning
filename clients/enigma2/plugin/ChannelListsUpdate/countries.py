@@ -281,6 +281,14 @@ def _neighbours(pairs):
 
 
 NEIGHBOURS = _neighbours(_BORDERS)
+# ISO 3166-1 alpha-3, as cables.xml and terrestrial.xml name the country of a provider or region, of the countries above:
+# the plugin finds the country of a tuner with it before its first update (after that the index of the lists has them).
+ALPHA3 = dict(pair.split("-") for pair in """
+AD-AND AL-ALB AM-ARM AT-AUT AX-ALA AZ-AZE BA-BIH BE-BEL BG-BGR BY-BLR CH-CHE CY-CYP CZ-CZE DE-DEU DK-DNK EE-EST EG-EGY
+ES-ESP FI-FIN FO-FRO FR-FRA GB-GBR GE-GEO GG-GGY GI-GIB GR-GRC HR-HRV HU-HUN IE-IRL IL-ISR IM-IMN IS-ISL IT-ITA JE-JEY
+JO-JOR LB-LBN LI-LIE LT-LTU LU-LUX LV-LVA MC-MCO MD-MDA ME-MNE MK-MKD MT-MLT NL-NLD NO-NOR PL-POL PS-PSE PT-PRT RO-ROU
+RS-SRB RU-RUS SE-SWE SI-SVN SK-SVK SM-SMR TR-TUR UA-UKR VA-VAT
+""".split())
 CODE = re.compile(r"[A-Z]{2}")
 
 

@@ -947,16 +947,19 @@ def file_stamp(path):
 		return path, None, None
 
 
-def network_proposal(kind, ctx, index):
+def network_proposal(kind, ctx, index, workdir):
 	"""The countries proposed for cable or terrestrial (uploader.suggest_networks). The list on the box is only read to
 	look up the regions or providers set in the tuners, and kept until it changes: parsing a megabyte takes long on a
-	receiver, and this runs on the main thread of enigma2, for every view of the page and every opened screen."""
+	receiver, and this runs on the main thread of enigma2, for every view of the page and every opened screen.
+	workdir: where the last update kept the table of old and new names, for a name the new list has under another one."""
 	names = list(ctx["settings"].get(kind) or [])
 	paths = [uploader.network_target(kind), uploader.network_image(kind)] if names else []
-	made_from = (names, [file_stamp(p) for p in paths], ctx.get("timezone"), ctx.get("zone_tab"), hash(repr(index)))
+	table = [os.path.join(workdir, uploader.regionchoice.table_file(kind))] if names else []
+	made_from = (names, [file_stamp(p) for p in paths + table], ctx.get("timezone"), ctx.get("zone_tab"), hash(repr(index)))
 	if _proposals.get(kind, (None,))[0] != made_from:
 		current = next((data for data in map(uploader._read, paths) if data), None)
-		_proposals[kind] = (made_from, uploader.suggest_networks(kind, index, names, current, ctx.get("timezone"), ctx.get("zone_tab")))
+		_proposals[kind] = (made_from, uploader.suggest_networks(kind, index, names, current, ctx.get("timezone"), ctx.get("zone_tab"),
+			uploader.regionchoice.load_table(workdir, kind) if names else None))
 	return dict(_proposals[kind][1])
 
 
@@ -971,7 +974,7 @@ def lists_proposal(tuners):
 		if not isinstance(index.get("parts"), list) or not index["parts"]:
 			return {}
 		ctx = uploader.lists_context()
-		return dict((kind, network_proposal(kind, ctx, index)) for kind in kinds)
+		return dict((kind, network_proposal(kind, ctx, index, os.path.dirname(LISTS_INDEX))) for kind in kinds)
 	except Exception:
 		return {}
 

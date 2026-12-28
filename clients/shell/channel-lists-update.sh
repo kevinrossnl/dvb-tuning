@@ -1161,6 +1161,33 @@ fi
 # proposal: for the lite plugin, without a download: per list "kind<TAB>choice<TAB>proposal<TAB>border area<TAB>countries
 # (code=name;...)<TAB>tuner" (tuner: yes or no, empty when the tuners are unknown); satellites: the positions of the
 # tuners as the proposal, "rotor" for a positioner. Then "search<TAB>short or extended": the search lists for cable.
+
+# Before the first update there is no index: first_index then writes one with only the countries of Europe, by the code that
+# cables.xml and terrestrial.xml name them with, and their time zones (TIMEZONES and NEIGHBOURS of the plugin's countries.py).
+FIRST_COUNTRIES="
+AND=ad ALB=al ARM=am AUT=at ALA=ax AZE=az BIH=ba BEL=be BGR=bg BLR=by CHE=ch CYP=cy CZE=cz DEU=de DNK=dk EST=ee EGY=eg
+ESP=es FIN=fi FRO=fo FRA=fr GBR=gb GEO=ge GGY=gg GIB=gi GRC=gr HRV=hr HUN=hu IRL=ie ISR=il IMN=im ISL=is ITA=it JEY=je
+JOR=jo LBN=lb LIE=li LTU=lt LUX=lu LVA=lv MCO=mc MDA=md MNE=me MKD=mk MLT=mt NLD=nl NOR=no POL=pl PSE=ps PRT=pt ROU=ro
+SRB=rs RUS=ru SWE=se SVN=si SVK=sk SMR=sm TUR=tr UKR=ua VAT=va
+"
+FIRST_ZONES="
+Europe/Amsterdam=nl Europe/Brussels=be Europe/Luxembourg=lu Europe/Berlin=de Europe/Busingen=de Europe/Vienna=at
+Europe/Zurich=ch Europe/Vaduz=li Europe/Paris=fr Europe/Monaco=mc Europe/London=gb Europe/Dublin=ie
+Europe/Isle_of_Man=im Europe/Jersey=je Europe/Guernsey=gg Europe/Madrid=es Atlantic/Canary=es Africa/Ceuta=es
+Europe/Andorra=ad Europe/Gibraltar=gi Europe/Lisbon=pt Atlantic/Madeira=pt Atlantic/Azores=pt Europe/Rome=it
+Europe/San_Marino=sm Europe/Vatican=va Europe/Malta=mt Europe/Copenhagen=dk Atlantic/Faroe=fo Europe/Stockholm=se
+Europe/Oslo=no Europe/Helsinki=fi Europe/Mariehamn=ax Atlantic/Reykjavik=is Europe/Warsaw=pl Europe/Prague=cz
+Europe/Bratislava=sk Europe/Budapest=hu Europe/Ljubljana=si Europe/Zagreb=hr Europe/Sarajevo=ba Europe/Belgrade=rs
+Europe/Podgorica=me Europe/Skopje=mk Europe/Tirane=al Europe/Athens=gr Europe/Sofia=bg Europe/Bucharest=ro
+Europe/Chisinau=md Europe/Kiev=ua Europe/Kyiv=ua Europe/Minsk=by Europe/Moscow=ru Europe/Vilnius=lt Europe/Riga=lv
+Europe/Tallinn=ee Europe/Nicosia=cy Asia/Nicosia=cy Europe/Istanbul=tr Asia/Istanbul=tr
+"
+first_index() {
+	echo "$FIRST_ZONES" | tr ' ' '\n' | awk -F= 'BEGIN { printf "\"zones\": {" } NF == 2 { printf "%s\"%s\": \"%s\"", (n++ ? ", " : ""), $1, $2 } END { print "}" }'
+	echo "$FIRST_COUNTRIES" | tr ' ' '\n' | awk -F= 'NF == 2 { for (i = 1; i <= 2; i++)
+		printf "{\"kind\": \"%s\", \"code\": \"%s\", \"group\": \"country\", \"alpha3\": \"%s\"}\n", (i == 1 ? "cables" : "terrestrial"), $2, $1 }'
+}
+
 if [ "$CMD" = proposal ]; then
 	IDX=""
 	DL="$TMPFS/channel-lists-update.proposal.$$"
@@ -1170,6 +1197,12 @@ if [ "$CMD" = proposal ]; then
 	elif [ -f "$INDEX_CACHE" ]; then
 		index_lines "$INDEX_CACHE" > "$DL.index"
 		[ ! -s "$DL.index" ] || IDX="$DL.index"
+	fi
+	first=""
+	if [ -z "$IDX" ]; then
+		first=1
+		IDX="$DL.index"
+		first_index > "$IDX"
 	fi
 	for k in satellites cables terrestrial; do
 		set_kind "$k"
@@ -1181,13 +1214,11 @@ if [ "$CMD" = proposal ]; then
 			printf 'satellites\t%s\t%s\t\t\t%s\n' "$(choice_of satellites)" "$(tuner_positions | tr '\n' ',' | sed 's/,$//')" "$tun"
 			continue
 		fi
-		c=""; near=""; have=""
-		if [ -n "$IDX" ]; then
-			tuner_countries "$k" "$DL.names" > "$DL.need"
-			c=$(tr '\n' ',' < "$DL.need" | sed 's/,$//')
-		fi
+		near=""; have=""
+		tuner_countries "$k" "$DL.names" > "$DL.need"
+		c=$(tr '\n' ',' < "$DL.need" | sed 's/,$//')
 		[ -n "$c" ] || c=$(zone_country "$(box_timezone)")
-		if [ -n "$IDX" ]; then
+		if [ -z "$first" ]; then  # what the project has lists of is only known after an update
 			for x in $(echo "$c" | tr ',' ' '); do near="$near $(index_list "$IDX" "$x")"; done
 			have=$(index_rows "$k" "$IDX" | awk -F '\t' '$2 == "country" { print $1 }' | tr '\n' ' ')
 			near=$(echo "$near" | tr ' ' '\n' | awk -v c=",$c," -v h=" $have" 'NF && !index(c, "," $0 ",") && index(h, " " $0 " ") && !seen[$0]++' | tr '\n' ',' | sed 's/,$//')
