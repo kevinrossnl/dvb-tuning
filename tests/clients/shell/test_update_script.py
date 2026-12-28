@@ -1615,6 +1615,40 @@ def test_a_server_that_does_not_answer_is_waited_for_once(box, tmp_path, downloa
 	assert not list((tmp_path / "tmpfs").iterdir())
 
 
+# The watcher of BusyBox timeout: a process of its own that looks once a second whether the command still runs, with every
+# open file of the caller. This stand-in stays 3 seconds, so the test does not depend on the moment.
+WATCHED_TIMEOUT = ('case $1 in -*) echo "timeout: unrecognized option \'$1\'" >&2; exit 1 ;; esac\n'
+	'shift\n%s 3 < /dev/null > /dev/null 2>&1 &\nexec "$@"\n')
+
+
+@pytest.mark.parametrize("form", ["stand-in", "busybox"])
+def test_the_lock_of_the_plugin_is_free_as_soon_as_a_run_with_a_download_ends(box, tmp_path, form):
+	"""The watcher of BusyBox timeout kept the lock of the plugin (fd 9) for up to a second after the run: a restore right
+	after an update, or the plugin in that second, was refused as "another run is busy"."""
+	if box["shell"] == "busybox":
+		pytest.skip("busybox sh runs its own wget applet, not the fake one in PATH")
+	if not shutil.which("flock") or (form == "busybox" and not shutil.which("busybox")):
+		pytest.skip("no flock or no BusyBox on this system")
+	openpli92(box)
+	lock = box["root"] / "etc" / "enigma2" / "channellistsupdate" / "lock"
+	lock.parent.mkdir(parents=True)
+	serve = lists_dir(box, all_new(), name="serve")
+	timeout = WATCHED_TIMEOUT % shutil.which("sleep") if form == "stand-in" else (
+		# the command with its path: some builds of BusyBox else start their own wget, not the fake one in PATH
+		'case $1 in -*) exec %s timeout "$@" ;; esac\nn=$1; c=$2; shift 2\nexec %s timeout "$n" "%s/$c" "$@"\n'
+		% (shutil.which("busybox"), shutil.which("busybox"), tmp_path / "limited-bin"))
+	env = limited_env(box, tmp_path, {"wget": GNU_WGET % (tmp_path, "", serve), "timeout": timeout,
+		"flock": 'exec %s "$@"\n' % shutil.which("flock")})
+	# into a file: the watcher also has the output, and reading a pipe to its end would wait for it
+	said = tmp_path / "said"
+	for command in ("update", "restore"):
+		with open(said, "w") as out:
+			code = subprocess.run(shell_cmd(box["shell"]) + ["-c", NO_COMMAND, str(SCRIPT), command], stdout=out,
+				stderr=subprocess.STDOUT, env=env).returncode
+		assert code == 0 and "busy" not in said.read_text(), (command, said.read_text())
+	assert (tmp_path / "wget-args").exists() and lock.exists()
+
+
 def test_a_real_wget_against_a_server_that_never_answers(box, tmp_path):
 	"""The real wget of the test system (GNU wget on the CI runners) against a local server
 	that accepts the connection and never answers: the run ends after SATUPD_DL_TIMEOUT seconds with the reason, and
