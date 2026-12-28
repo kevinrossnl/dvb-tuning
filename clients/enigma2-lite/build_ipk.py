@@ -134,7 +134,7 @@ def build(outdir, version=None):
 def main():
 	p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
 	p.add_argument("outdir", nargs="?", default=".")
-	p.add_argument("--version", help="default: VERSION of logic.py")
+	p.add_argument("--version", type=full.package_version, help="1.1, or 1.1~beta1 for a test package (default: VERSION of logic.py)")
 	a = p.parse_args()
 	print(build(a.outdir, a.version))
 

@@ -100,7 +100,7 @@ shows the positions as the full plugin does (13.0E,19.2E) and up to six countrie
   stays.
 - The restart goes through enigma2's own `TryQuitMainloop(3)`, which asks first when a recording is running. An image
   without it gets `quitMainloop(3)`.
-- At the start of enigma2 the plugin writes the positions of the satellite tuners to
+- At the start of enigma2, and when you open the menu, the plugin writes the positions of the satellite tuners to
   `/etc/enigma2/channellistsupdate/tuners`, which the script reads for `-p auto`.
 - The description in the plugin menu is translated again at the start of the session and when the language changes. Images
   that read the plugins before the language is known (VTi among them) otherwise keep it in English.

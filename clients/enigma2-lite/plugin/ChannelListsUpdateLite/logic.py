@@ -80,7 +80,8 @@ def read_crontab(crontab="crontab"):
 	try:
 		pipe = os.popen("%s -l 2>/dev/null" % shell_quote(crontab))
 		try:
-			return pipe.read()
+			text = getattr(pipe, "buffer", pipe).read()  # Python 3: the bytes, a crontab may not be UTF-8
+			return text if isinstance(text, str) else text.decode("utf-8", "replace")
 		finally:
 			pipe.close()
 	except (OSError, IOError):

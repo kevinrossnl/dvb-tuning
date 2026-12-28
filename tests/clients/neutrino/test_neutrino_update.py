@@ -1332,3 +1332,51 @@ def test_the_lua_plugin_offers_the_proposal(tmp_path):
 		'for _, i in ipairs(menus[#menus].items) do if i.id then print(i.action .. "|" .. i.id) end end')
 	assert "set_country|auto" in out and "set_country|nl" in out
 	assert "args: -R zapit-bg -o terrestrial -c auto update" in out and "terrestrial.xml of nl installed." in out
+
+
+def test_the_weekly_job_of_a_script_that_is_not_executable_runs_it_with_sh(box, tmp_path):
+	"""The menu starts the script with sh, so it works without chmod 755; cron could not run it."""
+	folder = tmp_path / "plugins"
+	folder.mkdir()
+	script = shutil.copy(SCRIPT, folder / "channel-lists-update-neutrino.sh")
+	shutil.copy(LIB, folder / "lists-common.sh")
+	os.chmod(script, 0o644)
+	store = tmp_path / "crontab.txt"
+	store.write_text("")
+	fake(box, "crontab", f'if [ "$1" = -l ]; then cat "{store}"; else cat > "{store}"; fi\n')
+	r = subprocess.run(shell_cmd(box["shell"]) + [str(script), "cron"], capture_output=True, text=True,
+		env=env_of(box, SATUPD_CRONTAB=box["bin"] / "crontab"))
+	assert r.returncode == 0, r.stdout + r.stderr
+	assert f" /bin/sh {script} -q # channel-lists-update-neutrino.sh" in store.read_text(), store.read_text()
+
+
+def test_the_lock_of_a_run_that_was_killed_is_taken_over(box):
+	"""kill -9 or too little memory: the weekly job refused every week until the box restarted."""
+	lock = box["tmp"] / "tmpfs" / "channel-lists-update-neutrino.lock"
+	lock.mkdir()
+	(lock / "pid").write_text("999999999\n")  # no process has this number
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 0 and "installed satellites.xml" in r.stdout, r.stdout + r.stderr
+	assert not list(lock.parent.iterdir())
+	lock.mkdir()
+	(lock / "pid").write_text(f"{os.getpid()}\n")  # a run that is busy
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 1 and "another run is busy" in r.stdout and lock.is_dir(), r.stdout
+
+
+def test_a_satellite_less_in_neutrino_is_no_broken_list(box):
+	"""-P auto after a dish went away: another list on purpose, not one that lost its satellites. It was refused at every
+	weekly run, and the other lists with it. The same satellites with fewer transponders are still refused."""
+	(box["config"] / "zapit").mkdir()
+	frontend = box["config"] / "zapit" / "frontend.conf"
+	line = "fe0_position_%d=%d,0,0,0,0,0,9750,10600,11700,0,0,%d\n"
+	frontend.write_text(line % (100, 100, 1) + line % (190, 190, 1))
+	r = run(box, "-o", "satellites", "-P", "auto")
+	assert r.returncode == 0 and positions(box) == [100, 190], r.stdout + r.stderr
+	frontend.write_text(line % (100, 100, 1) + line % (190, 190, 0))
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 0 and positions(box) == [100], r.stdout + r.stderr
+	assert run(box, "-u", results(box["tmp"] / "more", {"satellites.xml": satellites(tps=4)}).as_uri(), "-o", "satellites",
+		"-f", url=False).returncode == 0
+	r = run(box, "-o", "satellites")
+	assert r.returncode == 1 and "more than 25% fewer" in r.stdout, r.stdout
