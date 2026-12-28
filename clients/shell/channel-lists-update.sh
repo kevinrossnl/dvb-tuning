@@ -260,9 +260,14 @@ if [ "$CMD" = set ]; then
 	esac
 	[ -z "$kind" ] || [ -z "$value" ] || valid_choice "$kind" "$value" || usage_error "set: '$value' is no valid value for $key"
 	new="$CONF.new.$$"
+	settings_with() {
+		[ ! -f "$CONF" ] || LC_ALL=C grep -v "^$key=" "$CONF"
+		[ -z "$value" ] || echo "$key=$value"
+	}
+	# compared after it is written: BusyBox grep does not say that the flash is full
 	if [ -z "$value" ] && [ ! -f "$CONF" ]; then
 		:  # the default already: no settings file is made for it
-	elif ! { { [ -f "$CONF" ] && LC_ALL=C grep -v "^$key=" "$CONF"; [ -z "$value" ] || echo "$key=$value"; } > "$new" 2>/dev/null; }; then
+	elif ! { settings_with > "$new"; } 2>/dev/null || ! settings_with | cmp -s - "$new"; then
 		rm -f "$new"
 		echo "ERROR: could not write $CONF"
 		exit 1
