@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-28 20:10 UTC",
- "commit": "764a6a570eabf52a336b29eb573dce95648a82dd",
- "code": "764a6a570eabf52a336b29eb573dce95648a82dd",
- "run": "52375976110",
+ "generated": "2026-12-28 20:37 UTC",
+ "commit": "8f57bd1544075aa83dd5209ded26def58f58adad",
+ "code": "8f57bd1544075aa83dd5209ded26def58f58adad",
+ "run": "52380724822",
  "lists": {
   "satellites": {
    "entries": 211,
    "lines": 3354,
-   "sha256": "c961b16aedbe2d2cb60c2d0bdf4609c821ce8161bfd3479ec074a1c7c8d5a03b"
+   "sha256": "cf6388ce6f5b098ad72598dcac71dbc871bb9a9207f9d3bdec3686ade4e38f14"
   },
   "cables": {
    "entries": 174,
    "lines": 10999,
-   "sha256": "ba78399340d301eb63a1c5d1b49d869ea0fba7bafe4358d3e4eae47333891cb2"
+   "sha256": "ed9e1b1372f15c26888055f6049b746e385c241e324a915367bdf5e34c0256e8"
   },
   "terrestrial": {
    "entries": 1443,
    "lines": 14276,
-   "sha256": "4ff3d0a6ea8729ccadf8c8464373c5546eb2bca07ef361277969c58457df523e"
+   "sha256": "1a772b3bb5eae1246e7286da932f17f1c922f8f1480754554a30d80f71da4a9c"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "3cd55ff8b3f936ce2f0a0aedea34b54a755601de585bece8ca9196b4794b5839"
+   "sha256": "c7a057639e48ec7190b6f555c9e741501d987490a06226184e915c96585a677d"
   }
  },
  "sources": [
@@ -51,7 +51,7 @@
     "satellites"
    ],
    "read": "2026-12-28",
-   "sha256": "aead7d3cc70f2353de02f975f97319829f72970e4969efa0ffe78f8730c566c8"
+   "sha256": "5410188751c0daa959bea834bb71f1d1ec825c82d0d1e56c01f498d0f6bfb308"
   },
   {
    "name": "lyngsat",
@@ -82,144 +82,144 @@
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "77bf43d1f63bedb9a0afeb9ac8121ec29308a7609549c1117b581ce1433c8440"
+   "read": "2026-12-28",
+   "sha256": "405e2e5c5fa80c448d0c2445eab2409ea6ebc96e0c690a9059a015a5fc1d9e8c"
   },
   {
    "name": "de-dvbt2hd",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "38406fe7d9891d55d88555cb774327ed1e34d6983dbfd241b1c9c37c4d6d737e"
+   "read": "2026-12-28",
+   "sha256": "2a485c5dbe5b409f10af1d0d3f5d169b4d00734402ec83ef28e868fb662c77c4"
   },
   {
    "name": "at-magenta",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "505bf965d116b7d52703081110993325ec61ec6840dd9789c5f2a1b420e39859"
+   "read": "2026-12-28",
+   "sha256": "71a3ce02c564c02550a34658d8de9b33ea7f25e0a19fc8d6f2b2f21700000d14"
   },
   {
    "name": "be-telenet",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "8eab0770f873957ebbcbc4ddcaaec64113aae666e2a3de2d229cd0a2d9faa966"
+   "read": "2026-12-28",
+   "sha256": "5021e36dc0a5099e831898842b4c0e1581ea1c3cd8f8e99042aa451f0f6a335b"
   },
   {
    "name": "be-voo",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "507a2943fe945af89503bb588067e59e19d7fac23ec2b557867b8c2bbfd9d735"
+   "read": "2026-12-28",
+   "sha256": "b76556a3339841897cf95602f26a1eee0dd88cd9cb4dfa4da1206eaa03459c42"
   },
   {
    "name": "se-teracom",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "2fd137abd9c8a4bac546fdede8019cc5eadbab1cad1d5f82bdd012c996f68174"
+   "read": "2026-12-28",
+   "sha256": "ce74025ae4f97c90984a920f12d45fe9eb7f3174ff84af816cdd1634176d92f0"
   },
   {
    "name": "es-mtdfp",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "9d95ff3a930b278d50cb10726adf6f44dda586f6d2e899cccadfa5d63e4e6254"
+   "read": "2026-12-28",
+   "sha256": "19e8cd7d688b901dc01264bf010e1985535849a95a3d6408507d28044b4b95de"
   },
   {
    "name": "sk-teleoff",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "75eb8ddf723eccead400c365158cdccf74fe4a5eda72dc59e2fa69ee1e6017ca"
+   "read": "2026-12-28",
+   "sha256": "e60d1311aa5b273ce512d5ae7568b2dfe85369ee49ed049b5aa1d1252e09aed9"
   },
   {
    "name": "hu-nmhh",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "897748c667536c83177c44529386369a9a3737228dfa924386ae66de76ad2423"
+   "read": "2026-12-28",
+   "sha256": "0326d03bb78c51c9e047e3935f18ce39d9ad0758f64ead4e6d598e06779d0c03"
   },
   {
    "name": "nl-rdi",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "b1a0be37b0f5f4e5657c23b4fef132a2907338b905d0876e163f0aa29dc8dad8"
+   "read": "2026-12-28",
+   "sha256": "6f7bb9992e129c85646d4db18298b68928152b308613ada3a835f311f088fec0"
   },
   {
    "name": "es-mtdfpregional",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "b9c474b974312dced81fad854181cdc785122d3cdc72847e649ab51039fb5c56"
+   "read": "2026-12-28",
+   "sha256": "f8c17446d24a5a096081e005a3c40f46afe0229d2a92d28e503c617f1f0dcb6f"
   },
   {
    "name": "pt-meo",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "1a3036255b6d7cf9c1b27d3013d4034f1998a64e493b5fb4cc08355bc4244edc"
+   "read": "2026-12-28",
+   "sha256": "c87960e7d5606d4b2c94207fe3207a98c5b024fe475984d848eaacb2a0aba0cb"
   },
   {
    "name": "lt-rrt",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "731b73bc989d3581434def371bd3402caa7463844d0529ad2e07588ea9900e75"
+   "read": "2026-12-28",
+   "sha256": "9057580a66f60f5ce4e20f5d5981285e407021b6490f06a240202a6c598f85df"
   },
   {
    "name": "is-fjarskiptastofa",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "54aa650dc167c93c981e36471563ab86e79982cbebb5a207abdbdd3377e63efc"
+   "read": "2026-12-28",
+   "sha256": "5b4c79e6e9363ae49572d6b7af052d38ce59b78b0feb27a6176d6afdef107d28"
   },
   {
    "name": "fi-lounea",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "728f16f3051708e8c942b65a6f2a5632350ca341455f7409fa3f0a725cbcd0f3"
+   "read": "2026-12-28",
+   "sha256": "a216975f62c0e71bd9d0bb6ce570c5308ca53ea3b2634dca746abafd28ace439"
   },
   {
    "name": "fi-telia",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "78608782ca210cc6503c6f45161285ff9c0b8e85d96315cbddc3425016bb6956"
+   "read": "2026-12-28",
+   "sha256": "c4579bd05c4a008cf5e281844172c301313ff430455f25c251cec0fd6aae7771"
   },
   {
    "name": "mk-telekabel",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "d728210f0e37d0f2e8e2b1aba7271b5c6a5ffd243d2e3a4e901961104f88439d"
+   "read": "2026-12-28",
+   "sha256": "8cff5c1f13115e17b2e09a908ead49e876a9e82f67cd78e33a74e5a7f28aae82"
   },
   {
    "name": "li-dorfnetz",
    "lists": [
     "cables"
    ],
-   "read": "2026-12-21",
-   "sha256": "64d1bf8a9fefccedc8ecde415cdbf74e0c9d983ec843a908064a0b8a4f029456"
+   "read": "2026-12-28",
+   "sha256": "5a301717f67f4284a8bc77355a25a420419145c4aa5e47db6ddb73fffa2b1ae1"
   },
   {
    "name": "gb-ofcom",
@@ -258,8 +258,8 @@
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "ab32dd6a90f488ec620770960ef953b61d4a7269e4f8ca211146e75feef9338b"
+   "read": "2026-12-28",
+   "sha256": "566544a774fb691bff42e9e4d7a7452aea59b9f69540ca3f242316398ad65d2b"
   },
   {
    "name": "ie-2rn",
@@ -274,24 +274,24 @@
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "ca76012df3ce0eb716aad388ed9a652d7183df3e6fa8d627d928f967ae825a63"
+   "read": "2026-12-28",
+   "sha256": "58741d52c33f5a0c9cf7505a5eb15cddc447146165326f236e842f2be48d4120"
   },
   {
    "name": "nz-rsm",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "d6e8d76e7653345be2edf73683842c69b73c4ba5b02f7d4468a6a4013b5896e6"
+   "read": "2026-12-28",
+   "sha256": "59423cd0a81051a3480d4880b6dacfb496a3c659cbb83d20fffd104f0ee23075"
   },
   {
    "name": "lv-lvrtc",
    "lists": [
     "terrestrial"
    ],
-   "read": "2026-12-21",
-   "sha256": "f8992a5883ff26139421ad873992c77651695329b2252ef7b4a2a35d706e8e49"
+   "read": "2026-12-28",
+   "sha256": "dad78d2f7993cd1246a20ef2c9b264efc192666b3d1472ba465fe62d85177753"
   },
   {
    "name": "ru-rtrs",
