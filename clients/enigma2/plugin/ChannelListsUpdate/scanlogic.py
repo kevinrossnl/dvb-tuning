@@ -1873,7 +1873,7 @@ def take_channels_back(etc=None, added_file=None):
 	count = sum(1 for ids in wanted if ids in files["lamedb"].services and files["lamedb"].shown(ids))
 	write_channel_files(new, old, etc)
 	if os.path.exists(added_file):
-		os.remove(added_file)  # NOSONAR - a file of the plugin itself
+		os.remove(added_file)
 	return count
 
 
