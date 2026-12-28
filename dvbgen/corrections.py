@@ -26,6 +26,7 @@ import re
 from dataclasses import fields
 
 from . import deliveries
+from .line_text import short_line
 from .model import ATSC, CABLE, OPTIONAL, SATELLITE, TERRESTRIAL, AtscTransponder, CableTransponder, Observation, TerrestrialTransponder, Transponder
 
 SOURCE = "maintainers' corrections"
@@ -132,7 +133,6 @@ def describe(delivery, t):
 	"""A transponder of a correction (all or some fields) for the report."""
 	parts = [f"{k} {v}" for k, v in t.items()]
 	if delivery == SATELLITE and {"frequency", "polarization"} <= set(t):
-		from .report import _line
 		if set(_needed(SATELLITE)) <= set(t):
-			return _line(Transponder(**t)) + "".join(f" {k} {v}" for k, v in t.items() if k in OPTIONAL)
+			return short_line(Transponder(**t)) + "".join(f" {k} {v}" for k, v in t.items() if k in OPTIONAL)
 	return ", ".join(parts)

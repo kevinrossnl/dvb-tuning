@@ -26,6 +26,7 @@ import sys
 from collections import Counter, defaultdict
 
 from . import deliveries, feed, report_pages, status
+from .line_text import full_line
 from .model import FEC, MODULATIONS, POL_LETTERS, SATELLITE, SYSTEMS, Transponder, band, normalize_pls
 
 NAME = "left-out.json"
@@ -120,7 +121,6 @@ def transponder(line):
 def satellite_rows(lines, satellites, shown):
 	"""[(code of the page, row, status)] of the satellite lines. satellites: the finished list; shown: [(position, Transponder)] with a
 	row in "Not in the list" already. A position the list writes a little differently is the one of the list."""
-	from . import report
 	from .retention import distance
 	there, places = defaultdict(list), defaultdict(set)  # position -> its transponders; band -> the positions
 	for position, tp in [(s.position, t) for s in satellites for t in s.transponders] + list(shown):
@@ -138,7 +138,7 @@ def satellite_rows(lines, satellites, shown):
 	out = []
 	for position, tp, found in sorted(_merge(rows, same), key=lambda e: (e[0], e[1].frequency, e[1].polarization)):
 		why, sources = _cells(found)
-		out.append((report_pages.satellite_code(position, tp.frequency), (report_pages.position_name(position, tp.frequency), report.full_line(tp),
+		out.append((report_pages.satellite_code(position, tp.frequency), (report_pages.position_name(position, tp.frequency), full_line(tp),
 			why, sources), found[0]["status"]))
 	return out
 

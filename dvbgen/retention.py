@@ -21,7 +21,7 @@ usual, the ones that were finally removed, each with its reason (dvbgen/removals
 from dataclasses import asdict, dataclass, replace
 from datetime import date
 
-from .changes import md_escape
+from .markdown_text import escape as md_escape
 from .model import Transponder
 
 FORMAT = 1

@@ -25,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from dvbgen import names, provenance, removals, report_pages as pages, retention  # noqa: E402
 from dvbgen.model import Transponder  # noqa: E402
 from dvbgen.formats import satxml  # noqa: E402
-from dvbgen.report import full_line  # noqa: E402
+from dvbgen.line_text import full_line  # noqa: E402
 
 
 def option(argv, name, default=None):
