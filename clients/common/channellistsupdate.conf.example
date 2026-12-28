@@ -96,3 +96,6 @@ whats_new = yes
 # yes: after every update the self-test runs; with a FAIL the box shows the report once with a QR code, so you can
 # open an issue yourself (docs/users/test-and-report.md). Nothing is sent by itself.
 report_problems = no
+# yes: after an update the new and changed transponders of your satellites are searched in standby, and the channels that
+# are found are added to the channel list (docs/users/new-channels.md). Existing channels and bouquets are not changed.
+new_channels = no

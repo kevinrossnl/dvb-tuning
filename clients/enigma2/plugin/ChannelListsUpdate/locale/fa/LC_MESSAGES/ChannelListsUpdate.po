@@ -3659,3 +3659,48 @@ msgid ""
 msgstr ""
 "توکن نمی‌تواند در fork %(fork)s بنویسد (در آنجا به Contents خواندن و "
 "نوشتن نیاز دارد)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "افزودن خودکار کانال‌های جدید"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"پس از به‌روزرسانی، گیرنده در حالت آماده‌به‌کار فرستنده‌های جدید و "
+"تغییرکردهٔ ماهواره‌های شما را جستجو و کانال‌های یافته را اضافه "
+"می‌کند. کانال‌ها و علاقه‌مندی‌های شما همان‌طور می‌مانند."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "حذف کانال‌هایی که خودکار اضافه شده‌اند"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"کانال‌هایی که خودکار اضافه شده‌اند حذف شوند؟ آن‌هایی که در "
+"علاقه‌مندی‌ها یا تایمرها هستند می‌مانند."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "کانال‌های حذف‌شده: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "کانال‌های اضافه‌شده: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"فرستنده‌های با فرکانس جدید: %(count)d. برای آن‌ها جستجوی کانال انجام "
+"دهید."

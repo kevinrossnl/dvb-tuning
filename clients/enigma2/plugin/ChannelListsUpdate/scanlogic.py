@@ -1605,6 +1605,278 @@ def _restore_file(name, md5, copied, etc, restore_dir, notes):
 	return "" if md5_of(dst) == md5 else "%s differs from the backup after the restore" % name
 
 
+# --- new channels after an update ----------------------------------------------------------------------------------
+#
+# "Add new channels automatically" (off by default) searches the new and changed transponders of an update with enigma2's
+# own service scan. That scan writes the channel list, and it also renames channels, changes transponders and empties the
+# LastScanned bouquet. So the channel list is put back first, as after a full scan, and then only the channels that were
+# not in it are added to its files (add_channels). Nothing else in them changes, byte for byte.
+
+NEW_CHANNELS_MAX = 40  # transponders in one search; the rest waits for the next night
+NEW_CHANNELS_WAIT = 20 * 3600  # seconds until the next search when transponders are left
+NEW_CHANNELS_TRIES = 6  # a search that is stopped this often is given up
+NEW_CHANNELS_SECONDS = 20  # expected, per transponder
+NEW_CHANNELS_NAMES = 40  # names kept for "What's new"
+NEW_CHANNELS_FILE = os.path.join(WORKDIR, "new-channels.json")  # the channels the plugin added, to take them back
+SERVICE_FILES = ("lamedb", "lamedb5")
+SHOWN_TYPES = (1, 17, 22, 25, 31, 134, 195, 2, 10)  # what enigma2 lists as TV and as radio; the rest is data
+
+
+def _signed_position(pos):
+	return pos - 3600 if pos > 1800 else pos
+
+
+def new_channels_batch(queue, listed, limit=NEW_CHANNELS_MAX):
+	"""What to search now. queue: the rows of channel_lists_update.new_transponders; listed(position 0..3599): the
+	transponders enigma2 has there (tune_list), None when no tuner may be used for the position.
+	-> ({position: [transponder]}, the rows of it, the rows that are dropped: no tuner, or not in the list any more)."""
+	batch, rows, dropped, known = {}, [], [], {}
+	for row in queue:
+		pos, frequency, polarisation, symbol_rate, is_id, plp = row[:6]
+		pos %= 3600
+		if pos not in known:
+			known[pos] = listed(pos)
+		found = [tp for tp in known[pos] or () if tp["polarisation"] == polarisation and abs(tp["frequency"] - frequency) <= 1000
+			and abs(tp["symbol_rate"] - symbol_rate) <= 0.005 * symbol_rate and tp["is_id"] == is_id and tp["t2mi_plp_id"] == plp]
+		if not found:
+			dropped.append(row)
+		elif len(rows) < limit:
+			rows.append(row)
+			tps = batch.setdefault(pos, [])
+			tps += [tp for tp in found[:1] if tp not in tps]
+	return batch, rows, dropped
+
+
+def new_channels_wait(tries):
+	"""Seconds until the next try after try number tries was stopped."""
+	return retry_wait(tries) if tries <= len(RETRY_WAITS) else NEW_CHANNELS_WAIT
+
+
+class ServiceFile:
+	"""A lamedb (version 4) or lamedb5 file as blocks of bytes: transponders {(namespace, tsid, onid): block} and services
+	{(sid, namespace, tsid, onid): [block]}. Raises ValueError for a file of another form."""
+
+	def __init__(self, data):
+		self.lines = data.split(b"\n")
+		self.transponders, self.services = {}, {}
+		self.version = 5 if self.lines[0].startswith(b"eDVB services /5/") else 4 if self.lines[0].startswith(b"eDVB services /4/") else 0
+		if self.version == 4:
+			self._read4()
+		elif self.version == 5:
+			self._read5()
+		else:
+			raise ValueError("not a lamedb file of version 4 or 5")
+
+	@staticmethod
+	def _ids(text, count):
+		return tuple(int(x, 16) for x in text.strip().split(b":")[:count])
+
+	def _read4(self):
+		"""Both parts have three lines per entry and end with "end"."""
+		at = 1
+		for name, count, blocks in ((b"transponders", 3, self.transponders), (b"services", 4, self.services)):
+			if self.lines[at:at + 1] != [name]:
+				raise ValueError("no %s in the lamedb file" % name.decode())
+			at += 1
+			while self.lines[at:at + 1] != [b"end"]:
+				block = self.lines[at:at + 3]
+				if len(block) < 3 or count == 3 and block[2] != b"/":
+					raise ValueError("the lamedb file is damaged at line %d" % (at + 1))
+				self._add(blocks, self._ids(block[0], count), block)
+				at += 3
+			if name == b"transponders":
+				self.transponders_end = at
+			else:
+				self.services_end = at
+			at += 1
+
+	def _read5(self):
+		end = len(self.lines)
+		while end > 1 and (not self.lines[end - 1].strip() or self.lines[end - 1].startswith(b"# done")):
+			end -= 1
+		self.transponders_end = self.services_end = end
+		for at, line in enumerate(self.lines):
+			if line.startswith(b"t:"):
+				self._add(self.transponders, self._ids(line[2:].split(b",")[0], 3), [line])
+				self.transponders_end = at + 1
+			elif line.startswith(b"s:"):
+				self._add(self.services, self._ids(line[2:].split(b",")[0], 4), [line])
+		self.services_end = max(self.transponders_end, end)
+
+	def _add(self, blocks, ids, block):
+		if len(ids) != (3 if blocks is self.transponders else 4):
+			raise ValueError("a line of the lamedb file has no IDs")
+		blocks.setdefault(ids, []).append(block)
+
+	def carrier(self, ids):
+		"""(position 0..3599, frequency, polarisation, symbol rate) of a satellite transponder, else None."""
+		block = self.transponders[ids][0]
+		text = block[1].strip() if self.version == 4 else block[0].split(b",", 1)[1]
+		if text[:1] != b"s":
+			return None
+		values = [int(x) for x in text[2:].split(b",")[0].split(b":")[:5]]
+		return values[4] % 3600, values[0], values[2], values[1]
+
+	def shown(self, ids):
+		"""The name of a service that enigma2 lists as TV or radio, else None."""
+		block = self.services[ids][0]
+		if self.version == 4:
+			head, name = block[0], block[1]
+		else:
+			head, name = block[0][2:].split(b",", 1)
+			name = name[1:].split(b'"')[0]
+		if int(head.split(b":")[4]) not in SHOWN_TYPES:
+			return None
+		return "".join(c for c in name.decode("utf-8", "replace") if c.isprintable()).strip() or "?"
+
+	def with_blocks(self, transponders, services):
+		"""The file with these blocks added at the end of their part."""
+		flat = lambda blocks: [line for block in blocks for line in block]
+		a, b = self.transponders_end, self.services_end
+		return b"\n".join(self.lines[:a] + flat(transponders) + self.lines[a:b] + flat(services) + self.lines[b:])
+
+	def without_services(self, wanted):
+		"""The file without the services of wanted (a set of IDs)."""
+		out, at = [], 0
+		while at < len(self.lines):
+			line = self.lines[at]
+			if self.version == 4 and self.transponders_end + 2 <= at < self.services_end:
+				if self._ids(line, 4) not in wanted:
+					out += self.lines[at:at + 3]
+				at += 3
+				continue
+			if not (self.version == 5 and line.startswith(b"s:") and self._ids(line[2:].split(b",")[0], 4) in wanted):
+				out.append(line)
+			at += 1
+		return b"\n".join(out)
+
+
+def _same_carrier(a, b):
+	return a is not None and b is not None and a[0] == b[0] and a[2] == b[2] and abs(a[1] - b[1]) <= max(3000, a[3] // 2000)
+
+
+def only_added(old, new):
+	"""True when new holds every line of old in the same order."""
+	left = iter(new.split(b"\n"))
+	return all(line in left for line in old.split(b"\n"))
+
+
+def new_services(before, scanned, searched):
+	"""Which channels the scan found that the list does not have. before, scanned: ServiceFile; searched: the transponders of
+	the scan (dicts). Only channels on a searched transponder count, so nothing that something else changed meanwhile. When the
+	list has the transponder on another carrier, its channels are left alone and it is counted as moved.
+	-> (transponder IDs to add, service IDs to add, moved transponders)."""
+	wanted = [(tp["orbital_position"] % 3600, tp["frequency"], tp["polarisation"], tp["symbol_rate"]) for tp in searched]
+	mine, moved = set(), 0
+	for ids in scanned.transponders:
+		carrier = scanned.carrier(ids)
+		if carrier is None or not any(_same_carrier(tp, carrier) for tp in wanted):
+			continue
+		if ids in before.transponders and not _same_carrier(carrier, before.carrier(ids)):
+			moved += 1
+		else:
+			mine.add(ids)
+	services = [ids for ids in scanned.services if ids[1:] in mine and ids not in before.services]
+	used = {ids[1:] for ids in services}
+	return [ids for ids in scanned.transponders if ids in used and ids not in before.transponders], services, moved
+
+
+def add_channels(found, searched, etc=None, added_file=None, now=None):
+	"""Adds the new channels of a scan to the channel list. found: {file name: bytes} as the scan left the files; the files in
+	etc are those of before the scan (restore_channel_files). What is added is written to added_file first, so that it can
+	always be taken back. When a file can not be written, all of them get their old content again.
+	-> (names of the TV and radio channels, moved transponders, whether the files changed). Raises OSError, ValueError."""
+	etc, added_file = etc or ETC, added_file or NEW_CHANNELS_FILE
+	old = {name: _bytes(os.path.join(etc, name)) for name in SERVICE_FILES if os.path.isfile(os.path.join(etc, name))}
+	before, scanned = ServiceFile(old["lamedb"]), ServiceFile(found["lamedb"])
+	transponders, services, moved = new_services(before, scanned, searched)
+	if not services:
+		return [], moved, False
+	new = {}
+	for name, data in old.items():
+		if name not in found:
+			continue
+		mine, theirs = ServiceFile(data), ServiceFile(found[name])
+		if mine.version != theirs.version:
+			raise ValueError("%s has another version after the scan" % name)
+		new[name] = mine.with_blocks([b for ids in transponders if ids not in mine.transponders for b in theirs.transponders.get(ids, [])[:1]],
+			[b for ids in services if ids not in mine.services for b in theirs.services.get(ids, [])[:1]])
+		if not only_added(data, new[name]):  # can not happen; the channels of the user count more than new ones
+			raise ValueError("%s would change" % name)
+		ServiceFile(new[name])
+	stamp = int(time.time() if now is None else now)
+	added = dict(load_state(added_file).get("services") or {}, **{service_key(ids): stamp for ids in services})
+	os.makedirs(os.path.dirname(added_file), exist_ok=True)
+	_replace(added_file, [json.dumps({"services": added}, sort_keys=True).encode()], os.path.join(etc, "lamedb"))
+	write_channel_files(new, old, etc)
+	return [n for n in (scanned.shown(ids) for ids in services) if n], moved, True
+
+
+def write_channel_files(new, old, etc):
+	"""Writes the files of new ({name: bytes}); when one fails, those already written get their old content back."""
+	done = []
+	try:
+		for name, data in new.items():
+			done.append(name)
+			_replace(os.path.join(etc, name), [data], os.path.join(etc, name))
+	except BaseException:
+		for name in done:
+			if _bytes(os.path.join(etc, name)) != old[name]:
+				_replace(os.path.join(etc, name), [old[name]], os.path.join(etc, name))
+		raise
+	fsync_dir(etc)
+
+
+def service_key(ids):
+	return "%x:%x:%x:%x" % ids
+
+
+def added_channels(added_file=None):
+	"""The IDs of the channels the plugin added and did not take back yet."""
+	out = set()
+	services = load_state(added_file or NEW_CHANNELS_FILE).get("services")
+	for key in services if isinstance(services, dict) else ():
+		try:
+			ids = tuple(int(x, 16) for x in key.split(":"))
+		except ValueError:
+			continue
+		if len(ids) == 4:
+			out.add(ids)
+	return out
+
+
+REFERENCE = re.compile(rb"(?<![0-9A-Fa-f:])1:\d+:[0-9A-Fa-f]+:([0-9A-Fa-f]+):([0-9A-Fa-f]+):([0-9A-Fa-f]+):([0-9A-Fa-f]+):")
+REFERENCE_FILES = ("userbouquet.", "subbouquet.", "alternatives.", "bouquets.", "timers.xml", "autotimer.xml")
+
+
+def channels_in_use(etc=None):
+	"""The IDs of the channels that a bouquet or a timer names."""
+	etc, out = etc or ETC, set()
+	for folder in ("", "bouquets", "alternatives"):
+		path = os.path.join(etc, folder)
+		for name in sorted(os.listdir(path)) if os.path.isdir(path) else ():
+			if os.path.isfile(os.path.join(path, name)) and (folder or name.startswith(REFERENCE_FILES)):
+				for m in REFERENCE.finditer(_bytes(os.path.join(path, name))):
+					sid, tsid, onid, space = (int(x, 16) for x in m.groups())
+					out.add((sid, space, tsid, onid))
+	return out
+
+
+def take_channels_back(etc=None, added_file=None):
+	"""Removes the channels the plugin added from the channel list, except those the user has put in a bouquet or a timer: from
+	then on they are his. A transponder without channels stays, it does no harm. -> how many TV and radio channels went."""
+	etc, added_file = etc or ETC, added_file or NEW_CHANNELS_FILE
+	wanted = added_channels(added_file) - channels_in_use(etc)
+	old = {name: _bytes(os.path.join(etc, name)) for name in SERVICE_FILES if os.path.isfile(os.path.join(etc, name))}
+	files = {name: ServiceFile(data) for name, data in old.items()}
+	new = {name: f.without_services(wanted) for name, f in files.items() if wanted & set(f.services)}
+	count = sum(1 for ids in wanted if ids in files["lamedb"].services and files["lamedb"].shown(ids))
+	write_channel_files(new, old, etc)
+	if os.path.exists(added_file):
+		os.remove(added_file)  # NOSONAR - a file of the plugin itself
+	return count
+
+
 def main(argv=None):
 	"""python3 scanlogic.py restore [--etc DIR] [--restore-dir DIR]: puts the channel list of an interrupted full scan
 	back (used by the package's prerm when the plugin is removed with a restore pending). Exit 0 when nothing was

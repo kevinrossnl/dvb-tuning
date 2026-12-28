@@ -3739,3 +3739,48 @@ msgid ""
 msgstr ""
 "el token no puede escribir en el fork %(fork)s (necesita Contents de "
 "lectura y escritura en él)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Añadir canales nuevos automáticamente"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Tras una actualización, el receptor busca en espera en los "
+"transpondedores nuevos y cambiados de tus satélites y añade los "
+"canales que encuentra. Tus canales y favoritos se quedan como están."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Quitar los canales añadidos automáticamente"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"¿Quitar los canales añadidos automáticamente? Los que están en "
+"favoritos o temporizadores se quedan."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Canales quitados: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Canales añadidos: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transpondedores con otra frecuencia: %(count)d. Haz una búsqueda de "
+"canales para ellos."

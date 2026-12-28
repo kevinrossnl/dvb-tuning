@@ -422,6 +422,8 @@ def apply_form(form, s, sections, satellites):
 	sat.update(schedule=sat_schedule, weekday=int(sat_weekday), time=(int(m2.group(1)), int(m2.group(2))), source=sat_source, window=sat_window,
 		whats_new=(form.get("whats_new") == "yes") if "schedule" in form else sat["whats_new"],
 		report_problems=(form.get("report_problems") == "yes") if "schedule" in form else sat["report_problems"])
+	if "schedule" in form and "has_new_channels" in form:  # only on the page of a box with a satellite set in a tuner
+		sat["new_channels"] = form.get("new_channels") == "yes"
 	for kind, _delivery, _file in layout.NETWORK_KINDS:  # only on the page of a box with such a tuner (has_sat_<kind>)
 		if "schedule" in form and ("has_sat_" + kind) in form:
 			sat[kind] = form.get("sat_" + kind) == "yes"
@@ -489,7 +491,8 @@ def sensitive_diff(old_s, old_sections, new_s, new_sections, agreeing=False):
 	None, "full": True or None, "positioner": True or None}; empty dicts/None when nothing sensitive changes. Switching
 	contributing off is not sensitive. agreeing: the tick below the warning about sharing was set, also for a switch that was
 	on already without it (a settings file). "full": the scan type becomes the full scan (it writes the channel list and puts
-	it back); "positioner": scanning positions behind a positioner is switched on (the dish moves)."""
+	it back); "positioner": scanning positions behind a positioner is switched on (the dish moves); "new_channels": adding
+	new channels to the channel list is switched on."""
 	upload = {k: new_s.get(k, "") for k in SENSITIVE_UPLOAD if new_s.get(k, "") != old_s.get(k, "")}
 	upload.update({k: True for k in SENSITIVE_SWITCHES if new_s.get(k) and (not old_s.get(k) or agreeing and not shares(old_s, k))})
 	old_source, new_source = layout.sat_settings(old_sections)["source"], layout.sat_settings(new_sections)["source"]
@@ -498,6 +501,7 @@ def sensitive_diff(old_s, old_sections, new_s, new_sections, agreeing=False):
 	new_scan = scanlogic.scan_settings((new_sections or {}).get("scan"))
 	full = new_scan["source"] == "full" and old_scan["source"] != "full"
 	positioner = new_scan["positioner"] and not old_scan["positioner"]
+	new_channels = layout.sat_settings(new_sections)["new_channels"] and not layout.sat_settings(old_sections)["new_channels"]
 	uploads = new_scan["upload"] and not old_scan["upload"]  # "Send right after the scan" switched on: data leaves the box
 	# While contributing stays on, what makes data leave the box automatically (or sends more of it) is
 	# sensitive too: an automatic scan switched on, the box's channel list as source, the channels switched on.
@@ -508,12 +512,13 @@ def sensitive_diff(old_s, old_sections, new_s, new_sections, agreeing=False):
 	services = stays_on and bool(new_s.get("services")) and not old_s.get("services")
 	return {"upload": upload, "sat_source": new_source if new_source != old_source else None, "contribute": agreed(new_s, new_sections) if on else None,
 		"full": True if full else None, "positioner": True if positioner else None, "uploads": True if uploads else None,
-		"schedule": schedule, "lamedb": True if lamedb else None, "services": True if services else None}
+		"schedule": schedule, "lamedb": True if lamedb else None, "services": True if services else None,
+		"new_channels": True if new_channels else None}
 
 
 def has_changes(diff):
 	return bool(diff["upload"] or diff["sat_source"] or diff["contribute"] or diff.get("full") or diff.get("positioner")
-		or diff.get("uploads") or diff.get("schedule") or diff.get("lamedb") or diff.get("services"))
+		or diff.get("uploads") or diff.get("schedule") or diff.get("lamedb") or diff.get("services") or diff.get("new_channels"))
 
 
 def _scan_with(sections, **values):
@@ -534,6 +539,8 @@ def without_sensitive(diff, old_s, old_sections, new_s, new_sections, scan_sched
 	sections = {k: dict(v) for k, v in (new_sections or {}).items()}
 	if diff["sat_source"]:
 		sections["satellites"] = dict(sections.get("satellites") or {}, source=layout.sat_settings(old_sections)["source"])
+	if diff.get("new_channels"):
+		sections["satellites"] = dict(sections["satellites"], new_channels="no")
 	old_scan = scanlogic.scan_settings((old_sections or {}).get("scan"))
 	if diff.get("full") or diff.get("lamedb"):
 		sections = _scan_with(sections, source=old_scan["source"])
@@ -559,6 +566,8 @@ def with_changes(diff, s, sections):
 	sections = {k: dict(v) for k, v in (sections or {}).items()}
 	if diff["sat_source"]:
 		sections["satellites"] = dict(layout.sat_section(layout.sat_settings(sections)), source=diff["sat_source"])
+	if diff.get("new_channels"):
+		sections["satellites"] = dict(layout.sat_section(layout.sat_settings(sections)), new_channels="yes")
 	if diff.get("full"):
 		sections = _scan_with(sections, source="full")
 	if diff.get("lamedb"):
@@ -612,6 +621,8 @@ def describe(diff, old_s, old_sections):
 			lines.append("%s: %s -> %s" % (_(LABELS[key]), shown(old_s.get(key, "")), shown(diff["upload"][key])))
 	if diff["sat_source"]:
 		lines.append("%s: %s -> %s" % (_("Source (branch:path)"), shown(layout.sat_settings(old_sections)["source"]), shown(diff["sat_source"])))
+	if diff.get("new_channels"):
+		lines.append("%s: %s" % (_(layout.NEW_CHANNELS_LABEL), _("on")))
 	warning = [_(layout.SHARE_WARNING)] if any(k in diff["upload"] for k in SENSITIVE_SWITCHES) else []
 	if on:
 		lines += layout.consent_lines(on["upload"], on["scan"], uploader.box_model())
@@ -1075,7 +1086,7 @@ def typed_values(raw, s, sections, satellites):
 	scan = scanlogic.scan_settings((sections or {}).get("scan"))
 	sat = layout.sat_settings(sections)
 	v = {"sat_schedule": sat["schedule"], "sat_weekday": str(sat["weekday"]), "sat_time": "%02d:%02d" % tuple(sat["time"]),
-		"sat_window": str(sat["window"]), "whats_new": sat["whats_new"], "report_problems": sat["report_problems"], "sat_source": sat["source"],
+		"sat_window": str(sat["window"]), "whats_new": sat["whats_new"], "report_problems": sat["report_problems"], "new_channels": sat["new_channels"], "sat_source": sat["source"],
 		"contribute": layout.plugin_settings(sections)["contribute"], "schedule": layout.displayed_scan_schedule(sections),
 		"weekday": str(scan["weekday"]), "time": "%02d:%02d" % tuple(scan["time"]), "window": str(scan["window"]),
 		"source": scan["source"], "upload": scan["upload"], "positioner": scan["positioner"],
@@ -1094,6 +1105,8 @@ def typed_values(raw, s, sections, satellites):
 		for key in ("whats_new", "report_problems", "contribute", "upload", "positioner", "services"):
 			v[key] = raw.get(key) == "yes"
 		s["services"] = v.pop("services")
+		if "has_new_channels" in raw:
+			v["new_channels"] = raw.get("new_channels") == "yes"
 		for key in ["sat_" + kind for kind, _d, _f in layout.NETWORK_KINDS]:
 			if "has_" + key in raw:
 				v[key] = raw.get(key) == "yes"
@@ -1213,6 +1226,9 @@ def form_html(s, sections, satellites, key, token_set, whats_new=None, csrf="", 
 		+ select("catch_up", catch_up_choices(v), v["catch_up"], bad))
 	parts.append(check("whats_new", _("Show what's new after an update"), v["whats_new"], _(layout.DESCRIPTIONS["sat_whats_new"])))
 	parts.append(check("report_problems", _(layout.REPORT_PROBLEMS_LABEL), v["report_problems"], _(layout.DESCRIPTIONS["sat_report"])))
+	if satellites:
+		parts.append('<input type="hidden" name="has_new_channels" value="1">' + check("new_channels", _(layout.NEW_CHANNELS_LABEL), v["new_channels"],
+			_(layout.NEW_CHANNELS_HINT)))
 	parts.append(check("upload", _("Send right after the scan"), v["upload"], _(layout.DESCRIPTIONS["upload"])))
 	parts.append(check("positioner", _("Also scan behind a positioner"), v["positioner"], _(layout.DESCRIPTIONS["positioner"])))
 	parts.append('<input type="hidden" name="has_sync_fork" value="1">' + check("sync_fork", _(layout.SYNC_FORK_LABEL), s.get("sync_fork", False), _(layout.SYNC_FORK_HINT)))
@@ -1333,7 +1349,7 @@ class WebConfig:
 	def whats_new(self):
 		"""The lines of "What's new", the same as on the TV; [] when there is nothing."""
 		known, state = changes.load(self.changes_file) if self.changes_file else None, self.changes_state()
-		return changes.whats_new_networks(state, changes.whats_new_lines(state, known) if known or changes.own_entries(state) else [])
+		return changes.whats_new_networks(state, changes.whats_new_lines(state, known) if known or changes.own_entries(state) or changes.channel_details(state) else [])
 
 	def with_dishes(self, s):
 		"""s with the dishes of the tuner setup as not chosen when the TV saved none (scanlogic.fill_dishes)."""

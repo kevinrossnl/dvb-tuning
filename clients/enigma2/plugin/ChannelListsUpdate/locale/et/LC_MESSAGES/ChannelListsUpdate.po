@@ -3680,3 +3680,48 @@ msgid ""
 msgstr ""
 "luba ei saa forki %(fork)s kirjutada (see vajab seal Contents "
 "lugemist ja kirjutamist)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Lisa uued kanalid automaatselt"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Pärast uuendust otsib vastuvõtja ooterežiimis sinu satelliitide "
+"uutelt ja muutunud transponderitelt ning lisab leitud kanalid. Sinu "
+"kanalid ja lemmikud jäävad samaks."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Eemalda automaatselt lisatud kanalid"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Kas eemaldada automaatselt lisatud kanalid? Lemmikutes või taimerites "
+"olevad jäävad alles."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Eemaldatud kanaleid: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Lisatud kanaleid: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Uue sagedusega transpondereid: %(count)d. Tee nende jaoks "
+"kanaliotsing."

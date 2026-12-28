@@ -3767,3 +3767,48 @@ msgid ""
 msgstr ""
 "το διακριτικό δεν μπορεί να γράψει στο fork %(fork)s (χρειάζεται εκεί "
 "Contents ανάγνωση και εγγραφή)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Αυτόματη προσθήκη νέων καναλιών"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Μετά από ενημέρωση ο δέκτης ψάχνει σε αναμονή τους νέους και "
+"αλλαγμένους αναμεταδότες των δορυφόρων σας και προσθέτει τα κανάλια "
+"που βρίσκει. Τα κανάλια και τα αγαπημένα σας μένουν όπως είναι."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Αφαίρεση των καναλιών που προστέθηκαν αυτόματα"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Να αφαιρεθούν τα κανάλια που προστέθηκαν αυτόματα; Όσα είναι στα "
+"αγαπημένα ή σε χρονοδιακόπτες μένουν."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Κανάλια που αφαιρέθηκαν: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Κανάλια που προστέθηκαν: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Αναμεταδότες με νέα συχνότητα: %(count)d. Κάντε αναζήτηση καναλιών "
+"για αυτούς."

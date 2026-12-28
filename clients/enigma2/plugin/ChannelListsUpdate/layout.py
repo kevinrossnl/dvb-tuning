@@ -28,7 +28,7 @@ except ImportError:
 TRUE = ("1", "yes", "true", "on")
 SAT_SCHEDULES = ("off", "weekly", "daily")
 SAT_DEFAULTS = {"schedule": "off", "weekday": "6", "time": "04:15", "source": "results:formats/enigma2/satellites.xml",
-	"whats_new": "yes", "report_problems": "no", "window": "0", "cables": "yes", "terrestrial": "yes", "atsc": "yes"}
+	"whats_new": "yes", "report_problems": "no", "new_channels": "no", "window": "0", "cables": "yes", "terrestrial": "yes", "atsc": "yes"}
 # cables.xml and terrestrial.xml: updated with satellites.xml (same schedule, checks and GUI restart), each only on a box
 # with a tuner for it and with its own switch (on by default; not shown without such a tuner). atsc.xml: the same with a
 # tuner for ATSC or QAM-B cable, but there are no lists per country of it (COUNTRY_KINDS: those that have them).
@@ -169,6 +169,7 @@ def sat_settings(sections):
 		"source": source if re.fullmatch(r"[A-Za-z0-9._/-]+:[A-Za-z0-9._/-]+", source) and ".." not in source else SAT_DEFAULTS["source"],
 		"whats_new": to_bool(raw.get("whats_new", "yes")),
 		"report_problems": to_bool(raw.get("report_problems", "no")),
+		"new_channels": to_bool(raw.get("new_channels", "no")),
 		"window": scanlogic.int_in(raw.get("window", "0"), 0, scanlogic.WINDOW_MAX, 0),
 		"cables": to_bool(raw.get("cables", "yes")),
 		"terrestrial": to_bool(raw.get("terrestrial", "yes")),
@@ -179,7 +180,8 @@ def sat_settings(sections):
 def sat_section(s):
 	return {"schedule": s["schedule"], "weekday": str(s["weekday"]), "time": "%02d:%02d" % tuple(s["time"]), "source": s["source"],
 		"whats_new": "yes" if s.get("whats_new", True) else "no",
-		"report_problems": "yes" if s.get("report_problems", False) else "no", "window": str(s.get("window", 0)),
+		"report_problems": "yes" if s.get("report_problems", False) else "no",
+		"new_channels": "yes" if s.get("new_channels", False) else "no", "window": str(s.get("window", 0)),
 		"cables": "yes" if s.get("cables", True) else "no", "terrestrial": "yes" if s.get("terrestrial", True) else "no",
 		"atsc": "yes" if s.get("atsc", True) else "no"}
 
@@ -440,6 +442,8 @@ def restore_choices(v):
 		out.append(("sat_image", _(USE_IMAGE)))
 	if v.get("own_exists"):
 		out.append(("sat_own", _(RESTORE_OWN_FILE) % {"file": "satellites.xml"}))
+	if v.get("channels_added"):
+		out.append(("channels", _(CHANNELS_BACK)))
 	for kind, delivery, name in NETWORK_KINDS:
 		if delivery not in (v.get("tuners") or ()):
 			continue
@@ -518,8 +522,10 @@ def rows(screen, v):
 	if screen == "advanced":
 		out = [("header", "adv_lists", screen_title("satellites")), ("field", "catch_up", _(WINDOW_LABEL)),
 			("field", "sat_whats_new", _("Show what's new after an update")),
-			("field", "sat_report", _(REPORT_PROBLEMS_LABEL)),
-			("header", "adv_contribute", screen_title("contribute")),
+			("field", "sat_report", _(REPORT_PROBLEMS_LABEL))]
+		if v.get("satellites"):  # only satellites are searched
+			out.append(("field", "sat_new_channels", _(NEW_CHANNELS_LABEL)))
+		out += [("header", "adv_contribute", screen_title("contribute")),
 			("field", "upload", _("Send right after the scan")), ("field", "positioner", _("Also scan behind a positioner")),
 			("field", "sync_fork", _(SYNC_FORK_LABEL))]
 		if v.get("web"):
@@ -813,8 +819,16 @@ DAY_HINT = N_("The day of the week on which this happens.")
 TIME_HINT = N_("It starts around this time, only while the receiver is in standby.")
 # The descriptions of the lines (key -> text); a few depend on the values (see descriptions()).
 REPORT_PROBLEMS_LABEL = N_("Report problems")
+# "Add new channels automatically" ([satellites] new_channels): plugin.NewChannelsJob
+NEW_CHANNELS_LABEL = N_("Add new channels automatically")
+NEW_CHANNELS_HINT = N_("After an update the receiver searches the new and changed transponders of your satellites in "
+	"standby and adds the channels it finds. Your own channels and favourites stay as they are.")
+CHANNELS_BACK = N_("Remove the channels that were added automatically")
+CHANNELS_BACK_QUESTION = N_("Remove the channels that were added automatically? Those in your favourites or timers stay.")
+CHANNELS_BACK_DONE = N_("Channels removed: %(count)d")
 DESCRIPTIONS = {
 	"sat_report": N_("After every update the plugin runs its self-test. If it finds a failure, the box shows the report once with a QR code, so you can open an issue on GitHub yourself. Nothing is sent by itself."),
+	"sat_new_channels": NEW_CHANNELS_HINT,
 	"main:satellites": N_("Keeps the satellite list (and the cable or terrestrial list if you have such a tuner) up to date. No account needed."),
 	"main:contribute": N_("Help make the list better for everyone: your receiver sends the transponders it receives to the project. Free GitHub account needed."),
 	"main:test": N_("Check that everything works, or make a report for an issue."),

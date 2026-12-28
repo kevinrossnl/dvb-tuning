@@ -3372,3 +3372,41 @@ msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "
 "and write on it)"
 msgstr "權杖無法寫入 fork %(fork)s（需要對其有 Contents 讀寫權限）"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "自動加入新頻道"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr "更新後，接收機在待機時搜尋你的衛星上新增和更改的轉發器，並加入找到的頻道。你的頻道和收藏保持不變。"
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "移除自動加入的頻道"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr "移除自動加入的頻道？收藏或定時器中的頻道會保留。"
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "已移除頻道：%(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "已加入頻道：%(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr "頻率已更改的轉發器：%(count)d。請為它們搜尋頻道。"

@@ -3735,3 +3735,48 @@ msgid ""
 msgstr ""
 "токенот не може да запишува во fork-от %(fork)s (му треба таму "
 "Contents за читање и запишување)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Автоматски додавај нови канали"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"По ажурирање приемникот во мирување ги пребарува новите и променетите "
+"транспондери на вашите сателити и ги додава најдените канали. Вашите "
+"канали и омилени остануваат како што се."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Отстрани ги автоматски додадените канали"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Да се отстранат автоматски додадените канали? Оние во омилени или "
+"тајмери остануваат."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Отстранети канали: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Додадени канали: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Транспондери со нова фреквенција: %(count)d. Пуштете пребарување "
+"канали за нив."

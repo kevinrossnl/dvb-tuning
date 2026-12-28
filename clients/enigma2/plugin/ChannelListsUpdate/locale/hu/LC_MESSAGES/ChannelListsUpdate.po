@@ -3720,3 +3720,48 @@ msgid ""
 msgstr ""
 "a token nem írhat a(z) %(fork)s forkba (ehhez Contents olvasás és "
 "írás jog kell ott)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Új csatornák automatikus hozzáadása"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Frissítés után a vevő készenlétben végigkeresi a műholdjaid új és "
+"megváltozott transzpondereit, és hozzáadja a talált csatornákat. A "
+"csatornáid és kedvenceid változatlanok maradnak."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Az automatikusan hozzáadott csatornák eltávolítása"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Eltávolítod az automatikusan hozzáadott csatornákat? A kedvencekben "
+"vagy időzítőkben lévők maradnak."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Eltávolított csatornák: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Hozzáadott csatornák: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transzponderek új frekvenciával: %(count)d. Futtass hozzájuk "
+"csatornakeresést."

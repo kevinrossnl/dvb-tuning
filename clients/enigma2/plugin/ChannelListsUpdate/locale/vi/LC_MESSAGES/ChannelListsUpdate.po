@@ -3622,3 +3622,46 @@ msgid ""
 "the token cannot write to the fork %(fork)s (it needs Contents read "
 "and write on it)"
 msgstr "token không thể ghi vào fork %(fork)s (cần Contents đọc và ghi ở đó)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Tự động thêm kênh mới"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Sau khi cập nhật, đầu thu ở chế độ chờ dò các bộ phát đáp mới và đã "
+"thay đổi của vệ tinh của bạn rồi thêm các kênh tìm được. Kênh và mục "
+"yêu thích của bạn giữ nguyên."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Xóa các kênh đã tự động thêm"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Xóa các kênh đã tự động thêm? Các kênh trong mục yêu thích hoặc hẹn "
+"giờ vẫn được giữ."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Kênh đã xóa: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Kênh đã thêm: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr "Bộ phát đáp có tần số mới: %(count)d. Hãy dò kênh cho chúng."

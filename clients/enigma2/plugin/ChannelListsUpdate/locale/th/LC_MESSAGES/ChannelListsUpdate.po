@@ -3593,3 +3593,48 @@ msgid ""
 msgstr ""
 "โทเค็นเขียนลง fork %(fork)s ไม่ได้ (ต้องมี Contents "
 "อ่านและเขียนที่นั่น)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "เพิ่มช่องใหม่โดยอัตโนมัติ"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"หลังอัปเดต "
+"เครื่องรับจะค้นหาทรานสปอนเดอร์ใหม่และที่เปลี่ยนของดาวเทียมของคุณขณะสแต"
+"นด์บาย และเพิ่มช่องที่พบ ช่องและรายการโปรดของคุณยังเหมือนเดิม"
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "ลบช่องที่เพิ่มโดยอัตโนมัติ"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"ลบช่องที่เพิ่มโดยอัตโนมัติหรือไม่ "
+"ช่องที่อยู่ในรายการโปรดหรือตัวตั้งเวลาจะยังอยู่"
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "ช่องที่ลบ: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "ช่องที่เพิ่ม: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"ทรานสปอนเดอร์ที่มีความถี่ใหม่: %(count)d "
+"โปรดค้นหาช่องสำหรับรายการเหล่านี้"

@@ -3692,3 +3692,46 @@ msgid ""
 msgstr ""
 "token nikare li fork-a %(fork)s binivîse (li wir Contents xwendin û "
 "nivîsandin hewce dike)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Kanalên nû bixweber lê zêde bike"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Piştî nûkirinê wergir di rewşa amadebûnê de li transponderên nû û "
+"guherî yên satelaytên te digere û kanalên dîtî lê zêde dike. Kanal û "
+"bijareyên te wek xwe dimînin."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Kanalên ku bixweber lê zêde bûne rake"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Kanalên ku bixweber lê zêde bûne bên rakirin? Yên di bijare an "
+"demjimêran de dimînin."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Kanalên rakirî: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Kanalên lêzêdekirî: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr "Transponderên bi frekansa nû: %(count)d. Ji bo wan li kanalan bigere."

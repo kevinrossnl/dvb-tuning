@@ -3662,3 +3662,48 @@ msgid ""
 msgstr ""
 "token tidak dapat menulis ke fork %(fork)s (perlu Contents baca dan "
 "tulis di sana)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Tambahkan saluran baru otomatis"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Setelah pembaruan, penerima dalam siaga mencari di transponder baru "
+"dan yang berubah dari satelit Anda dan menambahkan saluran yang "
+"ditemukan. Saluran dan favorit Anda tetap seperti semula."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Hapus saluran yang ditambahkan otomatis"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Hapus saluran yang ditambahkan otomatis? Yang ada di favorit atau "
+"timer tetap ada."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Saluran dihapus: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Saluran ditambahkan: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transponder dengan frekuensi baru: %(count)d. Jalankan pencarian "
+"saluran untuknya."

@@ -3694,3 +3694,48 @@ msgid ""
 msgstr ""
 "token nemôže zapisovať do forku %(fork)s (potrebuje tam Contents na "
 "čítanie aj zápis)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Automaticky pridávať nové kanály"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Po aktualizácii prijímač v pohotovostnom režime prehľadá nové a "
+"zmenené transpondéry vašich satelitov a pridá nájdené kanály. Vaše "
+"kanály a obľúbené zostanú, ako sú."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Odstrániť automaticky pridané kanály"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Odstrániť automaticky pridané kanály? Tie v obľúbených alebo "
+"časovačoch zostanú."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Odstránené kanály: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Pridané kanály: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transpondéry s novou frekvenciou: %(count)d. Spustite pre ne "
+"vyhľadávanie kanálov."

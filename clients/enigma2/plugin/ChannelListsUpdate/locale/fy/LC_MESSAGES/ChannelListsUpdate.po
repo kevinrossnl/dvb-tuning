@@ -3713,3 +3713,48 @@ msgid ""
 msgstr ""
 "it token kin net nei de fork %(fork)s skriuwe (it hat dêr Contents "
 "lêze en skriuwe nedich)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Nije stjoerders automatysk tafoegje"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Nei in update siket de ûntfanger yn stand-by de nije en feroare "
+"transponders fan dyn satelliten ôf en foeget fûne stjoerders ta. Dyn "
+"eigen stjoerders en favoriten bliuwe sa't se binne."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Automatysk tafoege stjoerders fuortsmite"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"De automatysk tafoege stjoerders fuortsmite? Stjoerders yn dyn "
+"favoriten of timers bliuwe."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Stjoerders fuortsmiten: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Stjoerders tafoege: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Transponders mei in nije frekwinsje: %(count)d. Sykje dêrfoar sels "
+"nei stjoerders."

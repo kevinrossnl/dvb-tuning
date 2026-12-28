@@ -3716,3 +3716,48 @@ msgid ""
 msgstr ""
 "токен не може писати до форку %(fork)s (йому потрібен доступ Contents "
 "на читання й запис)"
+
+#: layout.py:823
+msgid "Add new channels automatically"
+msgstr "Автоматично додавати нові канали"
+
+#: layout.py:824
+msgid ""
+"After an update the receiver searches the new and changed "
+"transponders of your satellites in standby and adds the channels it "
+"finds. Your own channels and favourites stay as they are."
+msgstr ""
+"Після оновлення приймач у режимі очікування переглядає нові й змінені "
+"транспондери ваших супутників і додає знайдені канали. Ваші канали й "
+"обране лишаються як є."
+
+#: layout.py:826
+msgid "Remove the channels that were added automatically"
+msgstr "Вилучити автоматично додані канали"
+
+#: layout.py:827
+msgid ""
+"Remove the channels that were added automatically? Those in your "
+"favourites or timers stay."
+msgstr ""
+"Вилучити автоматично додані канали? Ті, що в обраному чи таймерах, "
+"лишаться."
+
+#: layout.py:828
+#, python-format
+msgid "Channels removed: %(count)d"
+msgstr "Вилучено каналів: %(count)d"
+
+#: changes.py:277
+#, python-format
+msgid "Channels added: %(count)d"
+msgstr "Додано каналів: %(count)d"
+
+#: changes.py:289
+#, python-format
+msgid ""
+"Transponders with a new frequency: %(count)d. Run a channel search "
+"for them."
+msgstr ""
+"Транспондери з новою частотою: %(count)d. Запустіть для них пошук "
+"каналів."
