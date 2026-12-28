@@ -470,6 +470,16 @@ class TestWeeklyUpdate(Folder):
 		self.assertIs(session.last[1], Console)
 		self.assertIn(" cron 2>&1", session.last[2][1][0])
 
+	def test_a_crontab_that_is_not_utf8_does_not_stop_the_menu(self):
+		"""Python 3 could not read it: the error went through to enigma2, which stops with a crash log."""
+		path = os.path.join(self.withcron, "crontab")
+		with open(path, "wb") as f:
+			f.write(b"#!/bin/sh\ncat <<'END'\n# K\xfcche\n17 4 * * 0 /x/channel-lists-update.sh -q # channel-lists-update.sh\nEND\n")
+		os.chmod(path, 0o755)
+		session, menu = self.menu(self.withcron)
+		menu.open()
+		self.assertIn(": on", session.last[3]["list"][4][0])
+
 	def test_on_asks_to_switch_it_off_and_runs_uncron(self):
 		self.crontab("17 4 * * 0 /usr/lib/x/channel-lists-update.sh -q # channel-lists-update.sh\n")
 		session, menu = self.menu(self.withcron)
