@@ -1,0 +1,43 @@
+"""The pages of docs/users/ on the website (dvbgen/markdown_html.py)."""
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+
+from dvbgen import markdown_html, site  # noqa: E402
+
+
+def test_the_parts_of_a_page():
+	text = "# A `b` page\n\nOne line\nand **more [here](x.md)**.\n\n1. First\n   goes on\n2. Second\n\n- a\n- b\n\n| H | I |\n|---|---|\n| `c` | d |\n\n```\nx < y\n\n# no heading\n```\nEnd"
+	assert markdown_html.convert(text, lambda t: "/" + t) == (
+		'<h1 id="a-b-page">A <code>b</code> page</h1>\n<p>One line and <strong>more <a href="/x.md">here</a></strong>.</p>\n'
+		"<ol>\n<li>First goes on</li>\n<li>Second</li>\n</ol>\n<ul>\n<li>a</li>\n<li>b</li>\n</ul>\n"
+		'<div class="scroll"><table>\n<thead><tr><th>H</th><th>I</th></tr></thead>\n<tbody>\n<tr><td><code>c</code></td><td>d</td></tr>\n'
+		"</tbody></table></div>\n<pre>x &lt; y\n\n# no heading</pre>\n<p>End</p>")
+
+
+def test_html_in_a_page_is_shown_and_not_used():
+	assert markdown_html.convert('<b onclick="x">hi</b> `<i>`') == "<p>&lt;b onclick=&quot;x&quot;&gt;hi&lt;/b&gt; <code>&lt;i&gt;</code></p>"
+	assert '"><script' not in markdown_html.convert('[a](x"><script>)')
+
+
+@pytest.mark.parametrize("meter", site.METERS)
+def test_nothing_of_a_meter_page_is_lost(meter):
+	"""Every word of the page in docs/users/ is on the page of the site, and no Markdown is left."""
+	source = (ROOT / "docs" / "users" / f"{meter}.md").read_text(encoding="utf-8")
+	made = markdown_html.convert(source)
+	shown = re.sub(r"<pre>.*?</pre>|<code>.*?</code>", " ", made, flags=re.S)
+	shown = re.sub(r"<[^>]+>", " ", shown)
+	assert "**" not in shown and "](" not in shown and "`" not in shown and "|" not in shown
+	import html
+
+	def words(text):
+		return re.findall(r"\w+", html.unescape(text))
+	plain = re.sub(r"\]\([^)\s]+\)", " ", source)
+	plain = re.sub(r"(?m)^\d+\. ", "", plain)
+	assert words(plain) == words(re.sub(r"<[^>]+>", " ", made))
+	assert made.count("<h1") == 1 and made.count("<h2") == len(re.findall(r"(?m)^## ", source))
