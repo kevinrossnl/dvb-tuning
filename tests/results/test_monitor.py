@@ -250,3 +250,22 @@ def test_a_weekly_source_that_is_silent_for_two_weeks_opens_the_issue(tmp_path):
 	assert monitor.silent_sources(tmp_path / "none", today) == {}
 	found = monitor.alerts({"silent_sources": {"fi-traficom": "2026-12-01"}})
 	assert [a[0] for a in found] == ["source fi-traficom"] and "its last answer is of: 2026-12-01" in monitor.issue_text({}, found)
+
+
+def test_the_issue_step_reads_the_sources_of_the_finished_run(tmp_path, monkeypatch, capsys):
+	"""collect runs before run.json names the sources (dvbgen run-info finish): only the issue step can look at them."""
+	monkeypatch.setattr(monitor, "gh_api", lambda path: {})
+	monkeypatch.delenv("GH_TOKEN", raising=False)
+	(tmp_path / "run.json").write_text(json.dumps({"generated": "2026-12-27", "commit": "abc", "run": "1"}))  # as run-info start
+	assert monitor.main(["collect", "--repo", "o/r", "--out", str(tmp_path), "--now", "2026-12-27T12:00:00Z"]) == 0
+	assert "silent_sources" not in (tmp_path / "monitor.json").read_text()
+	(tmp_path / "state").mkdir()
+	(tmp_path / "metadata").mkdir()
+	(tmp_path / "state" / "monitor.json").write_text(json.dumps({"measured": "now", "errors": []}))
+	(tmp_path / "metadata" / "run.json").write_text(json.dumps({"sources": [{"name": "fi-traficom", "read": "2020-01-01"}]}))
+	capsys.readouterr()
+	assert monitor.main(["issue", str(tmp_path / "state" / "monitor.json"), "--repo", "o/r"]) == 0
+	assert "fi-traficom gave nothing for two weeks" in capsys.readouterr().out
+	(tmp_path / "metadata" / "run.json").write_text("{}")
+	assert monitor.main(["issue", str(tmp_path / "state" / "monitor.json"), "--repo", "o/r"]) == 0
+	assert "silent sources not measured (KeyError)" in capsys.readouterr().out
