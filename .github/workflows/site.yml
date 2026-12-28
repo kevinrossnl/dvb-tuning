@@ -4,7 +4,7 @@ name: site
 # data set, built by dvbgen/site.py from the results branch and the history branch. Nothing it
 # builds is committed to a branch: the site is uploaded as the artifact "site" of the run (download it, open
 # index.html). The job deploy publishes the same files on GitHub Pages, only when the repository variable PAGES_ENABLED is
-# "true" (not set: no deployment), from main and never from a private repository: docs/maintainers/website.md, "Website".
+# "true" (not set: no deployment), only from main: docs/maintainers/website.md, "Website".
 # Runs after every results run, on a change of the site code in main, and by hand.
 on:
   workflow_run:
@@ -27,7 +27,7 @@ jobs:
     # Reads only branches of this repository: read rights, no stored credentials; the token reaches git only in the
     # step that fetches the branches (scripts/common/git_read_auth.sh).
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: read
@@ -92,7 +92,7 @@ jobs:
       # The same folder for the deployment, only when there is one: built from the published files after the tests of the
       # site passed, and "dvbgen site" stops when a service or receiver name is in it.
       - name: The built site for GitHub Pages
-        if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !github.event.repository.private
+        if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site/
@@ -101,8 +101,8 @@ jobs:
   # repository: it publishes the artifact github-pages of the build of this run. pages and id-token are all it may write.
   deploy:
     needs: build
-    if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !github.event.repository.private
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    if: vars.PAGES_ENABLED == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       pages: write

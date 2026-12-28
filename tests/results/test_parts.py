@@ -4,7 +4,6 @@ the fixed layout the shell client reads with grep and sed, the full list frozen 
 parts stay current, the run does not stop), the brake per country of scripts/checks/previous.py, and the layout and
 the published check that accept the parts."""
 import json
-import os
 import re
 import subprocess
 import sys
@@ -215,11 +214,9 @@ def test_previous_check_stops_a_country_that_empties_and_force_publishes(tmp_pat
 	new = tmp_path / "terrestrial.xml"
 	old.write_text(terrestrial({"DEU": 120, "NLD": 20}), encoding="utf-8")
 	new.write_text(terrestrial({"DEU": 120, "NLD": 14}), encoding="utf-8")  # 6 of 142 overall: within the 10 %
-	after_launch = dict(os.environ, LAUNCH_FILE=os.devnull)  # the check as after the launch (curated/launch.json)
-	r = subprocess.run([sys.executable, str(PREVIOUS), str(new), str(old)], capture_output=True, text=True, env=after_launch)
+	r = subprocess.run([sys.executable, str(PREVIOUS), str(new), str(old)], capture_output=True, text=True)
 	assert r.returncode == 1 and "6 of the 20 regions of NL missing" in r.stdout
-	r = subprocess.run([sys.executable, str(PREVIOUS), str(new), str(old), "--force"], capture_output=True, text=True,
-		env=after_launch)
+	r = subprocess.run([sys.executable, str(PREVIOUS), str(new), str(old), "--force"], capture_output=True, text=True)
 	assert r.returncode == 0
 
 

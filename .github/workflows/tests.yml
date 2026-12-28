@@ -3,7 +3,7 @@ name: tests
 # workflow token starts no push workflows), so every receiver merge is tested too.
 # Every pull request (from a fork or from a branch of this repository) is tested by its pull_request run; a push tests
 # main only, so a branch with a pull request is not tested twice. No job is skipped on a pull request: the main ruleset
-# requires unit and lint, and a skipped job counts as a passed check (docs/maintainers/when-public.md).
+# requires unit and lint, and a skipped job counts as a passed check (docs/maintainers/repository-settings.md).
 on:
   push:
     branches: [main]
@@ -18,14 +18,10 @@ concurrency:
   group: tests-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || github.ref }}
   cancel-in-progress: false
 jobs:
-  # The self-hosted runner only when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md). A
-  # pull_request run tests the code of a fork: on the self-hosted runner only while the repository is private
-  # (github.event.repository.private), so a public repository runs it on GitHub's runners whatever the variable says.
-  #
   # part: all tests, per Python version divided over a few jobs at the same time (tests/split_tests.py). The check names of
   # the main ruleset are those of the job unit below, so the number of parts can change without a change of the ruleset.
   part:
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     permissions:
       contents: read
@@ -67,8 +63,7 @@ jobs:
       - name: Lua 5.2 for the tests that need it
         if: matrix.python == '3.12'
         run: command -v lua5.2 >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q lua5.2; }
-      # One pytest-xdist worker per core, at most TEST_WORKERS (default 6: up to four self-hosted runners share
-      # a host of 24 cores; GitHub's runners have fewer cores and get one worker each). The serial command still works.
+      # One pytest-xdist worker per core, at most TEST_WORKERS (default 6). The serial command still works.
       # Code coverage, only with Python 3.14: from that version coverage.py measures branches with sys.monitoring
       # (COVERAGE_CORE), which costs far less time than the tracing of older versions. .coveragerc, also of the Python
       # scripts the tests start as subprocesses (their data goes to COVERAGE_DIR). Information only, no lower bound.
@@ -111,7 +106,7 @@ jobs:
   unit:
     needs: part
     if: always()
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || matrix.os }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     # actions: read for the artifact coverage-total of main (the comparison of the code coverage)
     permissions:
@@ -229,11 +224,11 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
   # Channel Lists Update Lite (clients/enigma2-lite) runs on Python 2.7 images (VTi, OpenATV 6.x): its tests also run
-  # on Python 2.7 (the unit job runs them on 3.x). No container: the self-hosted runner has no Docker daemon. Ubuntu's
+  # on Python 2.7 (the unit job runs them on 3.x). Ubuntu's
   # Python 2.7.18 packages (22.04) are unpacked instead, from Launchpad's permanent file store and checked against their
   # SHA-256 before they run; unittest only, as pytest no longer runs on 2.7.
   py2:
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -262,7 +257,7 @@ jobs:
           PYTHONHOME="$RUNNER_TEMP/py27/root/usr" "$RUNNER_TEMP/py27/root/usr/bin/python2.7" -m unittest discover -v \
             -s tests/clients/enigma2-lite -p 'test_lite_plugin*.py'
   lint:
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || github.event.repository.private) && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -310,12 +305,11 @@ jobs:
   # SonarQube Cloud (docs/maintainers/code-analysis.md, sonar-project.properties): after the unit tests passed, with
   # their coverage report. A push or a run by hand on main is analysed as main, a pull request from a branch of this
   # repository as that pull request (the scanner reads it from the event). Never the code of a fork (no secrets), and
-  # without the secret SONAR_TOKEN no analysis, never a failure. No required check. The token is a credential:
-  # PUBLISH_RUNNER.
+  # without the secret SONAR_TOKEN no analysis, never a failure. No required check.
   sonar:
     needs: unit
     if: (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name != 'pull_request' && github.ref == 'refs/heads/main')
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: read

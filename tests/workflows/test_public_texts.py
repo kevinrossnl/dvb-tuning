@@ -2,8 +2,7 @@
 code or number of a review, a plan or a tracker a reader can not open, and nothing about how the maintainers make a feed (docs/maintainers/documentation.md, "No codes and
 no records of decisions"). Over every tracked text file, code and tests included, also across a line break.
 
-From the launch on (curated/launch.json) no text for users and no client says that the project is not public yet."""
-import json
+No text for users and no client says that the project is not public yet."""
 import re
 import subprocess
 from pathlib import Path
@@ -146,10 +145,7 @@ def test_the_name_of_a_satellite_and_of_a_test_run_is_no_code():
 
 
 def test_after_the_launch_no_text_for_users_says_the_project_is_not_public():
-	"""While "pre_launch" is true the texts are right; from the launch on they are refused, in the code of the clients too
-	(their translations follow the code)."""
-	if json.loads((ROOT / "curated" / "launch.json").read_text(encoding="utf-8"))["pre_launch"]:
-		pytest.skip("not launched yet")
+	"""Also in the code of the clients (their translations follow the code)."""
 	found = [line for rel, text in texts() for line in before_launch(rel, text)]
 	assert not found, "true only before the launch:\n" + "\n".join(found)
 
@@ -159,7 +155,7 @@ def test_after_the_launch_no_text_for_users_says_the_project_is_not_public():
 	"it works once the\nrepository is public", "answers 404 until the repository is public"])
 def test_a_text_of_before_the_launch(text):
 	assert before_launch("docs/users/install.md", text) and before_launch("clients/shell/x.sh", text)
-	assert not before_launch("docs/maintainers/when-public.md", text)
+	assert not before_launch("docs/maintainers/runbook.md", text)
 
 
 @pytest.mark.parametrize("text", ["The repository is public: no token is needed", "the public key", "your list is private", "if not public:"])

@@ -79,8 +79,6 @@ when:
 - more than 10 % of the transponders have other values;
 - one country lost more than 10 % and at least 5 of its networks ([lists per country](lists-per-country.md#the-brake-per-country)).
 
-While `pre_launch` is true in `curated/launch.json`, the changed numbers of `cables.xml` and `terrestrial.xml` are only a warning.
-
 ## Published files
 
 `scripts/results/check_published.py` looks at the complete folder, after the checksums are made (`dvbgen/published.py`):

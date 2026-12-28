@@ -40,11 +40,9 @@ concurrency:
   group: operators
   cancel-in-progress: false
 jobs:
-  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
-  # that can write or holds a credential follows PUBLISH_RUNNER instead.
   propose:
     # Reads third-party data (CelesTrak, the SEC, fleet pages in a headless browser): read rights only.
-    runs-on: ${{ vars.RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
       contents: read
@@ -192,7 +190,7 @@ jobs:
     # the artifacts of "propose".
     needs: propose
     if: always() && needs.propose.result != 'skipped' && github.ref == 'refs/heads/main'
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: write

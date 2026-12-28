@@ -16,7 +16,6 @@ them share is here.
 | [`cables/`](cables/README.md) | cable providers, their official pages and names | | |
 | [`terrestrial/`](terrestrial/README.md) | channel plans, operators, regions, band limits | | |
 | [`atsc/`](atsc/README.md) | the television channels per country with ATSC | | |
-| `launch.json` | `pre_launch`: true until the project is public; a list that lost many entries is then published with a warning | [launch](../schemas/launch.schema.json) | a maintainer, [at the launch](../docs/maintainers/when-public.md) |
 | `trusted-receivers.json` | the accounts whose scans [count in full](../docs/how-it-works/receiver-scans.md#how-scans-count) on their own | [trusted-receivers](../schemas/trusted-receivers.schema.json) | a maintainer |
 
 In every folder: `corrections.json`, lines the maintainers correct by hand, each with its reason and evidence

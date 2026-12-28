@@ -1,71 +1,7 @@
-# When the repository becomes public
+# Settings of the repository
 
-Work through the checklist from top to bottom. The sections below it explain the steps.
-
-## Checklist for the launch
-
-### Before it is public
-
-- [ ] A repository of its own or a transfer: [Setting up from scratch](runbook.md#setting-up-from-scratch-a-fork-or-a-new-owner)
-  done (Actions settings, private vulnerability reporting, the first runs of every workflow).
-- [ ] At least two maintainers with admin rights. One person alone can not cover the reviews, the feeds and the secrets.
-- [ ] The labels exist (a new repository has none of them, and an issue form with a missing label opens issues without
-  it): [Labels](#labels).
-- [ ] No artifacts, caches or logs of runs from before the launch that hold more than the published files: Actions >
-  the run > Delete workflow run, and Actions > Caches.
-- [ ] [The `history` branch is empty](#the-history-starts-empty).
-- [ ] `python3 scripts/checks/privacy.py` and the tests are green on the commit that goes public. When the public
-  history begins with one new commit, run them in that repository too: the test overview keeps its state
-  ([Recording a test](testing-register.md#a-history-that-begins-again)).
-
-### The launch
-
-- [ ] The first release of the plugin is made with the `release` workflow **before** the announcement
-  ([Release of the plugin](runbook.md#release-of-the-plugin)): the install URL of the documentation works only then.
-- [ ] A test installation from that release on a receiver, with the steps of [install.md](../users/install.md) and
-  nothing else, then an update of the lists; and one uploaded scan from an account that is no maintainer, up to its
-  merge.
-- [ ] Set `"pre_launch": false` in `curated/launch.json` ([the pre-launch flag](#before-the-launch-the-pre-launch-flag)), in the same pull request
-  that applies the rulesets, so the deviation check of `scripts/checks/previous.py` stops a big change of cables.xml
-  or terrestrial.xml again.
-- [ ] [The texts that say the project is not public yet](#the-texts-of-before-the-launch) are gone, in that same pull request.
-- [ ] The first `results` run after that is started with *approve*, and it publishes: the code of this pull request is new code.
-- [ ] [The rulesets](#rulesets) are applied.
-- [ ] [The Actions policy](#the-actions-policy-for-receiver-uploads) for `receiver-uploads` is active.
-- [ ] The settings at the end of this page (fork workflows, runner variables, website).
-- [ ] A results run by hand publishes, and a pull request from a fork gets its checks.
-- [ ] The links on the [front page of the results](https://github.com/kevinrossnl/dvb-tuning/tree/results) work without signing in: a
-  country, a position, `CHANGES.md`, `history` and "open an issue".
-- [ ] The project is registered with data.gv.at ("Anwendung einreichen"), as the terms of the [RTR data](../sources/terrestrial-notes.md#at-rtr-open-data) ask.
-- [ ] [The weekly release of the lists](#the-weekly-release-of-the-lists) is on. Then the announcement.
-
-## The history starts empty
-
-The commits on `history` name commits of `main`. In a repository that begins with one new commit those do not exist. So `history` starts empty,
-and the first public run is its first version.
-
-1. **A new repository:** push `main` and `cache` (when each source was last asked), and not `results` and `history`.
-   **The same repository:** delete the branch `history`. Do this before the rulesets are applied: they refuse it.
-2. Start `results` by hand, with `force` when there is no `results` branch yet. It makes the branches again.
-3. Look at `history`: one commit, with the four lists, `metadata/run.json`, `CHANGELOG.md` and `changelog/`.
-
-The charts of the website begin on that day.
-
-## The weekly release of the lists
-
-Set the repository variable `RESULTS_VERSIONS` to `true`, after the first release of the plugin. The steps and the check are in
-[Weekly releases of the lists](releases.md#weekly-releases-of-the-lists). Without a release of the plugin the run gives a warning and makes none.
-
-## The texts of before the launch
-
-While `pre_launch` is true, the user pages and the clients may say that the project is not public yet. After it, `test_public_texts.py` refuses
-such a text in `docs/users/`, `docs/plugin/` and `clients/`, and names each line.
-
-1. Set `"pre_launch": false` and run `python3 -m pytest tests/workflows/test_public_texts.py`.
-2. Change every line it names: in the docs, and in the code of the plugin and the clients for Neutrino, TVHeadend and VDR.
-3. Update the translations after a change of a text in the plugin ([languages.md](../plugin/languages.md)).
-4. Make the pictures `link-github.png`, `self-test.png` and `report-qr.png` in `docs/users/images/` again: they show the screens of before.
-5. Look in the maintainers' pages for sentences with "becomes public", such as those about `RUNNER`: the test does not read them.
+What is set in the settings of the repository on GitHub, and why. A new repository needs all of it:
+[Setting up from scratch](runbook.md#setting-up-from-scratch-a-fork-or-a-new-owner).
 
 ## Labels
 
@@ -83,19 +19,6 @@ gh label create results-failed --force -R <owner>/<repo> --color D93F0B --descri
 gh label create takedown --force -R <owner>/<repo> --color B60205 --description "A source asks for its data to be removed"
 gh label create "test report" --force -R <owner>/<repo> --color C2E0C6 --description "A test on a receiver, image, tuner or program"
 ```
-
-## Before the launch: the pre-launch flag
-
-While nothing is live, `curated/launch.json` has
-`"pre_launch": true`. `scripts/checks/previous.py` then publishes a cables.xml or terrestrial.xml with many providers
-or regions gone (also per country) or far fewer transponders with a warning ("published anyway because the project is
-not public yet") instead of refusing it, so an intended change of the regions needs no forced run. What receivers
-refuse, mass value changes and every check of satellites.xml still stop a run. **At the launch it must be
-switched off again** (`"pre_launch": false`): from then on boxes have chosen regions, and a run that loses regions
-must be checked and forced by hand (`tests/generator/test_checks.py` keeps the flag and this note together).
-
-The same flag lets the lists of new code through without an [approval](../how-it-works/results-and-branches.md#new-code-and-results-dev):
-the comparison runs, and the summary of the run shows what differs. From the launch on such lists wait on `results-dev`.
 
 ## The Actions policy for receiver-uploads
 
@@ -116,8 +39,7 @@ workflow file, or give it another event?** Change the policy too.
 
 ## Rulesets
 
-Three rulesets, kept as JSON in `.github/rulesets/` (`tests/workflows/test_rulesets.py` checks them). Apply them with the API
-once the repository is public (rulesets are not available for a private repository on the free plan):
+Three rulesets, kept as JSON in `.github/rulesets/` (`tests/workflows/test_rulesets.py` checks them). Apply them with the API:
 
 ```sh
 gh api -X POST repos/<owner>/<repo>/rulesets --input .github/rulesets/main.json
@@ -212,7 +134,3 @@ committer `GitHub`), and check that every other commit is a feed commit that onl
 
 The role ID 5 in `bypass_actors` is Repository admin (2 is Maintain, 4 is Write); check it in the settings page after
 applying. `DeployKey` has no ID (`null`); 15368, in the required checks of `main`, is the GitHub Actions app.
-
-Then turn "Run workflows from fork pull requests" for private repositories off again; public repositories do not need it.
-Delete the repository variables `RUNNER` and `PUBLISH_RUNNER` and remove the self-hosted runner of this repository
-([Self-hosted runner](self-hosted-runner.md)). Switch the website on ([Website](website.md#website)).

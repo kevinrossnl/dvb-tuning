@@ -361,7 +361,7 @@ def test_every_workflow_with_python_uses_the_same_fixed_version():
 	# and on the newest Python (3.14), so a change of the language shows before an image has it
 	assert [x["python"] for x in tests["jobs"]["unit"]["strategy"]["matrix"]["include"]] == [versions.pop(), MINIMUM_PYTHON, NEWEST_PYTHON]
 	for name in ("part", "unit"):
-		assert tests["jobs"][name]["runs-on"] == FORK_TESTS.replace("FALLBACK", "matrix.os")
+		assert tests["jobs"][name]["runs-on"] == "${{ matrix.os }}"
 		assert tests["jobs"][name]["strategy"]["fail-fast"] is False
 
 
@@ -438,9 +438,7 @@ def test_the_release_has_more_time_than_its_tests_alone():
 	("results.yml", "fast-tests", ' -m "not slow"', ' --part "$PART/3"'), ("release.yml", "release", "", "")], ids=["part", "fast-tests", "release"])
 def test_the_ci_tests_run_in_parallel_with_a_capped_number_of_workers(workflow, job, select, divided):
 	"""The unit tests, the fast tests of the results run and the tests of a release use pytest-xdist: one worker per core (`-n auto`),
-	at most TEST_WORKERS (repository variable, default 6). Up to four self-hosted runners share one host of 24 cores,
-	so 6 per job fills it without overcommitting; GitHub's runners have fewer cores and get one worker per core.
-	`-n auto` alone would start one worker per core of the host in every job."""
+	at most TEST_WORKERS (repository variable, default 6)."""
 	data = yaml.safe_load(next(p for p in WORKFLOWS if p.name == workflow).read_text())
 	steps = [s for s in data["jobs"][job]["steps"] if "pytest" in s.get("run", "")]
 	assert len(steps) == 1, [s.get("name") for s in steps]
@@ -849,21 +847,6 @@ def test_the_release_has_the_lite_package_with_the_version_of_the_tag(tmp_path):
 	assert "Package: enigma2-plugin-extensions-channellistsupdate\n" in index and lite not in index
 
 
-# A self-hosted runner of this repository, chosen with the repository variable RUNNER: only the general labels, as a label
-# of its own would put the name of a machine in the workflows. A runner matches when it has every label named here.
-SELF_HOSTED_LABELS = """fromJSON('["self-hosted","linux","x64"]')"""
-SELF_HOSTED = "${{ vars.RUNNER == 'self-hosted' && " + SELF_HOSTED_LABELS + " || 'ubuntu-latest' }}"
-# Jobs that read a fork (the pull_request runs of tests.yml, the jobs of the pull_request_target workflow receiver-uploads)
-# use the self-hosted runner only while the repository is private: a public repository runs them on GitHub's runners,
-# whatever its variables say (it never gets them).
-PRIVATE = "github.event.repository.private"
-FORK_TESTS = ("${{ vars.RUNNER == 'self-hosted' && (github.event_name != 'pull_request' || " + PRIVATE + ") && "
-	+ SELF_HOSTED_LABELS + " || FALLBACK }}")
-FORK_PUBLISH = ("${{ vars.PUBLISH_RUNNER == 'self-hosted' && " + PRIVATE + " && " + SELF_HOSTED_LABELS
-	+ " || 'ubuntu-latest' }}")
-# Jobs that can write (a write permission of the workflow token) or hold a credential follow the variable
-# PUBLISH_RUNNER: they go back to GitHub's runners on their own once it is removed, while the rest stays on RUNNER.
-PUBLISH = "${{ vars.PUBLISH_RUNNER == 'self-hosted' && " + SELF_HOSTED_LABELS + " || 'ubuntu-latest' }}"
 # Secrets that are no credential: SEC_USER_AGENT is the contact address of the SEC's user agent (a secret only so the
 # public logs do not show it).
 NOT_CREDENTIALS = {"SEC_USER_AGENT"}
@@ -879,29 +862,15 @@ def _triggers(data):
 
 
 @pytest.mark.parametrize("path", WORKFLOWS, ids=lambda p: p.name)
-def test_jobs_use_the_self_hosted_runner_only_when_chosen_and_for_a_fork_only_in_a_private_repository(path):
-	"""RUNNER=self-hosted moves the jobs to the maintainer's runner; GitHub's runner otherwise. A job that can write or
-	holds a credential follows PUBLISH_RUNNER. Whatever reads a fork (every job of a pull_request_target workflow, the
-	pull_request runs of tests.yml) also needs a private repository, so a public one keeps them on GitHub's runners."""
-	data = yaml.safe_load(path.read_text())
-	triggers = _triggers(data)
-	for name, job in data["jobs"].items():
-		runs_on = job["runs-on"]
-		if "pull_request_target" in triggers:
-			assert runs_on == (FORK_PUBLISH if _publishes(data, job) else SELF_HOSTED.replace(
-				"&& fromJSON", "&& " + PRIVATE + " && fromJSON")), f"{path.name}: {name}"
-		elif "pull_request" in triggers and job.get("if") == NO_FORK:
-			# a job that never runs for a pull request from a fork (the SonarQube Cloud analysis of tests.yml)
-			assert runs_on == (PUBLISH if _publishes(data, job) else SELF_HOSTED), f"{path.name}: {name}"
-		elif "pull_request" in triggers:
-			assert not _publishes(data, job), f"{path.name}: {name}"
-			fallback = "matrix.os" if "matrix" in str(runs_on) else "'ubuntu-latest'"
-			assert runs_on == FORK_TESTS.replace("FALLBACK", fallback), f"{path.name}: {name}"
-		elif _publishes(data, job):
-			assert runs_on == PUBLISH, f"{path.name}: {name}"
-		else:
-			assert runs_on == SELF_HOSTED, f"{path.name}: {name}"
-		assert "ubuntu-latest" in runs_on or "matrix.os" in runs_on, f"{path.name}: {name}: no GitHub fallback"
+def test_every_job_runs_on_a_runner_of_github(path):
+	"""A pull request runs the code of a fork, so this public repository has no runner of its own: a fresh one of GitHub for
+	every job, with a fixed name and never one from a variable."""
+	for name, job in yaml.safe_load(path.read_text())["jobs"].items():
+		runs_on = [job["runs-on"]]
+		if runs_on == ["${{ matrix.os }}"]:
+			matrix = job["strategy"]["matrix"]
+			runs_on = matrix.get("os") or [x["os"] for x in matrix["include"]]
+		assert runs_on and all(re.fullmatch(r"ubuntu-(latest|\d\d\.\d\d)", x) for x in runs_on), f"{path.name}: {name}: {runs_on}"
 
 
 def _publishes(data, job):
@@ -912,34 +881,26 @@ def _publishes(data, job):
 	return writes or bool(secrets - NOT_CREDENTIALS)
 
 
-def test_the_jobs_that_write_or_hold_credentials_follow_publish_runner():
-	"""The list the maintainers move back to GitHub's runners by removing PUBLISH_RUNNER (docs/maintainers/)."""
-	publish = set()
-	for path in WORKFLOWS:
-		data = yaml.safe_load(path.read_text())
-		publish |= {f"{path.name}:{name}" for name, job in data["jobs"].items()
-			if job["runs-on"] in (PUBLISH, FORK_PUBLISH)}
+def test_the_jobs_that_write_or_hold_credentials_are_known():
+	"""A new job with a write permission or a credential is added here on purpose."""
+	publish = {f"{path.name}:{name}" for path in WORKFLOWS for data in [yaml.safe_load(path.read_text())]
+		for name, job in data["jobs"].items() if _publishes(data, job)}
 	assert publish == {"cables-terrestrial-sources.yml:build", "cables-terrestrial-sources.yml:save", "release.yml:release", "results.yml:save-cache",
 		"results.yml:publish", "results.yml:publish-dev", "results.yml:report-failure", "satellites-operators.yml:pull-request",
 		"receiver-uploads.yml:check", "receiver-uploads.yml:merge", "receiver-uploads.yml:stop", "receiver-uploads.yml:start",
 		"receiver-uploads.yml:tell", "tests.yml:sonar", "site.yml:deploy"}
 
 
-def test_the_receiver_jobs_and_the_fork_tests_use_the_self_hosted_runner_only_in_a_private_repository():
-	"""While this repository is private the receiver check and merge
-	and the pull_request tests may run on the self-hosted runner; a public repository never runs code or data of a
-	fork there, also not when someone sets the variables by mistake."""
+def test_the_jobs_that_read_a_fork_keep_no_credentials():
+	"""The check reads the files of a pull request without running them; the generator check runs without the token, and
+	every checkout keeps no credentials. Only the code analysis holds a secret, and it never runs for a fork."""
 	receiver = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "receiver-uploads.yml").read_text())
 	assert {"check", "merge"} <= set(receiver["jobs"])
-	assert all(job["runs-on"] == FORK_PUBLISH for job in receiver["jobs"].values())
 	tests = _tests_workflow()
-	assert "pull_request" in _triggers(tests)
-	assert all(PRIVATE in job["runs-on"] for job in tests["jobs"].values() if job.get("if") != NO_FORK)
 	assert {"push", "pull_request", "workflow_dispatch"} >= _triggers(tests)  # no other event that could carry a fork
-	# The check reads the pull request's files without running them; the generator check runs without the token, and
-	# every checkout keeps no credentials (the runner cleans its work folder and /tmp before every job).
-	check = receiver["jobs"]["check"]
-	run = next(s for s in check["steps"] if s.get("id") == "check")["run"]
+	assert [name for name, job in tests["jobs"].items() if _publishes(tests, job)] == ["sonar"]
+	assert tests["jobs"]["sonar"]["if"] == NO_FORK
+	run = next(s for s in receiver["jobs"]["check"]["steps"] if s.get("id") == "check")["run"]
 	assert "env -u GH_TOKEN sh scripts/checks/receiver_generate.sh" in run
 	for workflow in (receiver, tests):
 		for job in workflow["jobs"].values():
@@ -948,21 +909,12 @@ def test_the_receiver_jobs_and_the_fork_tests_use_the_self_hosted_runner_only_in
 					assert step["with"]["persist-credentials"] is False
 
 
-def test_the_docs_warn_never_to_set_the_runner_variables_in_a_public_repository():
-	"""The public repository never gets the variables (the migration does not copy them); the docs say why."""
-	root = Path(__file__).resolve().parents[2]
-	for doc in ("docs/maintainers/self-hosted-runner.md", "docs/maintainers/configuration.md", ".github/workflows/receiver-uploads.yml"):
-		text = " ".join((root / doc).read_text().replace("#", " ").split()).lower()
-		assert "never set runner or publish_runner in a public repository" in text.replace("`", ""), doc
-
-
 def test_publish_waits_for_the_fast_tests_of_code_that_was_not_published_before():
 	"""Publish waits for the job fast-tests (read rights only, no credentials, no secrets), which runs the tests in every
 	run whose code differs from the code published last; what the decision says is in test_results_steps.py."""
 	data = yaml.safe_load(next(p for p in WORKFLOWS if p.name == "results.yml").read_text())
 	job = data["jobs"]["fast-tests"]
 	assert job["permissions"] == {"contents": "read"} and "needs" not in job and "if" not in job
-	assert job["runs-on"] == SELF_HOSTED
 	assert "secrets." not in yaml.safe_dump(job) and "github.token" not in yaml.safe_dump(job)
 	checkout = next(s for s in job["steps"] if "actions/checkout" in str(s.get("uses", "")))
 	assert checkout["with"]["persist-credentials"] is False

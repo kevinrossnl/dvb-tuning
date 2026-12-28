@@ -67,8 +67,7 @@ PREVIOUS_SCRIPT = ROOT / "scripts" / "checks" / "previous.py"
 
 def run_previous(*args):
 	import subprocess
-	# the checks as after the launch (no pre-launch flag: curated/launch.json is tested on its own below)
-	env = dict(os.environ, GITHUB_ACTIONS="", LAUNCH_FILE=os.devnull)
+	env = dict(os.environ, GITHUB_ACTIONS="")
 	return subprocess.run([sys.executable, str(PREVIOUS_SCRIPT), *map(str, args)], capture_output=True, text=True, env=env)
 
 
@@ -258,40 +257,3 @@ def test_workflow_checks_cables_and_terrestrial_frequencies_before_publishing():
 	assert 'scripts/cables-terrestrial/check_output.py "out/$f.xml"' in text
 	assert text.index("scripts/cables-terrestrial/check_output.py") < text.index("publish_branch.sh latest results")
 	assert "scripts/cables-terrestrial/check_output.py" in (ROOT / "scripts" / "results" / "compare.sh").read_text()
-
-
-def test_before_going_public_missing_regions_are_reported_not_refused(tmp_path):
-	"""While curated/launch.json has "pre_launch": true, a cables.xml or terrestrial.xml with many providers or regions gone
-	(or far fewer lines) is published with a warning instead of refused; what receivers refuse and mass value changes still stop it, and
-	satellites.xml keeps its check. At the launch the flag goes to false (docs/maintainers/when-public.md)."""
-	import json
-	import subprocess
-	prev = tmp_path / "previous-cables.xml"
-	prev.write_text(_cables(40))
-	new = tmp_path / "cables.xml"
-	new.write_text(_cables(40, drop=6))
-	launch = tmp_path / "launch.json"
-
-	def run(*args, pre):
-		launch.write_text(json.dumps({"about": "test", "format": 1, "pre_launch": pre}))
-		env = dict(os.environ, GITHUB_ACTIONS="", LAUNCH_FILE=str(launch))
-		return subprocess.run([sys.executable, str(PREVIOUS_SCRIPT), *map(str, args)], capture_output=True, text=True, env=env)
-	r = run(new, prev, pre=True)
-	assert r.returncode == 0 and "before going public" in r.stdout and "6 of the 40 providers" in r.stdout
-	assert run(new, prev, pre=False).returncode == 1
-	new.write_text('<?xml version="1.0"?>\n<cables>\n\t<cable name="A" flags="9">\n\t</cable>\n</cables>\n')
-	assert run(new, prev, pre=True).returncode == 1  # receivers would refuse it
-	snapshot = (ROOT / "tests" / "data" / "oe-alliance-satellites.xml").read_bytes()
-	small, sprev = tmp_path / "small.xml", tmp_path / "previous.xml"
-	small.write_bytes(drop_satellites(snapshot, 3))
-	sprev.write_bytes(snapshot)
-	assert run(small, sprev, pre=True).returncode == 1  # satellites.xml: not relaxed
-
-
-def test_the_launch_flag_is_a_yes_or_no_that_the_launch_page_names():
-	import json
-	with open(ROOT / "curated" / "launch.json", encoding="utf-8") as f:
-		data = json.load(f)
-	assert data["format"] == 1 and isinstance(data["pre_launch"], bool)
-	text = (ROOT / "docs" / "maintainers" / "when-public.md").read_text(encoding="utf-8")
-	assert "curated/launch.json" in text and "pre_launch" in text

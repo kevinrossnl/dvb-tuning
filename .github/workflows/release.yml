@@ -3,7 +3,7 @@ name: release
 # channel-lists-update-neutrino.tar.gz (the Neutrino client), SHA256SUMS and an opkg feed
 # index (Packages, Packages.gz). The package installs the feed
 #   src/gz channellistsupdate-feed https://github.com/<owner>/<repo>/releases/latest/download
-# so boxes get new versions with opkg update/upgrade (once the repository is public). The .ipk is also published under
+# so boxes get new versions with opkg update/upgrade. The .ipk is also published under
 # a name without the version (enigma2-plugin-extensions-channellistsupdate_all.ipk, also checksummed, not in Packages),
 # so the install command of the documentation (releases/latest/download/<that name>) works after every release. The
 # package of Channel Lists Update Lite (clients/enigma2-lite) is published the same way, also checksummed, not in Packages.
@@ -18,10 +18,8 @@ concurrency:
   group: release
   cancel-in-progress: false
 jobs:
-  # runs-on: the self-hosted runner when the repository variable RUNNER is self-hosted (docs/maintainers/configuration.md); a job
-  # that can write or holds a credential follows PUBLISH_RUNNER instead.
   release:
-    runs-on: ${{ vars.PUBLISH_RUNNER == 'self-hosted' && fromJSON('["self-hosted","linux","x64"]') || 'ubuntu-latest' }}
+    runs-on: ubuntu-latest
     timeout-minutes: 60  # every test in one job (tests.yml divides them, part: 30), then the packages
     permissions:
       contents: write
