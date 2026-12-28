@@ -156,6 +156,19 @@ class TestTunersFromTheSettings(unittest.TestCase):
 		self.assertEqual(logic.settings_tuners("config.Nims.0.dvbs.diseqcA=3601\nconfig.Nims.1.dvbs.configMode=equal\n"
 			"config.Nims.1.dvbs.diseqcA=192\nconfig.Nims.2.diseqcA=130\n"), ([130], False))
 
+	def test_the_menu_takes_the_tuner_setup_of_now(self):
+		"""A satellite that was added in the tuner setup after the start of enigma2 was not in the list of the update: the
+		tuners file was only written at the start."""
+		calls = []
+		saved = plugin.save_tuners, plugin.LiteMenu
+		plugin.save_tuners = lambda: calls.append("tuners")
+		plugin.LiteMenu = lambda session: type("Menu", (object,), {"open": lambda self: calls.append("menu")})()
+		try:
+			plugin.main(None)
+		finally:
+			plugin.save_tuners, plugin.LiteMenu = saved
+		self.assertEqual(calls, ["tuners", "menu"])
+
 	def test_the_tuners_file_when_enigma2_gives_no_satellites(self):
 		import types
 		tmp = tempfile.mkdtemp()
