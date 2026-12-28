@@ -28,5 +28,5 @@ def parse(text, stats):
 
 
 FEED = FeedSource("de-burgstaedt", COUNTRY, CABLE, "GAG Burgstädt, Digitalprogramme Lunzenau (PDF)", PAGE, URL, "pdf", 10 * MB, parse,
-	"imprint: downloads and copies only for private, non-commercial use (© GAG Burgstädt); only facts are taken",
+	"imprint: downloads and copies only for personal, non-commercial use (© GAG Burgstädt); only facts are taken",
 	"Source: Großantennengemeinschaft Burgstädt", basis="operator")

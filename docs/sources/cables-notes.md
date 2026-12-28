@@ -89,7 +89,7 @@ lines the symbol rate confirms nothing; the frequencies do.
   [write the feed](cables-terrestrial-by-hand.md#writing-a-feed).
 - **GAG Burgstädt** (`de-burgstaedt`): only the list for Lunzenau. That of the town of Burgstädt is not read yet. Two channels are marked
   "Testkanal": they have programmes, but the provider does not promise their reception. They are in the list. The
-  [imprint](https://gag-burgstaedt.de/impressum) allows copies only for private, non-commercial use.
+  [imprint](https://gag-burgstaedt.de/impressum) allows copies only for personal, non-commercial use.
 - **Herzo Media** (`de-herzo`): a frequency with free and encrypted programmes is there twice, with the same values. The imprint did not
   answer, so the terms are not known.
 - **Hohenmölsen** (`de-hohenmoelsen`): the reader was made with the edition of October 2025. The front page now links that of September 2026. A

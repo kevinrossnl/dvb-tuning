@@ -47,6 +47,6 @@ def parse(text, stats):
 
 
 FEED = FeedSource("de-hohenmoelsen", COUNTRY, CABLE, "Antenne Hohenmölsen, Digitale Fernsehprogramme (PDF)", PAGE, PAGE, "pdf", 10 * MB, parse,
-	"imprint: copies only for private, non-commercial use, other use of its works with written consent (© Antenne Hohenmölsen); only facts are taken",
+	"imprint: copies only for personal, non-commercial use, other use of its works with written consent (© Antenne Hohenmölsen); only facts are taken",
 	"Source: Antenne Hohenmölsen",
 	pattern=r'href="([^"<>\s]{0,120}/AVH%20-%20Digitale%20Fernsehprogramme%20[^"<>\s/]{1,40}\.pdf)"', basis="operator")

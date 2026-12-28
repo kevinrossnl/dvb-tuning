@@ -40,6 +40,6 @@ def parse(files, stats):
 
 
 FEED = FeedSource("de-satkabel", COUNTRY, CABLE, "SAT-Kabel, Kanalbelegungen of seven places (PDF)", PAGE, PAGE, "pdf", 10 * MB, parse,
-	"imprint: copies only for private, non-commercial use, other use of its works with written consent (© SAT-Kabel); only facts are taken",
+	"imprint: copies only for personal, non-commercial use, other use of its works with written consent (© SAT-Kabel); only facts are taken",
 	"Source: SAT-Kabel", multi=True, files=tuple((file, f"{FILES}{at_source}_digital.pdf") for file, (at_source, _, _) in PLACES.items()),
 	basis="operator")
