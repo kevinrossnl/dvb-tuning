@@ -187,9 +187,7 @@ def test_only_a_path_in_backticks_counts():
 
 MAX_PARAGRAPH = 100
 # Pages with longer paragraphs. A page that is not here has none: take a page out when it is rewritten, add none.
-LONG = {f"docs/{p}.md" for p in (
-	"maintainers/runbook",
-	"sources/attribution")}
+LONG = {"docs/sources/attribution.md"}  # generated: its text is in dvbgen/attribution.py
 REWRITTEN = ("docs/how-it-works/", "docs/maintainers/", "docs/sources/", "tests/README.md", "scripts/README.md", "curated/README.md", "inputs/")
 
 
