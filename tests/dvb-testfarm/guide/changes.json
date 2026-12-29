@@ -1,0 +1,156 @@
+{
+ "generated": "2026-12-20",
+ "counts": {
+  "satellites": 13,
+  "new_transponders": 0,
+  "removed_transponders": 0,
+  "changed_transponders": 26,
+  "new_satellites": 0,
+  "removed_satellites": 0
+ },
+ "satellites": [
+  {
+   "position": 3300,
+   "name": "Hispasat 30W-5/30W-6 30.0W",
+   "added": 0,
+   "removed": 0,
+   "changed": 2,
+   "lines": [
+    "Changed: 11330 H PLS mode none → 1, PLS code none → 174526",
+    "Changed: 11491 V PLS mode none → 1, PLS code none → 79463"
+   ]
+  },
+  {
+   "position": 3460,
+   "name": "Express AM8 14.0W (Ku-band)",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11454 H frequency 11456 → 11454"
+   ]
+  },
+  {
+   "position": 3550,
+   "name": "Eutelsat 5 West B 5.0W",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11480 H frequency 11478 → 11480"
+   ]
+  },
+  {
+   "position": 3592,
+   "name": "Thor 5/6/7 & Intelsat 10-02 0.8W (Ku-band)",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 12399 H FEC 3/4 → 2/3"
+   ]
+  },
+  {
+   "position": 130,
+   "name": "Hotbird 13F/13G 13.0E",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11039 H frequency 11040 → 11039"
+   ]
+  },
+  {
+   "position": 260,
+   "name": "Badr 7/8 & Es'hail 2 26.0E (Ku-band)",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11881 H FEC 2/3 → 3/4"
+   ]
+  },
+  {
+   "position": 282,
+   "name": "Astra 2E/2F/2G 28.2E",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11307 H symbol rate 22000 → 23000"
+   ]
+  },
+  {
+   "position": 360,
+   "name": "Eutelsat 36D & Express AMU1 36.0E",
+   "added": 0,
+   "removed": 0,
+   "changed": 12,
+   "lines": [
+    "Changed: 11105 V FEC 3/4 → 3/5",
+    "Changed: 11541 V FEC 3/4 → 2/3",
+    "Changed: 12092 H FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12130 H FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12207 H FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12303 V FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12322 H FEC 3/4 → 2/3, modulation QPSK → 8PSK",
+    "Changed: 12341 V FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12380 V FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12399 H FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12418 V FEC 2/3 → 3/4, modulation 8PSK → QPSK",
+    "Changed: 12456 V FEC 2/3 → 3/4, modulation 8PSK → QPSK"
+   ]
+  },
+  {
+   "position": 420,
+   "name": "Turksat 3A/4A/5B/6A 42.0E",
+   "added": 0,
+   "removed": 0,
+   "changed": 2,
+   "lines": [
+    "Changed: 11096 H FEC 3/4 → 5/6",
+    "Changed: 12054 H frequency 12053 → 12054"
+   ]
+  },
+  {
+   "position": 460,
+   "name": "Azerspace 1 46.0E (Ku-band)",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11095 H FEC 2/3 → 3/4"
+   ]
+  },
+  {
+   "position": 550,
+   "name": "Yamal 402 55.0E",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11345 V frequency 11344 → 11345"
+   ]
+  },
+  {
+   "position": 560,
+   "name": "Express AT1 56.0E",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 12226 R FEC 3/4 → 5/6"
+   ]
+  },
+  {
+   "position": 749,
+   "name": "ABS-2A 74.9E",
+   "added": 0,
+   "removed": 0,
+   "changed": 1,
+   "lines": [
+    "Changed: 11559 V FEC 3/4 → 2/3"
+   ]
+  }
+ ]
+}

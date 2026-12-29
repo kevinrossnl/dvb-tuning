@@ -1,0 +1,3 @@
+# Checks of farm_images.py that fail for a known reason in an image, so they do not turn the series red. Copy to
+# known-failures.tsv (not in git). One line per check, with tabs: the name of the device (* for every image), the check, the reason.
+image	tls.curl	an example: the image has no certificates for curl (exit code 60)

@@ -14,3 +14,13 @@ devices:
     settings:
       cpus: 2
       file: ~/images/openatv-8.0.1-vusolo4k_usb.zip
+
+  # More images for farm_images.py only. That needs no enigma2, so also an image with Python 2 or Neutrino works.
+  # Name each one in images.tsv as well (images.example.tsv).
+  # another-image:
+  #   kind: image
+  #   impact: reversible
+  #   settings:
+  #     cpus: 2
+  #     enigma2: false
+  #     file: ~/images/openatv-6.4-vusolo4k_usb.zip

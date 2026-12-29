@@ -20,7 +20,13 @@ You need Python 3.9 or newer. What is tested on real receivers, and what is not 
 | one part of three, as in GitHub Actions | `python3 -m pytest -q tests --part 1/3` |
 | what a test file is for | read the text at its top |
 
-A test that needs a program or package you do not have is skipped: OpenCV, `openssl`, `jq`, shellcheck, BusyBox or Lua.
+A test that needs a program or package you do not have is skipped: OpenCV, `openssl`, `jq`, shellcheck, BusyBox, Lua or
+Playwright. GitHub Actions has no Playwright, so run the settings page in a real browser yourself after a change of it:
+
+```
+pip install -r requirements-playwright.txt && playwright install chromium webkit
+python3 -m pytest -q tests/clients/enigma2/test_web_page_browser.py
+```
 
 **Markers.** `slow`: builds git repositories and takes minutes. `long`: takes far longer than the others, so it starts first in a
 parallel run.
@@ -40,8 +46,9 @@ parallel run.
 
 The satellite lists in `data/` are copies of oe-alliance and OpenPLi of 2026-12-11.
 
-[`dvb-testfarm/`](dvb-testfarm/README.md) is a series of its own: the plugin in a real enigma2. It is not part of `pytest tests` and
-not of CI. Start it with `tests/dvb-testfarm/run.sh`.
+[`dvb-testfarm/`](dvb-testfarm/README.md) is a series of its own: the plugin in a real enigma2, the clients in the images of
+receivers, and the lists with TVHeadend and VDR. It needs Docker and is not part of CI: `pytest tests` shows its files as skipped.
+Start it with `tests/dvb-testfarm/run.sh`.
 
 ## Writing a test
 

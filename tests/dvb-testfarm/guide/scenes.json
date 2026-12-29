@@ -1,0 +1,25 @@
+{
+	"scenes": [
+		{"name": "first-start-question", "screen": "MessageBox", "conf": {"plugin": {"contribute": "no", "asked": null}}, "title": "Question"},
+		{"name": "consent", "keys": ["down", "ok", "right"], "screen": "ConsentScreen", "conf": {"plugin": {"contribute": "no"}, "scan": {"source": "scan"}}, "title": "Contribute scans - step 1 of 2"},
+		{"name": "token-on-tv", "keys": ["down", "ok", "down", "ok", {"wait": "LinkScreen"}, "yellow"], "screen": "SubScreen", "token": false, "title": "Access token"},
+		{"name": "when-and-what", "keys": ["down", "ok", "down", "down", "down", "down", "down", "ok"], "screen": "SubScreen", "conf": {"scan": {"source": "scan"}}, "title": "When and what"},
+		{"name": "main-screen", "screen": "MainScreen", "title": "Channel Lists Update"},
+		{"name": "update-lists", "keys": ["ok"], "screen": "SubScreen", "title": "Update lists"},
+		{"name": "contribute-scans", "keys": ["down", "ok"], "screen": "SubScreen", "conf": {"scan": {"source": "scan"}}, "title": "Contribute scans"},
+		{"name": "advanced", "keys": ["down", "down", "down", "ok"], "screen": "SubScreen", "title": "Advanced"},
+		{"name": "advanced-developers", "keys": ["down", "down", "down", "ok", "down", "down", "down", "down", "down", "down", "down", "down"], "screen": "SubScreen", "title": "Advanced"},
+		{"name": "phone-setup-qr", "keys": ["down", "down", "down", "ok", {"wait": "SubScreen"}, {"choose": "Set up from your phone"}, "ok"], "screen": "PhoneSetupScreen", "title": "Set up from your phone"},
+		{"name": "test-and-report", "keys": ["down", "down", "ok"], "screen": "TestScreen", "title": "Test and report a problem"},
+		{"name": "whats-new", "keys": ["ok", {"wait": "SubScreen"}, "down", "down", "down", "down", "ok"], "screen": "WhatsNewScreen", "title": "What's new"},
+		{"name": "restart-gui-question", "keys": ["ok", {"wait": "SubScreen"}, "down", "down", "down", "down", "down", "ok", {"wait": "ChoiceBox"}, "ok", "ok"], "screen": "MessageBox", "title": "Question"}
+	],
+	"not_made": {
+		"self-test.png": "needs the network and a real receiver (tuners, multiboot, the state of the repository)",
+		"report-qr.png": "shows the outcome of that self-test",
+		"link-github.png": "depends on what GitHub answers (the project public or not, the sign-in code)",
+		"plugin-browser-tile.png": "a tile of the plugin menu of enigma2, changes only with the icon",
+		"whats-new-note.png": "a note that is gone after a few seconds",
+		"phone-page.png": "a page in a browser: tests/clients/enigma2/test_web_page_browser.py opens it"
+	}
+}

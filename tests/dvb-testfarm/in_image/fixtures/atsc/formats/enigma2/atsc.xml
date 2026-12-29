@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Tuesday, 22nd of December 2026 05:16:39 [UTC]
+-->
+<locations>
+	<atsc name="United States: all channels, scan list" flags="0">
+		<transponder frequency="57000000" modulation="6" />
+		<transponder frequency="63000000" modulation="6" />
+		<transponder frequency="69000000" modulation="6" />
+	</atsc>
+	<atsc name="North America: cable HRC, scan list (QAM256)" flags="0">
+		<transponder frequency="57000000" modulation="5" system="1" />
+		<transponder frequency="63000000" modulation="5" system="1" />
+		<transponder frequency="69000000" modulation="5" system="1" />
+	</atsc>
+	<atsc name="ATSC Terrestrial TV - 8VSB" flags="0">
+		<transponder frequency="57000000" modulation="6" />
+		<transponder frequency="63000000" modulation="6" />
+		<transponder frequency="69000000" modulation="6" />
+	</atsc>
+	<atsc name="ATSC Atlant,Ga. 8VSB" flags="0">
+		<transponder frequency="57000000" modulation="6" />
+		<transponder frequency="63000000" modulation="6" />
+		<transponder frequency="69000000" modulation="6" />
+	</atsc>
+	<atsc name="ATSC Cable TV - 256-QAM" flags="0">
+		<transponder frequency="57000000" modulation="5" />
+		<transponder frequency="63000000" modulation="5" />
+		<transponder frequency="69000000" modulation="5" />
+	</atsc>
+</locations>

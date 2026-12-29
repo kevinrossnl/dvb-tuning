@@ -460,6 +460,20 @@ def test_satellites_of_the_tuners_below_the_fixed_minimum(tmp_path):
 	assert results.requests[-2].endswith("/formats/enigma2/satellites.xml")  # every other box: all satellites
 
 
+def test_the_visible_arc_of_a_positioner_is_what_is_installed(tmp_path):
+	"""The satellites the dish can turn to, by the place of the receiver: no less and no more."""
+	results = Results(tmp_path)
+	far = (-1000, -300, 0, 130, 192, 390, 1000)
+	(results.folder / "satellites.xml").write_text(satellites(far), encoding="utf-8")
+	parts.write(str(results.root), say=lambda text: None)
+	results.sums()
+	tuners = up.parse_tuners("rotor\nsite 5.1 51.9\n")
+	r, out, target, _s = update("satellites", results, tmp_path, ctx({"POSITIONS": "auto"}, tuners=tuners))
+	with open(target, encoding="utf-8") as f:
+		text = f.read()
+	assert r["satellites"] == 5 and [p for p in far if 'position="%d"' % p in text] == [-300, 0, 130, 192, 390]
+
+
 def test_auto_without_a_country_takes_the_full_list(tmp_path):
 	results = Results(tmp_path)
 	r, out, _t, state = update("terrestrial", results, tmp_path, ctx({}, timezone=""))

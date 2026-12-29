@@ -1,0 +1,10 @@
+NIM Socket 0:
+	Type: DVB-S2
+	Name: BCM4506 (internal)
+	Frontend_Device: 0
+NIM Socket 1:
+	Type: DVB-T2
+	Mode 0: DVB-T2
+	Mode 1: DVB-C
+	Name: Si2168 (internal)
+	Frontend_Device: 1
