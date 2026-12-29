@@ -175,6 +175,22 @@
 					}
 				],
 				"note": "a news site, no page of the operator with the channels was found; the public broadcaster has a network of its own"
+			},
+			{
+				"name": "Yayın Yüksek Kurulu",
+				"key": "CY-yayinyuksekkurulu",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://haberkibris.com/yayincilikta-dvb-t-donemi-basladi-2019-04-01.html",
+						"content": "news article of 1 April 2019 on an announcement of the broadcasting authority: DVB-T on channels 41 and 44",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "the north of the island; not in the lists: one announcement of 2019 that names no site, and nothing that says it is still so"
 			}
 		],
 		"CZ": [
@@ -248,6 +264,34 @@
 					}
 				],
 				"note": "network operator Cibicom"
+			}
+		],
+		"DZ": [
+			{
+				"name": "Ministère de la Communication",
+				"key": "DZ-ministeredelacommunication",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.ministerecommunication.gov.dz/fr/node/216",
+						"content": "digital terrestrial stations of medium and high power, by the title; the page itself was not read",
+						"terms": "not checked",
+						"access": "timeout",
+						"reachable_from_actions": "unknown",
+						"checked": null,
+						"note": "robots.txt gave no answer"
+					},
+					{
+						"url": "https://www.ministerecommunication.gov.dz/fr/node/217",
+						"content": "digital terrestrial relay stations, by the title; the page itself was not read",
+						"terms": "not checked",
+						"access": "timeout",
+						"reachable_from_actions": "unknown",
+						"checked": null,
+						"note": "robots.txt gave no answer"
+					}
+				],
+				"note": "whether the two pages have channels is not known"
 			}
 		],
 		"EE": [
@@ -429,7 +473,7 @@
 						"checked": "2026-12-23"
 					}
 				],
-				"note": "a newspaper article; no newer source found"
+				"note": "a newspaper article; no newer source found. A list of others of May 2015 (https://terrestrialtv.uk/dtt.cgi?pg=overseas) has channel 30 as DVB-T2 and the closed channel 56 as DVB-T, so 30 is probably DVB-T2; not confirmed since 2020"
 			}
 		],
 		"GR": [
@@ -447,7 +491,39 @@
 						"checked": "2026-12-23"
 					}
 				],
-				"note": "a plan; the networks are those of ERT and Digea"
+				"note": "a plan; the networks are those of ERT and Digea. Evros has 39 and 43 in annex A and 36 and 47 in annex A3. The list of ERT decides nothing there: its own channels in Evros are 24, 31, 32 and 35"
+			},
+			{
+				"name": "ERT",
+				"key": "GR-ert",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.ert.gr/tv/kentra-ekpompis-kai-syxnotites-epigeiou-t-o-simatos/",
+						"content": "channel and MHz of both multiplexes of ERT per transmitter site, with the prefecture (HTML table, 173 sites, changed 30 July 2025)",
+						"terms": "© ERT; no terms for the table found",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "names no system; read as gr-ert"
+			},
+			{
+				"name": "Digea",
+				"key": "GR-digea",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.digea.gr/el/tileoptikoi-stathmoi/syhnotites-ekpompis-tileoptikon-stathmon",
+						"content": "channels per transmitter site, shown after a choice from about 200 sites",
+						"terms": "its terms (https://www.digea.gr/el/oroi-hrisis) forbid copying and republishing, except one private copy",
+						"access": "js-only",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "not taken because of the terms; its channels are in the frequency map of the Government Gazette"
 			}
 		],
 		"HR": [
@@ -535,6 +611,22 @@
 						"checked": "2026-12-14"
 					}
 				]
+			},
+			{
+				"name": "RAS",
+				"key": "IT-ras",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.ras.bz.it/de/fernsehen/sendernetz/",
+						"content": "South Tyrol: three local multiplexes on channels 21, 34 and 42, DVB-T, with modulation and network ID (HTML, no date)",
+						"terms": "not stated",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "the frequency plan of AGCOM has these channels; the system stays open in the list, because a move to DVB-T2 is to come, without a date"
 			}
 		],
 		"LS": [
@@ -615,6 +707,24 @@
 					}
 				],
 				"note": "multiplexes run by SNRT"
+			}
+		],
+		"MT": [
+			{
+				"name": "MCA",
+				"key": "MT-mca",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf",
+						"content": "decision on the must carry obligations: the free multiplex of PBS is DVB-T, on channel 43 (PDF, 3 March 2023, page 27)",
+						"terms": "none stated in the document",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "the pay platform of GO ended in February 2023"
 			}
 		],
 		"MY": [
@@ -824,6 +934,59 @@
 				]
 			}
 		],
+		"TN": [
+			{
+				"name": "ONT",
+				"key": "TN-ont",
+				"role": "multiplex operator",
+				"pages": [
+					{
+						"url": "https://www.telediffusion.net.tn/rech_freq2.php",
+						"content": "search page: the digital stations per place with their channel",
+						"terms": "none for the content found; the site names law 2016-22 on open data",
+						"access": "robots.txt",
+						"reachable_from_actions": "no",
+						"checked": null,
+						"note": "robots.txt answers with HTTP 403; the maintainers deliver the feed tn-ont"
+					},
+					{
+						"url": "https://www.litaliaindigitale.it/africa-in-digitale/mux-ont-tunisia/",
+						"content": "list of volunteers of 17 September 2026: channels per transmitter",
+						"terms": "reproduction with the source named is allowed",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "not taken: other channels than ONT in some governorates. It has four sites where the feed has nothing: Zarzis 28 and Beni Khedache 43 (Medenine), Remada 36 (Tataouine), Tamaghza 39 (Tozeur)"
+					}
+				]
+			}
+		],
+		"TR": [
+			{
+				"name": "RTÜK",
+				"key": "TR-rtuk",
+				"role": "regulator",
+				"pages": [
+					{
+						"url": "https://www.rtuk.gov.tr/Media/FM/Birimler/iztah/brific_plan_revizyonu_10kasim2023.pdf",
+						"content": "revision of the national DVB-T2 frequency plan: channel per mast and multiplex (PDF, 10 November 2023 by its file name)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					},
+					{
+						"url": "https://arsivdosya.rtuk.gov.tr/assets/Icerik/AltSiteler/karasal-sayisal-televizyon-dvb-t2-ulusal-frekans-plani.pdf",
+						"content": "national DVB-T2 frequency plan: province, district, channel and multiplex per mast; 8 MHz in UHF, 7 MHz in VHF (PDF, no date)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "a plan, not what is on the air, so Turkey keeps only its list of all possible channels. On the air is a trial: DVB-T2 with two multiplexes from the Çamlıca tower in Istanbul (trade association TÜYAD, September 2026), and that page names no channels"
+			}
+		],
 		"TW": [
 			{
 				"name": "NCC",
@@ -945,5 +1108,10 @@
 				"note": "a plan; a new one comes in another edition of the gazette"
 			}
 		]
+	},
+	"not_listed": {
+		"EG": "on the air in DVB-T and DVB-T2, but no official list was found: only posts on forums and blogs of May and June 2019 that repeat each other, with mistakes",
+		"IR": "no page of IRIB could be read (its sites gave no answer); the list is from ostaniha, a Telegram channel of volunteers (the feed ir-ostaniha)",
+		"PK": "no DVB-T found: the trial of 2015 at Murree was in DTMB (https://cpec.gov.pk/project-details/41), which a DVB-T tuner can not receive"
 	}
 }
