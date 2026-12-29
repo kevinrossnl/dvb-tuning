@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Tuesday, 29th of December 2026 01:47:00 [UTC], commit 5c9804c3fe80d28188afb178671da77f60d72867
+	File created on Tuesday, 29th of December 2026 02:05:00 [UTC], commit 5c9804c3fe80d28188afb178671da77f60d72867
 -->
 <cables>
 	<cable name="CableBruteforce All" flags="9" id="xx:cable:cablebruteforceall">
@@ -3921,6 +3921,31 @@
 		<transponder frequency="394000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="410000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="VOO, Namur (January 2020)" flags="9" countrycode="BEL" id="be:cable:voonamur">
+		<transponder frequency="118500" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="126500" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="134500" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="142500" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="150500" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="274000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="338000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="346000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="354000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+		<transponder frequency="362000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6875000" fec_inner="0" modulation="3" />
 	</cable>
 	<cable name="VOO-Belgium" flags="9" countrycode="BEL" id="be:cable:voo">
 		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="3" />
