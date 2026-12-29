@@ -31,7 +31,10 @@ Was your region split? Then the plugin asks once which part you use. You can cho
 tuner configuration.
 
 **Which region has my town?**
-Open [the reports](https://github.com/kevinrossnl/dvb-tuning/tree/results/reports) > `terrestrial` > your country, for example
+Look at [the maps](https://kevinrossnl.github.io/dvb-tuning/map/index.html): choose your country, then tap your area or type your
+town. The page shows the name of the region as your receiver has it, and its channels.
+
+Is there no map of your country? Open [the reports](https://github.com/kevinrossnl/dvb-tuning/tree/results/reports) > `terrestrial` > your country, for example
 `nl.md`. Search the page for your town. The column "Places" shows the region it is in.
 
 **Why is there no terrestrial list for my country?**
