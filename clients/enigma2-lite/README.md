@@ -14,8 +14,8 @@ copy it to `/tmp` of the box and install it:
 opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk
 ```
 
-Version 1.0 on OpenPLi and the original Vu+ image: first run `opkg install curl`, or the update stops. Newer versions
-[ask whether they may install it](#an-image-with-only-busybox-wget).
+Version 1.0 can not download on OpenPLi without `opkg install curl`, and not at all on the original Vu+ image. Newer versions
+[can](#an-image-without-curl-or-with-old-certificates).
 
 Restart the GUI, open the plugin menu, choose **Channel Lists Update Lite** and then **Update the lists now**.
 
@@ -57,12 +57,20 @@ Without a `crontab` command (VTi) the last entry reads "Weekly update: not avail
 why. The job is on when `crontab -l` has a line that ends in `# channel-lists-update.sh`, whatever the path of the script:
 the same job as `channel-lists-update.sh cron` by hand.
 
-## An image with only BusyBox wget
+## An image without curl, or with old certificates
 
 OpenPLi and the original Vu+ image have no `curl`, only BusyBox `wget`. That can not check that a download really comes from the
-project, so the script refuses it. After such an update the menu (newer than version 1.0) asks whether it may install `curl`. **Yes** runs
-`opkg update; opkg install curl`, with the feed of the image itself, and then the same update again. **No** changes nothing.
+project. The certificates of the original Vu+ image are of 2014, too old to know GitHub: there `curl` does not help either.
 
+So the package (newer than version 1.0) has `fetch.py`, which downloads with the Python of the image, and `roots.pem`, the root
+certificates that GitHub needs. The script uses them when there is no `curl` or GNU `wget`, and when `curl` refuses the certificate.
+They need Python 2.7.9 or newer.
+
+- **The clock must be right.** Some boxes start in 1970 until they receive a channel. Then no certificate can be checked, and the
+  script says so.
+- **Python older than 2.7.9 and only BusyBox wget:** the menu asks whether it may install `curl`. **Yes** runs
+  `opkg update; opkg install curl`, with the feed of the image itself, and then the same update again. **No** changes nothing.
+- **Nothing works?** [Copy the lists from a PC](../../docs/users/supported-images.md#by-hand-from-a-pc).
 - The menu never uses `-k`, which skips the check.
 - `curl` comes in the way of every other package of the image, so it is as safe as the updates of that image.
 - When the feed has no `curl`, the menu says so and the lists stay as they are. Without `opkg` (DreamOS) it does not ask.

@@ -3,8 +3,9 @@
 # Sourced, never run. Used by clients/neutrino/channel-lists-update-neutrino.sh; written so that
 # clients/shell/channel-lists-update.sh can use the same functions. The script that sources it sets:
 #   LOG, LOG_LINES, QUIET  the log file, how many lines it keeps, 1: no output (only the log)
-#   DOWNLOADER, INSECURE   curl or wget (empty: curl when installed, else wget), 1: accept BusyBox wget without a
-#                          certificate check
+#   DOWNLOADER, INSECURE   curl, wget or python (empty: curl when installed, else a wget that checks certificates, else
+#                          python with PYFETCH, else wget), 1: accept BusyBox wget without a certificate check
+#   PYFETCH                fetch.py of the lite plugin, or empty: downloads with the Python of the image
 #   NIM                    /proc/bus/nim_sockets (for has_tuner and tuners_known)
 #   CRONTAB, CRON_MARK     the crontab command, the marker at the end of the weekly job (cron_lines)
 #   ROOT                   prefix of the system files (the tests: a fake root), else empty (box_zone, country_of_zone)
@@ -105,17 +106,54 @@ trim_log() {
 	fi
 }
 
-# curl when installed, else wget; a DOWNLOADER set by the caller (or SATUPD_DOWNLOADER) is kept.
+# curl when installed, else wget; with only BusyBox wget (or none) the Python of the image, when it can check certificates.
+# A DOWNLOADER set by the caller (or SATUPD_DOWNLOADER) is kept.
 pick_downloader() {
 	[ -n "$DOWNLOADER" ] || { have curl && DOWNLOADER=curl; }
+	[ -n "$DOWNLOADER" ] || { have wget && ! busybox_wget && DOWNLOADER=wget; }
+	[ -n "$DOWNLOADER" ] || { can_pyfetch && DOWNLOADER=python; }
 	[ -n "$DOWNLOADER" ] || { have wget && DOWNLOADER=wget; }
 	return 0
+}
+
+# can_pyfetch: fetch.py is there with a Python that can check certificates (FETCH_PYTHON).
+FETCH_PYTHON=""
+can_pyfetch() {
+	[ -n "$PYFETCH" ] && [ -f "$PYFETCH" ] || return 1
+	[ -z "$FETCH_PYTHON" ] || return 0
+	for FETCH_PYTHON in python3 python python2; do
+		have "$FETCH_PYTHON" && "$FETCH_PYTHON" "$PYFETCH" --check >/dev/null 2>&1 && return 0
+	done
+	FETCH_PYTHON=""
+	return 1
+}
+
+# pyfetch URL FILE LIMIT SECONDS: a download with fetch.py. Its exit codes are those of curl, and 61: the clock is wrong.
+pyfetch() {
+	status=$(time_limit "$DL_TIMEOUT" "$FETCH_PYTHON" "$PYFETCH" "$1" "$2" "$3" "$4" 2>/dev/null)
+}
+
+# clock_wrong: the clock is before this script was made (many boxes start in 1970 until they receive a channel), so no
+# certificate of a server can be right.
+clock_wrong() {
+	year=$(date '+%Y' 2>/dev/null)
+	case $year in ''|*[!0-9]*) return 1 ;; esac
+	[ "$year" -lt 2026 ]
+}
+
+fail_clock() {
+	fail "the clock of this receiver is wrong ($(date '+%Y-%m-%d')), so it can not check the server. Set the clock (tune a channel, or set the time in the menu) and try again"
 }
 
 # A download that can not work stops before anything is fetched, with the reason (not as a missing SHA256SUMS).
 check_downloader() {
 	pick_downloader
+	case $URL in https://*) [ "$INSECURE" = 1 ] || ! clock_wrong || fail_clock ;; esac
 	[ -n "$DOWNLOADER" ] || fail "neither curl nor wget is installed"
+	if [ "$DOWNLOADER" = python ]; then
+		can_pyfetch || fail "the Python of this image can not check certificates (SATUPD_DOWNLOADER)"
+		return 0
+	fi
 	have "$DOWNLOADER" || fail "$DOWNLOADER is not installed (SATUPD_DOWNLOADER)"
 	if [ "$DOWNLOADER" = wget ] && busybox_wget; then
 		[ "$INSECURE" = 1 ] || fail "this image has only BusyBox wget, which can not check the certificate of the server; install curl (opkg install curl) or run with -k to accept that"
@@ -299,12 +337,33 @@ fetch() {
 		status=$(curl -fsSL $(ca_opts curl) --max-time 120 --max-filesize "$3" -w '%{http_code}' -o "$2" "$1" 2>/dev/null)
 		code=$?
 		case $code in
+			35|51|58|60|77)  # the certificates of the image may be too old: fetch.py brings its own
+				if can_pyfetch; then
+					DOWNLOADER=python
+					fetch "$@"
+					return
+				fi ;;
+		esac
+		case $code in
 			0) ;;
 			28) fail "no answer from the server for $1 within 120 seconds" ;;
 			22) fail "$(http_error "$1" "$status")" ;;
 			35|51|58|60|77) fail "https does not work on this image (curl error $code; certificates missing?)" ;;
 			63) fail "$1 is more than $3 bytes" ;;
 			*) fail "download of $1 failed (curl error $code)" ;;
+		esac
+	elif [ "$DOWNLOADER" = python ]; then
+		can_pyfetch || fail "the Python of this image can not check certificates"
+		pyfetch "$1" "$2" "$3" 120
+		code=$?
+		case $code in
+			0) ;;
+			28|124|137|143) fail "no answer from the server for $1 in time" ;;
+			22) fail "$(http_error "$1" "$status")" ;;
+			60) fail "the certificate of the server is not right, so nothing was downloaded. Try again later" ;;
+			61) fail_clock ;;
+			63) fail "$1 is more than $3 bytes" ;;
+			*) fail "download of $1 failed (no network connection?)" ;;
 		esac
 	elif [ "$DOWNLOADER" = wget ]; then
 		if busybox_wget; then
@@ -344,10 +403,24 @@ fetch_quiet() {
 		# shellcheck disable=SC2046  # ca_opts: an option and a path without spaces, or nothing
 		curl -fsSL $(ca_opts curl) --max-time 60 --max-filesize "$3" -o "$2" "$1" 2>/dev/null
 		code=$?
+		case $code in
+			35|51|58|60|77)
+				if can_pyfetch; then
+					DOWNLOADER=python
+					fetch_quiet "$@"
+					return
+				fi ;;
+		esac
 		if [ "$code" = 28 ]; then
 			NO_ANSWER=$(server_of "$1")
 			NO_ANSWER_WHY="none within 60 seconds for an earlier file"
 		fi
+		[ "$code" = 0 ] || { rm -f "$2"; return 1; }
+	elif [ "$DOWNLOADER" = python ]; then
+		can_pyfetch || return 1
+		pyfetch "$1" "$2" "$3" 60
+		code=$?
+		case $code in 28|124|137|143) NO_ANSWER=$(server_of "$1"); NO_ANSWER_WHY="none in time for an earlier file" ;; esac
 		[ "$code" = 0 ] || { rm -f "$2"; return 1; }
 	elif [ "$DOWNLOADER" = wget ]; then
 		if busybox_wget && [ "$INSECURE" != 1 ]; then return 1; fi

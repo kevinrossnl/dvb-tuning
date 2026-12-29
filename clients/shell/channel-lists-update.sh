@@ -115,6 +115,7 @@ CABLE_COUNTRIES=""
 TERRESTRIAL_COUNTRIES=""
 SEARCH_LISTS=""
 LOCK=""
+PYFETCH=${SATUPD_PYFETCH:-$(dirname "$0")/fetch.py}  # in the lite plugin only: downloads with the Python of the image
 
 fail() {
 	log "ERROR: $*"

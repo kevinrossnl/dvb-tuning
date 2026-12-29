@@ -59,8 +59,9 @@ Reception was only tested by satellite, with one dish for 13.0E, 19.2E, 23.5E an
 
 - **VTi 16 on the Solo4K:** the driver of the built-in WLAN (rt5370sta) stops enigma2 at the start, also with the lists of the
   image itself. Without that driver VTi starts, but a reboot from VTi hangs until the power is switched off and on.
-- **Channel Lists Update Lite on an image with only BusyBox wget** (OpenPLi, the original Vu+ image): the update stops because
-  this wget can not check the certificate of the server. The message advises `opkg install curl`, to be run over telnet or ssh.
+- **Channel Lists Update Lite 1.0 on an image with only BusyBox wget** (OpenPLi, the original Vu+ image): the update stops, because
+  this wget can not check the certificate of the server. On OpenPLi `opkg install curl` helps. On the original Vu+ image it does not:
+  its certificates are too old. Newer versions download with the Python of the image.
 - **neutrino-ddt:** known problems with `crontab` and with the download from GitHub, described with the [Neutrino tables](https://github.com/kevinrossnl/dvb-tuning/blob/results/reports/testing-matrix-neutrino.md).
 
 ## Where help is welcome

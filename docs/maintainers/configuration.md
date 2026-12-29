@@ -100,7 +100,8 @@ Workflow plumbing: values of the event passed to a script through the environmen
 | `SATUPD_CONF` | clients/shell/channel-lists-update.sh | `/etc/channel-lists-update.conf` | The settings file of the update-only script (`URL=`, `LISTS=`, `DIR=`, the lists per country and position `POSITIONS=`, `COUNTRIES=`, ...; [clients/shell/README.md](../../clients/shell/README.md#settings-file)). |
 | `SATUPD_LOG` | clients/shell/channel-lists-update.sh | `/tmp/channel-lists-update.log` | Its log (last 500 lines). |
 | `SATUPD_TMP`, `TMPDIR` | clients/shell/channel-lists-update.sh | `/tmp` | Where the download lands first (RAM), never straight on the flash, and the lock of a run. |
-| `SATUPD_DOWNLOADER` | clients/shell/channel-lists-update.sh | curl when installed | `curl` or `wget`. |
+| `SATUPD_DOWNLOADER` | clients/shell/channel-lists-update.sh | curl when installed | `curl`, `wget`, or `python` (only with `fetch.py`). |
+| `SATUPD_PYFETCH` | clients/shell/channel-lists-update.sh | `fetch.py` next to the script | Downloads with the Python of the image. Only the package of Channel Lists Update Lite has it. |
 | `SATUPD_CA` | clients/shell/lists-common.sh (all shell clients) | the first of `/etc/ssl/certs/ca-certificates.crt`, `/etc/pki/tls/certs/ca-bundle.crt`, `/etc/ssl/cert.pem` | The CA bundle given to curl (`--cacert`) and GNU wget (`--ca-certificate`); `none`: the default store of the downloader only. NI and Tango's Neutrino have the bundle but no default store curl finds (curl error 60). |
 | `SATUPD_DL_TIMEOUT` | clients/shell/lists-common.sh (all shell clients) | `150` | Upper bound in seconds on one download with wget, enforced with `timeout` where the image has it (GNU wget also tries once: `--tries=1`); curl has its own `--max-time 120`. |
 | `SATUPD_CRONTAB` | clients/shell/channel-lists-update.sh | `crontab` | The crontab command (tests). |

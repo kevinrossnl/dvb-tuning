@@ -59,7 +59,11 @@ The log is `/tmp/channel-lists-update.log`.
 ## When it refuses
 
 - **"can not check the certificate"**: your image only has BusyBox `wget`, which does not check who the server is. Install
-  curl: `opkg install curl`. The option `-k` accepts the risk; that is not recommended.
+  curl: `opkg install curl`. The option `-k` accepts the risk; that is not recommended. The script in
+  [Channel Lists Update Lite](../enigma2-lite/README.md#an-image-without-curl-or-with-old-certificates) can do without curl.
+- **"https does not work on this image"**: its certificates are missing or too old, as on the original Vu+ image. Use Channel Lists
+  Update Lite, or [copy the lists from a PC](../../docs/users/supported-images.md#by-hand-from-a-pc).
+- **"the clock of this receiver is wrong"**: tune a channel or set the time, and try again.
 - **A list differs a lot** from the one the script installed before. This can be a mistake in the list of the project.
   Wait for the next version, or install it anyway with `-f`.
 - **"another run is busy"**: the script and the plugin do not run at the same time. Wait until the other run is ready. A lock
