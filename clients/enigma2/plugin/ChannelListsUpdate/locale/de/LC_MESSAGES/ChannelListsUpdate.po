@@ -919,7 +919,7 @@ msgid ""
 "done automatically: switch on \"Update my fork automatically\" under "
 "Advanced and link again."
 msgstr ""
-"Drücke dort auf \"Sync fork\". Der Receiver sendet den Scan beim "
+"Drücken Sie dort auf \"Sync fork\". Der Receiver sendet den Scan beim "
 "nächsten geplanten Scan erneut, oder sofort mit Jetzt senden am "
 "Fernseher. Soll das ab jetzt automatisch gehen: unter Erweitert "
 "\"Meinen Fork automatisch aktualisieren\" einschalten und neu "
@@ -1005,8 +1005,8 @@ msgid ""
 "Choose the size of every dish: scans are only uploaded once it is "
 "chosen."
 msgstr ""
-"Wähle die Größe jeder Schüssel: Suchläufe werden erst hochgeladen, "
-"wenn sie gewählt ist."
+"Wählen Sie die Größe jeder Schüssel: Suchläufe werden erst "
+"hochgeladen, wenn sie gewählt ist."
 
 #: layout.py:761
 msgid "Dishes"
@@ -1095,7 +1095,7 @@ msgid ""
 "Linked via sign-in with GitHub. Press OK to link again or to remove "
 "the link of this receiver."
 msgstr ""
-"Verbunden über die Anmeldung mit GitHub. Drücke OK, um neu zu "
+"Verbunden über die Anmeldung mit GitHub. Drücken Sie OK, um neu zu "
 "verbinden oder die Verbindung dieses Receivers zu entfernen."
 
 #: layout.py:811
@@ -1103,8 +1103,8 @@ msgid ""
 "Linked with an access token. Press OK to link again or to remove the "
 "link of this receiver."
 msgstr ""
-"Mit einem Zugriffstoken verbunden. Drücke OK, um neu zu verbinden "
-"oder die Verbindung dieses Receivers zu entfernen."
+"Mit einem Zugriffstoken verbunden. Drücken Sie OK, um neu zu "
+"verbinden oder die Verbindung dieses Receivers zu entfernen."
 
 #: layout.py:812
 msgid "Not linked yet: press OK to link this receiver to your GitHub account."
@@ -1131,7 +1131,7 @@ msgid ""
 "The token is never shown, only dots. Type it with the number keys or "
 "a USB keyboard; easier: Token via phone."
 msgstr ""
-"Das Token wird nie angezeigt, nur Punkte. Tippe es mit den "
+"Das Token wird nie angezeigt, nur Punkte. Tippen Sie es mit den "
 "Zifferntasten oder einer USB-Tastatur; einfacher: Token per Handy."
 
 #: layout.py:818
@@ -1344,8 +1344,8 @@ msgstr ""
 #: layout.py:834
 msgid "Check that everything works, or make a report for an issue."
 msgstr ""
-"Prüfe, ob alles funktioniert, oder erstelle einen Bericht für eine "
-"Meldung."
+"Prüfen Sie, ob alles funktioniert, oder erstellen Sie einen Bericht "
+"für eine Meldung."
 
 #: layout.py:835
 msgid "Settings you hardly ever need."
@@ -1358,8 +1358,8 @@ msgid ""
 "everything yourself."
 msgstr ""
 "Im Standby schaut der Receiver nach einer neuen Liste. Danach startet "
-"nur die Software der Box neu; der Fernseher bleibt aus. Wähle Nicht "
-"automatisch, um alles selbst zu machen."
+"nur die Software der Box neu; der Fernseher bleibt aus. Wählen Sie "
+"Nicht automatisch, um alles selbst zu machen."
 
 #: layout.py:838
 msgid ""
@@ -1368,8 +1368,8 @@ msgid ""
 "that may still happen."
 msgstr ""
 "War der Receiver zum geplanten Zeitpunkt aus oder beschäftigt, wird "
-"das Aktualisieren oder Scannen später nachgeholt. Wähle, wie lange "
-"nach dem Zeitpunkt das noch sein darf."
+"das Aktualisieren oder Scannen später nachgeholt. Wählen Sie, wie "
+"lange nach dem Zeitpunkt das noch sein darf."
 
 #: layout.py:839
 msgid ""
@@ -1870,8 +1870,8 @@ msgstr ""
 #: layout.py:1498 layout.py:1502
 msgid "Check the link with GitHub (Contribute scans > GitHub) or link again."
 msgstr ""
-"Prüfe die Verbindung mit GitHub (Suchläufe beitragen > GitHub) oder "
-"verbinde neu."
+"Prüfen Sie die Verbindung mit GitHub (Suchläufe beitragen > GitHub) "
+"oder verbinden Sie neu."
 
 #: layout.py:1500
 msgid "Check the network connection of the receiver."

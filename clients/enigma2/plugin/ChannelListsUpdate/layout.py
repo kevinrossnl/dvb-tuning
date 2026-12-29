@@ -82,8 +82,16 @@ MAIN_SCREENS = ("satellites", "contribute", "test", "advanced")
 MAX_ROWS = 8
 
 
-def first_question():
-	return _(FIRST_QUESTION)
+def first_question(satellites=True):
+	"""satellites: False on a receiver with only a cable or terrestrial tuner in use: without the line about the satellites,
+	which is the same line in every language."""
+	text = _(FIRST_QUESTION)
+	return text if satellites else "\n".join(line for line in text.split("\n") if "satellites.xml" not in line)
+
+
+def uses_satellites(satellites, tuners):
+	"""False when no satellite is set in a tuner and there is a cable or terrestrial tuner; True as well when nothing is set up yet."""
+	return bool(satellites) or not any(delivery in tuners for _kind, delivery, _name in NETWORK_KINDS)
 
 
 def first_answers():
@@ -1581,15 +1589,15 @@ def lists_rows(v):
 
 
 def lists_value(v):
-	"""The value of the line "Which lists" on Update lists: "all", or the short choice per kind."""
+	"""The value of the line "Which lists" on Update lists: "all", or the short choice per kind. Without a satellite in a tuner
+	the choice per file, and nothing about satellites."""
 	lists = v.get("lists") or {}
-	parts = []
+	used = [(kind, name) for kind, delivery, name in COUNTRY_KINDS if delivery in (v.get("tuners") or ()) and v.get("sat_" + kind, True)]
+	if used and not v.get("satellites", True):
+		return " · ".join("%s: %s" % (name, countries_value(kind, v)) for kind, name in used)
 	sat = lists.get("satellites", "default")
-	parts.append(_("Satellites") + ": " + (_(SAT_ALL) if sat == "all" or (sat == "default" and lists.get("strength") != "weak")
-		else _(SAT_MINE) if sat in ("auto", "default") else sat))
-	for kind, delivery, _name in COUNTRY_KINDS:
-		if delivery in (v.get("tuners") or ()) and v.get("sat_" + kind, True):
-			parts.append(countries_value(kind, v))
+	parts = [_("Satellites") + ": " + (_(SAT_ALL) if sat == "all" or (sat == "default" and lists.get("strength") != "weak")
+		else _(SAT_MINE) if sat in ("auto", "default") else sat)] + [countries_value(kind, v) for kind, _name in used]
 	return " · ".join(p for p in parts if p)
 
 
