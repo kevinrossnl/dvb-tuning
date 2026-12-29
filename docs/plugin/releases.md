@@ -23,6 +23,24 @@ The opkg feed of the boxes points at the latest release. So a box finds the new 
 
 Each entry is the text of its release. Write a first line, and then one indented item per part of the plugin.
 
+- 1.1: the plugin can add new channels by itself, and Lite works on more images. Your settings and channels stay as they are. With 1.0
+  installed, the new version comes with the software update of the image.
+  - **New channels** (off by default): after an update of the list the plugin searches the new satellite transponders in standby
+    and adds the channels it finds. How it works: https://github.com/kevinrossnl/dvb-tuning/blob/main/docs/users/new-channels.md
+  - **Update lists**: "Which lists" shows the right country before the first update too. The time zone is also found on images that only
+    set the link `/etc/localtime`.
+  - **Without a satellite dish**: the first question and the summary of the lists only name the lists that your tuners use.
+  - **Contribute scans**: a DVB-T2 transponder is no longer sent as DVB-T when the tuner does not measure the difference. A scan that
+    always finds the same is sent again after 60 days, before it stops counting.
+  - **German**: the plugin says "Sie" everywhere.
+  - **Lite**: downloads with the Python of the image, so OpenPLi and the original Vu+ image no longer need `curl`. A wrong clock of the
+    receiver gets a clear message. Lite does not update itself: install the new package by hand.
+  - **Scripts**: a full flash no longer removes the settings file, the weekly job also runs when the script is not executable, and
+    the Neutrino client takes over the lock of a run that was stopped.
+  - **TVHeadend**: a separate program in the repository can contribute what TVHeadend found. It was not tested with a real TVHeadend yet.
+  - **Tested on**: OpenATV 8.0, OpenPLi 9.2, OpenViX 6.9 and the original Vu+ image. New is a receiver of another brand, an Octagon
+    SF8008 with DVB-T2 reception.
+  - **Not tested yet**: reception by cable or ATSC, Unicable, motor dishes, multistream and T2MI.
 - 1.0 (first public version): the enigma2 plugin "Channel Lists Update". It keeps the lists of satellite, cable and
   terrestrial frequencies on your receiver up to date, so that a channel search finds new channels. You need no account.
   How to install: https://github.com/kevinrossnl/dvb-tuning/blob/main/docs/users/install.md

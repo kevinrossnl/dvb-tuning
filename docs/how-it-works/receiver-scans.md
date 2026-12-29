@@ -92,7 +92,7 @@ So one account with five receivers changes nothing, and many fake accounts can n
 named in `reports/satellites.md`.
 
 **A box that keeps scanning keeps its scan fresh.** A scan that found the same as the last one is not sent, unless the last one is 60 days
-old: then only the new date goes. Version 1.0 of the plugin does not do that yet.
+old: then only the new date goes. Version 1.0 of the plugin does not do that.
 
 ### Scans from TVHeadend
 

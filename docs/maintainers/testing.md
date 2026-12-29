@@ -10,19 +10,19 @@ and worked, the last one on that day, and that the code changed after those test
 wrote down which version ran. "In a container" means the software of the image on a PC: no screens, no tuner.
 
 <!-- BEGIN generated: python3 scripts/docs/testing_matrix.py -->
-Of the 908 combinations of a function with an image, tuner, receiver or program, 439 ran on a real receiver or in a real run: 3 with the code of today, 411 with older code, 20 with a version that was not written down and 5 with a known problem. Another 118 ran only in a container of the image (118 with older or unknown code), 192 only in automated tests, and 159 not at all.
+Of the 916 combinations of a function with an image, tuner, receiver or program, 441 ran on a real receiver or in a real run: 5 with the code of today, 413 with older code, 20 with a version that was not written down and 3 with a known problem. Another 118 ran only in a container of the image (118 with older or unknown code), 193 only in automated tests, and 164 not at all.
 
 | Image | Plugin | Script | Lite plugin |
 |---|---|---|---|
-| OpenATV 8.0 | 46 of 51: 40 older code, 6 version unknown; last 2026-12-28 | 17 of 21, older code; last 2026-12-28 | Not yet; 8 of 9 in a container |
-| OpenATV 7.x | 28 of 51, older code; last 2026-12-28 | 19 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
-| OpenPLi 9.2 | 26 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9: 7 older code, 1 known problem; last 2026-12-28 |
-| OpenViX 6.9 | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
-| OpenBH | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
-| Egami | 25 of 51, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| OpenATV 8.0 | 47 of 52: 41 older code, 6 version unknown; last 2026-12-29 | 17 of 21, older code; last 2026-12-28 | Not yet; 8 of 9 in a container |
+| OpenATV 7.x | 28 of 52, older code; last 2026-12-28 | 19 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| OpenPLi 9.2 | 26 of 52, older code; last 2026-12-29 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-29 |
+| OpenViX 6.9 | 25 of 52, older code; last 2026-12-29 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| OpenBH | 25 of 52, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
+| Egami | 25 of 52, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
 | VTi 15/16 | Does not run there | 15 of 20, older code; last 2026-12-20 | 5 of 9, older code; last 2026-12-20 |
 | Another image with Python 2 | Does not run there | 17 of 21, older code; last 2026-12-28 | 9 of 10: 8 older code, 1 known problem; last 2026-12-28 |
-| Original Vu+ image | Does not run there | 19 of 21, older code; last 2026-12-28 | 8 of 9: 7 older code, 1 known problem; last 2026-12-28 |
+| Original Vu+ image | Does not run there | 19 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-29 |
 | DreamOS | Does not run there | Not yet | Does not run there |
 
 | Neutrino | Neutrino client |
@@ -40,8 +40,8 @@ Of the 908 combinations of a function with an image, tuner, receiver or program,
 | Positioner | Not yet |
 | Multistream / PLS | Not yet |
 | T2MI | Not yet |
-| DVB-C | 1 of 2, older code; last 2026-12-28 |
-| DVB-T/T2 | 1 of 2, older code; last 2026-12-28 |
+| DVB-C | 1 of 2, older code; last 2026-12-29 |
+| DVB-T/T2 | 2 of 3, older code; last 2026-12-29 |
 | No tuner for it | 2 of 3, version unknown; last 2026-12-19 |
 
 | List | Read by a program |
@@ -51,8 +51,9 @@ Of the 908 combinations of a function with an image, tuner, receiver or program,
 | terrestrial | Not yet |
 <!-- END generated -->
 
-The receivers: Vu+ Solo4K, Uno4K SE, Uno4K and Zero 4K, a DM800se (MIPS, 132 MB of memory) and a Coolstream Trinity Duo.
-Reception was only tested by satellite, with one dish for 13.0E, 19.2E, 23.5E and 28.2E. The Zero 4K (DVB-C/T2) and the DM800se
+The receivers: Vu+ Solo4K, Uno4K SE, Uno4K and Zero 4K, an Octagon SF8008, a DM800se (MIPS, 132 MB of memory) and a Coolstream
+Trinity Duo. Reception was tested by satellite, with one dish for 13.0E, 19.2E, 23.5E and 28.2E, and on the SF8008 with three DVB-T2
+channels. The Zero 4K (DVB-C/T2) and the DM800se
 (DVB-C) have no signal: the lists were installed for their tuners, nothing was received. The [table per receiver model](https://github.com/kevinrossnl/dvb-tuning/blob/results/reports/testing-matrix-models.md) says which part ran on which.
 
 ## Known problems
