@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Tuesday, 29th of December 2026 01:34:00 [UTC], commit 1de2fec5bd5f44f625791479c58ec62059b959ee
+	File created on Tuesday, 29th of December 2026 01:41:00 [UTC], commit 1de2fec5bd5f44f625791479c58ec62059b959ee
 -->
 <cables>
 	<cable name="CableBruteforce All" flags="9" id="xx:cable:cablebruteforceall">
@@ -7092,6 +7092,25 @@
 		<transponder frequency="810000" symbol_rate="6875000" fec_inner="0" modulation="3" />
 		<transponder frequency="818000" symbol_rate="6875000" fec_inner="0" modulation="3" />
 	</cable>
+	<cable name="Vodafone, Valencia (scan of August 2026)" flags="9" countrycode="ESP" id="es:cable:vodafonevalencia">
+		<transponder frequency="266000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
 	<cable name="Elisa - Estonia" flags="9" countrycode="EST" id="ee:cable:elisa">
 		<transponder frequency="266000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="274000" symbol_rate="6875000" fec_inner="0" modulation="5" />
@@ -9915,7 +9934,7 @@
 		<transponder frequency="778000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 		<transponder frequency="786000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
-	<cable name="Netherlands: all possible channels" flags="9" countrycode="NLD" id="nl:possible" oldnames="Caiway 2000 Hendrik-Ido Ambacht en Albrandswaard|Caiway 2222 Krimpen a/d Ijssel|Caiway 2249/2257/2273/3667/6536/7244|Caiway 4458 Hilvarenbeek|Caiway 4683 Midden-Holland/Gouda|Caiway 5636 Loenen|Caiway 6227/6228 Maassluis|Caiway 7224 IJsselstein|Caiway 7524 St. Kabeltelevisie Brabant Gelderland|Caiway 8387 Test|Cogas|DELTA - doorlopend kanaalraster|kabelnoord|Kabeltex|KPN-ITNS (Telfort en ev. overige IPTV-providers via KPN)|SKV|Ziggo - doorlopend kanaalraster">
+	<cable name="Netherlands: all possible channels" flags="9" countrycode="NLD" id="nl:possible" oldnames="Caiway 2249/2257/2273/3667/6536/7244|Caiway 8387 Test|DELTA - doorlopend kanaalraster|Kabeltex|KPN-ITNS (Telfort en ev. overige IPTV-providers via KPN)|Ziggo - doorlopend kanaalraster">
 		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="3" />
 		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="3" />
@@ -10292,6 +10311,9 @@
 		<transponder frequency="858000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="CAI Harderwijk (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiharderwijk">
+		<transponder frequency="456000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 	</cable>
 	<cable name="DELTA" flags="9" countrycode="NLD" id="nl:cable:delta">
 		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="3" />
@@ -10668,9 +10690,84 @@
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
+	<cable name="DELTA Aalsmeer, Kudelstaart, Uithoorn (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaaalsmeerkudelstaartuithoorn">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Albrandswaard (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaalbrandswaard">
+		<transponder frequency="325000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Borculo, Geesteren, Gelselaar, Haarlo (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaborculogeesterengelselaarhaarlo">
+		<transponder frequency="369000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Capelle aan den IJssel (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltacapelleaandenijssel">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Den Haag (Wateringse Veld), Midden-Delfland, Westland (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltadenhaagwateringseveldmiddendelfland">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Doorn (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltadoorn">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Harderwijk, Hierden (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaharderwijkhierden">
+		<transponder frequency="456000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Hendrik-Ido-Ambacht (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway2000hendrikidoambachtenalbrandswaa" oldnames="Caiway 2000 Hendrik-Ido Ambacht en Albrandswaard">
+		<transponder frequency="325000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Hilvarenbeek (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway4458hilvarenbeek" oldnames="Caiway 4458 Hilvarenbeek">
+		<transponder frequency="444000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA IJsselstein (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway7224ijsselstein" oldnames="Caiway 7224 IJsselstein">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Krimpen aan den IJssel (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway2222krimpenadijssel" oldnames="Caiway 2222 Krimpen a/d Ijssel">
+		<transponder frequency="338000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Loenen (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway5636loenen" oldnames="Caiway 5636 Loenen">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Maassluis (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway62276228maassluis" oldnames="Caiway 6227/6228 Maassluis">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Midden-Holland (Gouda) (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway4683middengouda" oldnames="Caiway 4683 Midden-Holland/Gouda">
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Oss, Ravenstein, Heumen, Malden (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway7524stkabeltelevisiebrabantgelderl" oldnames="Caiway 7524 St. Kabeltelevisie Brabant Gelderland">
+		<transponder frequency="316000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Oudenbosch (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaoudenbosch">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Schiedam (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaschiedam">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Schouwen-Duiveland, Tholen, Noord- en Zuid-Beveland (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltaschouwenduivelandtholennoordenzuidb">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Twente (start frequency)" flags="9" countrycode="NLD" id="nl:cable:cogas" oldnames="Cogas">
+		<transponder frequency="369000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Walcheren (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltawalcheren">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Zeeuws-Vlaanderen (start frequency)" flags="9" countrycode="NLD" id="nl:cable:deltazeeuwsvlaanderen">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Kabelnoord (start frequency)" flags="9" countrycode="NLD" id="nl:cable:kabelnoord" oldnames="kabelnoord">
+		<transponder frequency="306000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
 	<cable name="REKAM CAIW Gouda" flags="9" countrycode="NLD" id="nl:cable:rekamcaiwgouda">
 		<transponder frequency="163000" symbol_rate="6875000" fec_inner="0" modulation="3" />
 		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="SKP Pijnacker (start frequency)" flags="9" countrycode="NLD" id="nl:cable:skppijnacker">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="SKV (start frequency)" flags="9" countrycode="NLD" id="nl:cable:skv" oldnames="SKV">
+		<transponder frequency="234000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="TriNed (start frequency)" flags="9" countrycode="NLD" id="nl:cable:trined">
+		<transponder frequency="304000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 	</cable>
 	<cable name="Ziggo" flags="9" countrycode="NLD" id="nl:cable:ziggo">
 		<transponder frequency="114000" symbol_rate="6875000" fec_inner="0" modulation="3" />
@@ -11043,6 +11140,36 @@
 		<transponder frequency="858000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Ziggo (channels in use, July 2025)" flags="9" countrycode="NLD" id="nl:cable:ziggochannelsinuse">
+		<transponder frequency="266000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="274000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="282000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="290000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="306000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
 	<cable name="Oslo CanalDigital" flags="9" countrycode="NOR" id="no:cable:oslocanaldigital">
 		<transponder frequency="354000" symbol_rate="6950000" fec_inner="0" modulation="3" />
@@ -11458,6 +11585,135 @@
 		<transponder frequency="858000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 		<transponder frequency="858000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Grodziska Spółdzielnia Mieszkaniowa" flags="9" countrycode="POL" id="pl:cable:grodziskaspoldzielniamieszkaniowa">
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Intelly (start frequency)" flags="9" countrycode="POL" id="pl:cable:intelly">
+		<transponder frequency="362000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Koba (start frequency)" flags="9" countrycode="POL" id="pl:cable:koba">
+		<transponder frequency="298000" symbol_rate="6952000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Petrus (start frequency)" flags="9" countrycode="POL" id="pl:cable:petrus">
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Dolnośląskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playdolnoslaskie">
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Kujawsko-Pomorskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playkujawskopomorskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Lubelskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playlubelskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Lubuskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playlubuskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Mazowieckie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playmazowieckie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Małopolskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playmalopolskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Opolskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playopolskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Podkarpackie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playpodkarpackie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Pomorskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playpomorskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Wielkopolskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playwielkopolskie">
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Zachodniopomorskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playzachodniopomorskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Łódzkie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playlodzkie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Śląskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playslaskie">
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Świętokrzyskie (start frequency)" flags="9" countrycode="POL" id="pl:cable:playswietokrzyskie">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Promax (start frequency)" flags="9" countrycode="POL" id="pl:cable:promax">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="4" />
+	</cable>
+	<cable name="RTK Nowy Sącz (start frequency)" flags="9" countrycode="POL" id="pl:cable:rtknowysacz">
+		<transponder frequency="682000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Stella" flags="9" countrycode="POL" id="pl:cable:stella">
+		<transponder frequency="114000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="122000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="130000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="138000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="146000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="154000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="162000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="546000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="562000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="570000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="578000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="586000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="594000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="602000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="610000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="618000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="626000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="634000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="642000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="650000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="658000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="666000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="674000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="682000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="690000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="698000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="706000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="714000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="722000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="730000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="738000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="746000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="754000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="762000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="778000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="786000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="826000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+		<transponder frequency="850000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Telpol (start frequency)" flags="9" countrycode="POL" id="pl:cable:telpol">
+		<transponder frequency="610000" symbol_rate="6875000" fec_inner="0" modulation="5" />
 	</cable>
 	<cable name="Toya (start frequency)" flags="9" countrycode="POL" id="pl:cable:toya">
 		<transponder frequency="362000" symbol_rate="6875000" fec_inner="0" modulation="3" />
@@ -12070,6 +12326,37 @@
 	</cable>
 	<cable name="Köpings Kabel-TV (start frequency)" flags="9" countrycode="SWE" id="se:cable:kopingskabeltv">
 		<transponder frequency="314000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="Türksat KabloTV" flags="9" countrycode="TUR" id="tr:cable:turksatkablotv">
+		<transponder frequency="298000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="314000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="322000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="330000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="338000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="346000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="354000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="362000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="370000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="378000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="386000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="394000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="402000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="410000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="426000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="434000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="450000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="466000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="474000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="482000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="490000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="498000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="506000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="514000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="522000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+		<transponder frequency="530000" symbol_rate="6900000" fec_inner="0" modulation="5" />
 	</cable>
 	<cable name="Maxnet" flags="9" countrycode="UKR" id="ua:cable:maxnet">
 		<transponder frequency="274000" symbol_rate="6875000" fec_inner="0" modulation="5" />

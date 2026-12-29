@@ -2,58 +2,2174 @@
  "format": 1,
  "delivery": "terrestrial",
  "file": "terrestrial.xml",
- "generated": "2026-12-29 01:34 UTC",
- "summary": "2 regions changed: 1 removed transponders on Russia: channels in use, 1 removed transponders on Russia: Республика Бурятия, all sites.",
+ "generated": "2026-12-29 01:41 UTC",
+ "summary": "131 regions changed: new region Algeria: channels in use (34 transponders), new region Algeria: all possible channels (49 transponders), new region Adrar (3 transponders), and 128 more.",
  "first_version": false,
  "counts": {
-  "networks": 2,
-  "new_networks": 0,
+  "networks": 131,
+  "new_networks": 129,
   "removed_networks": 0,
-  "new_transponders": 0,
-  "removed_transponders": 2,
-  "changed_transponders": 0
+  "new_transponders": 840,
+  "removed_transponders": 0,
+  "changed_transponders": 6
  },
  "networks": [
   {
-   "key": "RU-allchannelsinuse",
-   "name": "Russia: channels in use",
-   "status": "changed",
-   "new": 0,
-   "removed": 1,
+   "key": "DZ-allchannelsinuse",
+   "name": "Algeria: channels in use",
+   "status": "new",
+   "new": 34,
+   "removed": 0,
    "changed": 0,
    "lines": [
-    "Removed: 652 MHz"
-   ],
-   "why": [
-    {
-     "line": "652 MHz",
-     "reason": "too_few_sources",
-     "last_sources": [
-      "ru-rtrs"
-     ]
-    }
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 546 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz",
+    "New: 698 MHz",
+    "New: 706 MHz",
+    "New: 714 MHz",
+    "New: 722 MHz",
+    "New: 730 MHz",
+    "New: 738 MHz",
+    "New: 754 MHz",
+    "New: 762 MHz",
+    "New: 770 MHz",
+    "New: 786 MHz"
    ]
   },
   {
-   "key": "RU-respublikaburyatiyaallsites",
-   "name": "Russia: Республика Бурятия, all sites",
-   "status": "changed",
-   "new": 0,
-   "removed": 1,
+   "key": "DZ-allchannelsscanlist",
+   "name": "Algeria: all possible channels",
+   "status": "new",
+   "new": 49,
+   "removed": 0,
    "changed": 0,
    "lines": [
-    "Removed: 652 MHz"
-   ],
-   "why": [
-    {
-     "line": "652 MHz",
-     "reason": "too_few_sources",
-     "last_sources": [
-      "ru-rtrs"
-     ]
-    }
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz",
+    "New: 698 MHz",
+    "New: 706 MHz",
+    "New: 714 MHz",
+    "New: 722 MHz",
+    "New: 730 MHz",
+    "New: 738 MHz",
+    "New: 746 MHz",
+    "New: 754 MHz",
+    "New: 762 MHz",
+    "New: 770 MHz",
+    "New: 778 MHz",
+    "New: 786 MHz",
+    "New: 794 MHz",
+    "New: 802 MHz",
+    "New: 810 MHz",
+    "New: 818 MHz",
+    "New: 826 MHz",
+    "New: 834 MHz",
+    "New: 842 MHz",
+    "New: 850 MHz",
+    "New: 858 MHz"
+   ]
+  },
+  {
+   "key": "DZ-adrar",
+   "name": "Adrar",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 722 MHz"
+   ]
+  },
+  {
+   "key": "DZ-aindefla",
+   "name": "Ain Defla",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 714 MHz",
+    "New: 738 MHz"
+   ]
+  },
+  {
+   "key": "DZ-alger",
+   "name": "Alger",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 562 MHz",
+    "New: 690 MHz",
+    "New: 754 MHz",
+    "New: 786 MHz"
+   ]
+  },
+  {
+   "key": "DZ-annaba",
+   "name": "Annaba",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 634 MHz",
+    "New: 666 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "DZ-batna",
+   "name": "Batna",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 786 MHz"
+   ]
+  },
+  {
+   "key": "DZ-bechar",
+   "name": "Bechar",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 578 MHz",
+    "New: 602 MHz",
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "DZ-bejaia",
+   "name": "Bejaia",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 570 MHz",
+    "New: 786 MHz"
+   ]
+  },
+  {
+   "key": "DZ-blida",
+   "name": "Blida",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "DZ-bordjbouarreridj",
+   "name": "Bordj Bou Arreridj",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 546 MHz"
+   ]
+  },
+  {
+   "key": "DZ-bouira",
+   "name": "Bouira",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 626 MHz"
+   ]
+  },
+  {
+   "key": "DZ-boumerdes",
+   "name": "Boumerdes",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "DZ-constantine",
+   "name": "Constantine",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 530 MHz",
+    "New: 706 MHz",
+    "New: 730 MHz"
+   ]
+  },
+  {
+   "key": "DZ-djelfa",
+   "name": "Djelfa",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 698 MHz"
+   ]
+  },
+  {
+   "key": "DZ-eloued",
+   "name": "El Oued",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz"
+   ]
+  },
+  {
+   "key": "DZ-eltarf",
+   "name": "El Tarf",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 714 MHz"
+   ]
+  },
+  {
+   "key": "DZ-ghardaia",
+   "name": "Ghardaia",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 578 MHz"
+   ]
+  },
+  {
+   "key": "DZ-guelma",
+   "name": "Guelma",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "DZ-illizi",
+   "name": "Illizi",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "DZ-jijel",
+   "name": "Jijel",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 522 MHz"
+   ]
+  },
+  {
+   "key": "DZ-khenchela",
+   "name": "Khenchela",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 738 MHz"
+   ]
+  },
+  {
+   "key": "DZ-laghouat",
+   "name": "Laghouat",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz"
+   ]
+  },
+  {
+   "key": "DZ-msila",
+   "name": "M'Sila",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 562 MHz"
+   ]
+  },
+  {
+   "key": "DZ-mascara",
+   "name": "Mascara",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 642 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz",
+    "New: 762 MHz"
+   ]
+  },
+  {
+   "key": "DZ-medea",
+   "name": "Medea",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 586 MHz",
+    "New: 594 MHz"
+   ]
+  },
+  {
+   "key": "DZ-mila",
+   "name": "Mila",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 594 MHz",
+    "New: 674 MHz",
+    "New: 786 MHz"
+   ]
+  },
+  {
+   "key": "DZ-mostaganem",
+   "name": "Mostaganem",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 770 MHz"
+   ]
+  },
+  {
+   "key": "DZ-naama",
+   "name": "Naama",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 586 MHz"
+   ]
+  },
+  {
+   "key": "DZ-oran",
+   "name": "Oran",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz"
+   ]
+  },
+  {
+   "key": "DZ-ouargla",
+   "name": "Ouargla",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "DZ-oumelbouaghi",
+   "name": "Oum El Bouaghi",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 522 MHz"
+   ]
+  },
+  {
+   "key": "DZ-relizane",
+   "name": "Relizane",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "DZ-saida",
+   "name": "Saida",
+   "status": "new",
+   "new": 3,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 770 MHz"
+   ]
+  },
+  {
+   "key": "DZ-setif",
+   "name": "Setif",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "DZ-sidibelabbes",
+   "name": "Sidi Bel Abbes",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "DZ-skikda",
+   "name": "Skikda",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 498 MHz"
+   ]
+  },
+  {
+   "key": "DZ-soukahras",
+   "name": "Souk Ahras",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 642 MHz",
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "DZ-tamanrasset",
+   "name": "Tamanrasset",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz"
+   ]
+  },
+  {
+   "key": "DZ-tebessa",
+   "name": "Tebessa",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz"
+   ]
+  },
+  {
+   "key": "DZ-tindouf",
+   "name": "Tindouf",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "DZ-tipaza",
+   "name": "Tipaza",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 562 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 626 MHz"
+   ]
+  },
+  {
+   "key": "DZ-tiziouzou",
+   "name": "Tizi Ouzou",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 562 MHz"
+   ]
+  },
+  {
+   "key": "GR-achaeaallsites",
+   "name": "Greece: Achaea, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 546 MHz",
+    "New: 562 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz"
+   ]
+  },
+  {
+   "key": "GR-aetoliaacarnaniaallsites",
+   "name": "Greece: Aetolia-Acarnania, all sites",
+   "status": "new",
+   "new": 15,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-arcadiaallsites",
+   "name": "Greece: Arcadia, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 546 MHz"
+   ]
+  },
+  {
+   "key": "GR-argolisallsites",
+   "name": "Greece: Argolis, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 538 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz"
+   ]
+  },
+  {
+   "key": "GR-artaallsites",
+   "name": "Greece: Arta, all sites",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 554 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-atticaallsites",
+   "name": "Greece: Attica, all sites",
+   "status": "new",
+   "new": 17,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 498 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 578 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "GR-chaniaallsites",
+   "name": "Greece: Chania, all sites",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz"
+   ]
+  },
+  {
+   "key": "GR-chiosallsites",
+   "name": "Greece: Chios, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 618 MHz",
+    "New: 642 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "GR-corfuallsites",
+   "name": "Greece: Corfu, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 634 MHz",
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "GR-corinthiaallsites",
+   "name": "Greece: Corinthia, all sites",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "GR-dodecaneseallsites",
+   "name": "Greece: Dodecanese, all sites",
+   "status": "new",
+   "new": 13,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-dramaallsites",
+   "name": "Greece: Drama, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 626 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-elisallsites",
+   "name": "Greece: Elis, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 634 MHz",
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "GR-euboeaallsites",
+   "name": "Greece: Euboea, all sites",
+   "status": "new",
+   "new": 21,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "GR-evrosallsites",
+   "name": "Greece: Evros, all sites",
+   "status": "new",
+   "new": 11,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 522 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "GR-evrytaniaallsites",
+   "name": "Greece: Evrytania, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 562 MHz",
+    "New: 594 MHz"
+   ]
+  },
+  {
+   "key": "GR-grevenaallsites",
+   "name": "Greece: Grevena, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 562 MHz",
+    "New: 634 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "GR-heraklionallsites",
+   "name": "Greece: Heraklion, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 578 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "GR-kastoriaallsites",
+   "name": "Greece: Kastoria, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 626 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "GR-kefaloniaallsites",
+   "name": "Greece: Kefalonia, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 554 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-kilkisallsites",
+   "name": "Greece: Kilkis, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 522 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 650 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "GR-kozaniallsites",
+   "name": "Greece: Kozani, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 562 MHz",
+    "New: 634 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "GR-laconiaallsites",
+   "name": "Greece: Laconia, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-lasithiallsites",
+   "name": "Greece: Lasithi, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 602 MHz",
+    "New: 634 MHz",
+    "New: 674 MHz"
+   ]
+  },
+  {
+   "key": "GR-magnesiaallsites",
+   "name": "Greece: Magnesia, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 530 MHz",
+    "New: 562 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz"
+   ]
+  },
+  {
+   "key": "GR-messeniaallsites",
+   "name": "Greece: Messenia, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 658 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "GR-pellaallsites",
+   "name": "Greece: Pella, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 522 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 650 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "GR-phocisallsites",
+   "name": "Greece: Phocis, all sites",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "GR-phthiotisallsites",
+   "name": "Greece: Phthiotis, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 610 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "GR-rethymnoallsites",
+   "name": "Greece: Rethymno, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 578 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "GR-serresallsites",
+   "name": "Greece: Serres, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 626 MHz",
+    "New: 650 MHz"
+   ]
+  },
+  {
+   "key": "GR-sporadesallsites",
+   "name": "Greece: Sporades, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 530 MHz",
+    "New: 562 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz"
+   ]
+  },
+  {
+   "key": "GR-thesprotiaallsites",
+   "name": "Greece: Thesprotia, all sites",
+   "status": "new",
+   "new": 14,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz",
+    "New: 650 MHz",
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "GR-trikalaallsites",
+   "name": "Greece: Trikala, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz"
+   ]
+  },
+  {
+   "key": "GR-xanthiallsites",
+   "name": "Greece: Xanthi, all sites",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "IR-allchannelsinuse",
+   "name": "Iran: channels in use",
+   "status": "new",
+   "new": 47,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz",
+    "New: 698 MHz",
+    "New: 706 MHz",
+    "New: 714 MHz",
+    "New: 722 MHz",
+    "New: 730 MHz",
+    "New: 738 MHz",
+    "New: 746 MHz",
+    "New: 754 MHz",
+    "New: 762 MHz",
+    "New: 770 MHz",
+    "New: 778 MHz",
+    "New: 786 MHz",
+    "New: 794 MHz",
+    "New: 802 MHz",
+    "New: 818 MHz",
+    "New: 826 MHz",
+    "New: 834 MHz",
+    "New: 842 MHz",
+    "New: 858 MHz"
+   ]
+  },
+  {
+   "key": "IR-allchannelsscanlist",
+   "name": "Iran: all possible channels",
+   "status": "new",
+   "new": 49,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 490 MHz",
+    "New: 498 MHz",
+    "New: 506 MHz",
+    "New: 514 MHz",
+    "New: 522 MHz",
+    "New: 530 MHz",
+    "New: 538 MHz",
+    "New: 546 MHz",
+    "New: 554 MHz",
+    "New: 562 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 586 MHz",
+    "New: 594 MHz",
+    "New: 602 MHz",
+    "New: 610 MHz",
+    "New: 618 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 642 MHz",
+    "New: 650 MHz",
+    "New: 658 MHz",
+    "New: 666 MHz",
+    "New: 674 MHz",
+    "New: 682 MHz",
+    "New: 690 MHz",
+    "New: 698 MHz",
+    "New: 706 MHz",
+    "New: 714 MHz",
+    "New: 722 MHz",
+    "New: 730 MHz",
+    "New: 738 MHz",
+    "New: 746 MHz",
+    "New: 754 MHz",
+    "New: 762 MHz",
+    "New: 770 MHz",
+    "New: 778 MHz",
+    "New: 786 MHz",
+    "New: 794 MHz",
+    "New: 802 MHz",
+    "New: 810 MHz",
+    "New: 818 MHz",
+    "New: 826 MHz",
+    "New: 834 MHz",
+    "New: 842 MHz",
+    "New: 850 MHz",
+    "New: 858 MHz"
+   ]
+  },
+  {
+   "key": "IR-abadan",
+   "name": "Abadan",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 530 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 754 MHz",
+    "New: 802 MHz"
+   ]
+  },
+  {
+   "key": "IR-ahar",
+   "name": "Ahar",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 538 MHz",
+    "New: 562 MHz",
+    "New: 586 MHz",
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "IR-ahvaz",
+   "name": "Ahvaz",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 658 MHz",
+    "New: 706 MHz"
+   ]
+  },
+  {
+   "key": "IR-andika",
+   "name": "Andika",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "IR-arak",
+   "name": "Arak",
+   "status": "new",
+   "new": 10,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 514 MHz",
+    "New: 546 MHz",
+    "New: 562 MHz",
+    "New: 594 MHz",
+    "New: 610 MHz",
+    "New: 626 MHz",
+    "New: 642 MHz",
+    "New: 674 MHz",
+    "New: 770 MHz"
+   ]
+  },
+  {
+   "key": "IR-ardabil",
+   "name": "Ardabil",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 682 MHz",
+    "New: 706 MHz"
+   ]
+  },
+  {
+   "key": "IR-ardakanyazd",
+   "name": "Ardakan (Yazd)",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 538 MHz",
+    "New: 586 MHz",
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "IR-baghmalek",
+   "name": "Baghmalek",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 522 MHz",
+    "New: 570 MHz",
+    "New: 618 MHz"
+   ]
+  },
+  {
+   "key": "IR-bandarabbas",
+   "name": "Bandar Abbas",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 618 MHz",
+    "New: 658 MHz",
+    "New: 818 MHz"
+   ]
+  },
+  {
+   "key": "IR-birjand",
+   "name": "Birjand",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 834 MHz"
+   ]
+  },
+  {
+   "key": "IR-bojnurd",
+   "name": "Bojnurd",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "IR-bostan",
+   "name": "Bostan",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 554 MHz",
+    "New: 650 MHz",
+    "New: 698 MHz"
+   ]
+  },
+  {
+   "key": "IR-bushehr",
+   "name": "Bushehr",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 626 MHz",
+    "New: 634 MHz",
+    "New: 674 MHz",
+    "New: 698 MHz",
+    "New: 754 MHz",
+    "New: 826 MHz"
+   ]
+  },
+  {
+   "key": "IR-chitgarwestoftehran",
+   "name": "Chitgar (west of Tehran)",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 570 MHz",
+    "New: 618 MHz",
+    "New: 666 MHz",
+    "New: 714 MHz",
+    "New: 770 MHz"
+   ]
+  },
+  {
+   "key": "IR-dezful",
+   "name": "Dezful",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 554 MHz",
+    "New: 602 MHz",
+    "New: 650 MHz",
+    "New: 698 MHz"
+   ]
+  },
+  {
+   "key": "IR-gorgan",
+   "name": "Gorgan",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 490 MHz",
+    "New: 522 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 858 MHz"
+   ]
+  },
+  {
+   "key": "IR-haftkel",
+   "name": "Haftkel",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 530 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz"
+   ]
+  },
+  {
+   "key": "IR-hamadan",
+   "name": "Hamadan",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz",
+    "New: 666 MHz",
+    "New: 818 MHz"
+   ]
+  },
+  {
+   "key": "IR-hashtrud",
+   "name": "Hashtrud",
+   "status": "new",
+   "new": 6,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 514 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "IR-ilam",
+   "name": "Ilam",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 674 MHz",
+    "New: 722 MHz",
+    "New: 834 MHz"
+   ]
+  },
+  {
+   "key": "IR-isfahan",
+   "name": "Isfahan",
+   "status": "new",
+   "new": 12,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 490 MHz",
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 538 MHz",
+    "New: 586 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz",
+    "New: 650 MHz",
+    "New: 666 MHz",
+    "New: 698 MHz"
+   ]
+  },
+  {
+   "key": "IR-izeh",
+   "name": "Izeh",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 578 MHz",
+    "New: 610 MHz",
+    "New: 762 MHz",
+    "New: 786 MHz"
+   ]
+  },
+  {
+   "key": "IR-karaj",
+   "name": "Karaj",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 538 MHz",
+    "New: 586 MHz",
+    "New: 634 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "IR-kazerun",
+   "name": "Kazerun",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 570 MHz",
+    "New: 618 MHz",
+    "New: 666 MHz",
+    "New: 714 MHz"
+   ]
+  },
+  {
+   "key": "IR-kerman",
+   "name": "Kerman",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 490 MHz",
+    "New: 522 MHz",
+    "New: 538 MHz",
+    "New: 570 MHz",
+    "New: 586 MHz",
+    "New: 618 MHz",
+    "New: 634 MHz",
+    "New: 682 MHz"
+   ]
+  },
+  {
+   "key": "IR-kermanshah",
+   "name": "Kermanshah",
+   "status": "changed",
+   "new": 2,
+   "removed": 0,
+   "changed": 3,
+   "lines": [
+    "New: 634 MHz",
+    "New: 826 MHz",
+    "Changed: 490 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T/T2",
+    "Changed: 538 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T/T2",
+    "Changed: 586 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T/T2"
+   ]
+  },
+  {
+   "key": "IR-khorramabad",
+   "name": "Khorramabad",
+   "status": "new",
+   "new": 10,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 498 MHz",
+    "New: 514 MHz",
+    "New: 546 MHz",
+    "New: 562 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 706 MHz",
+    "New: 754 MHz",
+    "New: 834 MHz"
+   ]
+  },
+  {
+   "key": "IR-kish",
+   "name": "Kish",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 578 MHz",
+    "New: 682 MHz",
+    "New: 706 MHz",
+    "New: 730 MHz",
+    "New: 754 MHz"
+   ]
+  },
+  {
+   "key": "IR-mahabad",
+   "name": "Mahabad",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 522 MHz",
+    "New: 546 MHz",
+    "New: 570 MHz",
+    "New: 578 MHz",
+    "New: 618 MHz",
+    "New: 642 MHz",
+    "New: 666 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "IR-mashhad",
+   "name": "Mashhad",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 498 MHz",
+    "New: 514 MHz",
+    "New: 530 MHz",
+    "New: 546 MHz",
+    "New: 578 MHz",
+    "New: 594 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "IR-miyaneh",
+   "name": "Miyaneh",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 538 MHz",
+    "New: 586 MHz",
+    "New: 634 MHz",
+    "New: 666 MHz"
+   ]
+  },
+  {
+   "key": "IR-natanz",
+   "name": "Natanz",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 538 MHz",
+    "New: 586 MHz",
+    "New: 634 MHz"
+   ]
+  },
+  {
+   "key": "IR-parchineastoftehran",
+   "name": "Parchin (east of Tehran)",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "IR-qazvin",
+   "name": "Qazvin",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 506 MHz",
+    "New: 554 MHz",
+    "New: 602 MHz",
+    "New: 650 MHz",
+    "New: 698 MHz"
+   ]
+  },
+  {
+   "key": "IR-qom",
+   "name": "Qom",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 738 MHz"
+   ]
+  },
+  {
+   "key": "IR-rasht",
+   "name": "Rasht",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 530 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz",
+    "New: 674 MHz",
+    "New: 722 MHz",
+    "New: 754 MHz",
+    "New: 770 MHz"
+   ]
+  },
+  {
+   "key": "IR-salmas",
+   "name": "Salmas",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "IR-sanandaj",
+   "name": "Sanandaj",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 690 MHz"
+   ]
+  },
+  {
+   "key": "IR-sari",
+   "name": "Sari",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz",
+    "New: 834 MHz"
+   ]
+  },
+  {
+   "key": "IR-semnan",
+   "name": "Semnan",
+   "status": "new",
+   "new": 7,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 506 MHz",
+    "New: 522 MHz",
+    "New: 570 MHz",
+    "New: 594 MHz",
+    "New: 618 MHz",
+    "New: 826 MHz"
+   ]
+  },
+  {
+   "key": "IR-seydun",
+   "name": "Seydun",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 514 MHz",
+    "New: 562 MHz",
+    "New: 610 MHz",
+    "New: 658 MHz"
+   ]
+  },
+  {
+   "key": "IR-shiraz",
+   "name": "Shiraz",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 522 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 602 MHz",
+    "New: 618 MHz",
+    "New: 650 MHz",
+    "New: 698 MHz",
+    "New: 746 MHz"
+   ]
+  },
+  {
+   "key": "IR-tabriz",
+   "name": "Tabriz",
+   "status": "new",
+   "new": 9,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 482 MHz",
+    "New: 530 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz",
+    "New: 674 MHz",
+    "New: 722 MHz",
+    "New: 778 MHz",
+    "New: 842 MHz"
+   ]
+  },
+  {
+   "key": "IR-tehran",
+   "name": "Tehran",
+   "status": "changed",
+   "new": 0,
+   "removed": 0,
+   "changed": 3,
+   "lines": [
+    "Changed: 530 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T2",
+    "Changed: 554 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T2",
+    "Changed: 674 MHz constellation QAM64 → auto, hierarchy none → auto, system DVB-T → DVB-T2"
+   ]
+  },
+  {
+   "key": "IR-urmia",
+   "name": "Urmia",
+   "status": "new",
+   "new": 8,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 490 MHz",
+    "New: 506 MHz",
+    "New: 538 MHz",
+    "New: 554 MHz",
+    "New: 586 MHz",
+    "New: 602 MHz",
+    "New: 634 MHz",
+    "New: 746 MHz"
+   ]
+  },
+  {
+   "key": "IR-yasuj",
+   "name": "Yasuj",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 530 MHz",
+    "New: 554 MHz",
+    "New: 722 MHz",
+    "New: 818 MHz"
+   ]
+  },
+  {
+   "key": "IR-yazd",
+   "name": "Yazd",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 482 MHz",
+    "New: 530 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz",
+    "New: 842 MHz"
+   ]
+  },
+  {
+   "key": "IR-zahedan",
+   "name": "Zahedan",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 474 MHz",
+    "New: 522 MHz",
+    "New: 554 MHz",
+    "New: 570 MHz",
+    "New: 618 MHz"
+   ]
+  },
+  {
+   "key": "IR-zanjan",
+   "name": "Zanjan",
+   "status": "new",
+   "new": 5,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 530 MHz",
+    "New: 546 MHz",
+    "New: 578 MHz",
+    "New: 626 MHz",
+    "New: 794 MHz"
+   ]
+  },
+  {
+   "key": "IR-zarand",
+   "name": "Zarand",
+   "status": "new",
+   "new": 4,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 498 MHz",
+    "New: 546 MHz",
+    "New: 594 MHz",
+    "New: 642 MHz"
+   ]
+  },
+  {
+   "key": "MT-allchannelsinuse",
+   "name": "Malta: channels in use",
+   "status": "new",
+   "new": 1,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 650 MHz"
    ]
   }
  ],
- "checked": "2026-12-29 01:34 UTC"
+ "checked": "2026-12-29 01:41 UTC"
 }

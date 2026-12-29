@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-29 01:34 UTC",
+ "generated": "2026-12-29 01:41 UTC",
  "commit": "1de2fec5bd5f44f625791479c58ec62059b959ee",
- "code": "44898cfbc3e7f350378b624f4e6d532cd5bcf310",
- "run": "52425899308",
+ "code": "1de2fec5bd5f44f625791479c58ec62059b959ee",
+ "run": "52427002465",
  "lists": {
   "satellites": {
    "entries": 210,
    "lines": 3348,
-   "sha256": "4be0c6aacf441aca54bd7460e205951d952675c7e71a458c53895745fb2a51c1"
+   "sha256": "cc107b8b19d41816ae38a476e2edee414ed4aae9587c04ef777f248f3c71b019"
   },
   "cables": {
-   "entries": 192,
-   "lines": 11709,
-   "sha256": "f73bafdc06c2bf0178a2452258d8b095d3b269a51705d6eba590d91b9a8ff773"
+   "entries": 243,
+   "lines": 11894,
+   "sha256": "220398ecaac4cd2a736cc4df7f0938ce7c6024845b1fd5f9a87f0ea5193c6959"
   },
   "terrestrial": {
-   "entries": 1443,
-   "lines": 14274,
-   "sha256": "3f435d2e6d54b2e4548d2a0314891482ca36f19b4e7d6bdb338e9490fb8673fe"
+   "entries": 1572,
+   "lines": 15114,
+   "sha256": "999995cd3a8990f52d1b36a0a9b45216d6923da1e9b07c86a44065651c9e581e"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "0cc74744899c1b2ae398ced4acef4218541363e318cbba7f34f3e28ec2379a3e"
+   "sha256": "7c0c8c4d23c2d429c1a23c1661858b30cdd3de74d57d12648d6949a836e5b37e"
   }
  },
  "sources": [
@@ -661,12 +661,28 @@
    "sha256": "545e2f69cdc64a4d1942aba6cc3c76b560dd7643117b8801dae0494415a02eab"
   },
   {
+   "name": "dz-mincom",
+   "lists": [
+    "terrestrial"
+   ],
+   "read": "2026-12-29",
+   "sha256": "e820d944d73c9dec9b297411b43aa9ff93039f0f3b5b69262d8f696432ee53e1"
+  },
+  {
    "name": "ee-elisa",
    "lists": [
     "cables"
    ],
    "read": "2026-12-26",
    "sha256": "8e94efc194314bcce7be0aeab1f982b407d0b23dea563105578a54e3359f5a77"
+  },
+  {
+   "name": "es-vodafonevalencia",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "31a7bf1f90134508aa85dd159d90e55395f7b50d4c18d712bffd645a5643bdbd"
   },
   {
    "name": "fi-elisa",
@@ -725,6 +741,14 @@
    "sha256": "94247b5775a69a330405742df7c3c981b57dcbaa04e8791c155e0b93b5b07cc5"
   },
   {
+   "name": "gr-ert",
+   "lists": [
+    "terrestrial"
+   ],
+   "read": "2026-12-29",
+   "sha256": "02fffb0752943d77f84b420baa4972ac3cdd9c5af6c08dab23135063fb20f494"
+  },
+  {
    "name": "gr-fek",
    "lists": [
     "terrestrial"
@@ -763,6 +787,14 @@
    ],
    "read": "2026-12-24",
    "sha256": "6e7ccc0080a23fa474e44a7cbc98d482516a6c0c73805a0d70aa90b2bcd25705"
+  },
+  {
+   "name": "ir-ostaniha",
+   "lists": [
+    "terrestrial"
+   ],
+   "read": "2026-12-29",
+   "sha256": "cb4b08f5d8908a8b7d415bf85ddbe4c18f5158fbfe13633afec0f8621bc32658"
   },
   {
    "name": "it-agcom",
@@ -829,6 +861,14 @@
    "sha256": "3f15cf2de627675d420e9c4a548a57ef5794ae1515a99cf434e4613fedc0e9e3"
   },
   {
+   "name": "mt-mca",
+   "lists": [
+    "terrestrial"
+   ],
+   "read": "2026-12-29",
+   "sha256": "7fad856e2c9d5fbe25298a95f97348d765a89c4630780df663432bf63948fb4a"
+  },
+  {
    "name": "mx-ine",
    "lists": [
     "atsc"
@@ -845,12 +885,140 @@
    "sha256": "13f3479eab5196c585de2c250aad1215af84d98ec97f8500c79edf6ebd55f2a5"
   },
   {
+   "name": "nl-delta",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "c9afdc4af480fceb6f664c356a2fa47e3c5529cbe0883efb3774dc8dfa8f0f6f"
+  },
+  {
+   "name": "nl-harderwijk",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "cb018900b7a6970e18a344c36a676fef99a90b3330e0d199fa804e1e75d437eb"
+  },
+  {
+   "name": "nl-kabelnoord",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "d1530014845f4106c061c2b12aa445df6cb1aedc1135948bf8d605516317a782"
+  },
+  {
+   "name": "nl-skp",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "deca10c505dc15b8a72bcf96682fe75530a366026622c0b6e48a515d5f2fd747"
+  },
+  {
+   "name": "nl-skv",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "c83030113d08a435a27bfb026fc923c8357239bcfdbb9de9007c890802b6127d"
+  },
+  {
+   "name": "nl-trined",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "b62c68b7a02c6a8b1a0111a3cd88e45e6f73bbe34e5d1e1bc177206fb537321c"
+  },
+  {
+   "name": "nl-ziggoinuse",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "61aaf79441c69efaf6ceabade54a2f4bb90bc8b4a59b69745b24cfb3603fec76"
+  },
+  {
    "name": "no-ntv",
    "lists": [
     "terrestrial"
    ],
    "read": "2026-12-26",
    "sha256": "575404f300e1a41cdd6dfd541ac7c950b0258f7e3230919387bfdb0551c9a9c3"
+  },
+  {
+   "name": "pl-grodzisk",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "6d7c75d30cf264061f638422a96cbe2358bc73cd1184ef4de35e958cc88303d7"
+  },
+  {
+   "name": "pl-intelly",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "7f81bdf1fa8ab24fa0fd8f1bac43891131ca5e734977292718f2ed82fb453f39"
+  },
+  {
+   "name": "pl-koba",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "815e69869140f4ae0f7e57ccb34e6495b0dd63a489075fcc9150780cd48643d0"
+  },
+  {
+   "name": "pl-petrus",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "cd25359fb9ccd3a209bade9929f23c3baf932c0cd4ad6cd3c9f169175299e0c8"
+  },
+  {
+   "name": "pl-play",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "1bf43d832c6c0ecc4c6e8d40af97357bbb69b60cf9dfc183ef5420d22c14f972"
+  },
+  {
+   "name": "pl-promax",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "976be5a2e74f577b414b586702e8637781debfac0af18aae865ecc5159c968a8"
+  },
+  {
+   "name": "pl-rtk",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "a8a439024b85bca946b10dddd813fd7de01f2046d4580cb7d5b7627b8210bdd2"
+  },
+  {
+   "name": "pl-stella",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "1310eedb4530365934fd1f9c0aabf4087eda771a9bf7d4c009d9d8298e003808"
+  },
+  {
+   "name": "pl-telpol",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "eb2b9e96a5ed2504a738b752cc3b688ef786e4fc455da62b5d871474d5ae0ab0"
   },
   {
    "name": "pl-toya",
@@ -930,6 +1098,14 @@
    ],
    "read": "2026-12-24",
    "sha256": "5f3e98dbd70cd8472e34cf9e2e2018dfc78f6c858e06fb8bead35050dc22d9ed"
+  },
+  {
+   "name": "tr-turksat",
+   "lists": [
+    "cables"
+   ],
+   "read": "2026-12-29",
+   "sha256": "086faf23f1ebab4a89d2bb79a44e680644145a167f7edefdd35c072ef916ef80"
   },
   {
    "name": "tw-moda",
