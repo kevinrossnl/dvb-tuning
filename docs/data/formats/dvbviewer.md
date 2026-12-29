@@ -45,9 +45,10 @@ Windows line ends, ASCII. The lines are sorted by frequency.
 
 There are two forms after the FEC. TransEdit writes one number for modulation, system, rolloff, inversion and pilots
 (bits 0-1, 2, 3-4, 5-6 and 7), and an optional description [1]. The downloadable lists have
-`S2,8PSK` there. This export uses the second form: the manual of TransEdit tells the user to download such lists from
-KingOfSat and says that what is missing in them is set to its default [2], and a user keeps a list in this form for
-DVBViewer on GitHub [4].
+`S2,8PSK` there.
+
+This export uses the second form. The manual of TransEdit tells the user to download such lists from KingOfSat, and says that what is
+missing in them is set to its default [2]. A user also keeps a list in this form for DVBViewer on GitHub [4].
 
 ## Not certain
 

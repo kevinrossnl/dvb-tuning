@@ -42,11 +42,17 @@ The root element is not checked; `<sat>`, `<cable>` and `<terrestrial>` are its 
 
 ## satellites.xml
 
-`<sat name="19.2E Astra 1N/1P" flags="1" position="192">`: `name` (shown in the menus), `flags` (not read by
-Neutrino, kept as enigma2 has it), `position` in tenths of a degree, west negative, read as a signed number. The
-position is the key: Neutrino keeps the transponders per position and empties them for every `<sat>` it reads, so two
-entries with one position are written as one (the first name). The positions are those of enigma2's satellites.xml,
-with its band step (C band 0.1 degree further out), so C, Ku and Ka band of one satellite stay apart.
+`<sat name="19.2E Astra 1N/1P" flags="1" position="192">` has:
+
+- `name`: shown in the menus;
+- `flags`: not read by Neutrino, kept as enigma2 has it;
+- `position`: in tenths of a degree, west negative, read as a signed number.
+
+The position is the key. Neutrino keeps the transponders per position and empties them for every `<sat>` it reads. So two entries with one
+position are written as one, with the first name.
+
+The positions are those of enigma2's satellites.xml, with its band step (C band 0.1 degree further out). So C, Ku and Ka band of one
+satellite stay apart.
 
 | attribute | Neutrino | from enigma2 |
 |-----------|----------|--------------|

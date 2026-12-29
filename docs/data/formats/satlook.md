@@ -113,6 +113,8 @@ this form. `europe.smd` was sent to the meter and read back: all 100 transponder
 empty sixth preset of two profiles.
 
 Reception, the same day with firmware smG2HD-132-EU: positions 44 (19.2E, 11127 V) and 59 (28.2E, 11264 V) locked. For 44 the meter
-read "19.2E ASTRA 1" from the signal. **Only 13 V without 22 kHz is tested.** Six positions with 18 V or 22 kHz (45, 46, 47, 58, 60 and
+read "19.2E ASTRA 1" from the signal.
+
+**Only 13 V without 22 kHz is tested.** Six positions with 18 V or 22 kHz (45, 46, 47, 58, 60 and
 61) did not lock on this meter, while a receiver on the same cable has them. The meter showed the right voltage and tone for 46, so
 a fault in this meter is likely, but it was not measured.

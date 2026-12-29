@@ -7,7 +7,8 @@ How the documentation is organised, and how to write it, so that a reader finds 
 1. **Answer first.** The first lines of a page or section say what the reader wants to know. The reason comes after it.
 2. **One fact in one place.** Choose the page where it belongs and link to it from the others. Never copy a rule, a default or a list.
 3. **Short sentences.** At most about 25 words, with one idea. An exception gets its own sentence.
-4. **Short paragraphs.** At most 100 words, also for a point of a list, and at most 80 in `docs/users/`. A test checks this.
+4. **Short paragraphs.** At most 100 words, also for a point of a list, and at most 80 in `docs/users/`, `docs/data/` and
+   `docs/plugin/`. A test checks this.
 5. **The right form.** Steps in order: a numbered list. The same facts of several things: a table. Cells of a few words.
 6. **Shorten first.** Cut what a reader does not need: what is no longer true, what the code already says. Split a page only when it is
    still too long after that. Git keeps the old text.
@@ -102,7 +103,7 @@ Do this in the commit that changes the screen when you can.
 
 | Test | Checks |
 |---|---|
-| `tests/workflows/test_docs.py` | links and anchors; a link that leaves the branch ends in this repository; paths in backticks; the index of every folder; the size of a page; no heading twice on a page; at most 100 words per paragraph, 80 in `docs/users/` |
+| `tests/workflows/test_docs.py` | links and anchors; a link that leaves the branch ends in this repository; paths in backticks; the index of every folder; the size of a page; no heading twice on a page; at most 100 words per paragraph, 80 in `docs/users/`, `docs/data/` and `docs/plugin/` |
 | `tests/results/test_readmes.py` | the READMEs outside `docs/` |
 | `tests/results/test_attribution.py` | `sources/attribution*.md` is current |
 | `tests/results/test_curated_md.py` | the pages in `curated/` are current |
