@@ -1,0 +1,40 @@
+                    Wykaz kanałów cyfrowych                         1.10.2026 r.
+Lp. LCN*        Nazwa kanału      TS       Pakiet            Lp. LCN*          Nazwa kanału          TS    Pakiet
+ 1    1 Test 1 HD                 20                          3 144 Test 3                               7
+ 2    2 Test 2 HD                 20                          4 146 Test S1 4                            6
+                                                                         Parametry sygnału cyfrowego
+Lp. LCN* Nazwa kanału radiowego TS                           Lp. Kanał Częstotliwość [MHz]             TS
+ 1 701 Test Radio 1               5                          1    S1             114                   1
+ 2 702 Test Radio 2               6                          2    S2             122                   8
+ 3 703 Test Radio 3               7                          3    S3             130                  15
+                                                             4   K30             546                  22
+                                                             5   K31             554                  29
+                                                             6   K32             562                   5
+                                                             7   K33             570                  12
+                                                             8   K34             578                  19
+                                                             9   K35             586                  26
+                                                            10   K36             594                   2
+                                                            11   K37             602                   9
+                                                            12   K38             610                  16
+                                                            13   K39             618                  23
+                                                            14   K40             626                  30
+                                                            15   K41             634                   6
+                                                            16   K42             642                  13
+                                                            17   K43             650                  20
+                                                            18   K44             658                  27
+                                                            19   K45             666                   3
+                                                            20   K46             674                  10
+                                                            21   K47             682                  17
+                                                            22   K48             690                  24
+                                                            23   K49             698                  31
+                                                            24   K50             706                   7
+                                                            25   K51             714                  14
+                                                            26   K52             722                  21
+                                                            27   K53             730                  28
+                                                            28   K54             738                   4
+                                                            29   K55             746                  11
+                                                            30   K56             754                  18
+                                                            31   K57             762                  25
+                                                              Modulacja: QAM64, SR: 6900 kS/s, Network ID: 65281
+
+*LCN – test

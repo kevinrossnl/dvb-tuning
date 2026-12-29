@@ -29,13 +29,17 @@ One list per provider, unless the second column says something else. No cable fe
 | `ch-leucom` | one start frequency for each of two networks | the same |
 | `nl-delta` | one start frequency for each of 21 networks | the same |
 | `nl-ziggoinuse` | the 27 frequencies in use in July 2025 | a post on a forum, not confirmed by Ziggo |
+| `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-ziggo`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
+| `at-magenta` | one start frequency per Magenta region | as the row above it |
+| `ch-leucom` | one start frequency for each of two networks | the same |
+| `pl-play` | one start frequency per voivodeship, 14 of the 16 | the same; the symbol rate is from another document of Play |
 | `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
 | `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
 | `at-kabelplus` | the television transponders | none with radio only; the open lists have more lines |
 | `at-karrernet` | the frequencies of the listed programmes | first a sample of the lines that would leave: the open lists have other frequencies and modulations |
 | `at-rkm`, `de-dachau` | the frequencies of the listed programmes | the frequencies with only programmes of Sky are not in it |
 | `at-salzburgag` | the frequencies of the listed programmes | only for Tennengau and the city of Salzburg |
-| `ax-alcom`, `de-barmstedt`, `de-engen`, `de-oschatz`, `fi-mpy`, `pl-zwmedia` | every frequency | not in the open lists, so there is nothing to remove |
+| `ax-alcom`, `de-barmstedt`, `de-engen`, `de-oschatz`, `fi-mpy`, `pl-grodzisk`, `pl-stella`, `pl-zwmedia` | every frequency | not in the open lists, so there is nothing to remove |
 | `de-dittersdorf` | every digital channel in use | the same; kept by hand |
 | `de-wilhelmtel` | every frequency | the open lists have it as WTNET, on another raster |
 | `de-mdcc` | every television frequency, one list per channel raster (new and old) | not in the open lists; radio has a list of its own, which is not read |
@@ -158,6 +162,7 @@ same as for the other feeds.
 | by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `gi-freeview`, `ls-lca`, `lu-ilr`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
 | by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
 | by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-delta`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `pl-toya`, `se-koping` | one line per network, in `curated/cables/start-values.json` |
+| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `se-koping` | one line each, in `curated/cables/start-values.json` |
 
 ## The format
 

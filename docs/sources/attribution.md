@@ -35,7 +35,7 @@ The maintainers read these public websites (respecting robots.txt, never past a 
 
 Regulators, network operators and cable providers (`dvbgen/official/`). They are in the report and vote only with the setting `CABLES_TERRESTRIAL_FEEDS_VOTE`; what is special about a source, and which sources are not used, is in the notes for [cable](cables-notes.md), [terrestrial](terrestrial-notes.md), [outside Europe](cables-terrestrial-overseas.md) and [ATSC](atsc-notes.md).
 
-- [Attribution: official cable sources](attribution-cable.md): 67 sources
+- [Attribution: official cable sources](attribution-cable.md): 76 sources
 - [Attribution: official terrestrial sources](attribution-terrestrial.md): 54 sources
 - [Attribution: official ATSC sources](attribution-atsc.md): 4 sources
 

@@ -32,6 +32,12 @@ when a full list comes. A provider that gives no symbol rate is left out.
 | `nl-skv` | the channel list of January 2026 |
 | `nl-trined` | the network ID without a smartcard, 1000; with one it is 2000. The page writes the symbol rate as "6.875 kbps" |
 | `nl-ziggo` | the network ID depends on the kind of customer, so it is not written. An older guide (2015, 164 MHz) is out of date and not used. robots.txt disallows the page for automated requests, so no workflow reads it |
+| `pl-intelly` | the values are those of Toya |
+| `pl-koba` | the page asks for a scan with NIT on this frequency and gives no network ID. The symbol rate is 6952 |
+| `pl-play` | the former UPC networks, one per voivodeship; Podlaskie and Warmińsko-Mazurskie are not on the page. It gives the frequency and the network ID. **The symbol rate 6900 and 256-QAM are not on it:** they are from the manual of the same module of 1 July 2024, which the page links. Another document of that day, for the free channels, has other frequencies (114 to 210 MHz) with the same network IDs; it is not used |
+| `pl-promax` | 128-QAM on the start frequency |
+| `pl-rtk` | the page of February 2013 also has a list of 14 frequencies. A newer page has another first frequency, so the list is old; only 682 MHz, the "middle frequency" for a scan, is used |
+| `pl-telpol` | a notice of September 2026, about a change of frequencies |
 | `pl-toya` | a document of 2017 that is still on the site |
 | `ro-digi` | **an old guide:** the PDF is of March 2016, and the provider still links it |
 | `si-telemach` | a guide of 2020 |
@@ -39,6 +45,7 @@ when a full list comes. A provider that gives no symbol rate is left out.
 ### Entered by hand
 
 Seventeen of these feeds are in `curated/cables/start-values.json`, with the page of the provider. After a comparison set `checked` of the entry and
+Seventeen of these are in `curated/cables/start-values.json`, with the page of the provider. After a comparison set `checked` of the entry and
 write the feed. Without a name at the end the command writes all of them:
 
 ```
@@ -176,6 +183,10 @@ The values of DELTA, Kabelnoord and Ziggo in use were taken over on 29 December 
 - **Telekabel** (North Macedonia, `mk-telekabel`): per town the multiplexes between "ДИГИТАЛНИ" and "АНАЛОГНИ", with the values and the Arena
   frequencies of the [page of the premium channels](https://telekabel.com.mk/premium-kanali/). That page writes kHz as "Hz". Prilep and
   Negotino are only there.
+- **Stella** (Poland, `pl-stella`): the list has a number "TS" per frequency. The document does not say that it is the transport stream ID, so it
+  is not taken as one.
+- **Grodziska Spółdzielnia Mieszkaniowa** (Poland, `pl-grodzisk`): a housing cooperative with its own cable network. The page has no network
+  ID and does not name the town.
 - **ZW Media** (Zduńska Wola, `pl-zwmedia`): the site asks to name ZW Media, Zduńska Wola. The network also has DVB-T channels on its cable;
   they are no lines of `cables.xml`.
 
@@ -202,5 +213,14 @@ Looked at in December 2026, and not read.
 | NL | Recreatieoord Hoek van Holland | no modulation |
 | NL | holiday parks and camp sites | a network of one park, or old values of Ziggo |
 | PL | TVKG | no official page found |
+| NL | Kabelnoord | terms: no copying of any part of the site without consent |
+| PL | Bart-Sat, Echostar, GVT, ISKO, Tel-Kab, Telsat.tv, TK Chopin, TTUKST, TVK Toruń, TVK-NET, TVKG, Vectra in Toruń | only the first and last frequency of a full scan. Nothing says that the first one is in use or has the network information |
+| PL | Eltronik | a first frequency, as the row above it |
+| PL | Inea | a frequency and network ID, but no symbol rate or modulation |
+| PL | Multimedia Polska, Vectra | no start frequency, except the range for Toruń |
+| PL | Netia | no sign of a DVB-C network found |
+| PL | Ostrowski (Zielona Góra) | its [guide](http://www.ostrowski.pl/upload/dokumenty/instrukcja_wyszukiwania_kanalow_cyfrowych.pdf) has a start frequency; not read yet |
+| PL | TVK SM Lubartów | the page gives two different sets of frequencies |
+| PL | WTVK (Poznań) | every frequency for two areas, but no symbol rate, modulation or network ID |
 | SE | Sappa | the site answers a script with HTTP 403, also for robots.txt |
 | SK | [Slovanet](https://www.slovanet.net/pomoc-a-podpora/navody-a-postupy/), channel grid per town | the [terms of the site](https://www.slovanet.net/pravne-informacie/): personal, non-commercial use only, no copying without written consent. The ten DVB-C towns have no symbol rate; the other nine use DVB-T on the cable |

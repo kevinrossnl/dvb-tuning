@@ -620,9 +620,9 @@ def test_weights_official_terrestrial_lists_2_cable_providers_1_5():
 	assert common.WEIGHTS == {"terrestrial": 2.0, "cable": 1.5, "atsc": 2.0}
 	for s in sources.SOURCES:
 		assert s.weight == (1.5 if s.delivery == "cable" else 2.0)
-		# the scan instructions of Magenta, Telenet, VOO and Ziggo and curated/cables/start-values.json give start values; the other
+		# the scan instructions of Magenta, Play, Telenet, VOO and Ziggo and curated/cables/start-values.json give start values; the other
 		# cable sources full lists
-		assert s.start_values == (s.name in ("at-magenta", "be-telenet", "be-telenetcompact", "be-voo", "ch-leucom", "hu-one", "hu-tarr", "nl-ziggo", "ro-digi", "si-telemach") or s.name in start_values())
+		assert s.start_values == (s.name in ("at-magenta", "be-telenet", "be-telenetcompact", "be-voo", "ch-leucom", "hu-one", "hu-tarr", "nl-ziggo", "pl-play", "ro-digi", "si-telemach") or s.name in start_values())
 
 
 def obs(source, network, name, tp, delivery="terrestrial"):

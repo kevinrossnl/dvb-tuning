@@ -192,6 +192,15 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | SKV | `cables_nl_skv.py` | `cables/nl-skv.json` (maintainers) and `curated/cables/start-values.json` | the contact page of skv.nl |
 | TriNed | `cables_nl_trined.py` | `cables/nl-trined.json` (maintainers) and `curated/cables/start-values.json` | the contact page of trined.nl |
 | providerforum.nl (Ziggo, channels in use) | `cables_nl_ziggoinuse.py` | `cables/nl-ziggoinuse.json` (maintainers) and `curated/cables/nl-ziggo-in-use.json` | the contact page of providerforum.nl |
+| Grodziska Spółdzielnia Mieszkaniowa | `cables_pl_grodzisk.py` | `cables/pl-grodzisk.json` | the contact data on gsm-grodzisk.pl |
+| Intelly | `cables_pl_intelly.py` | `cables/pl-intelly.json` (maintainers) and `curated/cables/start-values.json` | the contact page of intelly.pl |
+| Koba | `cables_pl_koba.py` | `cables/pl-koba.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koba.pl |
+| Petrus | `cables_pl_petrus.py` | `cables/pl-petrus.json` (maintainers) and `curated/cables/start-values.json` | the contact page of petrus.pl |
+| Play (P4) | `cables_pl_play.py` | `cables/pl-play.json` | the contact page of play.pl |
+| Promax | `cables_pl_promax.py` | `cables/pl-promax.json` (maintainers) and `curated/cables/start-values.json` | the contact page of promax.media.pl |
+| RTK Nowy Sącz | `cables_pl_rtk.py` | `cables/pl-rtk.json` (maintainers) and `curated/cables/start-values.json` | the contact page of rtk.pl |
+| Stella | `cables_pl_stella.py` | `cables/pl-stella.json` | the contact page of stella.net.pl |
+| Telpol | `cables_pl_telpol.py` | `cables/pl-telpol.json` (maintainers) and `curated/cables/start-values.json` | the contact page of telpol.net.pl |
 | Toya | `cables_pl_toya.py` | `cables/pl-toya.json` (maintainers) and `curated/cables/start-values.json` | the contact page of toya.net.pl |
 | ZW Media | `cables_pl_zwmedia.py` | `cables/pl-zwmedia.json` | the contact data on zwmedia.pl |
 | Köpings Kabel-TV | `cables_se_koping.py` | `cables/se-koping.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koping.net |
