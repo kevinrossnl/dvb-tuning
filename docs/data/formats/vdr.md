@@ -32,10 +32,10 @@ Scanning is left to plugins (wirbelscan) or to `w_scan`/`dvbv5-scan` and a conve
    with "Update channels" 4 or 5 it adds the real channels of each transponder. This works for every satellite, cable
    provider and region of the run, also where no source reports services.
 2. **Channels** (`services/<type>/<group>/channels.conf`): the services of `services.json` with name, provider, SID,
-   NID (the original network ID) and TID, no PIDs: VDR reads them from the PAT and PMT when it tunes the channel
-   ("Update channels" 2 or more) and replaces CAID 0 with the CA systems it finds. Only the service types VDR adds from
-   the SDT itself (`sdt.c`: 0x01, 0x02, 0x04, 0x05, 0x0A, 0x16, 0x19, 0x1F, 0x20); a service without a SID, of a
-   transponder VDR can not tune, or with the channel ID of an earlier one is left out.
+   NID (the original network ID) and TID, no PIDs. VDR reads the PIDs from the PAT and PMT when it tunes the channel
+   ("Update channels" 2 or more), and replaces CAID 0 with the CA systems it finds.
+   - Only the service types VDR adds from the SDT itself are written (`sdt.c`: 0x01, 0x02, 0x04, 0x05, 0x0A, 0x16, 0x19, 0x1F, 0x20).
+   - Left out is a service without a SID, of a transponder VDR can not tune, or with the channel ID of an earlier one.
 
 Both are made: the transponder lines because they cover every list, the channels where the data is there. VDR's
 `sources.conf` and `diseqc.conf` are not written: they belong to the dish and the hardware of the machine, and VDR

@@ -1,6 +1,6 @@
 """The documentation (docs/maintainers/documentation.md): relative links that resolve (anchors included), paths in backticks that exist, a README
 index in every folder of docs/ that names every page, no page in docs/ over 25 KB, no heading twice on a page, no paragraph over
-100 words (80 in the user guide), and a line at the top of every test file that says what it tests."""
+100 words (80 in the user guide, docs/data and docs/plugin), and a line at the top of every test file that says what it tests."""
 import json
 import re
 import subprocess
@@ -11,7 +11,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
 MAX_PAGE = 25 * 1024
-MAX_WORDS = 80  # of a paragraph or list item in docs/users
+MAX_WORDS = 80  # of a paragraph or list item in SHORT
+SHORT = ("users", "data", "plugin")  # folders of docs/, with their subfolders
 REPO = "/owner/repo/"  # where the pages are on github.com, for the links that leave the files of the branch
 FENCE = re.compile(r"^\s*(```|~~~)")
 HEADING = re.compile(r"^(#{1,6})\s+(.*?)\s*#*\s*$")
@@ -186,9 +187,7 @@ def test_only_a_path_in_backticks_counts():
 
 
 MAX_PARAGRAPH = 100
-# Pages with longer paragraphs. A page that is not here has none: take a page out when it is rewritten, add none.
-LONG = {"docs/sources/attribution.md"}  # generated: its text is in dvbgen/attribution.py
-REWRITTEN = ("docs/how-it-works/", "docs/maintainers/", "docs/sources/", "tests/README.md", "scripts/README.md", "curated/README.md", "inputs/")
+CHECKED = ("docs/", "tests/README.md", "scripts/README.md", "curated/README.md", "inputs/")
 
 
 def words_per_paragraph(text):
@@ -209,7 +208,7 @@ def test_no_paragraph_is_longer_than_100_words():
 	bad = []
 	for md in markdown_files():
 		rel = md.relative_to(ROOT).as_posix()
-		if rel.startswith(REWRITTEN) and rel not in LONG:
+		if rel.startswith(CHECKED):
 			bad += [f"{rel}: {n} words: {start} ..." for start, n in words_per_paragraph(md.read_text(encoding="utf-8")) if n > MAX_PARAGRAPH]
 	assert not bad, "split or shorten these paragraphs (docs/maintainers/documentation.md):\n" + "\n".join(bad)
 
@@ -238,9 +237,9 @@ def test_no_heading_is_twice_on_a_page():
 	assert not twice, "\n".join(twice)
 
 
-def test_no_long_paragraph_in_the_user_guide():
-	"""Box owners read on a phone and often not in their own language: split a long paragraph, or make it a list."""
-	long = [f"{p.relative_to(ROOT)}: {n} words: {text[:60]}..." for p in sorted((DOCS / "users").glob("*.md"))
+def test_no_long_paragraph_for_users_of_the_box_the_files_and_the_plugin():
+	"""They read on a phone and often not in their own language: split a long paragraph, or make it a list."""
+	long = [f"{p.relative_to(ROOT)}: {n} words: {text[:60]}..." for folder in SHORT for p in sorted((DOCS / folder).rglob("*.md"))
 		for text in paragraphs(p.read_text(encoding="utf-8")) for n in [word_count(text)] if n > MAX_WORDS]
 	assert not long, f"more than {MAX_WORDS} words:\n" + "\n".join(long)
 

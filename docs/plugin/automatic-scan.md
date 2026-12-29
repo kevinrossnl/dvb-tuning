@@ -36,17 +36,23 @@ In the code this is the transponder check. It tunes the way Satfinder does. For 
 The transponders with a lock go to `/etc/enigma2/channellistsupdate/scan.lamedb5`. The channel list and the bouquets are
 never touched.
 
-**Reading the provider** (`si.py`) uses section filters on the PAT and the NIT, on the demux of the raw channel. It ends
-when the row of the transponder is there. Without the row it ends after 10.5 seconds, or after 20 seconds when nothing was
-heard. An SDT that comes during that wait still counts; without one the IDs come from the row of the provider. When it is not possible on an image or tuner, the scan goes on without it.
+**Reading the provider** (`si.py`) uses section filters on the PAT and the NIT, on the demux of the raw channel.
+
+- It ends when the row of the transponder is there. Without the row it ends after 10.5 seconds, or after 20 seconds when nothing was
+  heard.
+- An SDT that comes during that wait still counts. Without one the IDs come from the row of the provider.
+- When it is not possible on an image or tuner, the scan goes on without it.
 
 ### New frequencies
 
 New frequencies are those that a NIT names and `satellites.xml` does not have. At most 20 are tried per scan, first the
-ones never tried before (`tried.json`). Only a lock with an SDT counts. Not tried are frequencies on a carrier of the list,
-in a band or polarization the list does not have there, or with a stream selection.
-A cable or terrestrial frequency that can not exist is not tried either: outside 40-1100 MHz for cable or 40-900 MHz for terrestrial, or a
-cable symbol rate outside 1-7.5 MBd.
+ones never tried before (`tried.json`). Only a lock with an SDT counts.
+
+Not tried is a frequency:
+
+- on a carrier of the list, or in a band or polarization the list does not have there;
+- with a stream selection;
+- that can not exist: outside 40-1100 MHz for cable or 40-900 MHz for terrestrial, or a cable symbol rate outside 1-7.5 MBd.
 
 ### A scan that receives nothing
 
@@ -73,9 +79,12 @@ as one frequency, and the result has the system the tuner reports.
 - A DVB-T2 line with another PLP goes first. When it locks, "DVB-T or T2" is only tried as DVB-T2.
 
 **A lock on nothing.** Some drivers report a lock where there is no signal, for example just after a switch from DVB-T to
-DVB-C. So a cable or terrestrial lock only counts with a TSID, or with an SNR or signal strength above 0. The scan waits up
-to 4 seconds for one of them. A satellite lock needs no signal value. For
-every kind, a lock that is gone when the scan stops waiting counts only when it gave an ID.
+DVB-C.
+
+- A cable or terrestrial lock only counts with a TSID, or with an SNR or signal strength above 0. The scan waits up to 4 seconds for one of
+  them.
+- A satellite lock needs no signal value.
+- For every kind, a lock that is gone when the scan stops waiting counts only when it gave an ID.
 
 ### Tuners that receive cable or antenna, one at a time
 

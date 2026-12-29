@@ -47,12 +47,15 @@ SITES = {"lyngsat": ("https://www.lyngsat.com", "LyngSat", "lyngsat.com"),
 	"kingofsat": ("https://kingofsat.net", "KingOfSat", "kingofsat.net")}
 
 LICENCE_TEXT = (
-	f"The files this project makes (`satellites.xml`, `cables.xml`, `terrestrial.xml`, `atsc.xml`, the services in `services/`, the "
-	f"files of the other formats in `formats/` ({registry.titles()}), the report, `CHANGES.md`, `*-changes.json`, the files in `provenance/`) are published under the "
-	f"[{OUTPUT_LICENCE}]({GPL2}), which fits the GPL-2.0 of "
-	"dtv-scan-tables, a source of the cable, terrestrial and ATSC lists. The files per "
-	"source in `sources/` of the results branch keep the licence or terms of their own source, named in the tables "
-	"below and in each file. The code of this project is under the same licence (`LICENSE`).")
+	f"You may use, change and share the files this project makes under the [{OUTPUT_LICENCE}]({GPL2}), which fits the GPL-2.0 of "
+	"dtv-scan-tables, a source of the cable, terrestrial and ATSC lists. That goes for:\n\n"
+	"- the lists `satellites.xml`, `cables.xml`, `terrestrial.xml` and `atsc.xml`;\n"
+	f"- the same lists for other programs and meters, in `formats/`: {registry.titles()};\n"
+	"- the services in `services/`;\n"
+	"- the report, `CHANGES.md`, `*-changes.json` and the files in `provenance/`;\n"
+	"- the code of this project (`LICENSE`).\n\n"
+	"**Not for the files per source**, in `sources/` of the results branch. Each of them keeps the licence or terms of its own source. "
+	"The tables on this page and the file itself name them.")
 # The first lines of LICENSE on the results branch: the GPL-2.0 text alone would not say "or later".
 LICENCE_HEADER = (
 	f"SPDX-License-Identifier: {OUTPUT_SPDX}\n\n"
@@ -80,8 +83,8 @@ def open_lists():
 		("scan-lists", "dvb-tuning, lists to search every channel", "docs/how-it-works/scan-lists.md",
 			"cables.xml and terrestrial.xml (made by calculation, no data of others)", "GPL-2.0-or-later, this project", "none needed"),
 		("settings-openpli-community", "HansSettings (channel list)", "https://gitlab.openpli.org/openpli/hanssettings",
-			"the lamedb transponders of the channel list (a vote, weight 1.5 by default; never enough alone to put a "
-			"transponder in satellites.xml, and left out of the files of every other format); the lamedb itself is not published",
+			"satellites.xml: the transponders of this channel list count as one vote (weight 1.5 by default), never enough alone to put a "
+			"transponder in the list. They are left out of the files of every other format, and the channel list itself is not published",
 			sat["settings-openpli-community"].licence, "HansSettings"),
 	]
 
@@ -92,7 +95,7 @@ def satellite_feeds():
 		"transponders and services of the public website, delivered by the maintainers as a feed "
 		f"(`inputs/feeds/{key}.json`)", persource.SOURCES[key].licence, f"Source: {SITES[key][1]} ({SITES[key][2]})")
 		for key in ("lyngsat", "kingofsat")] + [("sat-si", persource.SOURCES["sat-si"].title, "https://www.ses.com",
-		"confirms transponders of the other sources (it adds none); read from the satellite signal by the maintainers and "
+		"confirms transponders of the other sources and adds none; read from the satellite signal by the maintainers and "
 		"delivered as a feed (`inputs/feeds/sat-si.json`)", persource.SOURCES["sat-si"].licence,
 		"Source: service information broadcast by SES, M7 Group and the other operators of the transponders read")]
 
@@ -183,31 +186,31 @@ def markdown(dates=None, run=None, files=None):
 			f"without dates: [docs/sources/attribution.md]({repository()}/blob/main/docs/sources/attribution.md). How a source asks for "
 			f"its data to be removed: [docs/sources/takedown.md]({repository()}/blob/main/docs/sources/takedown.md).", ""]
 	else:
-		lines += ["Every source this project reads, with its URL, its licence or terms and the attribution it asks for. "
-			"The results branch has the same list with the date every source was last read (`SOURCES.md`). How a source "
-			"asks for its data to be removed: [takedown.md](takedown.md).", "",
-			"This file is generated from the tables the generator uses: `python3 -m dvbgen attribution docs` "
-			"(the tests check that it is current).", ""]
+		lines += ["Where does the data come from, and what may you do with it? This page names every source, with its address, its "
+			"licence or terms, and the attribution: how the source wants to be named.", "",
+			"- **You use the lists:** read [the licence of the output](#licence-of-the-output).",
+			"- **You want to know when a source was last read:** "
+			f"[`SOURCES.md`]({repository()}/blob/results/SOURCES.md) on the results branch has the same list with dates.",
+			"- **You own a source and want its data removed:** see [Removal requests](takedown.md).", "",
+			"This page is made by a program, so do not edit it: `python3 -m dvbgen attribution docs`.", ""]
 	lines += ["## Licence of the output", "", LICENCE_TEXT, "",
-		"Only facts are taken from the sources: transponder and network parameters (frequency, polarization, symbol "
-		"rate, modulation, IDs) and the names of satellites, networks and services. Where a source has terms of its "
-		"own, they are named below and apply to its data.", ""]
+		"**Only facts are taken from the sources:** the values that a receiver needs to tune (frequency, polarization, symbol "
+		"rate, modulation, IDs), and the names of satellites, networks and services. When a source has terms of its "
+		"own, they are in its row and apply to its data.", ""]
 	sections = [
-		("Open lists", "Read at every results run (at most once per 24 hours). The downloaded files are kept in the "
-			"GitHub Actions cache of the workflows and are not published; the output and the per-source files of the "
-			"results branch hold only the values taken from them.", open_lists()),
-		("Satellite feeds", "The maintainers read these public websites (respecting robots.txt, never past a bot check) "
-			"and the lists operators broadcast in the clear, "
-			"and deliver the transponders and services as feeds; the generator weighs them like the other sources.",
+		("Open lists", "Lists that anyone may download, and two that this project makes itself. Every results run reads them, at most "
+			"once per 24 hours. The downloaded files are not published. The published files hold only the values taken from them.", open_lists()),
+		("Satellite feeds", "A feed is a file with the transponders and services of one source. The maintainers make these feeds "
+			"from public websites, and from the lists that operators broadcast unencrypted. They respect robots.txt and never go past a "
+			"bot check. In the vote these feeds are weighed like the other sources.",
 			satellite_feeds()),
-		(OFFICIAL, "Regulators, network operators and cable providers "
-			"(`dvbgen/official/`). They are in the report and vote only with the setting `CABLES_TERRESTRIAL_FEEDS_VOTE`; "
-			"what is special about a source, and which "
-			"sources are not used, is in the notes for [cable](cables-notes.md), [terrestrial](terrestrial-notes.md), "
-			"[outside Europe](cables-terrestrial-overseas.md) and [ATSC](atsc-notes.md)." if not results else
+		(OFFICIAL, "Lists from the regulators, network operators and cable providers themselves. They are always in the report. They "
+			"only count for the lists when the setting `CABLES_TERRESTRIAL_FEEDS_VOTE` is on.\n\n"
+			"What is special about a source, and which sources are not used: the notes for [cable](cables-notes.md), "
+			"[terrestrial](terrestrial-notes.md), [outside Europe](cables-terrestrial-overseas.md) and [ATSC](atsc-notes.md)." if not results else
 			"Regulators, network operators and cable providers (`dvbgen/official/`); details in "
 			"docs/sources/ of the main branch.", _official_rows()),
-		("Checks only", "Read for the checks in the report; nothing of them goes into the output files.", checks()),
+		("Checks only", "The lists are compared with these sources, to find mistakes. Nothing of them goes into the published lists.", checks()),
 	]
 	for title, intro, rows in sections:
 		named = files if title != "Checks only" else None
@@ -217,8 +220,8 @@ def markdown(dates=None, run=None, files=None):
 		else:
 			lines += _table(rows, dates, files=named) + [""]
 	lines += ["## Receiver scans", "",
-		"The scans that contributors send in by pull request (`inputs/receivers/` of the main branch) are published "
-		f"under [CC0 1.0]({CC0}) by their contributors; they are the main source of the output.", ""]
+		"The main source of the lists: what the receivers of contributors measured themselves. The scans are in `inputs/receivers/` of "
+		f"the main branch. Their contributors publish them under [CC0 1.0]({CC0}): anyone may use them for anything.", ""]
 	return "\n".join(lines).rstrip("\n") + "\n"
 
 
@@ -226,11 +229,13 @@ def docs_pages():
 	"""{file name: text} of the generated pages of docs/sources/."""
 	pages = {os.path.basename(DOCS): markdown()}
 	for page, (title, kinds) in OFFICIAL_PAGES.items():
-		pages[page] = "\n".join([f"# {title}", "", "The official sources (regulators, network operators and cable providers), each with its URL, its licence "
-			"or terms and the attribution it asks for. The other sources and the licence of the output: "
-			"[attribution.md](attribution.md). Generated, as that page: `python3 -m dvbgen attribution docs`.", "",
-			"\"Used for\" has the feed. **weekly**: the workflow `cables-terrestrial-sources` fetches it. **by the maintainers**: they deliver it in "
-			"`inputs/feeds/`.", ""] + _table(_official_rows(kinds, short=True))) + "\n"
+		pages[page] = "\n".join([f"# {title}", "", "Lists from the regulators, network operators and cable providers themselves. Each row has the "
+			"address, the licence or terms, and the attribution: how the source wants to be named.", "",
+			"The other sources, and what you may do with the lists: [Sources and attribution](attribution.md). This page is made by a "
+			"program, so do not edit it: `python3 -m dvbgen attribution docs`.", "",
+			"\"Used for\" names the feed, the file with the lines of that source, and how it is read:", "",
+			"- **weekly**: the workflow `cables-terrestrial-sources` reads the source;",
+			"- **by the maintainers**: they deliver the feed in `inputs/feeds/`.", ""] + _table(_official_rows(kinds, short=True))) + "\n"
 	return pages
 
 

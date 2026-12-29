@@ -20,7 +20,12 @@ The page has the same four parts as the main screen on the TV: [Update lists](up
 scans](contribute-scans.md), [Test and report a problem](test-and-report.md) and [Advanced](advanced.md). A problem is
 shown at the field it is about.
 
-<img src="images/phone-page.png" alt="The settings page on the phone (example values)" width="320">
+<details>
+<summary>Show a picture of the whole page (it is long)</summary>
+
+<img src="images/phone-page.png" alt="The settings page on the phone, from top to bottom (example values)" width="320">
+
+</details>
 
 ## Keep it safe
 

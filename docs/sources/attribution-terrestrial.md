@@ -1,8 +1,13 @@
 # Attribution: official terrestrial sources
 
-The official sources (regulators, network operators and cable providers), each with its URL, its licence or terms and the attribution it asks for. The other sources and the licence of the output: [attribution.md](attribution.md). Generated, as that page: `python3 -m dvbgen attribution docs`.
+Lists from the regulators, network operators and cable providers themselves. Each row has the address, the licence or terms, and the attribution: how the source wants to be named.
 
-"Used for" has the feed. **weekly**: the workflow `cables-terrestrial-sources` fetches it. **by the maintainers**: they deliver it in `inputs/feeds/`.
+The other sources, and what you may do with the lists: [Sources and attribution](attribution.md). This page is made by a program, so do not edit it: `python3 -m dvbgen attribution docs`.
+
+"Used for" names the feed, the file with the lines of that source, and how it is read:
+
+- **weekly**: the workflow `cables-terrestrial-sources` reads the source;
+- **by the maintainers**: they deliver the feed in `inputs/feeds/`.
 
 | Source | URL | Used for | Licence or terms | Attribution |
 |---|---|---|---|---|

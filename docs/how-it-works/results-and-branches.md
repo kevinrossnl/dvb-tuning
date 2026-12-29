@@ -125,12 +125,23 @@ Only derived data, never a downloaded file:
 | File | What |
 |---|---|
 | `positions/positions-reference.json` | the ITU filings and active satellites of the [position check](position-check.md), with the download dates |
-| `cables-terrestrial/cables-terrestrial-feeds.zip` | the feeds of the official sources |
+| `cables-terrestrial/cables-terrestrial-feeds.zip` | the newest feed of every official source the workflow reads, with an `index.json` |
+| `cables-terrestrial/requests.json` | when each of those sources was last asked, so none is asked too often |
+| `cables-terrestrial/list-dates.json` | [since when](../data/list-ages.md) the lists of dtv-scan-tables have their content |
 | `operators/missing.json` | the satellites missing in the last operators run |
 | `operators/sec-fleets.json` | the fleet lists read from the reports at the SEC |
 
 `scripts/common/publish_branch.sh latest` rebuilds `results` and `cache` with one commit per file and force-pushes them. So old
 versions do not pile up, and every file keeps the date of its last change.
+
+**Why the feeds are one zip.** The runs always need all feeds together, and one file keeps them together:
+
+- The feeds and their `index.json` are saved in one step, so they always belong to the same run.
+- A run that checks a pull request gets them with one request to GitHub.
+- A feed that is no longer made is gone from the next zip. Nothing has to remove it from the branch.
+
+GitHub does not show what is in a zip. When the feeds of the official sources vote, you can read the lines of each one in
+[`sources/`](per-source-files.md) of the `results` branch.
 
 ## Downloaded files
 

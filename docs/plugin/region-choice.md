@@ -94,9 +94,9 @@ The script (`find_names` in `clients/shell/channel-lists-update.sh`) looks a nam
 `SHA256SUMS` at the top of the results. It can not ask anything, so a split region gets the list of its country.
 
 - **While enigma2 runs** it would overwrite a changed settings file when it stops. So the settings stay as they are and
-  the list on the box has the region **under both names**: the tuner keeps working whatever happens next. The lite
-  plugin sets the new name at the next start of the GUI (`save_names`); the next update then leaves the old name out.
-  Without the lite plugin the list keeps both names, until the user chooses the new one in the tuner setup.
+  the list on the box has the region **under both names**: the tuner keeps working whatever happens next.
+  - With the lite plugin: it sets the new name at the next start of the GUI (`save_names`). The next update then leaves the old name out.
+  - Without the lite plugin: the list keeps both names, until the user chooses the new one in the tuner setup.
 - **While enigma2 is stopped** the script changes the name in `/etc/enigma2/settings` itself, and only that line.
 - `restore` and `previous` go back to the name of before in the same two ways.
 - `/etc/enigma2/channellistsupdate/region-names` has one line per name: list, from, to, and `todo` or `done`.

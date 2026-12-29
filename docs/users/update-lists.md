@@ -55,8 +55,9 @@ tested with a real ATSC tuner yet. Please tell us how it goes.
 
 ## Which lists
 
-**Which lists** decides which satellites and countries are in your lists. Smaller lists let an older receiver start
-faster and use less memory. You can leave everything at the default.
+**Which lists** is a line on the screen [Update lists](#update-lists). Press OK on it to choose which satellites and
+countries are in your lists. Smaller lists let an older receiver start faster and use less memory. You can leave
+everything at the default.
 
 **Satellites:**
 
