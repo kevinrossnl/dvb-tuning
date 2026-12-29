@@ -40,3 +40,15 @@ def test_what_can_not_be_right_is_refused(area):
 def test_planned_channels_need_the_reason():
 	with pytest.raises(ValueError, match="planned_note"):
 		_nationalplan.parse(plan({"name": "Ostend", "channels": [30], "planned": [21]}, planned_note=None), Stats(), "BE")
+
+
+def test_an_area_can_have_the_system_of_some_channels():
+	lines = _nationalplan.parse(plan({"name": "Ostend", "channels": [30, 31, 32], "systems": {"DVB-T": [30], "DVB-T2": [32]}}, {"name": "Ghent", "channels": [30]}), Stats(), "BE")
+	assert [(line.name, line.frequency, line.values.get("system")) for line in lines] == [
+		("Ostend", 546000, 0), ("Ostend", 554000, None), ("Ostend", 562000, 1), ("Ghent", 546000, None)]
+
+
+@pytest.mark.parametrize("systems", [{"DVB-T": [21]}, {"DVB-T": [30], "DVB-T2": [30]}, {"DVB-S": [30]}, {"DVB-T": [30, 30]}])
+def test_a_system_is_for_a_channel_of_the_area(systems):
+	with pytest.raises(ValueError, match="systems"):
+		_nationalplan.parse(plan({"name": "Ostend", "channels": [30], "systems": systems}), Stats(), "BE")

@@ -209,8 +209,10 @@ Looked at in December 2026, and not read.
 | AX | Traficom | lists no transmitters on Åland; the page of the broadcaster is used |
 | CH | BAKOM GE06 transmitter data | planning data, not the channels in use |
 | CY | Department of Electronic Communications, move to DVB-T2 (2026) | the announcement has no channels |
+| CY, the north | [announcement of the broadcasting authority there](https://haberkibris.com/yayincilikta-dvb-t-donemi-basladi-2019-04-01.html) (news article, April 2019) | DVB-T on channels 41 and 44, without a site, and nothing newer that confirms it |
 | FR | data.gouv.fr: frequency plans; ANFR installations above 5 W | the plans are gone (HTTP 410) and were of 2011 and 2012; the installations have only the band |
-| GR | Digea, frequencies per site | no data address found; the site answered HTTP 522 |
+| GR | [Digea, frequencies per site](https://www.digea.gr/el/tileoptikoi-stathmoi/syhnotites-ekpompis-tileoptikon-stathmon) | its [terms](https://www.digea.gr/el/oroi-hrisis) forbid copying and republishing |
+| IT | [RAS](https://www.ras.bz.it/de/fernsehen/sendernetz/), the local multiplexes of South Tyrol | the plan of AGCOM has its channels 21, 34 and 42. They are DVB-T today, and a move to DVB-T2 is to come, so the system stays open |
 | IT | AGCOM Catasto | a search application behind a firewall, no bulk export |
 | ME | EKIP, allotment plan | of 2011, with channels above 694 MHz |
 | MK | AEK, coverage report of 2017 | no channels |
@@ -220,3 +222,4 @@ Looked at in December 2026, and not read.
 | RS | ETV coverage maps | an embedded map, no list of channels |
 | SE | PTS | behind a bot protection; Teracom is used |
 | SI | RTV Slovenija, DVB-T | terms: no automated reading without consent; its list is [entered by hand](cables-terrestrial-by-hand.md) |
+| TR | RTÜK, national DVB-T2 plan ([2023](https://www.rtuk.gov.tr/Media/FM/Birimler/iztah/brific_plan_revizyonu_10kasim2023.pdf)) | a plan per mast; on the air is only a trial, first in Istanbul, and no official page names its channels |

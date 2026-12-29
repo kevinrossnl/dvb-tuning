@@ -14,7 +14,7 @@ gives "DVB-T or T2".
 | read by the workflow | MA, NZ, TH, UZ, the French overseas territories |
 | read by the maintainers | AU, TN, ZW |
 | from the PDF: a newer edition of the same form changes the feed, another form is refused and the last feed stays | ID, VN |
-| in a file of `curated/terrestrial/`, with [the steps to write the feed](cables-terrestrial-by-hand.md#writing-a-feed) | CO, GE, LS, NA, ZA |
+| in a file of `curated/terrestrial/`, with [the steps to write the feed](cables-terrestrial-by-hand.md#writing-a-feed) | CO, GE, IR, LS, NA, ZA |
 
 The channels per area of ID, VN and the last row are on the [readable pages](../../curated/terrestrial/channel-plans.md).
 
@@ -66,6 +66,21 @@ provinces, each with its municipalities and channels. The page says that it is i
 - One list per province and one for the country: 225 areas is far above the limit of `regions.json`.
 - The area of Jakarta also covers municipalities in other provinces. Provinces made after 2019 are under their old one (article 7).
 - A document with other areas or without DVB-T2, or a page that says the regulation is no longer in force, is refused.
+
+## IR: a list of volunteers
+
+**Not confirmed by IRIB**, the broadcaster: none of its pages could be read. The channels are from [ostaniha](https://t.me/s/ostaniha/11090), a
+Telegram channel of volunteers who follow its provincial programmes: a list of Azar 1405 (November and December 2026), with a message per town.
+
+- 50 regions with the channels of 66 transmitters. The list only numbers the transmitters of a town, so a town is one region. Parchin and
+  Chitgar, east and west of Tehran, have a name of their own.
+- **It is not every town of the country**, so "Iran: channels in use" can miss a channel. The list of all possible channels has them all.
+- **DVB-T or DVB-T2:** there are five packages. [The message about Tehran](https://t.me/s/ostaniha/19066) (May and June 2026) says that 3, 4 and 5
+  need DVB-T2, so Tehran has 482, 506 and 602 MHz as DVB-T and 530, 554 and 674 MHz as DVB-T2. That it is the same elsewhere is
+  derived, so there the lines are "DVB-T or T2".
+- A DVB-T of the open lists does not count (`CHANGING` in `dvbgen/list_systems.py`): they had every line of Tehran and Kermanshah as DVB-T.
+- Left out: Isfahan 59, off since a message of October and November 2026, and Damavand, off since the start of 2026.
+- The list has channel numbers; the frequency is 306 + 8 x channel MHz.
 
 ## LS: the sites of Lesotho Television
 
@@ -207,8 +222,12 @@ maintainers deliver the feed, because the site shows a bot check.
 | Country | Source | Why not |
 |---|---|---|
 | CO | RTVC, channels per region | analogue channels |
+| DZ | Ministry of Communication, stations ([1](https://www.ministerecommunication.gov.dz/fr/node/216), [2](https://www.ministerecommunication.gov.dz/fr/node/217)) | not read: robots.txt gave no answer |
+| EG | posts on forums of May and June 2019 | no official list; they repeat each other, with mistakes |
 | HK | [OFCA, frequency table](https://data.gov.hk/en-data/dataset/hk-ofca-ofca-ofca-dataset-20/resource/397961a0-67cb-4531-b13b-0415b8563cd8) | DTMB: `terrestrial.xml` has no value for it, so Hong Kong [has no list](../how-it-works/cables-terrestrial-values.md#countries-with-another-television-system) |
 | IL | [Second Authority, Idan+](https://www.rashut2.org.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%95%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%95%D7%94%D7%95%D7%93%D7%A2%D7%95%D7%AA-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA/%D7%91%D7%A7%D7%A8%D7%95%D7%91-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%A2%D7%99%D7%93%D7%9F-%D7%A4%D7%9C%D7%95%D7%A1-%D7%9E%D7%AA%D7%A7%D7%93%D7%9D-%D7%99%D7%95%D7%AA%D7%A8) (February 2025) | not needed: only DVB-T2 now, channels 28 and 32, and the scan list has them as DVB-T2. "Israel/Palestine" of the open lists keeps "DVB-T or T2": it is also for transmitters this source does not cover |
 | MY | [MYTV, frequencies](https://mytvbroadcasting.my/faq-type/frequency/) | a PDF about the move of 2020; all rights reserved |
+| PK | [trial at Murree](https://cpec.gov.pk/project-details/41) | DTMB, no DVB-T; a decision for the whole country was not found |
 | TH | [NBTC, frequency plans](https://broadcast.nbtc.go.th/) | the terms of that site forbid copying and automatic reading; the [open data](#th-the-open-data-of-nbtc) are read instead |
+| TN | [L'Italia in Digitale](https://www.litaliaindigitale.it/africa-in-digitale/mux-ont-tunisia/) | a list of volunteers with other channels than ONT in some governorates |
 | TW | [NCC, digital television transmitters](https://data.gov.tw/dataset/95107) | open licence, but no channel; robots.txt of its host answers HTTP 403 |

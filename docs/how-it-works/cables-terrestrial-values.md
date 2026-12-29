@@ -20,8 +20,9 @@ mode and hierarchy. Lines that are then the same become one line. No frequency i
 **A PLP other than 0 stays.** "DVB-T or T2" asks for PLP 0. So a DVB-T2 line with another PLP stays next to it, one line per
 PLP. enigma2 scans them apart.
 
-**Not changed:** a single region keeps the values of its sources, except in Greece, which is changing to DVB-T2. Countries with
-another standard are not touched. Other formats have no value "DVB-T or T2" and write a line for each system.
+**Not changed:** a single region keeps the values of its sources, except in Greece, which is changing to DVB-T2, and in Iran,
+which has both next to each other. Countries with another standard are not touched. Other formats have no value "DVB-T or T2" and write a
+line for each system.
 
 ## A line without a PLP
 

@@ -169,6 +169,14 @@ A table of the file, one per area, with the page of the PDF. Only a table with `
 
 `national` names all of 1 to 11 (`null`: no channel there). A footnote of a local network has "network": "local <its key>".
 
+## MT: the free multiplex
+
+Malta has one multiplex, of the public broadcaster PBS: channel 43, DVB-T, unencrypted. It is from
+[a decision of the regulator MCA of 3 March 2023](https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf)
+(section 4.2 and note 50, page 27). The pay platform of GO ended in February 2023, and nobody had asked for its channels then.
+
+- The document is almost four years old, and states no terms.
+
 ## RS: the RATEL allotment plan
 
 The [allotment plan for 470 to 694 MHz](https://www.ratel.rs/storage/upload/2024/12/Pravilnik-plan-raspodele-frekvencija-%281%29.pdf) of the

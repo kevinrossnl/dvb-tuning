@@ -136,7 +136,7 @@ def test_band_iii_is_that_of_ecc_report_35(country):
 def test_the_words_behind_a_name_are_those_enigma2_looks_for():
 	assert channelplan.shown("Winter Hill", "GB") == "Winter Hill (Europe DVB-T)"
 	assert channelplan.shown("Winter Hill (Europe DVB-T/T2)", "GB") == "Winter Hill (Europe DVB-T/T2)"
-	assert channelplan.shown("Taipei", "TW") == "Taipei" and channelplan.shown("Tehran", "IR") == "Tehran"  # no plan enigma2 knows
+	assert channelplan.shown("Taipei", "TW") == "Taipei" and channelplan.shown("Nairobi", "KE") == "Nairobi"  # no plan enigma2 knows
 	for country in ("GB", "AU", "NZ", "RU"):
 		assert channelplan.plain(channelplan.shown("Site", country)) == "Site"
 	assert len({p.id for p in channelplan.PLANS.values()}) == len(set(channelplan.PLANS.values()))

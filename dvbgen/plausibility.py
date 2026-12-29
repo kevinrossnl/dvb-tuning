@@ -62,7 +62,7 @@ UHF_RASTER = (470000, 862000, 474000, 8000)  # kHz: band, first channel, step
 # The countries of the 8 MHz UHF raster (the European plan of GE06), by the ISO code in front of the network key. Other
 # countries use other rasters (Australia 7 MHz, the Americas and Taiwan 6 MHz), and the lists of VHF band III use 177.5
 # and 178 MHz alike: they are not checked.
-UHF_8MHZ = set("AD AL AM AT AX AZ BA BE BG BL BY CH CY CZ DE DK EE EH ES FI FO FR GB GE GF GI GP GR HR HU ID IE IS IT LI LS "
+UHF_8MHZ = set("AD AL AM AT AX AZ BA BE BG BL BY CH CY CZ DE DK EE EH ES FI FO FR GB GE GF GI GP GR HR HU ID IE IR IS IT LI LS "
 	"LT LU LV MA MC MD ME MF MK MQ MT NC NL NO PF PL PM PT RE RO RS RU SE SI SK SM TN TR UA UZ VA VN WF XK YT ZA ZW".split())
 
 CHECKS = {

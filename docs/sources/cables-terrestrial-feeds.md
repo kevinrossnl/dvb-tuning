@@ -97,6 +97,7 @@ channel in it need not be on air.
 | `hu-nmhh` | site | **yes** | the national and local networks. What it removes is above 694 MHz, from before that band was cleared |
 | `id-komdigi` | service area | no | the master plan of 2019; a plan |
 | `ie-2rn` | site | **yes** | MUX 1 and MUX 2 at each of the 66 sites |
+| `ir-ostaniha` | town | no | the list of volunteers of November and December 2026, not confirmed by IRIB; not every town of the country |
 | `is-fjarskiptastofa` | region | no | every UHF transmitter; the open lists have other regions, so no effect |
 | `it-agcom` | group of provinces | no | the national networks and the local ones of the first level, the second level in three areas; a plan |
 | `ls-lca` | site on air | no | one broadcaster in July 2022, and a scan list; kept by hand |
@@ -104,6 +105,7 @@ channel in it need not be on air.
 | `lu-ilr` | country | no | the one transmitter in the list of ILR; kept by hand |
 | `lv-lvrtc` | station | no | the six networks of LVRTC; first a sample of the lines that would leave. Other regions of the open lists combine several stations |
 | `ma-haca` | site | no | the three multiplexes; a plan (assigned frequencies) |
+| `mt-mca` | country | no | the one free multiplex, from a decision of the regulator of March 2023; kept by hand |
 | `na-cran` | site | no | the channelling plan of 2025; a plan |
 | `nl-rdi` | town | **yes** | every DVB-T2 multiplex at every site, 5 or 6 channels each |
 | `no-ntv` | transmitter or gap filler | no | the coverage map: four channels at a transmitter, one at a gap filler |
@@ -164,6 +166,8 @@ same as for the other feeds.
 | by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
 | by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-delta`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `pl-toya`, `se-koping` | one line per network, in `curated/cables/start-values.json` |
 | by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `se-koping` | one line each, in `curated/cables/start-values.json` |
+| by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `gi-freeview`, `ir-ostaniha`, `ls-lca`, `lu-ilr`, `mt-mca`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
+| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `pl-toya`, `se-koping` | one line each, in `curated/cables/start-values.json` |
 
 ## The format
 
