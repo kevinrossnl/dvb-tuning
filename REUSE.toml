@@ -22,6 +22,12 @@ path = "clients/enigma2/plugin/ChannelListsUpdate/qrcodegen.py"
 SPDX-FileCopyrightText = "Copyright (c) Project Nayuki. (MIT License)"
 SPDX-License-Identifier = "MIT"
 
+# Public root certificates, copied unchanged
+[[annotations]]
+path = "clients/enigma2-lite/plugin/ChannelListsUpdateLite/roots.pem"
+SPDX-FileCopyrightText = "The certificate authorities named in the file"
+SPDX-License-Identifier = "LicenseRef-Source-Terms"
+
 # Receiver scans that contributors send in (DATA-LICENSE)
 [[annotations]]
 path = "inputs/receivers/**"

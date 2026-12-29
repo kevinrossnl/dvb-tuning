@@ -60,6 +60,7 @@ LOG=${SATUPD_LOG:-/tmp/channel-lists-update-neutrino.log}
 LOG_LINES=500  # the log keeps the last 500 lines
 TMPFS=${SATUPD_TMP:-${TMPDIR:-/tmp}}  # the downloads land here (RAM) first, never straight on the flash
 DOWNLOADER=${SATUPD_DOWNLOADER:-}  # curl or wget; empty: curl when installed
+PYFETCH=""  # lists-common.sh: only the lite plugin for enigma2 has fetch.py
 CRONTAB=${SATUPD_CRONTAB:-crontab}
 MAX_BYTES=4194304  # per list; cables.xml is about 1 MB
 SUMS_BYTES=65536

@@ -32,6 +32,8 @@ SOURCES = sorted(name for name in os.listdir(PLUGIN) if name.endswith(".py"))
 # modules that VTi and OpenATV 6.4 have.
 ALLOWED_IMPORTS = {"__future__", "gettext", "os", "re", "Plugins", "Screens", "Components", "enigma", "logic", "i18n",
 	"__builtin__", "builtins"}  # one of the two, for enigma2's own _()
+# fetch.py is no part of the plugin in enigma2: the script runs it, and asks first whether it can (--check).
+FETCH_IMPORTS = ALLOWED_IMPORTS | {"socket", "ssl", "sys", "time", "urllib", "urllib2"}
 
 
 class Record(object):
@@ -616,7 +618,7 @@ class TestPython2Compatible(unittest.TestCase):
 				else:
 					continue
 				for module in modules:
-					self.assertIn(module.split(".")[0], ALLOWED_IMPORTS, "%s imports %s" % (name, module))
+					self.assertIn(module.split(".")[0], FETCH_IMPORTS if name == "fetch.py" else ALLOWED_IMPORTS, "%s imports %s" % (name, module))
 
 	def test_every_module_starts_with_the_future_imports(self):
 		for name, text in self.sources():

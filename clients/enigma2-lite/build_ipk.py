@@ -104,7 +104,7 @@ def data_files(version):
 	for i in range(1, len(parts) + 1):
 		files.append(("/".join(parts[:i]), None, 0o755))
 	for name in sorted(os.listdir(PLUGIN)):
-		if name.endswith(".py"):
+		if name.endswith((".py", ".pem")):
 			files.append(("%s/%s" % (TARGET, name), read(os.path.join(PLUGIN, name)), 0o644))
 	files.append(("%s/plugin.png" % TARGET, read(ICON), 0o644))
 	files.append(("%s/channel-lists-update.sh" % TARGET, bundled_script(), 0o755))

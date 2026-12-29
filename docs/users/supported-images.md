@@ -80,8 +80,21 @@ update is not available on VTi. Like the script, it does not scan or contribute.
 1. Download [the package](https://github.com/kevinrossnl/dvb-tuning/releases/latest/download/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk)
    on a PC and copy it to `/tmp` on the box. Many old images can not download from GitHub themselves.
 2. Run `opkg install /tmp/enigma2-plugin-extensions-channellistsupdate-lite_all.ipk` on the box.
-3. Version 1.0 on OpenPLi and the original Vu+ image: run `opkg install curl` too, or the update can not download. Newer
-   versions ask at the first update whether they may install it.
-4. Restart the GUI.
+3. Restart the GUI.
+
+Version 1.0 can not download on OpenPLi without `opkg install curl`, and not at all on the original Vu+ image. Use a newer version there.
 
 More: [Channel Lists Update Lite](../../clients/enigma2-lite/README.md).
+
+### By hand, from a PC
+
+For an image that can not download at all.
+
+1. Download the lists for your tuners on the PC:
+   [satellites.xml](https://raw.githubusercontent.com/kevinrossnl/dvb-tuning/results/formats/enigma2/satellites.xml),
+   [cables.xml](https://raw.githubusercontent.com/kevinrossnl/dvb-tuning/results/formats/enigma2/cables.xml) or
+   [terrestrial.xml](https://raw.githubusercontent.com/kevinrossnl/dvb-tuning/results/formats/enigma2/terrestrial.xml).
+2. On VTi, DreamOS and the original Vu+ image the lists are in `/etc/tuxbox`. Copy your own file there to the PC first, to go back later.
+3. Copy the new file over it with an FTP program. On OpenATV, OpenPLi and OpenViX use `/etc/enigma2` instead.
+4. Restart the GUI.
+5. Cable or terrestrial: open the tuner setup and choose your provider or region again, because the names can differ.

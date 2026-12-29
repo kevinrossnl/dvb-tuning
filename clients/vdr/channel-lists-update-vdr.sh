@@ -45,6 +45,7 @@ LOG=${SATUPD_LOG:-/tmp/channel-lists-update-vdr.log}
 LOG_LINES=500
 TMPFS=${SATUPD_TMP:-${TMPDIR:-/tmp}}
 DOWNLOADER=${SATUPD_DOWNLOADER:-}
+PYFETCH=""  # lists-common.sh: only the lite plugin for enigma2 has fetch.py
 SYSTEMCTL=${SATUPD_SYSTEMCTL:-systemctl}
 MAX_BYTES=8388608  # per file; the largest transponder file is far below 1 MB
 SUMS_BYTES=8388608  # the top SHA256SUMS lists every file of the branch

@@ -38,6 +38,7 @@ in `LICENSES/`. Files with another licence or origin:
 - `clients/enigma2/plugin/ChannelListsUpdate/qrcodegen.py`: MIT.
 - `dvbgen/namespace.py`, `dvbgen/formats/enigma2.py` and `dvbgen/formats/lamedb5.py`: made from enigma2, so they follow
   its GPL version 2.
+- `clients/enigma2-lite/plugin/ChannelListsUpdateLite/roots.pem`: public root certificates of Let's Encrypt, DigiCert and Sectigo.
 - `dvbgen/map/shapes.json`: made from [Natural Earth](https://www.naturalearthdata.com/), which is in the public domain.
 
 ## What you send in
