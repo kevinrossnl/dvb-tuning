@@ -3,8 +3,8 @@
 After an update of the lists the plugin can search the new transponders for you, and add the channels it finds. This is
 off by default.
 
-**Not tested on a receiver yet.** It is tested on a computer, with a stand-in for enigma2. Make a backup of your settings
-before you switch it on, and please [tell us](test-and-report.md) how it goes.
+It was tested on one receiver, a Vu+ Solo4K with OpenATV 8.0, also with a recording and a power cut in the middle of a search. Make a backup
+of your settings before you switch it on, and please [tell us](test-and-report.md) how it goes on yours.
 
 ## Switch it on
 

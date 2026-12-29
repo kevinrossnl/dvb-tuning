@@ -58,7 +58,7 @@ import urllib.request
 from xml.etree import ElementTree
 from xml.parsers import expat
 
-VERSION = "1.0"
+VERSION = "1.1"
 MINIMUM_PYTHON = (3, 9)  # the oldest Python the tool and the plugin support (argparse.BooleanOptionalAction, ...)
 
 

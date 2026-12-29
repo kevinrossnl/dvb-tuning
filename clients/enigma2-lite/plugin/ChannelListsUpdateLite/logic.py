@@ -10,7 +10,7 @@ from __future__ import absolute_import, division, print_function
 import os
 import re
 
-VERSION = "1.0"
+VERSION = "1.1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCRIPT = os.path.join(HERE, "channel-lists-update.sh")
 # The output of a run is also written here, so that the plugin can read it after the console closes.

@@ -1007,7 +1007,7 @@ def test_a_new_plugin_version_alone_is_no_change():
 	assert not up.same_description(json.dumps(data).encode(), old)
 
 
-@pytest.mark.parametrize("minimum,refused", [("1.0", False), ("0.9", False), ("1.0.1", True), ("2.0", True)])
+@pytest.mark.parametrize("minimum,refused", [(up.VERSION, False), ("0.9", False), (up.VERSION + ".1", True), ("99.0", True)])
 def test_minimum_version_of_the_repository(tmp_path, minimum, refused):
 	body = json.dumps({"minimum": minimum, "message": "the description changed"}).encode()
 	api = FakeAPI(branches={"main": {"README.md": b"x", up.MINIMUM_FILE: body}})
