@@ -1028,7 +1028,8 @@
 				"name": "Vodafone",
 				"key": "ES-vodafone",
 				"other_keys": [
-					"ES-ono"
+					"ES-ono",
+					"ES-vodafonevalencia"
 				],
 				"pages": [
 					{
@@ -1038,6 +1039,15 @@
 						"access": "ok",
 						"reachable_from_actions": "unknown",
 						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://bandaancha.eu/foros/listado-frecuencias-canales-vodafone-tv-1760853",
+						"content": "not a page of Vodafone: a post on a forum with a scan of 26 August 2026 in Burjassot (Valencia): 17 frequencies, 266 to 450 MHz, 256-QAM, symbol rate 6875",
+						"terms": "no rule about copying facts found in the legal notice; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "Vodafone does not confirm it"
 					}
 				],
 				"note": "Vodafone Spain took over ONO in 2014"

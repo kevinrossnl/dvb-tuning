@@ -170,6 +170,9 @@ The values of DELTA, Kabelnoord and Ziggo in use were taken over on 29 December 
 
 ## Other countries
 
+- **Vodafone, Valencia** (Spain, `es-vodafonevalencia`): **not from Vodafone, and not confirmed by it.** A member of a forum scanned the cable
+  in Burjassot, near Valencia, with a meter on 26 August 2026: 17 frequencies. They are in `curated/cables/es-vodafone-valencia.json`. To
+  write the feed: [Writing a feed](cables-terrestrial-by-hand.md#writing-a-feed). Other cities may have other frequencies.
 - **Quickline** (Switzerland, `ch-quickline`): two documents. The lists of the partner networks have every frequency but no symbol rate. The
   [page about television without a box](https://www.quickline.ch/hilfe/tv/tv-ohne-box) links the parameters of every network: start
   frequency, symbol rate and network ID, in an edition of March 2022. The two are joined by the
@@ -213,7 +216,6 @@ Looked at in December 2026, and not read.
 | NL | Recreatieoord Hoek van Holland | no modulation |
 | NL | holiday parks and camp sites | a network of one park, or old values of Ziggo |
 | PL | TVKG | no official page found |
-| NL | Kabelnoord | terms: no copying of any part of the site without consent |
 | PL | Bart-Sat, Echostar, GVT, ISKO, Tel-Kab, Telsat.tv, TK Chopin, TTUKST, TVK Toruń, TVK-NET, TVKG, Vectra in Toruń | only the first and last frequency of a full scan. Nothing says that the first one is in use or has the network information |
 | PL | Eltronik | a first frequency, as the row above it |
 | PL | Inea | a frequency and network ID, but no symbol rate or modulation |

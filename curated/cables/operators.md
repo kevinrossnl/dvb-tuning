@@ -36,7 +36,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Russia](#russia) | Metro-Set | 2026‑12‑17 |
 | [Slovakia](#slovakia) | Slovanet | 2026‑12‑14 |
 | [Slovenia](#slovenia) | Telemach | 2026‑12‑26 |
-| [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑14 |
+| [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑29 |
 | [Sweden](#sweden) | Köpings Kabel-TV | 2026‑12‑23 |
 | [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑28 |
 | [Turkey](#turkey) | Türksat KabloTV | 2026‑12‑29 |
@@ -450,9 +450,10 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 |---|---|---|---|---|
 | Euskaltel | [www.euskaltel.com](https://www.euskaltel.com/tv/canales) | ok | unknown | 2026‑12‑14 |
 | Vodafone | [www.vodafone.es](https://www.vodafone.es/c/television/) | ok | unknown | 2026‑12‑14 |
+| Vodafone | [bandaancha.eu](https://bandaancha.eu/foros/listado-frecuencias-canales-vodafone-tv-1760853) | ok | unknown | 2026‑12‑29 |
 
 - **Euskaltel**: [www.euskaltel.com](https://www.euskaltel.com/tv/canales): TV channel list; no frequencies. Terms: not checked. Key: `ES-euskaltel`.
-- **Vodafone**: Vodafone Spain took over ONO in 2014. [www.vodafone.es](https://www.vodafone.es/c/television/): Vodafone TV page with the channel packages; no frequencies. Terms: not checked. Key: `ES-vodafone`, also `ES-ono`.
+- **Vodafone**: Vodafone Spain took over ONO in 2014. [www.vodafone.es](https://www.vodafone.es/c/television/): Vodafone TV page with the channel packages; no frequencies. Terms: not checked. [bandaancha.eu](https://bandaancha.eu/foros/listado-frecuencias-canales-vodafone-tv-1760853): not a page of Vodafone: a post on a forum with a scan of 26 August 2026 in Burjassot (Valencia): 17 frequencies, 266 to 450 MHz, 256-QAM, symbol rate 6875. Terms: no rule about copying facts found in the legal notice; only facts are taken. Note: Vodafone does not confirm it. Key: `ES-vodafone`, also `ES-ono`, `ES-vodafonevalencia`.
 
 ## Sweden
 
