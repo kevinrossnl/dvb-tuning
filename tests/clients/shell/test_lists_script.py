@@ -229,6 +229,16 @@ def test_without_an_index_the_full_list(box, tmp_path):
 	assert target(box, "terrestrial.xml").read_text() == terrestrial()
 
 
+def test_an_index_that_does_not_match_its_checksum_is_not_used(box, tmp_path):
+	"""A source of one's own: then the full list, which has a checksum of its own, not parts that nothing vouches for."""
+	src = results(tmp_path)
+	with open(src / "index.json", "a") as f:
+		f.write(" ")
+	r = run(box, "-l", "terrestrial", "-c", "nl", "-s", str(src))
+	assert r.returncode == 0 and "no index of their parts" in box["log"].read_text()
+	assert target(box, "terrestrial.xml").read_text() == terrestrial()
+
+
 def test_set_to_the_default_leaves_no_empty_settings_file(box):
 	"""set KEY= removes the key; a settings file that is empty then is removed, and one that is not there is not made
 	(an empty /etc/channel-lists-update.conf stayed behind)."""
