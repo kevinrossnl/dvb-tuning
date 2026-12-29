@@ -10,7 +10,7 @@ looks like a slip is not put right.
 
 Many providers publish only what a television asks for before a network scan: one frequency, the symbol rate, the modulation and sometimes
 the network ID. The feed then has **one line per network, not a list of its frequencies**. The name in `cables.xml` says so: "Glenten (start
-frequency)". The network scan of the receiver finds the other frequencies. The note is no part of the key, so the network stays the same
+frequency)". A provider with several networks has a line for each. The network scan of the receiver finds the other frequencies. The note is no part of the key, so the network stays the same
 when a full list comes. A provider that gives no symbol rate is left out.
 
 | Feed | Note |
@@ -25,6 +25,12 @@ when a full list comes. A provider that gives no symbol rate is left out.
 | `hu-tarr` | one set for the whole network; the page has no date. The imprint says "all rights reserved" |
 | `lt-balticum`, `lt-balticumregion` | two networks: in the city and outside it. The document for outside the city repeats its own values under a question about the city; there the document for the city counts |
 | `mc-monacotelecom` | 64-QAM in every section but one, which gives 64 and 256 |
+| `nl-delta` | 21 networks, one per place or group of places ([below](#netherlands)) |
+| `nl-harderwijk` | network ID 3355; the page also gives 2244 |
+| `nl-kabelnoord` | news of November 2018. Network ID 9102 is for a television without a smartcard |
+| `nl-skp` | a page of January 2024 |
+| `nl-skv` | the channel list of January 2026 |
+| `nl-trined` | the network ID without a smartcard, 1000; with one it is 2000. The page writes the symbol rate as "6.875 kbps" |
 | `nl-ziggo` | the network ID depends on the kind of customer, so it is not written. An older guide (2015, 164 MHz) is out of date and not used. robots.txt disallows the page for automated requests, so no workflow reads it |
 | `pl-toya` | a document of 2017 that is still on the site |
 | `ro-digi` | **an old guide:** the PDF is of March 2016, and the provider still links it |
@@ -32,7 +38,7 @@ when a full list comes. A provider that gives no symbol rate is left out.
 
 ### Entered by hand
 
-Eleven of these are in `curated/cables/start-values.json`, with the page of the provider. After a comparison set `checked` of the entry and
+Seventeen of these feeds are in `curated/cables/start-values.json`, with the page of the provider. After a comparison set `checked` of the entry and
 write the feed. Without a name at the end the command writes all of them:
 
 ```
@@ -135,6 +141,26 @@ lines the symbol rate confirms nothing; the frequencies do.
 - **MPY** (`fi-mpy`): the last page has empty headings of bundles that are on the first one.
 - **Telia** (`fi-telia`): every channel bundle of its own network.
 
+## Netherlands
+
+The values of DELTA, Kabelnoord and Ziggo in use were taken over on 29 December 2026. Compare them once more with the pages, and then set
+`checked`.
+
+- **DELTA** (`nl-delta`): also the former networks of Caiway, Cogas (Twente) and REKAM (Gouda). The disclaimer forbids copying, and storing in a
+  database, without consent; only facts are taken.
+  - "DELTA" without a place is the list with every possible channel.
+  - Of the old names, "Caiway 2249/2257/2273/3667/6536/7244" is now five networks, so it leads to the list of the whole country.
+    "Caiway 2000" is Hendrik-Ido-Ambacht; Albrandswaard has the same values with another network ID.
+  - The network of Oss has ten places. They are in `places`; "Apperter" is how the page writes it.
+  - Harderwijk is there twice: as DELTA and as CAI Harderwijk, with the same values.
+- **Kabelnoord** (`nl-kabelnoord`): the disclaimer forbids copying any part of the site without consent; only facts are taken.
+- **Ziggo, channels in use** (`nl-ziggoinuse`): **not from Ziggo, and not confirmed by it.** A member of a forum wrote these 27 frequencies down
+  on 22 and 23 July 2025, during the change of the network. They are in `curated/cables/nl-ziggo-in-use.json`. To write the feed:
+  [Writing a feed](cables-terrestrial-by-hand.md#writing-a-feed).
+  - 474 MHz is there twice: with 6900 in the former network of UPC and with 6875 in that of Ziggo.
+  - The area of Arnhem was not in the planning of the change, so it may have other frequencies.
+  - The long list "Ziggo", with every possible channel, stays for who misses a channel.
+
 ## Other countries
 
 - **Quickline** (Switzerland, `ch-quickline`): two documents. The lists of the partner networks have every frequency but no symbol rate. The
@@ -168,7 +194,13 @@ Looked at in December 2026, and not read.
 | FR | Vialis (Colmar, Rosace, Val d'Argent) | no official page with the scan settings found |
 | HU | Vonyarcabel (Vonyarcvashegy) | the page with its scan settings is gone (HTTP 404) |
 | MT | [Melita](https://www.melita.com/help/television/cam-card/cam-card-general-information/) | the only symbol rate it gives is 6857, no usual value and possibly a slip |
-| NL | Kabelnoord | terms: no copying of any part of the site without consent |
+| BE | IN.DI (Integan) | part of Telenet; its list in dtv-scan-tables is of 2007 |
+| BE | Telenet, VOO | no page with all frequencies found; the start frequencies are used |
+| NL | Breedband Helmond | probably old: 474 MHz, while TriNed is now in Helmond, on 304 MHz |
+| NL | [KPN](https://mediamagazine.nl/geen-analoge-televisie-en-dvb-c-meer-via-kpns-glasvezel/) (Glashart) | KPN planned the end of DVB-C on this fibre network for 2019 (article of October 2018) |
+| NL | Kabeltex (Texel) | ended on 1 December 2026 |
+| NL | Recreatieoord Hoek van Holland | no modulation |
+| NL | holiday parks and camp sites | a network of one park, or old values of Ziggo |
 | PL | TVKG | no official page found |
 | SE | Sappa | the site answers a script with HTTP 403, also for robots.txt |
 | SK | [Slovanet](https://www.slovanet.net/pomoc-a-podpora/navody-a-postupy/), channel grid per town | the [terms of the site](https://www.slovanet.net/pravne-informacie/): personal, non-commercial use only, no copying without written consent. The ten DVB-C towns have no symbol rate; the other nine use DVB-T on the cable |

@@ -117,7 +117,8 @@ name, its old name leads to it again.
 
 A provider can be taken over and get the channels of the new network, while the open lists keep its old list.
 `curated/cables/joined-networks.json` names such networks, each with a reason and evidence (`dvbgen/joined_networks.py`). In
-Germany eleven old names, such as Unitymedia and Kabel BW, are "Vodafone Deutschland" now.
+Germany eleven old names, such as Unitymedia and Kabel BW, are "Vodafone Deutschland" now. In the
+Netherlands "REKAM CAIW Gouda" is "DELTA Midden-Holland (Gouda)".
 
 - **An entry counts only while an official feed gives the new network** and votes. Without that feed the old lists stay, or come back in the
   next run. So a box never loses its list.

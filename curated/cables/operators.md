@@ -4,12 +4,12 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-36 countries, 95 providers.
+36 countries, 98 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
 | [Austria](#austria) | AiNet; Cable-Net Imst; HiWay; kabelplus; KarrerNet; Kaufmann Kabel-TV; KufNet; LIWEST; Magenta; NOPP; RKM Mölltal; Salzburg AG; Stadtwerke Judenburg | 2026‑12‑28 |
-| [Belgium](#belgium) | Telenet; VOO | 2026‑12‑26 |
+| [Belgium](#belgium) | Telenet; VOO | 2026‑12‑29 |
 | [Bosnia and Herzegovina](#bosnia-and-herzegovina) | Supernova | 2026‑12‑14 |
 | [Brazil](#brazil) | Claro | 2026‑12‑14 |
 | [Bulgaria](#bulgaria) | Vivacom | 2026‑12‑23 |
@@ -27,7 +27,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Malta](#malta) | Melita | 2026‑12‑23 |
 | [Moldova](#moldova) | IDC | 2026‑12‑24 |
 | [Monaco](#monaco) | Monaco Telecom | 2026‑12‑23 |
-| [Netherlands](#netherlands) | DELTA; Kabelnoord; SKV; Ziggo | 2026‑12‑23 |
+| [Netherlands](#netherlands) | CAI Harderwijk; DELTA; Kabelnoord; SKP Pijnacker; SKV; TriNed; Ziggo | 2026‑12‑29 |
 | [North Macedonia](#north-macedonia) | Telekabel | 2026‑12‑17 |
 | [Norway](#norway) | Telia | 2026‑12‑14 |
 | [Poland](#poland) | Toya; ZW Media | 2026‑12‑23 |
@@ -83,10 +83,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 |---|---|---|---|---|
 | Telenet | [www2.telenet.be](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf) | ok | unknown | 2026‑12‑14 |
 | Telenet | [www2.telenet.be](https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/) | ok | unknown | 2026‑12‑26 |
+| Telenet | [tv-digitaal.eu](https://tv-digitaal.eu/mux-zenderaanbod-telenet-oost-west-vlaanderen/) | ok | unknown | 2026‑12‑29 |
 | VOO | [assistance.voo.be](https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf) | ok | unknown | 2026‑12‑14 |
 
-- **Telenet**: the Numericable (later Coditel) and Integan networks went to Telenet. [www2.telenet.be](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf): channel search guide: 322 MHz, network ID 22 (Flanders) or 12 (Brussels), symbol rate 6875, 256-QAM (PDF). Terms: not checked. [www2.telenet.be](https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/): compact signal: start frequency 290 MHz, 256-QAM, symbol rate 6875 and a network ID per region. Terms: the terms of the site forbid storing, reproducing, changing and publishing its information without written consent (read 2026‑12‑26); only facts are taken. Key: `BE-telenet`, also `BE-indiintegan`, `BE-numericable`, `BE-vlaanderentelenet`.
-- **VOO**: [assistance.voo.be](https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf): CI+ user guide: 330 MHz, 64-QAM, symbol rate 6875; network ID per postcode (table in the guide) (PDF). Terms: not checked. Key: `BE-voo`, also `BE-voovod`.
+- **Telenet**: the Numericable (later Coditel) and Integan networks went to Telenet; Telenet ends its own set-top boxes (Digibox and Digicorder) in 2027, region by region. No end is known for the compact signal. [www2.telenet.be](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/kijken/zenderszoekensamsung.pdf): channel search guide: 322 MHz, network ID 22 (Flanders) or 12 (Brussels), symbol rate 6875, 256-QAM (PDF). Terms: not checked. [www2.telenet.be](https://www2.telenet.be/residential/nl/klantenservice/tv-en-entertainment/installatie/compact-signaal-instellen-op-je-tv/): compact signal: start frequency 290 MHz, 256-QAM, symbol rate 6875 and a network ID per region. Terms: the terms of the site forbid storing, reproducing, changing and publishing its information without written consent (read 2026‑12‑26); only facts are taken. [tv-digitaal.eu](https://tv-digitaal.eu/mux-zenderaanbod-telenet-oost-west-vlaanderen/): not a page of Telenet: a site of an enthusiast with the multiplexes of East and West Flanders, 266 to 402 MHz and 514 to 538 MHz; no symbol rate or modulation. Terms: not checked. Note: only an indication: the 18 frequencies up to 402 MHz are in the list already. Key: `BE-telenet`, also `BE-indiintegan`, `BE-numericable`, `BE-vlaanderentelenet`.
+- **VOO**: VOO is part of Orange. No page with all frequencies was found in December 2026, and no end of its cable television is announced. [assistance.voo.be](https://assistance.voo.be/content/dam/voo/support/documents/2201_VOO_CI+_UG_FR_NL_DE.pdf): CI+ user guide: 330 MHz, 64-QAM, symbol rate 6875; network ID per postcode (table in the guide) (PDF). Terms: not checked. Key: `BE-voo`, also `BE-voovod`.
 
 ## Bosnia and Herzegovina
 
@@ -303,16 +304,27 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
+| CAI Harderwijk | [www.caiharderwijk.nl](https://www.caiharderwijk.nl/ons-cai-netwerk/veelgestelde-vragen/) | ok | unknown | 2026‑12‑29 |
+| DELTA | [www.delta.nl](https://www.delta.nl/klantenservice/televisie/frequenties-en-netwerkwaarden/) | ok | unknown | 2026‑12‑29 |
+| DELTA | [www.delta.nl](https://www.delta.nl/zakelijk/klantenservice/installatie/) | ok | unknown | 2026‑12‑29 |
 | DELTA | [www.delta.nl](https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/) | by hand (bot protection) | no | not yet |
+| Kabelnoord | [www.kabelnoord.nl](https://www.kabelnoord.nl/nieuws/algemeen/netwerkcode-9100) | ok | unknown | 2026‑12‑29 |
 | Kabelnoord | [www.kabelnoord.nl](https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio) | ok | unknown | 2026‑12‑23 |
+| SKP Pijnacker | [skpnet.nl](https://skpnet.nl/support/instellen-televisiezenders-digitale-televisie/) | ok | unknown | 2026‑12‑29 |
+| SKV | [www.skv.nl](https://www.skv.nl/zenderlijst/Zenderlijst_Basis+Plus%202026.pdf) | ok | unknown | 2026‑12‑29 |
 | SKV | [www.skv.nl](https://www.skv.nl/digitale-tv-instellen/) | ok | unknown | 2026‑12‑14 |
+| TriNed | [trined.nl](https://trined.nl/particulier/instellingen/) | ok | unknown | 2026‑12‑29 |
 | Ziggo | [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging) | by hand (robots.txt) | no | 2026‑12‑21 |
 | Ziggo | [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv) | ok | unknown | 2026‑12‑14 |
+| Ziggo | [www.providerforum.nl](https://www.providerforum.nl/topics/ziggo-zenderaanbod-technische-wijzigingen.90406/page-87) | ok | unknown | 2026‑12‑29 |
 
-- **DELTA**: DELTA Fiber Nederland; Caiway (CAIW, which had taken over REKAM in Gouda) went on as DELTA, and Cogas sold its share of the Cogas cable network to DELTA Fiber. [www.delta.nl](https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/): CI+ module installation: 402 MHz, network ID per region of Zeeland (1000, 2000, 3000); no symbol rate; the former Caiway networks are not covered. Terms: not checked. Note: a script gets a 403 maintenance page (robots.txt answers 403 too); read by hand. Key: `NL-delta`, also `NL-caiway2000hendrikidoambachtenalbrandswaa`, `NL-caiway2222krimpenadijssel`, `NL-caiway224922572273366765367244`, `NL-caiway4458hilvarenbeek`, `NL-caiway4683middengouda`, `NL-caiway5636loenen`, `NL-caiway62276228maassluis`, `NL-caiway7224ijsselstein`, `NL-caiway7524stkabeltelevisiebrabantgelderl`, `NL-caiway8387test`, `NL-cogas`, `NL-deltadoorlopendkanaalraster`, `NL-rekamcaiwgouda`.
-- **Kabelnoord**: [www.kabelnoord.nl](https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio): scan settings: 306 MHz, symbol rate 6875, network ID 9100, 256-QAM; links to the channel lists. Terms: no copying of any part of the site without consent (disclaimer). Key: `NL-kabelnoord`.
-- **SKV**: the cable network of Veendam. [www.skv.nl](https://www.skv.nl/digitale-tv-instellen/): scan settings: 234 MHz, network ID 9641, 64-QAM, symbol rate 6875. Terms: not checked. Key: `NL-skv`.
-- **Ziggo**: [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging): the settings when the TV asks for them: start frequency 474 MHz, network ID per kind of customer (5555, 4444, 6666, 3333), QAM256, symbol rate 6900. Terms: not stated (© VodafoneZiggo); only facts are taken. Note: robots.txt of ziggo.nl disallows everything outside /content/dam/ for automated requests; the maintainers deliver the feed nl-ziggo. [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv): digital TV help pages. Terms: not checked. Key: `NL-ziggo`, also `NL-ziggodoorlopendkanaalraster`.
+- **CAI Harderwijk**: DELTA gives the same values for Harderwijk and Hierden, with network ID 2244. [www.caiharderwijk.nl](https://www.caiharderwijk.nl/ons-cai-netwerk/veelgestelde-vragen/): help page: 456 MHz, symbol rate 6900, 64-QAM, network ID 3355 or 2244. Terms: terms of the site not read (© CAI Harderwijk); only facts are taken. Key: `NL-caiharderwijk`.
+- **DELTA**: DELTA Fiber Nederland; Caiway (CAIW, which had taken over REKAM in Gouda) went on as DELTA, and Cogas sold its share of the Cogas cable network to DELTA Fiber. [www.delta.nl](https://www.delta.nl/klantenservice/televisie/frequenties-en-netwerkwaarden/): scan settings of 21 networks, by place: start frequency, symbol rate 6875 or 6900, 64-QAM, network ID. No list of all frequencies. Terms: disclaimer: no copying, and no storing in a database, without consent (© DELTA); only facts are taken. Note: the page of Caiway with these values leads here. [www.delta.nl](https://www.delta.nl/zakelijk/klantenservice/installatie/): business customers: the same settings for Zeeland, and network ID 4000 for a television without a smartcard. Terms: disclaimer: no copying, and no storing in a database, without consent (© DELTA); only facts are taken. [www.delta.nl](https://www.delta.nl/klantenservice/installeren/televisie/ciplus-module/): CI+ module installation: 402 MHz, network ID per region of Zeeland (1000, 2000, 3000); no symbol rate. Terms: not checked. Note: a script gets a 403 maintenance page (robots.txt answers 403 too); read by hand. Key: `NL-delta`, also `NL-caiway2000hendrikidoambachtenalbrandswaa`, `NL-caiway2222krimpenadijssel`, `NL-caiway224922572273366765367244`, `NL-caiway4458hilvarenbeek`, `NL-caiway4683middengouda`, `NL-caiway5636loenen`, `NL-caiway62276228maassluis`, `NL-caiway7224ijsselstein`, `NL-caiway7524stkabeltelevisiebrabantgelderl`, `NL-caiway8387test`, `NL-cogas`, `NL-deltaaalsmeerkudelstaartuithoorn`, `NL-deltaalbrandswaard`, `NL-deltaborculogeesterengelselaarhaarlo`, `NL-deltacapelleaandenijssel`, `NL-deltadenhaagwateringseveldmiddendelfland`, `NL-deltadoorlopendkanaalraster`, `NL-deltadoorn`, `NL-deltaharderwijkhierden`, `NL-deltahendrikidoambacht`, `NL-deltahilvarenbeek`, `NL-deltaijsselstein`, `NL-deltakrimpenaandenijssel`, `NL-deltaloenen`, `NL-deltamaassluis`, `NL-deltamiddengouda`, `NL-deltaossravensteinheumenmalden`, `NL-deltaoudenbosch`, `NL-deltaschiedam`, `NL-deltaschouwenduivelandtholennoordenzuidb`, `NL-deltatwente`, `NL-deltawalcheren`, `NL-deltazeeuwsvlaanderen`, `NL-rekamcaiwgouda`.
+- **Kabelnoord**: the channel list of December 2025 gives only the frequencies of analogue television. [www.kabelnoord.nl](https://www.kabelnoord.nl/nieuws/algemeen/netwerkcode-9100): news of 19 November 2018: 306 MHz, symbol rate 6875, 256-QAM, network ID 9100. Terms: disclaimer: no copying of any part of the site without consent (© Kabelnoord); only facts are taken. [www.kabelnoord.nl](https://www.kabelnoord.nl/service-en-contact/veelgestelde-vragen/tv-en-radio): scan settings: 306 MHz, symbol rate 6875, network ID 9100, 256-QAM; links to the channel lists. Terms: no copying of any part of the site without consent (disclaimer). Key: `NL-kabelnoord`.
+- **SKP Pijnacker**: [skpnet.nl](https://skpnet.nl/support/instellen-televisiezenders-digitale-televisie/): help page of January 2024: 554 MHz, symbol rate 6900, 64-QAM, network ID 8888. Terms: disclaimer of the site not read (© SKP); only facts are taken. Key: `NL-skppijnacker`.
+- **SKV**: the cable network of Veendam. [www.skv.nl](https://www.skv.nl/zenderlijst/Zenderlijst_Basis+Plus%202026.pdf): channel list of January 2026 with the scan settings: 234 MHz, symbol rate 6875, 64-QAM, network ID 9641 (PDF). Terms: no terms in the document (© SKV); only facts are taken. [www.skv.nl](https://www.skv.nl/digitale-tv-instellen/): scan settings: 234 MHz, network ID 9641, 64-QAM, symbol rate 6875. Terms: not checked. Key: `NL-skv`.
+- **TriNed**: fibre network with television on coax in the home, also in Helmond. [trined.nl](https://trined.nl/particulier/instellingen/): settings: 304 MHz, symbol rate 6875, 256-QAM, network ID 1000 without and 2000 with a smartcard. Terms: terms of the site not read (© TriNed); only facts are taken. Key: `NL-trined`.
+- **Ziggo**: in Edam-Volendam DVB-C ends, and the coax network goes off from the end of January 2026 (news of 7 January 2026). [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/frequentiewijziging): the settings when the TV asks for them: start frequency 474 MHz, network ID per kind of customer (5555, 4444, 6666, 3333), QAM256, symbol rate 6900. Terms: not stated (© VodafoneZiggo); only facts are taken. Note: robots.txt of ziggo.nl disallows everything outside /content/dam/ for automated requests; the maintainers deliver the feed nl-ziggo. [www.ziggo.nl](https://www.ziggo.nl/klantenservice/televisie-radio/digitale-tv): digital TV help pages. Terms: not checked. [www.providerforum.nl](https://www.providerforum.nl/topics/ziggo-zenderaanbod-technische-wijzigingen.90406/page-87): not a page of Ziggo: a post on a forum of July 2025 with the 27 frequencies in use, 266 to 474 MHz, 256-QAM. Terms: terms of the forum not read; only facts are taken. Note: Ziggo does not confirm it. Key: `NL-ziggo`, also `NL-ziggochannelsinuse`, `NL-ziggodoorlopendkanaalraster`.
 
 ## North Macedonia
 
@@ -519,7 +531,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | `IL-hot` | hot.net.il answers a script only with a redirect to its home page (robots.txt too); a channel list without frequencies is reported at /heb/tv/channels/hotchannels/, but it could not be read |
 | `LU-ettelbruckace` | no official page: the likely domain is parked |
 | `NL-kabeltex` | Kabeltex (Texel) stopped its TV, internet and telephone services on 1 December 2026; its customers moved to KPN, which offers no DVB-C |
-| `NL-kpnitnstelfortenevoverigeiptvprovidersvi` | KPN's TV signal on the coax output of fibre connections; no official KPN page with frequencies found |
+| `NL-kpnitnstelfortenevoverigeiptvprovidersvi` | KPN's TV signal on the coax output of fibre connections (Glashart), 304 MHz; KPN planned its end for 2019 |
 | `NO-oslocanaldigital` | the cable business of Canal Digital changed hands; the current provider of this list is not proven |
 | `PL-ttv` | provider not identified: ttv.pl is a TV channel, not a cable network |
 | `SE-comhem` | Com Hem is now Tele2; no Tele2 page with cable frequencies or a full channel list found |

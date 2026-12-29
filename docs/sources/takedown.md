@@ -185,6 +185,13 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | BAZ | `terrestrial_zw_baz.py` | `terrestrial/zw-baz.json` (maintainers) | BAZ (baz.co.zw, contact), ZBC (zbcnews.co.zw, contact) |
 | Tarr | `cables_hu_tarr.py` | `cables/hu-tarr.json` | the imprint of tarr.hu |
 | Dorfnetz | `cables_li_dorfnetz.py` | `cables/li-dorfnetz.json` | Dorfnetz / TV-COM AG (dorfnetz.li) |
+| DELTA | `cables_nl_delta.py` | `cables/nl-delta.json` (maintainers) and `curated/cables/start-values.json` | the contact page of delta.nl |
+| CAI Harderwijk | `cables_nl_harderwijk.py` | `cables/nl-harderwijk.json` (maintainers) and `curated/cables/start-values.json` | the contact page of caiharderwijk.nl |
+| Kabelnoord | `cables_nl_kabelnoord.py` | `cables/nl-kabelnoord.json` (maintainers) and `curated/cables/start-values.json` | the contact page of kabelnoord.nl |
+| SKP | `cables_nl_skp.py` | `cables/nl-skp.json` (maintainers) and `curated/cables/start-values.json` | the contact page of skpnet.nl |
+| SKV | `cables_nl_skv.py` | `cables/nl-skv.json` (maintainers) and `curated/cables/start-values.json` | the contact page of skv.nl |
+| TriNed | `cables_nl_trined.py` | `cables/nl-trined.json` (maintainers) and `curated/cables/start-values.json` | the contact page of trined.nl |
+| providerforum.nl (Ziggo, channels in use) | `cables_nl_ziggoinuse.py` | `cables/nl-ziggoinuse.json` (maintainers) and `curated/cables/nl-ziggo-in-use.json` | the contact page of providerforum.nl |
 | Toya | `cables_pl_toya.py` | `cables/pl-toya.json` (maintainers) and `curated/cables/start-values.json` | the contact page of toya.net.pl |
 | ZW Media | `cables_pl_zwmedia.py` | `cables/pl-zwmedia.json` | the contact data on zwmedia.pl |
 | Köpings Kabel-TV | `cables_se_koping.py` | `cables/se-koping.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koping.net |

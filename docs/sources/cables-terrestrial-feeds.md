@@ -24,9 +24,11 @@ One list per provider, unless the second column says something else. No cable fe
 
 | Feed | What it has | Why it is not complete |
 |---|---|---|
-| `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-ziggo`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
+| `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `nl-ziggo`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
 | `at-magenta` | one start frequency per Magenta region | as the row above it |
 | `ch-leucom` | one start frequency for each of two networks | the same |
+| `nl-delta` | one start frequency for each of 21 networks | the same |
+| `nl-ziggoinuse` | the 27 frequencies in use in July 2025 | a post on a forum, not confirmed by Ziggo |
 | `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
 | `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
 | `at-kabelplus` | the television transponders | none with radio only; the open lists have more lines |
@@ -154,7 +156,8 @@ same as for the other feeds.
 | when a new plan or edition comes | `zw-baz` | the site shows a bot check |
 | when a new plan, guide, licence or edition comes | `bg-vivacom`, `co-ane`, `de-dittersdorf`, `fr-arcom`, `ge-comcom`, `gr-fek`, `it-agcom`, `na-cran`, `rs-ratel`, `tw-moda`, `xk-ratel`, `za-icasa` | tables in documents, entered by hand |
 | by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `gi-freeview`, `ls-lca`, `lu-ilr`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
-| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `pl-toya`, `se-koping` | one line each, in `curated/cables/start-values.json` |
+| by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
+| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-delta`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `pl-toya`, `se-koping` | one line per network, in `curated/cables/start-values.json` |
 
 ## The format
 
