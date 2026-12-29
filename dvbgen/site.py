@@ -55,6 +55,8 @@ TITLE = "dvb-tuning"
 DELIVERY_TITLE = deliveries.values("title")
 FOLDER = deliveries.values("folder", networks=True)
 WHAT = {d.key: (d.unit, d.units) for d in deliveries.NETWORKS}
+# Under the heading of the page with every country.
+TOP_LINK = {TERRESTRIAL: '<p>Which region has your town? <a href="../map/index.html">Find it on a map</a>.</p>\n'}
 FILE = deliveries.values("filename")
 DOCS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "users")
 # The satellite meters: page in docs/users/ = page in meters/ -> (name, what a search engine shows below its title). The text is
@@ -566,8 +568,7 @@ class Builder:
 				_num(sum(len(n.transponders) for n in nets))])
 			self.country(delivery, cc, nets)
 		body = (f"<h1>{DELIVERY_TITLE[delivery]}: {many} per country</h1>\n<p>{_num(len(d.networks[delivery]))} {many} "
-			f"in {FILE[delivery]}.</p>\n" + ('<p>Which region has your town? <a href="../map/index.html">Find it on a map</a>.</p>\n'
-				if delivery == TERRESTRIAL else "") + table(["Country", "Code", many.capitalize(), "Transponders"], rows, numeric=(2, 3)))
+			f"in {FILE[delivery]}.</p>\n" + TOP_LINK.get(delivery, "") + table(["Country", "Code", many.capitalize(), "Transponders"], rows, numeric=(2, 3)))
 		self.write(f"{folder}/index.html", page(f"{DELIVERY_TITLE[delivery]} {many}", "../", body, "feeds/all.atom"))
 
 	def country(self, delivery, cc, nets):
