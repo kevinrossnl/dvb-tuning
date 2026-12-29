@@ -1,0 +1,15 @@
+{
+	"about": "The frequencies of the cable network of Vodafone Spain (the former ONO) in Burjassot, near Valencia, entered by hand from a post on a forum, not from Vodafone; docs/sources/cables-notes.md. frequencies: MHz per QAM.",
+	"format": 1,
+	"country": "ES",
+	"name": "Vodafone, Valencia",
+	"checked": "2026-12-29",
+	"source": {
+		"title": "Post on bandaancha.eu with a scan of 26 August 2026",
+		"url": "https://bandaancha.eu/foros/listado-frecuencias-canales-vodafone-tv-1760853"
+	},
+	"symbol_rate": 6875,
+	"frequencies": {
+		"256": [266, 330, 338, 346, 354, 362, 370, 378, 386, 394, 402, 410, 418, 426, 434, 442, 450]
+	}
+}

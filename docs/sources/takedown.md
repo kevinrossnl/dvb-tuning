@@ -123,6 +123,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Glenten | `cables_dk_glenten.py` | `cables/dk-glenten.json` (maintainers) and `curated/cables/start-values.json` | the contact page of glenten.dk |
 | Jordrup Antenneforening | `cables_dk_jordrup.py` | `cables/dk-jordrup.json` (maintainers) and `curated/cables/start-values.json` | the contact page of jordrup.dk |
 | Elisa (EE) | `cables_ee_elisa.py` | `cables/ee-elisa.json` | Elisa customer service (elisa.ee) |
+| bandaancha.eu (Vodafone, Valencia) | `cables_es_vodafonevalencia.py` | `cables/es-vodafonevalencia.json` (maintainers) and `curated/cables/es-vodafone-valencia.json` | the contact page of bandaancha.eu |
 | Elisa | `cables_fi_elisa.py` | `cables/fi-elisa.json` | Elisa customer service (elisa.fi) |
 | Lounea | `cables_fi_lounea.py` | `cables/fi-lounea.json` | Lounea customer service (lounea.fi) |
 | Telia | `cables_fi_telia.py` | `cables/fi-telia.json` | Telia Finland customer service (telia.fi) |

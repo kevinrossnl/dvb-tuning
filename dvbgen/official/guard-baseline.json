@@ -47,6 +47,7 @@
 		"cables/dk-glenten.json": {"transponders": 1, "networks": 1},
 		"cables/dk-jordrup.json": {"transponders": 1, "networks": 1},
 		"cables/ee-elisa.json": {"transponders": 22, "networks": 1},
+		"cables/es-vodafonevalencia.json": {"transponders": 17, "networks": 1},
 		"cables/fi-elisa.json": {"transponders": 32, "networks": 1},
 		"cables/fi-kaisanet.json": {"transponders": 31, "networks": 1},
 		"cables/fi-lounea.json": {"transponders": 291, "networks": 8},

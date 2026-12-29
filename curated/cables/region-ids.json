@@ -137,6 +137,7 @@
 		{"id": "ee:cable:stv", "key": "EE-stv"},
 		{"id": "es:cable:euskaltel", "key": "ES-euskaltel"},
 		{"id": "es:cable:ono", "key": "ES-ono"},
+		{"id": "es:cable:vodafonevalencia", "key": "ES-vodafonevalencia"},
 		{"id": "es:possible", "key": "ES-allchannelsscanlist"},
 		{"id": "fi:cable:dna", "key": "FI-dna"},
 		{"id": "fi:cable:dnawelho", "key": "FI-dnawelho"},

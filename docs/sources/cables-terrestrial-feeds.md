@@ -29,6 +29,7 @@ One list per provider, unless the second column says something else. No cable fe
 | `ch-leucom` | one start frequency for each of two networks | the same |
 | `nl-delta` | one start frequency for each of 21 networks | the same |
 | `pl-play` | one start frequency per voivodeship, 14 of the 16 | the same; the symbol rate is from another document of Play |
+| `es-vodafonevalencia` | 17 frequencies of a scan near Valencia in August 2026 | a post on a forum, not confirmed by Vodafone; only one place |
 | `nl-ziggoinuse` | the 27 frequencies in use in July 2025 | a post on a forum, not confirmed by Ziggo |
 | `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
 | `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
@@ -161,6 +162,7 @@ same as for the other feeds.
 | when a new plan or edition comes | `zw-baz` | the site shows a bot check |
 | when a new plan, guide, licence or edition comes | `bg-vivacom`, `co-ane`, `de-dittersdorf`, `fr-arcom`, `ge-comcom`, `gr-fek`, `it-agcom`, `na-cran`, `rs-ratel`, `tw-moda`, `xk-ratel`, `za-icasa` | tables in documents, entered by hand |
 | by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `dz-mincom`, `gi-freeview`, `ir-ostaniha`, `ls-lca`, `lu-ilr`, `mt-mca`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
+| by hand | `es-vodafonevalencia` | a post on a forum, in `curated/cables/es-vodafone-valencia.json` |
 | by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
 | by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-delta`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `se-koping` | one line per network, in `curated/cables/start-values.json` |
 

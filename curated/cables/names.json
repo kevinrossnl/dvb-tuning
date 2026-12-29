@@ -107,6 +107,7 @@
 		{"key": "DK-yousee", "name": "YouSee", "countrycode": "DNK", "flags": 9},
 		{"key": "ES-euskaltel", "name": "Euskaltel Spain", "countrycode": "ESP", "flags": 9},
 		{"key": "ES-ono", "name": "ONO Spain", "countrycode": "ESP", "flags": 9},
+		{"key": "ES-vodafonevalencia", "name": "Vodafone, Valencia (scan of August 2026)", "countrycode": "ESP", "flags": 9},
 		{"key": "EE-elisa", "name": "Elisa - Estonia", "countrycode": "EST", "flags": 9},
 		{"key": "EE-stv", "name": "STV", "countrycode": "EST", "flags": 9},
 		{"key": "FI-dna", "name": "dna", "countrycode": "FIN", "flags": 9},
