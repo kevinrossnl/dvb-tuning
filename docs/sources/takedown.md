@@ -154,6 +154,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Gibraltar Chronicle | `terrestrial_gi_freeview.py` | `terrestrial/gi-freeview.json` (maintainers) and `curated/terrestrial/gi-channel-plan.json` | Gibraltar Chronicle (chronicle.gi, contact) |
 | Government Gazette (ΦΕΚ) | `terrestrial_gr_fek.py` | `terrestrial/gr-fek.json` (maintainers) and `curated/terrestrial/gr-channel-plan.json` | National Printing House (et.gr, contact) |
 | ERT | `terrestrial_gr_ert.py` | `terrestrial/gr-ert.json` | ERT (ert.gr, contact) |
+| Ministère de la Communication (Algeria) | `terrestrial_dz_mincom.py` | `terrestrial/dz-mincom.json` (maintainers) and `curated/terrestrial/dz-channel-plan.json` | the contact page of ministerecommunication.gov.dz |
 | ostaniha | `terrestrial_ir_ostaniha.py` | `terrestrial/ir-ostaniha.json` (maintainers) and `curated/terrestrial/ir-channel-plan.json` | the Telegram channel ostaniha |
 | MCA | `terrestrial_mt_mca.py` | `terrestrial/mt-mca.json` (maintainers) and `curated/terrestrial/mt-channel-plan.json` | MCA (mca.org.mt, contact) |
 | MST | `terrestrial_vn_mst.py` | `terrestrial/vn-mst.json` (maintainers) and `curated/terrestrial/vn-channel-plan.json` | the Official Gazette of Vietnam (congbao.chinhphu.vn, contact) |

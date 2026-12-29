@@ -13,7 +13,7 @@ The frequency is the middle of the channel. A country uses only a part of its pl
 | `australia` | 6-9: 177.5-198.5 MHz, 7 MHz wide; 10-12: 212.5-226.5 MHz, 7 MHz wide; 28-69: 529.5-816.5 MHz, 7 MHz wide; 9A: 205.5 MHz | AU | Australia DVB-T |
 | `colombia` | 14-36: 473-605 MHz, 6 MHz wide; 38-51: 617-695 MHz, 6 MHz wide | CO | none |
 | `europe` | 5-12: 177.5-226.5 MHz, 7 MHz wide; 21-69: 474-858 MHz, 8 MHz wide | AD AL AT AX BA BE BG CH CY CZ DE DK EE ES FI FO FR GB GI GR HR HU IE IS IT LI LT LU LV MC ME MK MT NL NO PL PT RO RS SE SI SK SM TR VA XK | Europe DVB-T |
-| `europe-uhf-only` | 21-69: 474-858 MHz, 8 MHz wide | AM AZ BL BY EH GE GF GP ID IR LS MA MD MF MQ NC PF PM RE TN UA UZ VN WF YT ZA ZW | Europe DVB-T |
+| `europe-uhf-only` | 21-69: 474-858 MHz, 8 MHz wide | AM AZ BL BY DZ EH GE GF GP ID IR LS MA MD MF MQ NC PF PM RE TN UA UZ VN WF YT ZA ZW | Europe DVB-T |
 | `namibia` | 5-9: 178-210 MHz, 8 MHz wide; 21-69: 474-858 MHz, 8 MHz wide | NA | none |
 | `new-zealand` | 25-48: 506-690 MHz, 8 MHz wide | NZ | New Zealand DVB-T |
 | `russia` | 6-12: 178-226 MHz, 8 MHz wide; 21-69: 474-858 MHz, 8 MHz wide | RU | Europe DVB-T |

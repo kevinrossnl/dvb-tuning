@@ -4,10 +4,11 @@ Generated from the `<country>-channel-plan.json` files in this folder by `script
 
 **Is a channel missing after a scan?** Open your country: its page has the channel and the frequency per area, whether it is in use or planned, and the source.
 
-24 countries, entered by hand because no program may or can read their source. Every other country gets its channels from the [official lists that are read automatically](../../docs/sources/cables-terrestrial-feeds.md#terrestrial) or from the open lists.
+25 countries, entered by hand because no program may or can read their source. Every other country gets its channels from the [official lists that are read automatically](../../docs/sources/cables-terrestrial-feeds.md#terrestrial) or from the open lists.
 
 | Country | What it has | Areas | System | Kind of source | Checked | Source |
 |---|---|---:|---|---|---|---|
+| [Algeria](dz-channel-plan.md) | the channels per wilaya of the digital terrestrial stations in service in the two lists of the Ministry of Communication (stations of medium and high power, and relay stations) | 41 | DVB-T or DVB-T2 | not stated | 2026‑12‑29 | [Ministry of Communication, digital terrestrial stations in service](https://www.ministerecommunication.gov.dz/fr/node/216) |
 | [Belarus](by-channel-plan.md) | the channel of every multiplex per transmitter site in the table of Beltelecom, the operator of the network | 94 | DVB-T or DVB-T2 | list of the operator | 2026‑12‑23 | [Beltelecom, table of the television transmitters](https://beltelecom.by/coverage-maps-table) |
 | [Belgium](be-channel-plan.md) | the channel of the only terrestrial multiplex left (RTBF) | 1 | DVB-T2 | list of the operator | 2026‑12‑23 | [RTBF, TNT: the channel of its multiplex](https://www.rtbf.be/tnt) |
 | [Bulgaria](bg-channel-plan.md) | the channel of each single-frequency network (SFN zone) in the guide for viewers of Vivacom of January 2021 | 12 | DVB-T | list of the operator | 2026‑12‑23 | [Vivacom, how to receive digital terrestrial TV: channel per zone](https://vivacom.bg/download/terms/kak-da-priemame-cifrova-efirna-tv/1522) |

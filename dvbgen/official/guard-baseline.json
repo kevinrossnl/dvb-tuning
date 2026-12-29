@@ -112,6 +112,7 @@
 		"terrestrial/hu-nmhh.json": {"transponders": 496, "networks": 107},
 		"terrestrial/id-komdigi.json": {"transponders": 1278, "networks": 225},
 		"terrestrial/ie-2rn.json": {"transponders": 132, "networks": 66},
+		"terrestrial/dz-mincom.json": {"transponders": 76, "networks": 41},
 		"terrestrial/ir-ostaniha.json": {"transponders": 294, "networks": 50},
 		"terrestrial/is-fjarskiptastofa.json": {"transponders": 59, "networks": 6},
 		"terrestrial/it-agcom.json": {"transponders": 523, "networks": 42},

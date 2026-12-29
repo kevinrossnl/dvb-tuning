@@ -8,7 +8,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Country | Operators | Last checked |
 |---|---|---|
-| [Algeria](#algeria) | Ministère de la Communication | not yet |
+| [Algeria](#algeria) | Ministère de la Communication | 2026‑12‑29 |
 | [Australia](#australia) | ACMA | 2026‑12‑21 |
 | [Austria](#austria) | RTR | 2026‑12‑14 |
 | [Belarus](#belarus) | Beltelecom | 2026‑12‑23 |
@@ -63,10 +63,10 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Operator | Role | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|---|
-| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216) | no answer | unknown | not yet |
-| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217) | no answer | unknown | not yet |
+| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216) | no answer | unknown | 2026‑12‑29 |
+| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217) | no answer | unknown | 2026‑12‑29 |
 
-- **Ministère de la Communication**: whether the two pages have channels is not known. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216): digital terrestrial stations of medium and high power, by the title; the page itself was not read. Terms: not checked. Note: robots.txt gave no answer. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217): digital terrestrial relay stations, by the title; the page itself was not read. Terms: not checked. Note: robots.txt gave no answer. Key: `DZ-ministeredelacommunication`.
+- **Ministère de la Communication**: the two pages do not say DVB-T or DVB-T2. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216): 28 digital terrestrial stations of medium and high power: wilaya, power, channel and date (2010 to 2014). Terms: no terms on the page; only facts are taken. Note: robots.txt gave no answer. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217): 49 digital terrestrial relay stations: wilaya, power, channel and date (2012 to 2014). Terms: no terms on the page; only facts are taken. Note: robots.txt gave no answer. Key: `DZ-ministeredelacommunication`.
 
 ## Australia
 

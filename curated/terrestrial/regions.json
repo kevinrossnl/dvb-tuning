@@ -30,6 +30,7 @@
 		"HU": {"fold": true, "main_channels": 6, "areas": "map"},
 		"ID": {"fold": true, "main_channels": null, "areas": "feed"},
 		"IE": {"fold": false, "main_channels": null, "areas": null},
+		"DZ": {"fold": false, "main_channels": null, "areas": null},
 		"IR": {"fold": false, "main_channels": null, "areas": null},
 		"IS": {"fold": false, "main_channels": null, "areas": null},
 		"IT": {"fold": false, "main_channels": null, "areas": null},

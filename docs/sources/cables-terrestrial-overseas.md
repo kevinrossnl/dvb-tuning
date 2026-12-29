@@ -14,7 +14,7 @@ gives "DVB-T or T2".
 | read by the workflow | MA, NZ, TH, UZ, the French overseas territories |
 | read by the maintainers | AU, TN, ZW |
 | from the PDF: a newer edition of the same form changes the feed, another form is refused and the last feed stays | ID, VN |
-| in a file of `curated/terrestrial/`, with [the steps to write the feed](cables-terrestrial-by-hand.md#writing-a-feed) | CO, GE, IR, LS, NA, ZA |
+| in a file of `curated/terrestrial/`, with [the steps to write the feed](cables-terrestrial-by-hand.md#writing-a-feed) | CO, DZ, GE, IR, LS, NA, ZA |
 
 The channels per area of ID, VN and the last row are on the [readable pages](../../curated/terrestrial/channel-plans.md).
 
@@ -66,6 +66,19 @@ provinces, each with its municipalities and channels. The page says that it is i
 - One list per province and one for the country: 225 areas is far above the limit of `regions.json`.
 - The area of Jakarta also covers municipalities in other provinces. Provinces made after 2019 are under their old one (article 7).
 - A document with other areas or without DVB-T2, or a page that says the regulation is no longer in force, is refused.
+
+## DZ: two lists of the ministry
+
+The Ministry of Communication has a list of the digital stations of [medium and high
+power](https://www.ministerecommunication.gov.dz/fr/node/216) (28 rows) and one of the [relay
+stations](https://www.ministerecommunication.gov.dz/fr/node/217) (49 rows), with the wilaya, the power, the channel and the date.
+
+- One region per wilaya, 41 in all, with the channels of its stations.
+- **The lists are old:** the last station is of August 2014, and the operator has built more since. So a channel can be missing, or a relay
+  station can have another channel now, above all from 49 to 60. Channels 22 (Skikda), 27 (Jijel), 28 (Constantine) and 24 (Algiers) are
+  also in sources of 2024 and 2026.
+- The lists do not say DVB-T or DVB-T2, so the lines are "DVB-T or T2".
+- Left out: Bouzaréah on channel 24, "à transférer"; it has channel 32 since May 2014.
 
 ## IR: a list of volunteers
 
@@ -222,7 +235,6 @@ maintainers deliver the feed, because the site shows a bot check.
 | Country | Source | Why not |
 |---|---|---|
 | CO | RTVC, channels per region | analogue channels |
-| DZ | Ministry of Communication, stations ([1](https://www.ministerecommunication.gov.dz/fr/node/216), [2](https://www.ministerecommunication.gov.dz/fr/node/217)) | not read: robots.txt gave no answer |
 | EG | posts on forums of May and June 2019 | no official list; they repeat each other, with mistakes |
 | HK | [OFCA, frequency table](https://data.gov.hk/en-data/dataset/hk-ofca-ofca-ofca-dataset-20/resource/397961a0-67cb-4531-b13b-0415b8563cd8) | DTMB: `terrestrial.xml` has no value for it, so Hong Kong [has no list](../how-it-works/cables-terrestrial-values.md#countries-with-another-television-system) |
 | IL | [Second Authority, Idan+](https://www.rashut2.org.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%95%D7%A2%D7%93%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%95%D7%94%D7%95%D7%93%D7%A2%D7%95%D7%AA-%D7%93%D7%95%D7%91%D7%A8%D7%95%D7%AA/%D7%91%D7%A7%D7%A8%D7%95%D7%91-%D7%9E%D7%A2%D7%A8%D7%9A-%D7%A2%D7%99%D7%93%D7%9F-%D7%A4%D7%9C%D7%95%D7%A1-%D7%9E%D7%AA%D7%A7%D7%93%D7%9D-%D7%99%D7%95%D7%AA%D7%A8) (February 2025) | not needed: only DVB-T2 now, channels 28 and 32, and the scan list has them as DVB-T2. "Israel/Palestine" of the open lists keeps "DVB-T or T2": it is also for transmitters this source does not cover |

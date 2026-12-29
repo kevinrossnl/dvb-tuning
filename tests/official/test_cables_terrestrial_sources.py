@@ -300,10 +300,8 @@ def test_the_sources_the_maintainers_deliver_are_not_fetched_by_the_workflow():
 	"""ČTÚ, Ofcom, ACMA, Ziggo, RTRS and the TV Query of the FCC: delivered by the maintainers (inputs/feeds/<folder>/), never read by the
 	workflow (no request, no warning every week). Teracom is fetched by the workflow."""
 	assert {s.name for s in sources.MAINTAINERS} == {"cz-ctu", "gb-ofcom", "au-acma", "nl-ziggo", "ru-rtrs", "fr-arcom", "hr-hakom", "it-agcom", "si-rtvslo", "us-fcctvq",
-		"be-rtbf", "lu-ilr", "tw-moda", "bg-vivacom", "by-beltelecom", "cy-cybc", "cy-dvbt2", "ge-comcom", "de-dittersdorf", "gr-fek", "id-komdigi", "vn-mst", "co-ane", "ax-artv", "za-icasa", "ls-lca", "na-cran", "rs-ratel", "fi-mpy", "md-idc", "tn-ont", "no-ntv", "ch-bakom", "zw-baz", "xk-ratel", "gi-freeview", "mx-ine",
+		"ax-artv", "be-rtbf", "bg-vivacom", "by-beltelecom", "ch-bakom", "co-ane", "cy-cybc", "cy-dvbt2", "de-dittersdorf", "dz-mincom", "fi-mpy", "ge-comcom", "gi-freeview", "gr-fek", "id-komdigi", "ir-ostaniha", "ls-lca", "lu-ilr", "md-idc", "mt-mca", "mx-ine", "na-cran", "no-ntv", "rs-ratel", "tn-ont", "tw-moda", "vn-mst", "xk-ratel", "za-icasa", "zw-baz",
 		"at-karrernet", "be-telenetcompact", "ch-leucom", "de-barmstedt", "de-komro", "de-oschatz", "de-rkom", "de-vodafone", "fi-kaisanet", "hu-one", "nl-ziggoinuse", "ro-digi", "si-telemach"} | start_values()
-		"be-rtbf", "lu-ilr", "tw-moda", "bg-vivacom", "by-beltelecom", "cy-cybc", "cy-dvbt2", "ge-comcom", "de-dittersdorf", "gr-fek", "id-komdigi", "vn-mst", "co-ane", "ax-artv", "za-icasa", "ls-lca", "na-cran", "rs-ratel", "fi-mpy", "md-idc", "tn-ont", "no-ntv", "ch-bakom", "zw-baz", "xk-ratel", "gi-freeview", "ir-ostaniha", "mt-mca", "mx-ine",
-		"be-telenetcompact", "ch-leucom", "de-barmstedt", "de-komro", "de-oschatz", "de-rkom", "fi-kaisanet", "hu-one", "ro-digi", "si-telemach"} | start_values()
 	assert not {s.name for s in sources.MAINTAINERS} & {s.name for s in sources.WORKFLOW}
 	assert set(sources.WORKFLOW_FEEDS) | {s.feed for s in sources.MAINTAINERS} == set(sources.FEEDS)
 	assert all(s.weight == (1.5 if s.delivery == "cable" else 2.0) for s in sources.MAINTAINERS)

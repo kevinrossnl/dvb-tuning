@@ -4,7 +4,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-36 countries, 123 providers.
+36 countries, 122 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
@@ -30,7 +30,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Netherlands](#netherlands) | CAI Harderwijk; DELTA; Kabelnoord; SKP Pijnacker; SKV; TriNed; Ziggo | 2026‑12‑29 |
 | [North Macedonia](#north-macedonia) | Telekabel | 2026‑12‑17 |
 | [Norway](#norway) | Telia | 2026‑12‑14 |
-| [Poland](#poland) | Bart-Sat; Echostar; Eltronik; Grodziska Spółdzielnia Mieszkaniowa; GVT; Inea; Intelly; ISKO; Koba; Petrus; Play; Promax; RTK Nowy Sącz; Stella; Tel-Kab; Telpol; Telsat.tv; TK Chopin; Toya; TTUKST; TVK SM Lubartów; TVK Toruń; TVK-NET; TVKG; Vectra; WTVK; ZW Media | 2026‑12‑29 |
+| [Poland](#poland) | Bart-Sat; Eltronik; Grodziska Spółdzielnia Mieszkaniowa; GVT; Inea; Intelly; ISKO; Koba; Petrus; Play; Promax; RTK Nowy Sącz; Stella; Tel-Kab; Telpol; Telsat.tv; TK Chopin; Toya; TTUKST; TVK SM Lubartów; TVK Toruń; TVK-NET; TVKG; Vectra; WTVK; ZW Media | 2026‑12‑29 |
 | [Portugal](#portugal) | DIGI; NOS | 2026‑12‑14 |
 | [Romania](#romania) | DIGI | 2026‑12‑26 |
 | [Russia](#russia) | Metro-Set | 2026‑12‑17 |
@@ -348,7 +348,6 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
 | Bart-Sat | [www.bartsat.pl](https://www.bartsat.pl/strefa-klienta/pytania-i-odpowiedzi/) | ok | unknown | 2026‑12‑29 |
-| Echostar | [www.echostar.pl](https://www.echostar.pl/pages/show/94) | ok | unknown | 2026‑12‑29 |
 | Eltronik | [eltronik.net.pl](https://eltronik.net.pl/faq/telewizja/) | ok | unknown | 2026‑12‑29 |
 | Grodziska Spółdzielnia Mieszkaniowa | [gsm-grodzisk.pl](https://gsm-grodzisk.pl/strona/telewizja-kablowa-gsm/) | ok | unknown | 2026‑12‑29 |
 | GVT | [gvt.pl](https://gvt.pl/wp-content/uploads/2024/07/Dekoder-Teleste-NX4C_aktualne1_GVT.pdf) | ok | unknown | 2026‑12‑29 |
@@ -377,7 +376,6 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | ZW Media | [zwmedia.pl](https://zwmedia.pl/dokumenty/) | ok | unknown | 2026‑12‑23 |
 
 - **Bart-Sat**: Bartoszyce. [www.bartsat.pl](https://www.bartsat.pl/strefa-klienta/pytania-i-odpowiedzi/): range of a scan: 250 to 706 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: no licence stated (© Bart-Sat), all rights reserved. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-bartsat`.
-- **Echostar**: [www.echostar.pl](https://www.echostar.pl/pages/show/94): range of a scan: 378 to 754 MHz, symbol rate 6900, 256-QAM, network ID 6710. Terms: no licence stated (© Echostar), all rights reserved. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; the page also has links to a shop that has nothing to do with it. Key: `PL-echostar`.
 - **Eltronik**: Brodnica and Nowe Miasto Lubawskie. [eltronik.net.pl](https://eltronik.net.pl/faq/telewizja/): values for tuning a television: first frequency 194 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: not checked. Note: the page does not say that the first frequency has the network information, so there is no feed; part of the frequencies changed on 2 November 2026. Key: `PL-eltronik`.
 - **Grodziska Spółdzielnia Mieszkaniowa**: a housing cooperative; its short name is GSM. [gsm-grodzisk.pl](https://gsm-grodzisk.pl/strona/telewizja-kablowa-gsm/): every frequency (16, 346 to 466 MHz), symbol rate 6900, 256-QAM; no network ID; also a list of the programmes (XLS). Terms: no terms of use on the page; only facts are taken. Key: `PL-grodziskaspoldzielniamieszkaniowa`.
 - **GVT**: [gvt.pl](https://gvt.pl/wp-content/uploads/2024/07/Dekoder-Teleste-NX4C_aktualne1_GVT.pdf): range of a scan: 418 to 794 MHz, symbol rate 6900, 256-QAM (instructions for a receiver, PDF; no network ID). Terms: not checked. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-gvt`.

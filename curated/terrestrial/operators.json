@@ -274,24 +274,24 @@
 				"pages": [
 					{
 						"url": "https://www.ministerecommunication.gov.dz/fr/node/216",
-						"content": "digital terrestrial stations of medium and high power, by the title; the page itself was not read",
-						"terms": "not checked",
+						"content": "28 digital terrestrial stations of medium and high power: wilaya, power, channel and date (2010 to 2014)",
+						"terms": "no terms on the page; only facts are taken",
 						"access": "timeout",
 						"reachable_from_actions": "unknown",
-						"checked": null,
+						"checked": "2026-12-29",
 						"note": "robots.txt gave no answer"
 					},
 					{
 						"url": "https://www.ministerecommunication.gov.dz/fr/node/217",
-						"content": "digital terrestrial relay stations, by the title; the page itself was not read",
-						"terms": "not checked",
+						"content": "49 digital terrestrial relay stations: wilaya, power, channel and date (2012 to 2014)",
+						"terms": "no terms on the page; only facts are taken",
 						"access": "timeout",
 						"reachable_from_actions": "unknown",
-						"checked": null,
+						"checked": "2026-12-29",
 						"note": "robots.txt gave no answer"
 					}
 				],
-				"note": "whether the two pages have channels is not known"
+				"note": "the two pages do not say DVB-T or DVB-T2"
 			}
 		],
 		"EE": [

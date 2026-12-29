@@ -1663,21 +1663,6 @@
 				"note": "Bartoszyce"
 			},
 			{
-				"name": "Echostar",
-				"key": "PL-echostar",
-				"pages": [
-					{
-						"url": "https://www.echostar.pl/pages/show/94",
-						"content": "range of a scan: 378 to 754 MHz, symbol rate 6900, 256-QAM, network ID 6710",
-						"terms": "no licence stated (© Echostar), all rights reserved",
-						"access": "ok",
-						"reachable_from_actions": "unknown",
-						"checked": "2026-12-29",
-						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; the page also has links to a shop that has nothing to do with it"
-					}
-				]
-			},
-			{
 				"name": "Eltronik",
 				"key": "PL-eltronik",
 				"pages": [
