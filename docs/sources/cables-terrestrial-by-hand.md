@@ -169,6 +169,12 @@ A table of the file, one per area, with the page of the PDF. Only a table with `
 
 `national` names all of 1 to 11 (`null`: no channel there). A footnote of a local network has "network": "local <its key>".
 
+## MC: Mont Agel
+
+Monaco has two multiplexes, from the transmitter Mont Agel: the channels 30 and 35, DVB-T. **Not from the operator, and not confirmed by it.**
+They are from a [post on a forum of 23 November 2023](https://www.regardtv.net/t7980-tvmonaco). It says that channel 30 is sometimes off for weeks.
+A [page of 2026](https://www.tv-direct.fr/live/tv-monaco/) names channel 35 only. No list of the operator, Monaco Media Diffusion, was found.
+
 ## MT: the free multiplex
 
 Malta has one multiplex, of the public broadcaster PBS: channel 43, DVB-T, unencrypted. It is from

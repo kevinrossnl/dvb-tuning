@@ -105,6 +105,7 @@ channel in it need not be on air.
 | `lu-ilr` | country | no | the one transmitter in the list of ILR; kept by hand |
 | `lv-lvrtc` | station | no | the six networks of LVRTC; first a sample of the lines that would leave. Other regions of the open lists combine several stations |
 | `ma-haca` | site | no | the three multiplexes; a plan (assigned frequencies) |
+| `mc-montagel` | country | no | the two channels of Mont Agel, from a post on a forum of 2023; kept by hand |
 | `mt-mca` | country | no | the one free multiplex, from a decision of the regulator of March 2023; kept by hand |
 | `na-cran` | site | no | the channelling plan of 2025; a plan |
 | `nl-rdi` | town | **yes** | every DVB-T2 multiplex at every site, 5 or 6 channels each |
@@ -162,7 +163,7 @@ same as for the other feeds.
 | when the page has a new document | `id-komdigi`, `vn-mst` | HTTP 403 for a program |
 | when a new plan or edition comes | `zw-baz` | the site shows a bot check |
 | when a new plan, guide, licence or edition comes | `bg-vivacom`, `co-ane`, `de-dittersdorf`, `fr-arcom`, `ge-comcom`, `gr-fek`, `it-agcom`, `na-cran`, `rs-ratel`, `tw-moda`, `xk-ratel`, `za-icasa` | tables in documents, entered by hand |
-| by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `dz-mincom`, `gi-freeview`, `ir-ostaniha`, `ls-lca`, `lu-ilr`, `mt-mca`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
+| by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `dz-mincom`, `gi-freeview`, `ir-ostaniha`, `ls-lca`, `lu-ilr`, `mc-montagel`, `mt-mca`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
 | by hand | `be-voonamur` | a post on a forum, in `curated/cables/be-voo-namur.json` |
 | by hand | `es-vodafonevalencia` | a post on a forum, in `curated/cables/es-vodafone-valencia.json` |
 | by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
