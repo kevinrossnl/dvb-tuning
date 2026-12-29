@@ -33,8 +33,11 @@ names its sites.
 | `main_channels` | a site with at least this many channels in the feed is a main station; `null`: none by count |
 | `areas` (per country) | `feed`: the source gives the area. `map`: only the maintainers give it. `null`: the source has no areas |
 | `main`, `relay` | sites that are, or are not, a main station whatever their number of channels |
-| `areas` (of the file) | the area of a site, by hand |
+| `areas` (of the file) | the area of a site, by hand. A list of areas is for a region that is an area itself: its channels are in the list of each of them |
 | `same` | a region that is the same site as another region under another name; its lines go to that region |
+
+An area list with nothing more than a region of the same name that has such a list of areas is not made: that region is the list. Greece has both kinds
+([ERT and the frequency map](../sources/terrestrial-notes.md#gr-ert)).
 
 A site without an area is only in the country list. `reports/terrestrial.md` names it, and warns above 60 regions in one country
 (`limit`). How to change the settings: [Regions](../maintainers/by-hand.md#terrestrial-regions).

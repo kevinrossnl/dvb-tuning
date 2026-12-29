@@ -117,7 +117,7 @@ Joint ministerial decision 18/2020
 channels per area in annex A (page 18107). `official` is the name in the map; the regions have common English names.
 
 - Athens has the areas 18 and 19 together. For Evros annex A gives 39 and 43, and annex A3 (page 18110) 36 and 47 in their place, so the
-  region has all four.
+  region has all four. A news article of October 2020 has only 36 and 47; the [list of ERT](terrestrial-notes.md#gr-ert) has none of the four.
 - [B 3011 of 8 July 2021](https://search.et.gr/el/simple-search/?selectYear=2021&selectIssue=2&documentNumber=3011) exchanges two channels
   between the networks; the channels per area stay the same.
 - "DVB-T or T2": [B 2832 of 20 May 2024](https://search.et.gr/el/simple-search/?selectYear=2024&selectIssue=2&documentNumber=2832) allows

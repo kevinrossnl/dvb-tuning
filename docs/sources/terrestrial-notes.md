@@ -73,6 +73,22 @@ attribution.
 The maintainers deliver the feed, made from the workbook with the frequencies and the transmission modes on the page. Jersey, Guernsey (with
 Alderney) and the Isle of Man are in it, each with an area list of its own.
 
+### GR: ERT
+
+A table with the 173 transmitter sites of the public broadcaster: prefecture, channel and MHz of MUX 1 and, at 94 sites, MUX 2. Digea, the
+network of the private programmes, is not in it.
+
+- **It goes together with the [frequency map](cables-terrestrial-by-hand.md#gr-the-frequency-map)**, which has both networks per allotment
+  area. Those 31 areas stay the regions to choose for a short scan. A site of ERT is no region of its own.
+- **A list per prefecture** ("Greece: Attica, all sites") is for who does not know the area. It has the channels of the sites of ERT there and of
+  the areas the prefecture lies in, so also those of Digea. `areas` of `curated/terrestrial/regions.json` has the prefectures of every area: those where
+  ERT has a site on the channels it has in that area. Where two neighbouring areas fit, both count.
+- **No region twice:** a prefecture that would have the same name and channels as an area, such as Cyclades, has no list of its own.
+- A prefecture where ERT has no site (Boeotia, Kavala and others) has no list: use the area or the list of the country.
+- **The page names no system**, so "DVB-T or T2", as in the frequency map. All its channels are in the map; four sites are on a channel that no
+  neighbouring area has for ERT: Vasilaki (Arta) 22, Aidonia (Corinthia) 23 and 35, Pappadiana (Chania) 21 and Erateini (Phocis) 42.
+- **Evros:** ERT has 32 and 35 there, and 24 and 31 at Plaka. So the list does not say whether Digea uses 39 and 43 or 36 and 47.
+
 ### HU: NMHH
 
 Two pages: the national networks and the [local and regional

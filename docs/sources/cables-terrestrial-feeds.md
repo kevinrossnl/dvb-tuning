@@ -91,7 +91,8 @@ channel in it need not be on air.
 | `gb-ofcom` | site | **yes** | every site, with the national, commercial and local multiplexes |
 | `ge-comcom` | broadcasting zone | no | the three commercial multiplexes and a scan list; a plan (licences) |
 | `gi-freeview` | country | no | one channel, from an announcement of 2020; kept by hand |
-| `gr-fek` | allotment area | no | the frequency map of 2020; a plan |
+| `gr-ert` | site | no | the two multiplexes of ERT, not those of Digea; its sites go into a list per prefecture |
+| `gr-fek` | allotment area | no | the frequency map of 2020, with ERT and Digea; a plan |
 | `hr-hakom` | digital region | no | M1, M2 and two local networks, no pay multiplexes; a plan of 2019, compared every month with the overview of the network operator |
 | `hu-nmhh` | site | **yes** | the national and local networks. What it removes is above 694 MHz, from before that band was cleared |
 | `id-komdigi` | service area | no | the master plan of 2019; a plan |

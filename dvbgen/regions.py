@@ -6,7 +6,7 @@ Settings: curated/terrestrial/regions.json (check(), kept by the maintainers):
 
 	{"about": "...", "format": 1, "limit": 60,
 	 "countries": {"SE": {"fold": true, "main_channels": null, "areas": "feed"}, ...},
-	 "main": ["<network key>", ...], "relay": ["<network key>", ...], "areas": {"<network key>": "<area>", ...},
+	 "main": ["<network key>", ...], "relay": ["<network key>", ...], "areas": {"<network key>": "<area>" or ["<area>", ...], ...},
 	 "same": {"<network key>": "<network key>", ...}}
 
 Per country of "countries" (the others are not changed):
@@ -17,7 +17,9 @@ Per country of "countries" (the others are not changed):
 - with "fold": an area list "<Country>: <area>, all sites" (AREA_LIST) per area: the lines of the feed's sites in that
   area, as above. The area of a site comes from "areas" of the settings, else from the feed ("areas": "feed": the
   county, Bundesland or province the source gives, dvbgen/official/network_feed.py "area"). "areas": "map" means
-  only the settings give it; null means no areas for that country;
+  only the settings give it; null means no areas for that country. A list of areas in the settings is for a region that is itself
+  an area (an allotment area of Greece) and lies in all of these: its lines are in each of their area lists. An area list
+  with nothing more than such a region of the same name is not made: that region is the list;
 - with "fold": a site keeps its own region when it is a main station (at least "main_channels" channels in the feed,
   or listed in "main"; "relay" overrides the count); every other site of the feed is folded into its area list and the country list and leaves the output
   (moved: the networks its lines went to, for networks.retain(); a site without an area is only in the country list
@@ -126,9 +128,11 @@ def check(data, what="curated/terrestrial/regions.json"):
 	if not isinstance(areas, dict):
 		raise ValueError(f"{what}: areas must be an object")
 	for k, v in areas.items():
-		if not KEY.match(str(k)) or not isinstance(v, str) or not v.strip() or len(v) > NAME_MAX:
-			raise ValueError(f"{what}: areas: {k!r} needs a network key and an area name of 1 to {NAME_MAX} characters")
-		out["areas"][k] = v.strip()
+		names = v if isinstance(v, list) else [v]
+		if not KEY.match(str(k)) or not names or not all(isinstance(n, str) and n.strip() and len(n) <= NAME_MAX for n in names) \
+				or len(set(names)) != len(names):
+			raise ValueError(f"{what}: areas: {k!r} needs a network key and an area name of 1 to {NAME_MAX} characters, or a list of them")
+		out["areas"][k] = [n.strip() for n in names] if isinstance(v, list) else v.strip()
 	same = data.get("same", {})
 	if not isinstance(same, dict):
 		raise ValueError(f"{what}: same must be an object")
@@ -271,7 +275,8 @@ def regroup(result, feed_lines, settings, complete=()):
 		for k in present:
 			area = settings["areas"].get(k) or (feed_area.get(k) if c["areas"] == "feed" else None)
 			if c["fold"] and area:
-				areas[area].append(k)
+				for a in area if isinstance(area, list) else [area]:
+					areas[a].append(k)
 				targets[k] = area
 			if not c["fold"]:
 				continue
@@ -285,13 +290,21 @@ def regroup(result, feed_lines, settings, complete=()):
 			if k not in targets and c["areas"] is not None:
 				rg.unmapped.setdefault(cc, []).append(feed_name[k])
 		stats["unmapped"] = len(rg.unmapped.get(cc, []))
+		itself = {}  # area -> the region that stays and is this area list already
+		for a, ks in areas.items():
+			lines = {(t.centre_frequency, t.plp_id) for k in ks for t in by_key[k].transponders}
+			region = next((k for k in ks if isinstance(settings["areas"].get(k), list) and k not in rg.folded and feed_name[k] == a
+				and lines == {(t.centre_frequency, t.plp_id) for t in by_key[k].transponders}), None)
+			if region:
+				itself[a] = region
 		generated_keys = {list_key(cc, country_list_name(cc))} | {list_key(cc, area_list_name(cc, a)) for a in areas}
 		others = sorted(n.key for n in result.networks if n.key[:2] == cc and n.key not in channels
 			and n.key not in rg.same and n.key not in generated_keys and not is_scan_list(n.key))
 		for k in others:
 			rg.dropped[k] = by_key[k].name
 		stats["dropped"] = len(others)
-		lists = [(country_list_name(cc), present + others)] + [(area_list_name(cc, a), ks) for a, ks in sorted(areas.items())]
+		lists = [(country_list_name(cc), present + others)] + [(area_list_name(cc, a), ks) for a, ks in sorted(areas.items())
+			if a not in itself]
 		keys = {}
 		for name, members in lists:
 			key = list_key(cc, name)
@@ -308,8 +321,9 @@ def regroup(result, feed_lines, settings, complete=()):
 			stats["areas" if name.endswith(AREA_SUFFIX) else "lists"] += 1
 		country_key = keys.get(country_list_name(cc))
 		for k in [k for k in present if k in rg.folded]:
-			area_key = keys.get(area_list_name(cc, targets[k])) if k in targets else None
-			rg.moved[k] = [x for x in (area_key, country_key) if x]
+			own = targets.get(k, [])
+			area_keys = [itself.get(a) or keys.get(area_list_name(cc, a)) for a in (own if isinstance(own, list) else [own])]
+			rg.moved[k] = [x for x in (*area_keys, country_key) if x]
 		for k in others:
 			rg.moved[k] = [country_key] if country_key else []
 		rg.countries[cc] = stats

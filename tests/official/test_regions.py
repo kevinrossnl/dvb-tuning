@@ -192,6 +192,27 @@ def test_sites_without_an_area_are_only_in_the_country_list_and_named_in_the_rep
 	assert "Kuopio" in text and "FI-kuopio" in text  # no area, and still in names.json
 
 
+def zones(**more):
+	"""Two feeds of one country: large zones that keep their region, and the sites of a broadcaster in counties. North lies in the counties North and East."""
+	found = [obs("plan", "SE-north", 474), obs("plan", "SE-north", 482, 1), obs("plan", "SE-south", 490), obs("sites", "SE-hill", 474), obs("sites", "SE-lake", 482)]
+	feed = [line("SE", "North", 474), line("SE", "North", 482), line("SE", "South", 490), line("SE", "Hill", 474, "North"), line("SE", "Lake", 482, "East")]
+	return regions.regroup(result_of(found), feed, config(main=["SE-north", "SE-south"], areas={"SE-north": ["North", "East"], "SE-south": ["South"]}, **more))
+
+
+def test_a_region_that_is_an_area_itself_is_in_the_list_of_every_area_it_lies_in():
+	rg = zones()
+	nets = by_key(rg.networks)
+	assert mhz(nets["SE-eastallsites"]) == [474, 482] and rg.members["SE-eastallsites"] == ["SE-lake", "SE-north"]
+	assert mhz(nets["SE-north"]) == [474, 482] and rg.moved["SE-lake"] == ["SE-eastallsites", "SE-allchannelsinuse"]
+
+
+def test_an_area_list_with_nothing_more_than_the_region_of_that_name_is_not_made():
+	"""A site folded into it went to that region."""
+	rg = zones()
+	assert set(by_key(rg.networks)) == {"SE-allchannelsinuse", "SE-eastallsites", "SE-north", "SE-south"}
+	assert rg.moved["SE-hill"] == ["SE-north", "SE-allchannelsinuse"]
+
+
 def test_the_folded_sites_still_in_names_json_are_counted_with_a_few_examples_not_listed():
 	"""The names stay in curated/terrestrial/names.json, but the report gives a count and at
 	most LISTED_EXAMPLES of them on every run, no folded list (it became a report file named after its summary)."""
@@ -294,7 +315,7 @@ def test_the_settings_file_is_checked():
 	assert c["countries"]["ES"]["fold"] is False and c["countries"]["PT"]["fold"] is False
 	for bad in ({"format": 2}, {"countries": {"gb": {}}}, {"countries": {"GB": {"fold": True, "main_channels": 0, "areas": None}}},
 			{"countries": {"GB": {"fold": True, "main_channels": None, "areas": "guess"}}}, {"main": ["not a key"]},
-			{"areas": {"FI-salo": ""}}, {"limit": -1}):
+			{"areas": {"FI-salo": ""}}, {"areas": {"FI-salo": []}}, {"areas": {"FI-salo": ["Uusimaa", ""]}}, {"areas": {"FI-salo": ["Uusimaa", "Uusimaa"]}}, {"limit": -1}):
 		with pytest.raises(ValueError):
 			config(**bad)
 

@@ -106,6 +106,7 @@
 		"terrestrial/gb-ofcom.json": {"transponders": 3831, "networks": 1172},
 		"terrestrial/ge-comcom.json": {"transponders": 101, "networks": 15},
 		"terrestrial/gi-freeview.json": {"transponders": 1, "networks": 1},
+		"terrestrial/gr-ert.json": {"transponders": 267, "networks": 173},
 		"terrestrial/gr-fek.json": {"transponders": 220, "networks": 31},
 		"terrestrial/hr-hakom.json": {"transponders": 20, "networks": 11},
 		"terrestrial/hu-nmhh.json": {"transponders": 496, "networks": 107},
