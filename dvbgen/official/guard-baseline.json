@@ -66,6 +66,7 @@
 		"cables/ro-digi.json": {"transponders": 1, "networks": 1},
 		"cables/se-koping.json": {"transponders": 1, "networks": 1},
 		"cables/si-telemach.json": {"transponders": 1, "networks": 1},
+		"cables/tr-turksat.json": {"transponders": 29, "networks": 1},
 		"cables/ua-maxnet.json": {"transponders": 6, "networks": 1},
 		"terrestrial/at-rtr.json": {"transponders": 160, "networks": 59},
 		"terrestrial/au-acma.json": {"transponders": 2668, "networks": 593},

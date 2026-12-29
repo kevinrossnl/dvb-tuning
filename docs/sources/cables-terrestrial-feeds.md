@@ -52,6 +52,7 @@ One list per provider, unless the second column says something else. No cable fe
 | `fi-lounea` | every frequency, one list per Lounea area | its areas are no networks of the open lists |
 | `fi-kaisanet` | the frequencies with a known symbol rate | the symbol rate is not confirmed by Kaisanet, so the ones above 458 MHz are missing |
 | `md-idc` | every row of the table | a document of 2015 |
+| `tr-turksat` | every frequency, one list for the whole country | the symbol rate is not confirmed by Türksat |
 | `ua-maxnet` | the frequencies for manual tuning | not in the open lists |
 
 ## Terrestrial

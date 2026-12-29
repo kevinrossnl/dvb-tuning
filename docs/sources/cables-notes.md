@@ -53,6 +53,8 @@ lines the symbol rate confirms nothing; the frequencies do.
 - **Kaisanet** (`fi-kaisanet`): 6875, from [a post on darkball.net](https://darkball.net/plex-fritzbox-6490-cable-ja-kaisanetin-kaapeli-tv) of
   10 December 2020 with the settings of this network up to 458 MHz. The post does not say where they come from, and **Kaisanet does not
   confirm them.** Those lines are read, without a modulation. 466 to 490 MHz are left out.
+- **Türksat KabloTV** (Turkey, `tr-turksat`): 6900, from [a newspaper article](https://www.posta.com.tr/yasam/kablotvde-kanal-siralamasi-degisiyor-1375002)
+  of 24 January 2018 with the settings for a search. **Türksat does not confirm it.** The frequencies and 256-QAM are on its own page.
 - **Telekom Zuhause Kabel** (`de-telekom`), the cable television of housing companies: only the list of West has the values, "256QAM sowie 6,9
   MSymb./s" for all channels. Nord, Ost, Mitte and Süd get 6900 from it, without a modulation, because they are the same signal: of the
   about 400 programmes that West has too, 98.7 to 100 % are on the same frequency. The parser checks that at every run and refuses the feed

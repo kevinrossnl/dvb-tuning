@@ -1681,6 +1681,22 @@
 				]
 			}
 		],
+		"TR": [
+			{
+				"name": "Türksat KabloTV",
+				"key": "TR-turksatkablotv",
+				"pages": [
+					{
+						"url": "https://www.turksatkablo.com.tr/Frekans-Listesi",
+						"content": "frequency (MHz) and modulation (256-QAM) per programme, one list for the whole country; no symbol rate and no network ID (HTML)",
+						"terms": "no terms for the list found (© Türksat); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				]
+			}
+		],
 		"UA": [
 			{
 				"name": "Briz",

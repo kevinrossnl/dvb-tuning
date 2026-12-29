@@ -188,6 +188,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | Toya | `cables_pl_toya.py` | `cables/pl-toya.json` (maintainers) and `curated/cables/start-values.json` | the contact page of toya.net.pl |
 | ZW Media | `cables_pl_zwmedia.py` | `cables/pl-zwmedia.json` | the contact data on zwmedia.pl |
 | Köpings Kabel-TV | `cables_se_koping.py` | `cables/se-koping.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koping.net |
+| Türksat KabloTV | `cables_tr_turksat.py` | `cables/tr-turksat.json` | the contact page of turksatkablo.com.tr |
 | Maxnet | `cables_ua_maxnet.py` | `cables/ua-maxnet.json` | the contact page of maxnet.ua |
 | ISED | `atsc_ca_ised.py` | `atsc/ca-ised.json` | ISED (ised-isde.canada.ca, contact) |
 | INE | `atsc_mx_ine.py` | `atsc/mx-ine.json` (maintainers) | INE, Dirección Ejecutiva de Prerrogativas y Partidos Políticos (ine.mx) |

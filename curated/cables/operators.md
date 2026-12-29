@@ -4,7 +4,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-35 countries, 94 providers.
+36 countries, 95 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
@@ -39,6 +39,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Spain](#spain) | Euskaltel; Vodafone | 2026‑12‑14 |
 | [Sweden](#sweden) | Köpings Kabel-TV | 2026‑12‑23 |
 | [Switzerland](#switzerland) | breitband.ch; GGA Pratteln; interGGA; Leucom; Quickline; Rega Sense | 2026‑12‑28 |
+| [Turkey](#turkey) | Türksat KabloTV | 2026‑12‑29 |
 | [Ukraine](#ukraine) | Briz; Maxnet | 2026‑12‑23 |
 | [United Kingdom](#united-kingdom) | Virgin Media | 2026‑12‑14 |
 | [Vietnam](#vietnam) | SCTV | 2026‑12‑14 |
@@ -420,6 +421,14 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 - **Leucom**: [www.leucom.ch](https://www.leucom.ch/faqs/digital-tv/): scan settings for the Stafag area and for Eschlikon: start frequency, network ID, symbol rate, 64-QAM. Terms: no copying of files without written consent (imprint); only facts are taken. Key: `CH-leucom`, also `CH-leucomeschlikon`, `CH-leucomstafag`.
 - **Quickline**: Quickline is the brand of a group of local Swiss cable networks; EW Aarberg is now Evolon. [www.quickline.ch](https://www.quickline.ch/tv/frequenzlisten): frequency lists per partner network (22 PDF files, dated): frequency, 256-QAM, network ID and TSID, no symbol rate. Terms: no terms of use on the site (© Quickline); only facts are taken. [www.quickline.ch](https://www.quickline.ch/hilfe/tv/tv-ohne-box): television without a box, with the parameters of 23 partner networks: start frequency, symbol rate 6900, 256-QAM and network ID (PDF, March 2022). Terms: no terms of use on the site (© Quickline); only facts are taken. Key: `CH-quickline`, also `CH-quicklineewaarberg`, `CH-quicklineggsnet`.
 - **Rega Sense**: sold as senseLAN. [www.rega-sense.ch](https://www.rega-sense.ch/tv_channels): channel list with frequency per channel; scan: 290 MHz, network ID 1, symbol rate 6900, 256-QAM. Terms: not checked. Key: `CH-regasense`.
+
+## Turkey
+
+| Provider | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|
+| Türksat KabloTV | [www.turksatkablo.com.tr](https://www.turksatkablo.com.tr/Frekans-Listesi) | ok | unknown | 2026‑12‑29 |
+
+- **Türksat KabloTV**: [www.turksatkablo.com.tr](https://www.turksatkablo.com.tr/Frekans-Listesi): frequency (MHz) and modulation (256-QAM) per programme, one list for the whole country; no symbol rate and no network ID (HTML). Terms: no terms for the list found (© Türksat); only facts are taken. Key: `TR-turksatkablotv`.
 
 ## Ukraine
 

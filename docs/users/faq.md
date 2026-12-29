@@ -39,7 +39,7 @@ An enigma2 receiver knows DVB-T and DVB-T2 for television through an aerial. Som
 system](../how-it-works/cables-terrestrial-values.md#countries-with-another-television-system), which your tuner can not
 receive, so a list would not help you:
 
-- **DTMB:** China, Hong Kong, Macau, Cuba and Pakistan, for example.
+- **DTMB:** China, Hong Kong, Macau and Cuba, for example. Pakistan tests with it.
 - **ISDB-T:** Japan and Brazil, for example.
 - **ATSC:** the United States, for example. A receiver with an ATSC tuner uses [`atsc.xml`](update-lists.md).
 
