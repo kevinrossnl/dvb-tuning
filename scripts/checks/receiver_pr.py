@@ -117,7 +117,9 @@ VERSION = re.compile(r"^(\d{1,4}(?:\.\d{1,4}){0,3})(?:[-~]?rc\d{1,4})?$")  # 1.0
 # "si" (optional): what the provider broadcasts about the transponders of the scan (dvbgen/receiver_si.py); a scan without it stays
 # valid. Also without dishes: a cable or terrestrial receiver has none.
 KEYS_OPTIONAL = {"dish", "opt_in", "si"} | set(OPT_IN) | FORMAT_2_KEYS
-TOOLS = {"plugin", "cron", "script"}
+TOOLS = {"plugin", "cron", "script"} | lamedb.PRESENCE_TOOLS
+# What only a receiver of its own can measure: not in the scan of a program that repeats the values it was given.
+MEASURED_KEYS = ("signal", "si", "tuner")
 BANDS = ((2500000, 4900000), (10000000, 14500000), (17300000, 31000000))  # kHz: S/C, Ku, Ka (as wide as real satellites.xml files)
 DISH = re.compile(r"^([0-9][0-9.,]{0,4} ?(cm|m))?$")
 SCANNED = re.compile(r"^\d{4}-\d{2}-\d{2}(T[\d:.]+(Z|[+-]\d{2}:?\d{2})?)?$")
@@ -487,6 +489,10 @@ def check_json(data, name, author, problems, minimum=None, today=None):
 		problems.append('"dish" must be a size such as "80cm" or "1.2m"')
 	if meta.get("tool") not in TOOLS:
 		problems.append(f'"tool" must be one of {", ".join(sorted(TOOLS))}')
+	elif lamedb.only_presence(meta):
+		for key in MEASURED_KEYS:
+			if key in meta:
+				problems.append(f'"{key}" is not allowed with "tool": "{meta["tool"]}": that program does not measure it')
 	if not isinstance(meta.get("scanned"), str) or not SCANNED.match(meta["scanned"]):
 		problems.append('"scanned" must be an ISO date')
 	elif scanned_in_future(meta["scanned"], today):

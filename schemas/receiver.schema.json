@@ -12,7 +12,7 @@
 		"region": {"type": "string", "minLength": 1, "description": "The country, ISO 3166-1 alpha-2.", "pattern": "^[A-Z]{2}$"},
 		"positions": {"type": "array", "description": "The orbital positions of the scan, tenths of a degree, east positive.", "items": {"type": "integer"}},
 		"scanned": {"type": "string", "minLength": 1, "description": "The date of the scan.", "pattern": "^\\d{4}-\\d{2}-\\d{2}(T[\\d:.]+(Z|[+-]\\d{2}:?\\d{2})?)?$"},
-		"tool": {"enum": ["plugin", "cron", "script"], "description": "What made the scan."},
+		"tool": {"enum": ["plugin", "cron", "script", "tvheadend"], "description": "What made the scan. A scan of tvheadend only shows that the transponders are there, and has no signal, si or tuner."},
 		"format": {"enum": [1, 2], "description": "The version of this format."},
 		"version": {"type": "string", "minLength": 1, "description": "The version of the plugin.", "pattern": "^\\d{1,4}(\\.\\d{1,4}){0,3}([-~]?rc\\d{1,4})?$"},
 		"dish": {"type": "string", "pattern": "^([0-9][0-9.,]{0,4} ?(cm|m))?$", "description": "Format 1: the size of the dish."},

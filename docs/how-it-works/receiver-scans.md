@@ -81,6 +81,7 @@ accounts vote:
 - A transponder that only receivers report needs 2 accounts: trusted ones, or two others.
 - A receiver that does not report a transponder does not vote against it.
 - A lock with a poor signal weighs less: [Signal values](signal-values.md).
+- A scan from TVHeadend only shows that a transponder is there: [Scans from TVHeadend](#scans-from-tvheadend).
 
 **A proposal** changes nothing. `reports/satellites.md` lists it under "Proposals from receivers", for example "11597 V 23000 where the
 output has 11595 V 30000". A second account, a trusted account or a maintainer can confirm it.
@@ -89,6 +90,21 @@ So one account with five receivers changes nothing, and many fake accounts can n
 
 **A scan counts for 90 days** from `scanned` in its description. An older scan, or one without a readable date, is left out and
 named in `reports/satellites.md`. A box that keeps scanning keeps its scan fresh.
+
+### Scans from TVHeadend
+
+TVHeadend keeps the FEC, modulation, roll-off and pilot it was given, also after a successful scan. Someone who put our list
+into TVHeadend would send our own values back, and they would look like a measurement. So a scan with `"tool": "tvheadend"`
+counts for two things only:
+
+- **The transponder is there.** It confirms a transponder that a source outside the receivers has, with the weights above. It never
+  adds one that only receivers have.
+- **Its TSID and ONID.** They help one of the IDs that the other sources give for the channels.
+
+It has no vote on any value: not on the frequency, symbol rate, system, FEC, modulation or stream. Its channels are not used yet.
+The check refuses signal values, a tuner name and `si` in such a scan.
+
+The code: `PRESENCE_TOOLS` in `dvbgen/sources/lamedb.py` and `Observation.presence`.
 
 ## Accounts
 
