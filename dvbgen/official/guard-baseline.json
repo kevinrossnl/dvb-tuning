@@ -20,6 +20,7 @@
 		"cables/be-telenet.json": {"transponders": 1, "networks": 1},
 		"cables/be-telenetcompact.json": {"transponders": 1, "networks": 1},
 		"cables/be-voo.json": {"transponders": 1, "networks": 1},
+		"cables/be-voonamur.json": {"transponders": 23, "networks": 1},
 		"cables/bg-vivacomcable.json": {"transponders": 1, "networks": 1},
 		"cables/ch-breitband.json": {"transponders": 1, "networks": 1},
 		"cables/ch-leucom.json": {"transponders": 2, "networks": 2},

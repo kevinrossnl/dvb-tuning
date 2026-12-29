@@ -170,6 +170,9 @@ The values of DELTA, Kabelnoord and Ziggo in use were taken over on 29 December 
 
 ## Other countries
 
+- **VOO, Namur** (Belgium, `be-voonamur`): **not from VOO, not confirmed by it, and old.** A member of a forum gave these 23 frequencies on
+  9 January 2020 for the network near Namur. They are in `curated/cables/be-voo-namur.json`. In February 2022 frequencies changed in the
+  area of Brussels; whether Namur changed too is not known. The long list "VOO-Belgium" stays for who misses a channel.
 - **Vodafone, Valencia** (Spain, `es-vodafonevalencia`): **not from Vodafone, and not confirmed by it.** A member of a forum scanned the cable
   in Burjassot, near Valencia, with a meter on 26 August 2026: 17 frequencies. They are in `curated/cables/es-vodafone-valencia.json`. To
   write the feed: [Writing a feed](cables-terrestrial-by-hand.md#writing-a-feed). Other cities may have other frequencies.
@@ -209,7 +212,7 @@ Looked at in December 2026, and not read.
 | HU | Vonyarcabel (Vonyarcvashegy) | the page with its scan settings is gone (HTTP 404) |
 | MT | [Melita](https://www.melita.com/help/television/cam-card/cam-card-general-information/) | the only symbol rate it gives is 6857, no usual value and possibly a slip |
 | BE | IN.DI (Integan) | part of Telenet; its list in dtv-scan-tables is of 2007 |
-| BE | Telenet, VOO | no page with all frequencies found; the start frequencies are used |
+| BE | Telenet, VOO | no page of the provider with all frequencies found; the start frequencies are used, and for VOO also a list of a forum |
 | NL | Breedband Helmond | probably old: 474 MHz, while TriNed is now in Helmond, on 304 MHz |
 | NL | [KPN](https://mediamagazine.nl/geen-analoge-televisie-en-dvb-c-meer-via-kpns-glasvezel/) (Glashart) | KPN planned the end of DVB-C on this fibre network for 2019 (article of October 2018) |
 | NL | Kabeltex (Texel) | ended on 1 December 2026 |

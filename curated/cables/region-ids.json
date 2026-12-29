@@ -41,6 +41,7 @@
 		{"id": "be:cable:telenet", "key": "BE-telenet"},
 		{"id": "be:cable:vlaanderentelenet", "key": "BE-vlaanderentelenet"},
 		{"id": "be:cable:voo", "key": "BE-voo"},
+		{"id": "be:cable:voonamur", "key": "BE-voonamur"},
 		{"id": "be:cable:voovod", "key": "BE-voovod"},
 		{"id": "be:possible", "key": "BE-allchannelsscanlist"},
 		{"id": "bg:cable:vivacom", "key": "BG-vivacom"},
