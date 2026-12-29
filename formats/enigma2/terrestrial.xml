@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Tuesday, 29th of December 2026 16:13:00 [UTC], commit a0c0b4640e5e95f51b2ad9173958c083c8519ab6
+	File created on Tuesday, 29th of December 2026 16:58:00 [UTC], commit a0c0b4640e5e95f51b2ad9173958c083c8519ab6
 -->
 <locations>
 	<channelplan id="australia">
@@ -12010,6 +12010,10 @@
 	<terrestrial name="Zagora (Europe DVB-T)" flags="5" countrycode="MAR" id="ma:haca:zagora" channelplan="europe-uhf-only">
 		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" system="0" />
 		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+	<terrestrial name="Monaco: channels in use (Europe DVB-T)" flags="5" countrycode="MCO" id="mc:in-use" channelplan="europe">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
 	</terrestrial>
 	<terrestrial name="Monaco: all possible channels (Europe DVB-T)" flags="5" countrycode="MCO" id="mc:possible" channelplan="europe">
 		<transponder centre_frequency="177500000" bandwidth="1" constellation="3" />
