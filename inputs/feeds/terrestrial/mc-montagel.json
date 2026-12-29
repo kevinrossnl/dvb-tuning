@@ -1,0 +1,5 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "mc-montagel", "generated": "2026-12-29", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-29T00:00:00Z", "delivery": "terrestrial", "attribution": "Source: a member of regardtv.net (unofficial)", "terms": "terms of the forum not read; only facts are taken; not confirmed by the operator",
+ "observations": [
+  {"delivery": "terrestrial", "network": "MC-monaco", "name": "Monaco", "centre_frequency": 546000000, "bandwidth": 0, "system": 0},
+  {"delivery": "terrestrial", "network": "MC-monaco", "name": "Monaco", "centre_frequency": 586000000, "bandwidth": 0, "system": 0}
+ ]}

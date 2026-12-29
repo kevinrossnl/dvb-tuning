@@ -41,6 +41,7 @@ Edit the JSON, never a page (`.md`): after a change run `python3 scripts/docs/cu
 | Kosovo, the whole country | `xk-channel-plan.json` | [`xk-channel-plan.md`](xk-channel-plan.md) |
 | Lesotho, the sites on air | `ls-channel-plan.json` | [`ls-channel-plan.md`](ls-channel-plan.md) |
 | Luxembourg, the whole country | `lu-channel-plan.json` | [`lu-channel-plan.md`](lu-channel-plan.md) |
+| Monaco, two channels | `mc-channel-plan.json` | [`mc-channel-plan.md`](mc-channel-plan.md) |
 | Malta, one channel | `mt-channel-plan.json` | [`mt-channel-plan.md`](mt-channel-plan.md) |
 | Namibia, per site | `na-channel-plan.json` | [`na-channel-plan.md`](na-channel-plan.md) |
 | Serbia, per area | `rs-channel-plan.json` | [`rs-channel-plan.md`](rs-channel-plan.md) |

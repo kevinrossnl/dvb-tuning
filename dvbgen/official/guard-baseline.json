@@ -123,6 +123,7 @@
 		"terrestrial/lu-ilr.json": {"transponders": 1, "networks": 1},
 		"terrestrial/lv-lvrtc.json": {"transponders": 71, "networks": 21},
 		"terrestrial/ma-haca.json": {"transponders": 407, "networks": 204},
+		"terrestrial/mc-montagel.json": {"transponders": 2, "networks": 1},
 		"terrestrial/mt-mca.json": {"transponders": 1, "networks": 1},
 		"terrestrial/na-cran.json": {"transponders": 181, "networks": 68},
 		"terrestrial/nl-rdi.json": {"transponders": 257, "networks": 51},

@@ -42,6 +42,7 @@
 		"MA": {"fold": true, "main_channels": null, "areas": null},
 		"MF": {"fold": true, "main_channels": 2, "areas": null},
 		"MQ": {"fold": true, "main_channels": 2, "areas": null},
+		"MC": {"fold": true, "main_channels": null, "areas": null},
 		"MT": {"fold": true, "main_channels": null, "areas": null},
 		"NA": {"fold": true, "main_channels": 2, "areas": null},
 		"NC": {"fold": true, "main_channels": 2, "areas": null},

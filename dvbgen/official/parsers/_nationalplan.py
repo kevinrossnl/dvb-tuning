@@ -1,5 +1,5 @@
 """The channels of a country, the same list everywhere or a few per area, kept by hand in curated/terrestrial/
-<cc>-channel-plan.json (terrestrial_ax_artv.py, terrestrial_be_rtbf.py, terrestrial_gi_freeview.py, terrestrial_lu_ilr.py, terrestrial_mt_mca.py, terrestrial_tw_moda.py, terrestrial_xk_ratel.py; per area
+<cc>-channel-plan.json (terrestrial_ax_artv.py, terrestrial_be_rtbf.py, terrestrial_gi_freeview.py, terrestrial_lu_ilr.py, terrestrial_mc_montagel.py, terrestrial_mt_mca.py, terrestrial_tw_moda.py, terrestrial_xk_ratel.py; per area
 terrestrial_bg_vivacom.py, terrestrial_by_beltelecom.py, terrestrial_co_ane.py, terrestrial_cy_dvbt2.py, terrestrial_ge_comcom.py,
 terrestrial_gr_fek.py, terrestrial_id_komdigi.py, terrestrial_ir_ostaniha.py, terrestrial_ls_lca.py, terrestrial_na_cran.py, terrestrial_rs_ratel.py, terrestrial_vn_mst.py, terrestrial_za_icasa.py):
 

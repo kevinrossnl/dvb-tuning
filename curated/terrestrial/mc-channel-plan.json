@@ -1,0 +1,13 @@
+{
+	"about": "Monaco: the two multiplexes of the transmitter Mont Agel (a post on a forum of November 2023, not from the operator; channel 35 also on a page of 2026), entered by hand (dvbgen/official/parsers/terrestrial_mc_montagel.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"MC\").",
+	"format": 1,
+	"country": "MC",
+	"name": "Monaco",
+	"system": "DVB-T",
+	"checked": "2026-12-29",
+	"sources": {
+		"channels 30 and 35, post of 23 November 2023": "https://www.regardtv.net/t7980-tvmonaco",
+		"channel 35, page of 2026": "https://www.tv-direct.fr/live/tv-monaco/"
+	},
+	"channels": [30, 35]
+}
