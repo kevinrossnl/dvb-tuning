@@ -38,7 +38,7 @@ def test_first_question_says_what_happens_and_how_to_go_back():
 	assert ("sat_image", layout.USE_IMAGE) in layout.restore_choices(v)
 	assert layout.screen_title("satellites") == "Update lists"
 	plugin = open(os.path.join(PLUGIN, "plugin.py"), encoding="utf-8").read()
-	assert "MessageBox, layout.first_question(), MessageBox.TYPE_YESNO, default=True," in plugin  # the default stays Yes
+	assert "MessageBox, question, MessageBox.TYPE_YESNO, default=True," in plugin  # the default stays Yes
 	assert "the TV stays off" in layout.descriptions("satellites", values())["sat_schedule"]
 
 

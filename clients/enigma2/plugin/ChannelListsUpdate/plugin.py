@@ -4967,11 +4967,12 @@ def ask_first_question(session, then=None):
 		if then:
 			then()
 
+	question = layout.first_question(layout.uses_satellites(configured_satellites(), uploader.tuner_deliveries()))
 	try:
-		open_screen(session, answered, MessageBox, layout.first_question(), MessageBox.TYPE_YESNO, default=True,
+		open_screen(session, answered, MessageBox, question, MessageBox.TYPE_YESNO, default=True,
 			list=layout.first_answers())
 	except TypeError:  # an old MessageBox without its own answers: Yes and No
-		open_screen(session, answered, MessageBox, layout.first_question(), MessageBox.TYPE_YESNO, default=True)
+		open_screen(session, answered, MessageBox, question, MessageBox.TYPE_YESNO, default=True)
 
 
 # --- test and report a problem ----------------------------------------------------------------------------------
