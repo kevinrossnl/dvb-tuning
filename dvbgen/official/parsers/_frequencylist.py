@@ -12,16 +12,16 @@ def lines_of(country, name, rows, stats):
 	different values, or with none of a cable network, is left out and counted; ValueError when there are no rows."""
 	found = {}
 	for mhz, rate, qam in rows:
-		found.setdefault(int(mhz), set()).add((int(rate), int(qam)))
+		found.setdefault(round(float(mhz) * 1000), set()).add((int(rate), int(qam)))
 	if not found:
 		raise ValueError("no frequencies with symbol rate and modulation (has the document changed?)")
 	out = []
-	for mhz, values in sorted(found.items()):
+	for khz, values in sorted(found.items()):
 		rate, qam = min(values)
-		if len(values) != 1 or qam not in QAM or not 1000 <= rate <= 7200 or not 110 <= mhz <= 1100:
+		if len(values) != 1 or qam not in QAM or not 1000 <= rate <= 7200 or not 110000 <= khz <= 1100000:
 			stats["frequencies left out: two different values, or no cable values"] += 1
 			continue
-		out.append(make_line(CABLE, country, name, cable_values(mhz * 1000, rate, qam)))
+		out.append(make_line(CABLE, country, name, cable_values(khz, rate, qam)))
 	return out
 
 

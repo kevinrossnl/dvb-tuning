@@ -173,6 +173,7 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | MPY | `cables_fi_mpy.py` | `cables/fi-mpy.json` (maintainers) | MPY customer service (mpy.fi) |
 | IDC | `cables_md_idc.py` | `cables/md-idc.json` (maintainers) | IDC customer service (idc.md) |
 | Telenet (help page) | `cables_be_telenetcompact.py` | `cables/be-telenetcompact.json` (maintainers) | the contact page of telenet.be |
+| forum.adsl-bc.org (VOO, Namur) | `cables_be_voonamur.py` | `cables/be-voonamur.json` (maintainers) and `curated/cables/be-voo-namur.json` | the contact page of forum.adsl-bc.org |
 | Leucom | `cables_ch_leucom.py` | `cables/ch-leucom.json` (maintainers) | the imprint of leucom.ch |
 | Stadtwerke Barmstedt | `cables_de_barmstedt.py` | `cables/de-barmstedt.json` (maintainers) | the imprint of stadtwerke-barmstedt.de |
 | komro | `cables_de_komro.py` | `cables/de-komro.json` (maintainers) | the imprint of komro.net |

@@ -36,6 +36,7 @@
 		{"key": "BE-telenet", "name": "Telenet (BE)", "countrycode": "BEL", "flags": 9},
 		{"key": "BE-vlaanderentelenet", "name": "Vlaanderen Telenet", "countrycode": "BEL", "flags": 9},
 		{"key": "BE-voo", "name": "VOO-Belgium", "countrycode": "BEL", "flags": 9},
+		{"key": "BE-voonamur", "name": "VOO, Namur (January 2020)", "countrycode": "BEL", "flags": 9},
 		{"key": "BE-voovod", "name": "VOO-Belgium-VOD", "countrycode": "BEL", "flags": 9},
 		{"key": "BR-netbrasil", "name": "NET Brasil", "countrycode": "BRA", "flags": 9},
 		{"key": "BR-netdigital", "name": "Net Digital", "countrycode": "BRA", "flags": 9},

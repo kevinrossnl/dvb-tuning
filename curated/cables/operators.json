@@ -293,6 +293,7 @@
 				"name": "VOO",
 				"key": "BE-voo",
 				"other_keys": [
+					"BE-voonamur",
 					"BE-voovod"
 				],
 				"pages": [
@@ -303,6 +304,15 @@
 						"access": "ok",
 						"reachable_from_actions": "unknown",
 						"checked": "2026-12-14"
+					},
+					{
+						"url": "https://forum.adsl-bc.org/viewtopic.php?t=91067&start=100",
+						"content": "not a page of VOO: a post on a forum of January 2020 with 23 frequencies near Namur, 118.5 to 434 MHz, symbol rate 6875",
+						"terms": "no rule about copying found; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "VOO does not confirm it, and it is old"
 					}
 				],
 				"note": "VOO is part of Orange. No page with all frequencies was found in December 2026, and no end of its cable television is announced"
