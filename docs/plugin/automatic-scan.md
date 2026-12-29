@@ -71,6 +71,9 @@ as one frequency, and the result has the system the tuner reports.
 
 - "DVB-T or T2" stands for the DVB-T and the DVB-T2 line with the same channel width and PLP.
 - A DVB-T2 line with another PLP goes first. When it locks, "DVB-T or T2" is only tried as DVB-T2.
+- Some drivers lock a DVB-T2 signal also as DVB-T, and only repeat what was asked, with every other value "auto". Then the system and
+  the PLP come from the row of the provider. Without that row the generator does not count the system
+  (`unmeasured` in `dvbgen/sources/lamedb.py`).
 
 **A lock on nothing.** Some drivers report a lock where there is no signal, for example just after a switch from DVB-T to
 DVB-C. So a cable or terrestrial lock only counts with a TSID, or with an SNR or signal strength above 0. The scan waits up

@@ -133,6 +133,13 @@ def other_transponder(letter, fields):
 		plp_id=max(values["plp_id"], 0))
 
 
+def unmeasured(tp):
+	"""Whether a terrestrial line says DVB-T while everything else in it is "auto". Its tuner measured nothing: some drivers lock a
+	DVB-T2 signal also when DVB-T is asked, and repeat what they were asked. So that DVB-T is no vote."""
+	return tp.system == 0 and tp == TerrestrialTransponder(centre_frequency=tp.centre_frequency, bandwidth=tp.bandwidth,
+		hierarchy_information=tp.hierarchy_information, inversion=tp.inversion, system=0, plp_id=tp.plp_id)
+
+
 def transponder(fields):
 	"""(position, model.Transponder) of the values of a satellite line (lamedb v4 order: frequency:symbol_rate:
 	polarization:fec:orbital_position:inversion:flags[:system:modulation:rolloff:pilot[:is_id:pls_code:pls_mode
@@ -233,6 +240,8 @@ def parse(text, source, receiver="", networks=None):
 				network=key)
 			o.namespace, o.tsid, o.onid = ids
 			o.services = services.get(ids, [])
+			if m.group(4) == "t" and unmeasured(tp):
+				o.unstated = ("system", "plp_id")
 			out.append(o)
 		if nothing:
 			counts = ", ".join(f"{n} {kind}" for kind, n in sorted(nothing.items()))
