@@ -1647,6 +1647,280 @@
 		],
 		"PL": [
 			{
+				"name": "Bart-Sat",
+				"key": "PL-bartsat",
+				"pages": [
+					{
+						"url": "https://www.bartsat.pl/strefa-klienta/pytania-i-odpowiedzi/",
+						"content": "range of a scan: 250 to 706 MHz, symbol rate 6900, 256-QAM, network ID 1",
+						"terms": "no licence stated (© Bart-Sat), all rights reserved",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				],
+				"note": "Bartoszyce"
+			},
+			{
+				"name": "Echostar",
+				"key": "PL-echostar",
+				"pages": [
+					{
+						"url": "https://www.echostar.pl/pages/show/94",
+						"content": "range of a scan: 378 to 754 MHz, symbol rate 6900, 256-QAM, network ID 6710",
+						"terms": "no licence stated (© Echostar), all rights reserved",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; the page also has links to a shop that has nothing to do with it"
+					}
+				]
+			},
+			{
+				"name": "Eltronik",
+				"key": "PL-eltronik",
+				"pages": [
+					{
+						"url": "https://eltronik.net.pl/faq/telewizja/",
+						"content": "values for tuning a television: first frequency 194 MHz, symbol rate 6900, 256-QAM, network ID 1",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "the page does not say that the first frequency has the network information, so there is no feed; part of the frequencies changed on 2 November 2026"
+					}
+				],
+				"note": "Brodnica and Nowe Miasto Lubawskie"
+			},
+			{
+				"name": "Grodziska Spółdzielnia Mieszkaniowa",
+				"key": "PL-grodziskaspoldzielniamieszkaniowa",
+				"pages": [
+					{
+						"url": "https://gsm-grodzisk.pl/strona/telewizja-kablowa-gsm/",
+						"content": "every frequency (16, 346 to 466 MHz), symbol rate 6900, 256-QAM; no network ID; also a list of the programmes (XLS)",
+						"terms": "no terms of use on the page; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "a housing cooperative; its short name is GSM"
+			},
+			{
+				"name": "GVT",
+				"key": "PL-gvt",
+				"pages": [
+					{
+						"url": "https://gvt.pl/wp-content/uploads/2024/07/Dekoder-Teleste-NX4C_aktualne1_GVT.pdf",
+						"content": "range of a scan: 418 to 794 MHz, symbol rate 6900, 256-QAM (instructions for a receiver, PDF; no network ID)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				]
+			},
+			{
+				"name": "Inea",
+				"key": "PL-inea",
+				"pages": [
+					{
+						"url": "https://www.inea.pl/sites/default/files/2024-11/Wyszukiwanie_kanalow_LG--3-.pdf",
+						"content": "the frequency and network ID of a network scan on one brand of television (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "no symbol rate or modulation, also not in the instructions for two other brands, so there is no feed; according to an article of May 2025 Inea replaces its cable network by fibre with television over IP"
+					}
+				]
+			},
+			{
+				"name": "Intelly",
+				"key": "PL-intelly",
+				"pages": [
+					{
+						"url": "https://www.arkusnet.pl/pomoc/telewizja/wsparcie-techniczne-3",
+						"content": "frequency for the quick installation 362 MHz, symbol rate 6875, 64-QAM, network ID 1",
+						"terms": "no licence stated (© intelly.pl); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "the same values as those of Toya"
+					}
+				],
+				"note": "its help pages are at arkusnet.pl"
+			},
+			{
+				"name": "ISKO",
+				"key": "PL-isko",
+				"pages": [
+					{
+						"url": "https://www.isko.net.pl/wp-content/uploads/2022/01/Znikaja-mi-kanaly-duza-czcionka.pdf",
+						"content": "range of a scan: 242 to 850 MHz, symbol rate 6900, 256-QAM, network ID 17100 (PDF)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				]
+			},
+			{
+				"name": "Koba",
+				"key": "PL-koba",
+				"pages": [
+					{
+						"url": "https://www.koba.pl/porady/",
+						"content": "frequency for a scan with NIT 298 MHz (range to 810 MHz), symbol rate 6952, 256-QAM; no network ID",
+						"terms": "no licence stated (© KOBA Sp. z o.o.), all rights reserved; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "Podlasie"
+			},
+			{
+				"name": "Petrus",
+				"key": "PL-petrus",
+				"pages": [
+					{
+						"url": "https://petrus.pl/strona/pomoc-cam/",
+						"content": "first frequency for a quick search 442 MHz, symbol rate 6900, 256-QAM, network ID 3",
+						"terms": "no licence stated (© Petrus); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				]
+			},
+			{
+				"name": "Play",
+				"key": "PL-play",
+				"pages": [
+					{
+						"url": "https://www.play.pl/pomoc/aum/telewizja/modul-ci-plus-4k",
+						"content": "frequency (554, 418 or 458 MHz) and network ID of a network scan for each of 14 voivodeships",
+						"terms": "no licence stated (© P4 Sp. z o.o.); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "no symbol rate or modulation: those are in the manual of the module that the page links (PDF of 2024-07-01), 6900 and 256-QAM. Another document of Play of the same day, for the free channels, has other frequencies (114 to 210 MHz) with the same network IDs"
+					}
+				],
+				"note": "the former UPC cable networks"
+			},
+			{
+				"name": "Promax",
+				"key": "PL-promax",
+				"pages": [
+					{
+						"url": "https://www.promax.media.pl/wp-content/uploads/2020/11/Przyklady_skanowania_pasma.pdf",
+						"content": "frequency for the quick search 402 MHz, symbol rate 6875, 128-QAM, network ID 319 (PDF)",
+						"terms": "no licence stated (© Promax); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				]
+			},
+			{
+				"name": "RTK Nowy Sącz",
+				"key": "PL-rtknowysacz",
+				"pages": [
+					{
+						"url": "https://rtk.pl/wsparcie-techniczne/zmiana-czestotliwosci/",
+						"content": "14 frequencies (442 to 722 MHz) of 12 February 2013, middle frequency 682 MHz, symbol rate 6875, 256-QAM, network ID 72",
+						"terms": "no licence stated (© RTK Nowy Sącz); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "the list is old: a newer page of the provider gives 458 MHz as the first frequency, so only 682 MHz is in the feed"
+					}
+				],
+				"note": "Regionalna Telewizja Kablowa, Nowy Sącz"
+			},
+			{
+				"name": "Stella",
+				"key": "PL-stella",
+				"pages": [
+					{
+						"url": "https://www.stella.net.pl/files/wykaz-programow-telewizyjnych-i-radiowych-dtv.pdf",
+						"content": "programme list and every frequency (49, 114 to 850 MHz), 64-QAM, symbol rate 6900, network ID 65281 (PDF, dated)",
+						"terms": "no licence stated in the document (© Stella); only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				]
+			},
+			{
+				"name": "Tel-Kab",
+				"key": "PL-telkab",
+				"pages": [
+					{
+						"url": "https://www.telkab.pl/index.php/strojenie-telewizorow-z-glowica-dvb-c-modul-ci/",
+						"content": "range of a scan: 482 to 794 MHz, symbol rate 6900, 256-QAM, network ID 1",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				],
+				"note": "Pruszków"
+			},
+			{
+				"name": "Telpol",
+				"key": "PL-telpol",
+				"pages": [
+					{
+						"url": "https://telpol.net.pl/strefa-abonenta/1438-zmiana-czestotliwosci-nadawania-niektorych-kanalow",
+						"content": "first frequency 610 MHz, symbol rate 6875, 256-QAM, network ID 1 (notice of 7 September 2026)",
+						"terms": "no licence stated (© Telpol), all rights reserved; only facts are taken",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29"
+					}
+				],
+				"note": "offices in Chorzów and Dąbrowa Górnicza"
+			},
+			{
+				"name": "Telsat.tv",
+				"key": "PL-telsattv",
+				"pages": [
+					{
+						"url": "https://www.telsat.tv/telewizja/",
+						"content": "range of a scan: 402 to 850 MHz, symbol rate 6900, 256-QAM, network ID 100",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "for a quick search; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				],
+				"note": "Częstochowa"
+			},
+			{
+				"name": "TK Chopin",
+				"key": "PL-tkchopin",
+				"pages": [
+					{
+						"url": "https://tkchopin.pl/wp-content/uploads/2026/02/Parametry-przeszukiwania-kanalow.pdf",
+						"content": "range of a scan from 114 MHz, symbol rate 6875, 256-QAM (PDF); no network ID",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "the last frequency is there twice with two values, 858 MHz and 862000 kHz. Only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				]
+			},
+			{
 				"name": "Toya",
 				"key": "PL-toya",
 				"pages": [
@@ -1659,6 +1933,124 @@
 						"checked": "2026-12-23"
 					}
 				]
+			},
+			{
+				"name": "TTUKST",
+				"key": "PL-ttukst",
+				"pages": [
+					{
+						"url": "https://www.ttukst.pl/pdf/wykaz-programow-podstawowy-dvbc.pdf",
+						"content": "range of a scan: 658 to 842 MHz, symbol rate 6875, 256-QAM, network ID 55555 (programme list, PDF of 2024-12-01)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				],
+				"note": "Trzcianka"
+			},
+			{
+				"name": "TVK SM Lubartów",
+				"key": "PL-tvksmlubartow",
+				"pages": [
+					{
+						"url": "https://tvk.smlubartow.pl/telewizja-cyfrowa/",
+						"content": "values for tuning a television, and a programme list with frequencies",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "the table and the questions on the page give different frequencies, so there is no feed"
+					}
+				],
+				"note": "Lubartów"
+			},
+			{
+				"name": "TVK Toruń",
+				"key": "PL-tvktorun",
+				"pages": [
+					{
+						"url": "https://www.tvk.torun.pl/art/160/parametry-sieci-tvk.html",
+						"content": "range of a scan: 146 to 846 MHz, symbol rate 6875, 256-QAM, network ID 1",
+						"terms": "no licence stated (© TVK Toruń)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				]
+			},
+			{
+				"name": "TVK-NET",
+				"key": "PL-tvknet",
+				"pages": [
+					{
+						"url": "https://tvk-net.pl/pomoc/ustawienia-telewizji/",
+						"content": "range of a scan: 210 to 234 MHz, symbol rate 6900, 256-QAM, network ID 40013 (Wasilków and Sokółka) or 4014 (Choroszcz)",
+						"terms": "no licence stated (© TVK-NET), all rights reserved",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; another page of the provider gives 384 MHz as the last frequency"
+					}
+				]
+			},
+			{
+				"name": "TVKG",
+				"key": "PL-tvkg",
+				"pages": [
+					{
+						"url": "https://www.tvkg.net/parametry_cyfrowa.php",
+						"content": "range of a scan: 258 to 860 MHz, symbol rate 6900, 256-QAM, network ID 100",
+						"terms": "no licence stated (© TVKG)",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					}
+				]
+			},
+			{
+				"name": "Vectra",
+				"key": "PL-vectra",
+				"pages": [
+					{
+						"url": "https://www.torun.vectra.pl/pdf/wykaz-programow/instrukcja-ustawienia-sieci.pdf",
+						"content": "range of a scan: 290 to 850 MHz, symbol rate 6875, 256-QAM, network ID 299 (PDF, valid from 19 July 2023)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "only for Toruń; only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed"
+					},
+					{
+						"url": "https://ebok.vectra.pl/webres/instrukcja.pdf",
+						"content": "instructions for customers, without frequencies or other values",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "no page of Vectra with a national start frequency was found; its instructions for the CAM module have none either"
+					}
+				],
+				"note": "the page of Multimedia Polska, now part of Vectra, gives the symbol rate 6875 and 256-QAM, but no frequency"
+			},
+			{
+				"name": "WTVK",
+				"key": "PL-wtvk",
+				"pages": [
+					{
+						"url": "https://wtvk.pl/dokumenty/czestotliwosci",
+						"content": "the frequency of every programme for two areas, A and B, each a list of buildings (PDF, valid from 28 December 2026)",
+						"terms": "not checked",
+						"access": "ok",
+						"reachable_from_actions": "unknown",
+						"checked": "2026-12-29",
+						"note": "no symbol rate, modulation or network ID, so there is no feed; 363 and 462 MHz do not fit the raster of the others and look like slips"
+					}
+				],
+				"note": "Winogradzka Telewizja Kablowa, Poznań"
 			},
 			{
 				"name": "ZW Media",

@@ -4,7 +4,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for the frequencies of your cable provider?** Its page is under your country. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-36 countries, 98 providers.
+36 countries, 123 providers.
 
 | Country | Providers | Last checked |
 |---|---|---|
@@ -30,7 +30,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Netherlands](#netherlands) | CAI Harderwijk; DELTA; Kabelnoord; SKP Pijnacker; SKV; TriNed; Ziggo | 2026‑12‑29 |
 | [North Macedonia](#north-macedonia) | Telekabel | 2026‑12‑17 |
 | [Norway](#norway) | Telia | 2026‑12‑14 |
-| [Poland](#poland) | Toya; ZW Media | 2026‑12‑23 |
+| [Poland](#poland) | Bart-Sat; Echostar; Eltronik; Grodziska Spółdzielnia Mieszkaniowa; GVT; Inea; Intelly; ISKO; Koba; Petrus; Play; Promax; RTK Nowy Sącz; Stella; Tel-Kab; Telpol; Telsat.tv; TK Chopin; Toya; TTUKST; TVK SM Lubartów; TVK Toruń; TVK-NET; TVKG; Vectra; WTVK; ZW Media | 2026‑12‑29 |
 | [Portugal](#portugal) | DIGI; NOS | 2026‑12‑14 |
 | [Romania](#romania) | DIGI | 2026‑12‑26 |
 | [Russia](#russia) | Metro-Set | 2026‑12‑17 |
@@ -347,10 +347,61 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 | Provider | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|
+| Bart-Sat | [www.bartsat.pl](https://www.bartsat.pl/strefa-klienta/pytania-i-odpowiedzi/) | ok | unknown | 2026‑12‑29 |
+| Echostar | [www.echostar.pl](https://www.echostar.pl/pages/show/94) | ok | unknown | 2026‑12‑29 |
+| Eltronik | [eltronik.net.pl](https://eltronik.net.pl/faq/telewizja/) | ok | unknown | 2026‑12‑29 |
+| Grodziska Spółdzielnia Mieszkaniowa | [gsm-grodzisk.pl](https://gsm-grodzisk.pl/strona/telewizja-kablowa-gsm/) | ok | unknown | 2026‑12‑29 |
+| GVT | [gvt.pl](https://gvt.pl/wp-content/uploads/2024/07/Dekoder-Teleste-NX4C_aktualne1_GVT.pdf) | ok | unknown | 2026‑12‑29 |
+| Inea | [www.inea.pl](https://www.inea.pl/sites/default/files/2024-11/Wyszukiwanie_kanalow_LG--3-.pdf) | ok | unknown | 2026‑12‑29 |
+| Intelly | [www.arkusnet.pl](https://www.arkusnet.pl/pomoc/telewizja/wsparcie-techniczne-3) | ok | unknown | 2026‑12‑29 |
+| ISKO | [www.isko.net.pl](https://www.isko.net.pl/wp-content/uploads/2022/01/Znikaja-mi-kanaly-duza-czcionka.pdf) | ok | unknown | 2026‑12‑29 |
+| Koba | [www.koba.pl](https://www.koba.pl/porady/) | ok | unknown | 2026‑12‑29 |
+| Petrus | [petrus.pl](https://petrus.pl/strona/pomoc-cam/) | ok | unknown | 2026‑12‑29 |
+| Play | [www.play.pl](https://www.play.pl/pomoc/aum/telewizja/modul-ci-plus-4k) | ok | unknown | 2026‑12‑29 |
+| Promax | [www.promax.media.pl](https://www.promax.media.pl/wp-content/uploads/2020/11/Przyklady_skanowania_pasma.pdf) | ok | unknown | 2026‑12‑29 |
+| RTK Nowy Sącz | [rtk.pl](https://rtk.pl/wsparcie-techniczne/zmiana-czestotliwosci/) | ok | unknown | 2026‑12‑29 |
+| Stella | [www.stella.net.pl](https://www.stella.net.pl/files/wykaz-programow-telewizyjnych-i-radiowych-dtv.pdf) | ok | unknown | 2026‑12‑29 |
+| Tel-Kab | [www.telkab.pl](https://www.telkab.pl/index.php/strojenie-telewizorow-z-glowica-dvb-c-modul-ci/) | ok | unknown | 2026‑12‑29 |
+| Telpol | [telpol.net.pl](https://telpol.net.pl/strefa-abonenta/1438-zmiana-czestotliwosci-nadawania-niektorych-kanalow) | ok | unknown | 2026‑12‑29 |
+| Telsat.tv | [www.telsat.tv](https://www.telsat.tv/telewizja/) | ok | unknown | 2026‑12‑29 |
+| TK Chopin | [tkchopin.pl](https://tkchopin.pl/wp-content/uploads/2026/02/Parametry-przeszukiwania-kanalow.pdf) | ok | unknown | 2026‑12‑29 |
 | Toya | [toya.net.pl](https://toya.net.pl/dokumenty/pobierz/instrukcja-modulu-cam-toya-ci) | ok | unknown | 2026‑12‑23 |
+| TTUKST | [www.ttukst.pl](https://www.ttukst.pl/pdf/wykaz-programow-podstawowy-dvbc.pdf) | ok | unknown | 2026‑12‑29 |
+| TVK SM Lubartów | [tvk.smlubartow.pl](https://tvk.smlubartow.pl/telewizja-cyfrowa/) | ok | unknown | 2026‑12‑29 |
+| TVK Toruń | [www.tvk.torun.pl](https://www.tvk.torun.pl/art/160/parametry-sieci-tvk.html) | ok | unknown | 2026‑12‑29 |
+| TVK-NET | [tvk-net.pl](https://tvk-net.pl/pomoc/ustawienia-telewizji/) | ok | unknown | 2026‑12‑29 |
+| TVKG | [www.tvkg.net](https://www.tvkg.net/parametry_cyfrowa.php) | ok | unknown | 2026‑12‑29 |
+| Vectra | [www.torun.vectra.pl](https://www.torun.vectra.pl/pdf/wykaz-programow/instrukcja-ustawienia-sieci.pdf) | ok | unknown | 2026‑12‑29 |
+| Vectra | [ebok.vectra.pl](https://ebok.vectra.pl/webres/instrukcja.pdf) | ok | unknown | 2026‑12‑29 |
+| WTVK | [wtvk.pl](https://wtvk.pl/dokumenty/czestotliwosci) | ok | unknown | 2026‑12‑29 |
 | ZW Media | [zwmedia.pl](https://zwmedia.pl/dokumenty/) | ok | unknown | 2026‑12‑23 |
 
+- **Bart-Sat**: Bartoszyce. [www.bartsat.pl](https://www.bartsat.pl/strefa-klienta/pytania-i-odpowiedzi/): range of a scan: 250 to 706 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: no licence stated (© Bart-Sat), all rights reserved. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-bartsat`.
+- **Echostar**: [www.echostar.pl](https://www.echostar.pl/pages/show/94): range of a scan: 378 to 754 MHz, symbol rate 6900, 256-QAM, network ID 6710. Terms: no licence stated (© Echostar), all rights reserved. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; the page also has links to a shop that has nothing to do with it. Key: `PL-echostar`.
+- **Eltronik**: Brodnica and Nowe Miasto Lubawskie. [eltronik.net.pl](https://eltronik.net.pl/faq/telewizja/): values for tuning a television: first frequency 194 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: not checked. Note: the page does not say that the first frequency has the network information, so there is no feed; part of the frequencies changed on 2 November 2026. Key: `PL-eltronik`.
+- **Grodziska Spółdzielnia Mieszkaniowa**: a housing cooperative; its short name is GSM. [gsm-grodzisk.pl](https://gsm-grodzisk.pl/strona/telewizja-kablowa-gsm/): every frequency (16, 346 to 466 MHz), symbol rate 6900, 256-QAM; no network ID; also a list of the programmes (XLS). Terms: no terms of use on the page; only facts are taken. Key: `PL-grodziskaspoldzielniamieszkaniowa`.
+- **GVT**: [gvt.pl](https://gvt.pl/wp-content/uploads/2024/07/Dekoder-Teleste-NX4C_aktualne1_GVT.pdf): range of a scan: 418 to 794 MHz, symbol rate 6900, 256-QAM (instructions for a receiver, PDF; no network ID). Terms: not checked. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-gvt`.
+- **Inea**: [www.inea.pl](https://www.inea.pl/sites/default/files/2024-11/Wyszukiwanie_kanalow_LG--3-.pdf): the frequency and network ID of a network scan on one brand of television (PDF). Terms: not checked. Note: no symbol rate or modulation, also not in the instructions for two other brands, so there is no feed; according to an article of May 2025 Inea replaces its cable network by fibre with television over IP. Key: `PL-inea`.
+- **Intelly**: its help pages are at arkusnet.pl. [www.arkusnet.pl](https://www.arkusnet.pl/pomoc/telewizja/wsparcie-techniczne-3): frequency for the quick installation 362 MHz, symbol rate 6875, 64-QAM, network ID 1. Terms: no licence stated (© intelly.pl); only facts are taken. Note: the same values as those of Toya. Key: `PL-intelly`.
+- **ISKO**: [www.isko.net.pl](https://www.isko.net.pl/wp-content/uploads/2022/01/Znikaja-mi-kanaly-duza-czcionka.pdf): range of a scan: 242 to 850 MHz, symbol rate 6900, 256-QAM, network ID 17100 (PDF). Terms: not checked. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-isko`.
+- **Koba**: Podlasie. [www.koba.pl](https://www.koba.pl/porady/): frequency for a scan with NIT 298 MHz (range to 810 MHz), symbol rate 6952, 256-QAM; no network ID. Terms: no licence stated (© KOBA Sp. z o.o.), all rights reserved; only facts are taken. Key: `PL-koba`.
+- **Petrus**: [petrus.pl](https://petrus.pl/strona/pomoc-cam/): first frequency for a quick search 442 MHz, symbol rate 6900, 256-QAM, network ID 3. Terms: no licence stated (© Petrus); only facts are taken. Key: `PL-petrus`.
+- **Play**: the former UPC cable networks. [www.play.pl](https://www.play.pl/pomoc/aum/telewizja/modul-ci-plus-4k): frequency (554, 418 or 458 MHz) and network ID of a network scan for each of 14 voivodeships. Terms: no licence stated (© P4 Sp. z o.o.); only facts are taken. Note: no symbol rate or modulation: those are in the manual of the module that the page links (PDF of 2024‑07‑01), 6900 and 256-QAM. Another document of Play of the same day, for the free channels, has other frequencies (114 to 210 MHz) with the same network IDs. Key: `PL-play`.
+- **Promax**: [www.promax.media.pl](https://www.promax.media.pl/wp-content/uploads/2020/11/Przyklady_skanowania_pasma.pdf): frequency for the quick search 402 MHz, symbol rate 6875, 128-QAM, network ID 319 (PDF). Terms: no licence stated (© Promax); only facts are taken. Key: `PL-promax`.
+- **RTK Nowy Sącz**: Regionalna Telewizja Kablowa, Nowy Sącz. [rtk.pl](https://rtk.pl/wsparcie-techniczne/zmiana-czestotliwosci/): 14 frequencies (442 to 722 MHz) of 12 February 2013, middle frequency 682 MHz, symbol rate 6875, 256-QAM, network ID 72. Terms: no licence stated (© RTK Nowy Sącz); only facts are taken. Note: the list is old: a newer page of the provider gives 458 MHz as the first frequency, so only 682 MHz is in the feed. Key: `PL-rtknowysacz`.
+- **Stella**: [www.stella.net.pl](https://www.stella.net.pl/files/wykaz-programow-telewizyjnych-i-radiowych-dtv.pdf): programme list and every frequency (49, 114 to 850 MHz), 64-QAM, symbol rate 6900, network ID 65281 (PDF, dated). Terms: no licence stated in the document (© Stella); only facts are taken. Key: `PL-stella`.
+- **Tel-Kab**: Pruszków. [www.telkab.pl](https://www.telkab.pl/index.php/strojenie-telewizorow-z-glowica-dvb-c-modul-ci/): range of a scan: 482 to 794 MHz, symbol rate 6900, 256-QAM, network ID 1. Terms: not checked. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-telkab`.
+- **Telpol**: offices in Chorzów and Dąbrowa Górnicza. [telpol.net.pl](https://telpol.net.pl/strefa-abonenta/1438-zmiana-czestotliwosci-nadawania-niektorych-kanalow): first frequency 610 MHz, symbol rate 6875, 256-QAM, network ID 1 (notice of 7 September 2026). Terms: no licence stated (© Telpol), all rights reserved; only facts are taken. Key: `PL-telpol`.
+- **Telsat.tv**: Częstochowa. [www.telsat.tv](https://www.telsat.tv/telewizja/): range of a scan: 402 to 850 MHz, symbol rate 6900, 256-QAM, network ID 100. Terms: not checked. Note: for a quick search; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-telsattv`.
+- **TK Chopin**: [tkchopin.pl](https://tkchopin.pl/wp-content/uploads/2026/02/Parametry-przeszukiwania-kanalow.pdf): range of a scan from 114 MHz, symbol rate 6875, 256-QAM (PDF); no network ID. Terms: not checked. Note: the last frequency is there twice with two values, 858 MHz and 862000 kHz. Only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-tkchopin`.
 - **Toya**: [toya.net.pl](https://toya.net.pl/dokumenty/pobierz/instrukcja-modulu-cam-toya-ci): start frequency 362 MHz, symbol rate 6875, 64-QAM, network ID 1 (document of 2017‑10‑18). Terms: no licence stated (© Toya); only facts are taken. Key: `PL-toya`.
+- **TTUKST**: Trzcianka. [www.ttukst.pl](https://www.ttukst.pl/pdf/wykaz-programow-podstawowy-dvbc.pdf): range of a scan: 658 to 842 MHz, symbol rate 6875, 256-QAM, network ID 55555 (programme list, PDF of 2024‑12‑01). Terms: not checked. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-ttukst`.
+- **TVK SM Lubartów**: Lubartów. [tvk.smlubartow.pl](https://tvk.smlubartow.pl/telewizja-cyfrowa/): values for tuning a television, and a programme list with frequencies. Terms: not checked. Note: the table and the questions on the page give different frequencies, so there is no feed. Key: `PL-tvksmlubartow`.
+- **TVK Toruń**: [www.tvk.torun.pl](https://www.tvk.torun.pl/art/160/parametry-sieci-tvk.html): range of a scan: 146 to 846 MHz, symbol rate 6875, 256-QAM, network ID 1. Terms: no licence stated (© TVK Toruń). Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-tvktorun`.
+- **TVK-NET**: [tvk-net.pl](https://tvk-net.pl/pomoc/ustawienia-telewizji/): range of a scan: 210 to 234 MHz, symbol rate 6900, 256-QAM, network ID 40013 (Wasilków and Sokółka) or 4014 (Choroszcz). Terms: no licence stated (© TVK-NET), all rights reserved. Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed; another page of the provider gives 384 MHz as the last frequency. Key: `PL-tvknet`.
+- **TVKG**: [www.tvkg.net](https://www.tvkg.net/parametry_cyfrowa.php): range of a scan: 258 to 860 MHz, symbol rate 6900, 256-QAM, network ID 100. Terms: no licence stated (© TVKG). Note: only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. Key: `PL-tvkg`.
+- **Vectra**: the page of Multimedia Polska, now part of Vectra, gives the symbol rate 6875 and 256-QAM, but no frequency. [www.torun.vectra.pl](https://www.torun.vectra.pl/pdf/wykaz-programow/instrukcja-ustawienia-sieci.pdf): range of a scan: 290 to 850 MHz, symbol rate 6875, 256-QAM, network ID 299 (PDF, valid from 19 July 2023). Terms: not checked. Note: only for Toruń; only the range of a full scan; the page does not say that the first frequency has the network information, so there is no feed. [ebok.vectra.pl](https://ebok.vectra.pl/webres/instrukcja.pdf): instructions for customers, without frequencies or other values. Terms: not checked. Note: no page of Vectra with a national start frequency was found; its instructions for the CAM module have none either. Key: `PL-vectra`.
+- **WTVK**: Winogradzka Telewizja Kablowa, Poznań. [wtvk.pl](https://wtvk.pl/dokumenty/czestotliwosci): the frequency of every programme for two areas, A and B, each a list of buildings (PDF, valid from 28 December 2026). Terms: not checked. Note: no symbol rate, modulation or network ID, so there is no feed; 363 and 462 MHz do not fit the raster of the others and look like slips. Key: `PL-wtvk`.
 - **ZW Media**: Zduńska Wola. [zwmedia.pl](https://zwmedia.pl/dokumenty/): documents, with the technical requirements of digital television: every frequency, symbol rate 6900, 256-QAM, network ID 1 (DOCX of 2026‑01‑11). Terms: no licence stated (© ZW Media); the site asks to name ZW Media, Zduńska Wola; only facts are taken. Note: the name of the file changes with the edition; the feed pl-zwmedia takes the link from the page. Key: `PL-zwmedia`.
 
 ## Portugal
