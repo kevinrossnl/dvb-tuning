@@ -976,6 +976,26 @@ def test_version_tuple():
 		assert up.version_tuple(bad) is None
 
 
+def test_the_same_scan_is_sent_again_before_it_stops_counting(tmp_path):
+	"""A receiver that always finds the same: after 60 days only the description goes, with the new date."""
+	api = FakeAPI()
+
+	def run(date):
+		return up.run(settings(tmp=tmp_path), write(tmp_path), transport=api, out=lambda t: None, date=date)
+	run("2026-10-01")
+	assert run("2026-11-29")["unchanged"], "59 days"
+	r = run("2026-11-30")
+	assert not r["unchanged"] and r["uploaded"] == ["inputs/receivers/tester/vusolo4k.json"]
+	assert json.loads(api.branches["main"]["inputs/receivers/tester/vusolo4k.json"])["scanned"] == "2026-11-30"
+	assert run("2026-12-07")["unchanged"], "counted from the new date"
+
+
+def test_a_date_that_can_not_be_read_is_no_reason_to_send():
+	new = up.description(settings(), [192], "2026-12-01", "cron", "tester")
+	for old in (b"", b"[]", b'{"scanned": 5}', b'{"scanned": "soon"}', b"{}"):
+		assert not up.needs_refresh(old, new) and not up.needs_refresh(new, old)
+
+
 def test_a_new_plugin_version_alone_is_no_change():
 	old = up.description(settings(), [192], "2026-12-01", "cron", "tester")
 	data = json.loads(old)

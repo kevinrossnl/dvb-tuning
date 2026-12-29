@@ -804,6 +804,21 @@ def same_description(old, new):
 	return a == b
 
 
+REFRESH_DAYS = 60  # a scan counts for 90 days (dvbgen/combine.py receiver_max_age_days); then there is a month left to send it again
+
+
+def needs_refresh(old, new):
+	"""True when the scan of description new is REFRESH_DAYS or more after that of old: it is sent again, also when it found the
+	same, or the scan of a receiver that never sees a change would stop counting."""
+	days = []
+	for desc in (old, new):
+		try:
+			days.append(datetime.date(*(int(x) for x in json.loads(desc.decode("utf-8"))["scanned"][:10].split("-"))))
+		except (ValueError, TypeError, KeyError, AttributeError):
+			return False
+	return (days[1] - days[0]).days >= REFRESH_DAYS
+
+
 def version_tuple(text):
 	"""'1.2.3' -> (1, 2, 3, 0): always four numbers, a missing part is 0, so 1.0 equals 1.0.0; None when it is
 	not a version."""
@@ -2637,7 +2652,7 @@ def run(s, file, dry_run=False, transport=urllib_transport, out=print, date=None
 			+ (" or switch off sending the services" if prepared["services"] else ""))
 	unchanged = old is not None and normalized == old
 	old_desc = read_file(s, transport, ref_repo, ref_branch, desc_target) if existing_sha(ref_entries, desc_target) else None
-	desc_unchanged = old_desc is not None and (old_desc == desc or (unchanged and same_description(old_desc, desc)))
+	desc_unchanged = old_desc is not None and (old_desc == desc or (unchanged and same_description(old_desc, desc) and not needs_refresh(old_desc, desc)))
 	added, removed = changes(old_text, normalized.decode("utf-8"))
 	plan.update(added=len(added), removed=len(removed), size=len(normalized), branch=branch, repo=full)
 	# account.json is written last: when only that failed in an earlier run, this run still has to write it
