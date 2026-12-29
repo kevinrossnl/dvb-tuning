@@ -2,8 +2,8 @@
 
 The other tests call the code of the plugin with stand-ins for enigma2. This series runs the plugin itself in the real
 enigma2 of [dvb-testfarm](https://github.com/kevinrossnl/dvb-testfarm): built for the pc, with tuners that only pretend, and
-in the image of a receiver, with its own opkg, Python and OpenSSL. It is not part of `pytest tests` and not of the CI: it
-needs Docker and takes about 55 minutes.
+in the image of a receiver, with its own opkg, Python and OpenSSL. It is not part of the CI, and `pytest tests` shows its files
+as skipped: it needs Docker and takes about 55 minutes, without `farm_guide.py`, `farm_images.py` and `farm_servers.py`.
 
 ```sh
 pip install -e path/to/dvb-testfarm            # Python 3.11 or newer
@@ -27,6 +27,9 @@ tests/dvb-testfarm/run.sh farm_air.py              # one file, or any option of 
 | `farm_countries.py` | As `farm_air.py`, for Greece, Bulgaria and Cyprus, with DVB-T and DVB-T2 kept apart; and a tuner whose region is not in the newest list any more |
 | `farm_shell.py` | `channel-lists-update.sh` without the plugin, on the pc and in an image: the same lists as the plugin, what goes wrong, the ways back, the weekly job, and cable and terrestrial lists read by the enigma2 of the image |
 | `farm_image.py` | The package in an image: install, update, remove, nothing left behind, and an update of the lists there |
+| `farm_images.py` | [Many images](#many-images), also with Python 2, VTi or Neutrino: the scripts, the lite plugin, the command line, the language packs and opkg, with the tools of each image |
+| `farm_guide.py` | The screens of the user guide, made again: the keys lead there, the texts fit, and how much the pictures differ |
+| `farm_servers.py` | The lists and their clients with TVHeadend and VDR |
 
 ## A list that is proven without a dish
 
@@ -40,11 +43,35 @@ It says nothing about the reception on a real receiver, and does not look at the
 multistream, the bandwidth or the PLP: the pretended tuner locks whatever they are. `farm_countries.py` does look at DVB-T or
 DVB-T2.
 
+## Many images
+
+`farm_images.py` runs a script in each image (`in_image/inside.sh`), without enigma2. So it works in every image that
+dvb-testfarm can start. Name them in `devices.yaml` and in `images.tsv`; copy that from `images.example.tsv`.
+
+- Every check prints one line: `@@ script.previous ok ...`. A line with `fail` makes the test red, unless the check is in
+  `known-failures.tsv` with its reason (copy `known-failures.example.tsv`).
+- `in_image/prepare.sh` makes what the checks need from this checkout and the results branch.
+- `TESTFARM_ONLINE=1` adds one test that goes to github.com: do the certificates of the image work, and does the address
+  that is built in?
+
+The files can be somewhere else: `TESTFARM_IMAGE_TABLE` and `TESTFARM_KNOWN_FAILURES`.
+
+## The user guide
+
+`guide/scenes.json` says which keys lead to which picture of `docs/users/images`, and which pictures are not made. The new
+pictures and `differences.json` are in `out/testfarm/guide`. A difference is no failure, because the guide may lag behind.
+
+## The servers
+
+The tests of `farm_servers.py` with TVHeadend and VDR need a device of kind `tvheadend` or `vdr` in `devices.yaml`; without it
+they are skipped. The client for VDR has a container of its own (`vdr/`), with every shell and downloader it can use. Making
+that container needs the internet once.
+
 ## GitHub is made up
 
 `fakegithub.py` runs in the container of the test and answers for `raw.githubusercontent.com`, `api.github.com` and
 `github.com`, over https, with a certificate that only that container trusts. The plugin is not changed and does not know.
-The containers have no network, there is no account, and the only token is one that this server makes up itself. The project's
+Apart from `TESTFARM_ONLINE=1`, the containers have no network, there is no account, and the only token is one that this server makes up itself. The project's
 repository, the fork and the pull requests are a file in the container, so a test can see what was sent. The lists are those of
 the results branch, or a changed copy (`lists.py`).
 

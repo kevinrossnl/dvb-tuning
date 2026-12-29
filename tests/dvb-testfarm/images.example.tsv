@@ -1,0 +1,5 @@
+# Which images farm_images.py tests. Copy to images.tsv (not in git). One line per image, with tabs:
+#   the name of the device in devices.yaml (kind: image, with enigma2: false in its settings)
+#   what channel-lists-update.sh must recognise: oe-a, vti or other; neutrino for an image without enigma2
+#   its Python: 3 (the plugin and the lite plugin), 2 (the lite plugin), 2+3 (both), - (neither is tested)
+image	oe-a	3

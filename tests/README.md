@@ -46,8 +46,9 @@ parallel run.
 
 The satellite lists in `data/` are copies of oe-alliance and OpenPLi of 2026-12-11.
 
-[`dvb-testfarm/`](dvb-testfarm/README.md) is a series of its own: the plugin in a real enigma2. It is not part of `pytest tests` and
-not of CI. Start it with `tests/dvb-testfarm/run.sh`.
+[`dvb-testfarm/`](dvb-testfarm/README.md) is a series of its own: the plugin in a real enigma2, the clients in the images of
+receivers, and the lists with TVHeadend and VDR. It needs Docker and is not part of CI: `pytest tests` shows its files as skipped.
+Start it with `tests/dvb-testfarm/run.sh`.
 
 ## Writing a test
 
