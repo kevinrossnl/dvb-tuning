@@ -22,6 +22,7 @@ If you like, your receiver can also send what it finds to this project. That is 
 ## Help the project
 
 - [Contribute scans](contribute-scans.md): send what your box receives
+- [Contribute scans from TVHeadend](contribute-tvheadend.md): the same without an enigma2 box
 - [GitHub access for your receiver](tokens.md): which key to choose, and how to stop
 - [Sign in with GitHub](sign-in-with-github.md): link the receiver with a code
 

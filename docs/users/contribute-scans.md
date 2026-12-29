@@ -10,6 +10,8 @@ everyone. It is optional and needs a free GitHub account.
 
 The full list is in [What is uploaded](../plugin/what-is-uploaded.md).
 
+No enigma2 box, but TVHeadend? See [Contribute scans from TVHeadend](contribute-tvheadend.md).
+
 ## Switch it on
 
 1. Open *Contribute scans* and switch it on.

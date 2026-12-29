@@ -6,7 +6,8 @@ The programs that bring the lists of the `results` branch to a receiver or a DVB
   scans), built as an `.ipk` by `build_ipk.py`.
 - `common/`: the part of the plugin that also runs on its own, `channel_lists_update.py` (the command line
   `channel-lists-update`), with `minimum-version.json`, `channellistsupdate.conf.example` and
-  `channellistsupdate.cron.example` (the cron line for `channel-lists-update --tool cron`).
+  `channellistsupdate.cron.example` (the cron line for `channel-lists-update --tool cron`). `scan_import.py` contributes what
+  TVHeadend found; it is not in the plugin package.
 - [shell/](shell/README.md): `channel-lists-update.sh`, the update-only script (satellites.xml, cables.xml, terrestrial.xml, atsc.xml) for images
   where the plugin does not run (VTi, DreamOS, older images); see [Supported images and tuners](../docs/users/supported-images.md).
 - [enigma2-lite/](enigma2-lite/README.md): "Channel Lists Update Lite", a small Python 2/3 enigma2 plugin around
