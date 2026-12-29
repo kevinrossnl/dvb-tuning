@@ -34,6 +34,18 @@ tuner configuration.
 Open [the reports](https://github.com/kevinrossnl/dvb-tuning/tree/results/reports) > `terrestrial` > your country, for example
 `nl.md`. Search the page for your town. The column "Places" shows the region it is in.
 
+**Why is there no terrestrial list for my country?**
+An enigma2 receiver knows DVB-T and DVB-T2 for television through an aerial. Some countries use [another
+system](../how-it-works/cables-terrestrial-values.md#countries-with-another-television-system), which your tuner can not
+receive, so a list would not help you:
+
+- **DTMB:** China, Hong Kong, Macau, Cuba and Pakistan, for example.
+- **ISDB-T:** Japan and Brazil, for example.
+- **ATSC:** the United States, for example. A receiver with an ATSC tuner uses [`atsc.xml`](update-lists.md).
+
+For any other country without a list we have no good source yet. Do you know one? [Open an
+issue](https://github.com/kevinrossnl/dvb-tuning/issues/new/choose).
+
 **Why is a transponder or channel not in the list?**
 Open [the reports](https://github.com/kevinrossnl/dvb-tuning/tree/results/reports), then the page of your satellite or country. Look under
 "Not in the list": the reason stands behind the line. Is the list wrong? [Open an
