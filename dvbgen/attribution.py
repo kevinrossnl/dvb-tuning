@@ -154,11 +154,15 @@ def published_files(out):
 	return found
 
 
-def _official_rows(kinds=None):
-	"""The official sources; kinds: only of these deliveries."""
+def _official_rows(kinds=None, short=False):
+	"""The official sources; kinds: only of these deliveries; short: "Used for" in a few words, for a page that explains them."""
 	rows = []
 	for s in official_feeds():
 		if kinds is not None and s.delivery not in kinds:
+			continue
+		if short:
+			how = "by the maintainers" if s.maintainers else "weekly" + (f", at least {s.min_interval.days} days apart" if s.min_interval else "")
+			rows.append((s.name, f"{s.title} ({s.country})", s.page, f"`{s.feed}`, {how}", s.terms, s.attribution))
 			continue
 		how = ("delivered by the maintainers (`inputs/feeds/" + s.feed + "`)") if s.maintainers else \
 			"fetched weekly by the workflow cables-terrestrial-sources" + (
@@ -224,7 +228,9 @@ def docs_pages():
 	for page, (title, kinds) in OFFICIAL_PAGES.items():
 		pages[page] = "\n".join([f"# {title}", "", "The official sources (regulators, network operators and cable providers), each with its URL, its licence "
 			"or terms and the attribution it asks for. The other sources and the licence of the output: "
-			"[attribution.md](attribution.md). Generated, as that page: `python3 -m dvbgen attribution docs`.", ""] + _table(_official_rows(kinds))) + "\n"
+			"[attribution.md](attribution.md). Generated, as that page: `python3 -m dvbgen attribution docs`.", "",
+			"\"Used for\" has the feed. **weekly**: the workflow `cables-terrestrial-sources` fetches it. **by the maintainers**: they deliver it in "
+			"`inputs/feeds/`.", ""] + _table(_official_rows(kinds, short=True))) + "\n"
 	return pages
 
 

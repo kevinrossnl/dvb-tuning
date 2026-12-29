@@ -117,7 +117,7 @@ Joint ministerial decision 18/2020
 channels per area in annex A (page 18107). `official` is the name in the map; the regions have common English names.
 
 - Athens has the areas 18 and 19 together. For Evros annex A gives 39 and 43, and annex A3 (page 18110) 36 and 47 in their place, so the
-  region has all four.
+  region has all four. A news article of October 2020 has only 36 and 47; the [list of ERT](terrestrial-notes.md#gr-ert) has none of the four.
 - [B 3011 of 8 July 2021](https://search.et.gr/el/simple-search/?selectYear=2021&selectIssue=2&documentNumber=3011) exchanges two channels
   between the networks; the channels per area stay the same.
 - "DVB-T or T2": [B 2832 of 20 May 2024](https://search.et.gr/el/simple-search/?selectYear=2024&selectIssue=2&documentNumber=2832) allows
@@ -168,6 +168,14 @@ A table of the file, one per area, with the page of the PDF. Only a table with `
 ```
 
 `national` names all of 1 to 11 (`null`: no channel there). A footnote of a local network has "network": "local <its key>".
+
+## MT: the free multiplex
+
+Malta has one multiplex, of the public broadcaster PBS: channel 43, DVB-T, unencrypted. It is from
+[a decision of the regulator MCA of 3 March 2023](https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf)
+(section 4.2 and note 50, page 27). The pay platform of GO ended in February 2023, and nobody had asked for its channels then.
+
+- The document is almost four years old, and states no terms.
 
 ## RS: the RATEL allotment plan
 

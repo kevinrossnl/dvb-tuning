@@ -33,8 +33,11 @@ names its sites.
 | `main_channels` | a site with at least this many channels in the feed is a main station; `null`: none by count |
 | `areas` (per country) | `feed`: the source gives the area. `map`: only the maintainers give it. `null`: the source has no areas |
 | `main`, `relay` | sites that are, or are not, a main station whatever their number of channels |
-| `areas` (of the file) | the area of a site, by hand |
+| `areas` (of the file) | the area of a site, by hand. A list of areas is for a region that is an area itself: its channels are in the list of each of them |
 | `same` | a region that is the same site as another region under another name; its lines go to that region |
+
+An area list with nothing more than a region of the same name that has such a list of areas is not made: that region is the list. Greece has both kinds
+([ERT and the frequency map](../sources/terrestrial-notes.md#gr-ert)).
 
 A site without an area is only in the country list. `reports/terrestrial.md` names it, and warns above 60 regions in one country
 (`limit`). How to change the settings: [Regions](../maintainers/by-hand.md#terrestrial-regions).
@@ -110,13 +113,15 @@ or from `curated/<kind>/region-map.json` when there is none.
 <country>" goes to the country list or scan list. `curated/terrestrial/region-overrides.json` corrects a row by hand.
 
 **Cable:** a provider goes to the provider with the same key. A provider that is gone goes to the [scan list](scan-lists.md)
-of its country, and one that [went into another one](#joined-providers) goes there.
+of its country, and one that [went into another one](#joined-providers) goes there. When the list has the provider again, also under a new
+name, its old name leads to it again.
 
 ## Joined providers
 
 A provider can be taken over and get the channels of the new network, while the open lists keep its old list.
 `curated/cables/joined-networks.json` names such networks, each with a reason and evidence (`dvbgen/joined_networks.py`). In
-Germany eleven old names, such as Unitymedia and Kabel BW, are "Vodafone Deutschland" now.
+Germany eleven old names, such as Unitymedia and Kabel BW, are "Vodafone Deutschland" now. In the
+Netherlands "REKAM CAIW Gouda" is "DELTA Midden-Holland (Gouda)".
 
 - **An entry counts only while an official feed gives the new network** and votes. Without that feed the old lists stay, or come back in the
   next run. So a box never loses its list.

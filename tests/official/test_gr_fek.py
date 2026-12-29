@@ -25,7 +25,7 @@ def test_athens_and_thessaloniki_keep_their_names_and_lose_the_channels_of_a_nei
 	assert got["Athens"] == GREECE["Athens"] and got["Thessaloniki"] == GREECE["Thessaloniki"]
 	assert 'system="0"' not in (tmp_path / "out.xml").read_text(encoding="utf-8").split('name="Athens (Europe DVB-T)"')[1].split("</terrestrial>")[0]
 	assert got["Greece: channels in use"] == list(range(474, 691, 8))
-	assert {n for n in got if "Greece" in n} == {"Greece: channels in use"}
+	assert {n for n in got if "Greece" in n and not n.endswith(", all sites")} == {"Greece: channels in use"}
 	assert all(f"| {name} | {mhz} MHz | channel not in use in this area (channels of GR since 2020-05-07) | dtv-scan-tables |" in report
 		for name, mhz in (("Athens (GR-athens)", 666), ("Thessaloniki (GR-thessaloniki)", 610)))
 	ids = json.loads((ROOT / "curated" / "terrestrial" / "region-ids.json").read_text(encoding="utf-8"))["regions"]

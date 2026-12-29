@@ -1,0 +1,18 @@
+{
+	"about": "The frequencies of Ziggo that are in use since the change of 2025, entered by hand from a post on a forum, not from Ziggo; docs/sources/cables-notes.md. frequencies: MHz per QAM. 474 MHz has the symbol rate 6900 in the network of the former UPC and 6875 in that of the former Ziggo.",
+	"format": 1,
+	"country": "NL",
+	"name": "Ziggo, channels in use",
+	"checked": "2026-12-29",
+	"source": {
+		"title": "Post on providerforum.nl, 22 and 23 July 2025",
+		"url": "https://www.providerforum.nl/topics/ziggo-zenderaanbod-technische-wijzigingen.90406/page-87"
+	},
+	"symbol_rate": 6900,
+	"other_symbol_rates": {
+		"6875": [474]
+	},
+	"frequencies": {
+		"256": [266, 274, 282, 290, 298, 306, 314, 322, 330, 338, 346, 354, 362, 370, 378, 386, 394, 402, 410, 418, 426, 434, 442, 450, 458, 466, 474]
+	}
+}

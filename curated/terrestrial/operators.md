@@ -4,10 +4,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 
 **Looking for who runs the transmitters in your country?** The operators, platforms and regulators are under your country, with the pages that have the channels. Information only: the generator does not read this list. How it is kept: [docs/sources/operators.md](../../docs/sources/operators.md).
 
-46 countries, 48 operators.
+50 countries, 56 operators.
 
 | Country | Operators | Last checked |
 |---|---|---|
+| [Algeria](#algeria) | Ministère de la Communication | 2026‑12‑29 |
 | [Australia](#australia) | ACMA | 2026‑12‑21 |
 | [Austria](#austria) | RTR | 2026‑12‑14 |
 | [Belarus](#belarus) | Beltelecom | 2026‑12‑23 |
@@ -15,7 +16,7 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Bulgaria](#bulgaria) | Vivacom | 2026‑12‑23 |
 | [Colombia](#colombia) | ANE | 2026‑12‑23 |
 | [Croatia](#croatia) | HAKOM | 2026‑12‑14 |
-| [Cyprus](#cyprus) | CyBC; Hellas Sat | 2026‑12‑26 |
+| [Cyprus](#cyprus) | CyBC; Hellas Sat; Yayın Yüksek Kurulu | 2026‑12‑29 |
 | [Czechia](#czechia) | CTU | 2026‑12‑26 |
 | [Denmark](#denmark) | Digitaliseringsstyrelsen | 2026‑12‑23 |
 | [Estonia](#estonia) | Levira | 2026‑12‑21 |
@@ -25,15 +26,16 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Germany](#germany) | DVB-T2 HD | 2026‑12‑14 |
 | [Ghana](#ghana) | NCA | 2026‑12‑14 |
 | [Gibraltar](#gibraltar) | Gibraltar Freeview | 2026‑12‑23 |
-| [Greece](#greece) | Government Gazette (ΦΕΚ) | 2026‑12‑23 |
+| [Greece](#greece) | Government Gazette (ΦΕΚ); ERT; Digea | 2026‑12‑29 |
 | [Indonesia](#indonesia) | Komdigi | 2026‑12‑24 |
 | [Ireland](#ireland) | 2RN | 2026‑12‑21 |
-| [Italy](#italy) | AGCOM | 2026‑12‑14 |
+| [Italy](#italy) | AGCOM; RAS | 2026‑12‑29 |
 | [Kosovo](#kosovo) | RATEL | 2026‑12‑23 |
 | [Latvia](#latvia) | LVRTC | 2026‑12‑21 |
 | [Lesotho](#lesotho) | LCA | 2026‑12‑23 |
 | [Luxembourg](#luxembourg) | ILR | 2026‑12‑23 |
 | [Malaysia](#malaysia) | MYTV Broadcasting | 2026‑12‑14 |
+| [Malta](#malta) | MCA | 2026‑12‑29 |
 | [Morocco](#morocco) | HACA | 2026‑12‑23 |
 | [Namibia](#namibia) | CRAN | 2026‑12‑23 |
 | [Netherlands](#netherlands) | Digitenne | 2026‑12‑14 |
@@ -49,11 +51,22 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | [Sweden](#sweden) | Teracom | 2026‑12‑17 |
 | [Switzerland](#switzerland) | BAKOM | 2026‑12‑26 |
 | [Taiwan](#taiwan) | NCC; MODA | 2026‑12‑23 |
+| [Tunisia](#tunisia) | ONT | 2026‑12‑29 |
+| [Turkey](#turkey) | RTÜK | 2026‑12‑29 |
 | [United Kingdom](#united-kingdom) | Ofcom | 2026‑12‑14 |
 | [Uzbekistan](#uzbekistan) | Uzdigital TV | 2026‑12‑23 |
 | [Vietnam](#vietnam) | MST | 2026‑12‑24 |
 | [Zimbabwe](#zimbabwe) | BAZ | 2026‑12‑26 |
 | [Åland Islands](#åland-islands) | Ålands Radio och TV | 2026‑12‑23 |
+
+## Algeria
+
+| Operator | Role | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|---|
+| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216) | no answer | unknown | 2026‑12‑29 |
+| Ministère de la Communication | regulator | [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217) | no answer | unknown | 2026‑12‑29 |
+
+- **Ministère de la Communication**: the two pages do not say DVB-T or DVB-T2. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/216): 28 digital terrestrial stations of medium and high power: wilaya, power, channel and date (2010 to 2014). Terms: no terms on the page; only facts are taken. Note: robots.txt gave no answer. [www.ministerecommunication.gov.dz](https://www.ministerecommunication.gov.dz/fr/node/217): 49 digital terrestrial relay stations: wilaya, power, channel and date (2012 to 2014). Terms: no terms on the page; only facts are taken. Note: robots.txt gave no answer. Key: `DZ-ministeredelacommunication`.
 
 ## Australia
 
@@ -117,9 +130,11 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 |---|---|---|---|---|---|
 | CyBC | multiplex operator | [corporate.rik.cy](https://corporate.rik.cy/sixnotites/) | ok | unknown | 2026‑12‑26 |
 | Hellas Sat | multiplex operator | [dialogos.com.cy](https://dialogos.com.cy/tileoptikes-sychnotites-ti-allaxe-apo-simera/) | ok | unknown | 2026‑12‑23 |
+| Yayın Yüksek Kurulu | regulator | [haberkibris.com](https://haberkibris.com/yayincilikta-dvb-t-donemi-basladi-2019-04-01.html) | ok | unknown | 2026‑12‑29 |
 
 - **CyBC**: [corporate.rik.cy](https://corporate.rik.cy/sixnotites/): channels of every transmitter of the public broadcaster. Terms: for personal use; only facts are taken. Key: `CY-cybc`.
 - **Hellas Sat**: a news site, no page of the operator with the channels was found; the public broadcaster has a network of its own. [dialogos.com.cy](https://dialogos.com.cy/tileoptikes-sychnotites-ti-allaxe-apo-simera/): the channels of the DVB-T2 platform of the private broadcasters: 35 and 48, in the free area of Famagusta 23 and 26 (HTML, news article of 1 July 2026). Terms: not checked. Key: `CY-hellassat`.
+- **Yayın Yüksek Kurulu**: the north of the island; not in the lists: one announcement of 2019 that names no site, and nothing that says it is still so. [haberkibris.com](https://haberkibris.com/yayincilikta-dvb-t-donemi-basladi-2019-04-01.html): news article of 1 April 2019 on an announcement of the broadcasting authority: DVB-T on channels 41 and 44. Terms: not checked. Key: `CY-yayinyuksekkurulu`.
 
 ## Czechia
 
@@ -198,15 +213,19 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 |---|---|---|---|---|---|
 | Gibraltar Freeview | multiplex operator | [www.chronicle.gi](https://www.chronicle.gi/gib-freeview-announces-channel-changes/) | ok | unknown | 2026‑12‑23 |
 
-- **Gibraltar Freeview**: a newspaper article; no newer source found. [www.chronicle.gi](https://www.chronicle.gi/gib-freeview-announces-channel-changes/): Gibraltar Chronicle, 24 September 2020: the television channel goes from 56 to 30 on 29 September 2020. Terms: none stated. Key: `GI-freeview`.
+- **Gibraltar Freeview**: a newspaper article; no newer source found. A list of others of May 2015 ([terrestrialtv.uk](https://terrestrialtv.uk/dtt.cgi?pg=overseas)) has channel 30 as DVB-T2 and the closed channel 56 as DVB-T, so 30 is probably DVB-T2; not confirmed since 2020. [www.chronicle.gi](https://www.chronicle.gi/gib-freeview-announces-channel-changes/): Gibraltar Chronicle, 24 September 2020: the television channel goes from 56 to 30 on 29 September 2020. Terms: none stated. Key: `GI-freeview`.
 
 ## Greece
 
 | Operator | Role | Page | Access | GitHub Actions | Checked |
 |---|---|---|---|---|---|
 | Government Gazette (ΦΕΚ) | regulator | [search.et.gr](https://search.et.gr/el/simple-search/?selectYear=2020&selectIssue=2&documentNumber=1752) | script page | unknown | 2026‑12‑23 |
+| ERT | multiplex operator | [www.ert.gr](https://www.ert.gr/tv/kentra-ekpompis-kai-syxnotites-epigeiou-t-o-simatos/) | ok | unknown | 2026‑12‑29 |
+| Digea | multiplex operator | [www.digea.gr](https://www.digea.gr/el/tileoptikoi-stathmoi/syhnotites-ekpompis-tileoptikon-stathmon) | script page | unknown | 2026‑12‑29 |
 
-- **Government Gazette (ΦΕΚ)**: a plan; the networks are those of ERT and Digea. [search.et.gr](https://search.et.gr/el/simple-search/?selectYear=2020&selectIssue=2&documentNumber=1752): frequency map of digital terrestrial television: seven to nine channels per allotment area, annex A (PDF, 7 May 2020). Terms: an official text of the state, no copyright (Law 2121/1993, article 2 paragraph 5). Key: `GR-governmentgazette`.
+- **Government Gazette (ΦΕΚ)**: a plan; the networks are those of ERT and Digea. Evros has 39 and 43 in annex A and 36 and 47 in annex A3. The list of ERT decides nothing there: its own channels in Evros are 24, 31, 32 and 35. [search.et.gr](https://search.et.gr/el/simple-search/?selectYear=2020&selectIssue=2&documentNumber=1752): frequency map of digital terrestrial television: seven to nine channels per allotment area, annex A (PDF, 7 May 2020). Terms: an official text of the state, no copyright (Law 2121/1993, article 2 paragraph 5). Key: `GR-governmentgazette`.
+- **ERT**: names no system; read as gr-ert. [www.ert.gr](https://www.ert.gr/tv/kentra-ekpompis-kai-syxnotites-epigeiou-t-o-simatos/): channel and MHz of both multiplexes of ERT per transmitter site, with the prefecture (HTML table, 173 sites, changed 30 July 2025). Terms: © ERT; no terms for the table found. Key: `GR-ert`.
+- **Digea**: not taken because of the terms; its channels are in the frequency map of the Government Gazette. [www.digea.gr](https://www.digea.gr/el/tileoptikoi-stathmoi/syhnotites-ekpompis-tileoptikon-stathmon): channels per transmitter site, shown after a choice from about 200 sites. Terms: its terms ([www.digea.gr](https://www.digea.gr/el/oroi-hrisis)) forbid copying and republishing, except one private copy. Key: `GR-digea`.
 
 ## Indonesia
 
@@ -231,8 +250,10 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 |---|---|---|---|---|---|
 | AGCOM | regulator | [www.agcom.it](https://www.agcom.it/registro-degli-operatori-di-comunicazione-e-postali-0/catasto-nazionale-delle-frequenze) | ok | unknown | 2026‑12‑14 |
 | AGCOM | regulator | [www.agcom.it](https://www.agcom.it/sites/default/files/media/allegato/2024/guida_0.pdf) | ok | unknown | 2026‑12‑14 |
+| RAS | multiplex operator | [www.ras.bz.it](https://www.ras.bz.it/de/fernsehen/sendernetz/) | ok | unknown | 2026‑12‑29 |
 
 - **AGCOM**: [www.agcom.it](https://www.agcom.it/registro-degli-operatori-di-comunicazione-e-postali-0/catasto-nazionale-delle-frequenze): national frequency register (catasto): search by area, channel, bouquet and site, XLS export. Terms: not checked. [www.agcom.it](https://www.agcom.it/sites/default/files/media/allegato/2024/guida_0.pdf): guide to the public register (PDF, 2024). Terms: not checked. Key: `IT-agcom`.
+- **RAS**: the frequency plan of AGCOM has these channels; the system stays open in the list, because a move to DVB-T2 is to come, without a date. [www.ras.bz.it](https://www.ras.bz.it/de/fernsehen/sendernetz/): South Tyrol: three local multiplexes on channels 21, 34 and 42, DVB-T, with modulation and network ID (HTML, no date). Terms: not stated. Key: `IT-ras`.
 
 ## Kosovo
 
@@ -273,6 +294,14 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | MYTV Broadcasting | multiplex operator | [mytvbroadcasting.my](https://mytvbroadcasting.my/faq-type/frequency/) | ok | unknown | 2026‑12‑14 |
 
 - **MYTV Broadcasting**: [mytvbroadcasting.my](https://mytvbroadcasting.my/faq-type/frequency/): frequency FAQ: transmitters and their frequencies, links a list of frequencies (PDF). Terms: not checked. Key: `MY-mytvbroadcasting`.
+
+## Malta
+
+| Operator | Role | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|---|
+| MCA | regulator | [www.mca.org.mt](https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf) | ok | unknown | 2026‑12‑29 |
+
+- **MCA**: the pay platform of GO ended in February 2023. [www.mca.org.mt](https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf): decision on the must carry obligations: the free multiplex of PBS is DVB-T, on channel 43 (PDF, 3 March 2023, page 27). Terms: none stated in the document. Key: `MT-mca`.
 
 ## Morocco
 
@@ -398,6 +427,24 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 - **NCC**: [data.gov.tw](https://data.gov.tw/dataset/95107): digital terrestrial TV transmitters (CSV). Terms: Open Government Data License v1.0. Key: `TW-ncc`.
 - **MODA**: [www-api.moda.gov.tw](https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Mrbx00R7mtGIJje): radio frequency supply plan: six bands of 6 MHz for terrestrial television, 530-596 MHz (PDF, February 2025). Terms: none in the document (a regulation). Key: `TW-moda`.
 
+## Tunisia
+
+| Operator | Role | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|---|
+| ONT | multiplex operator | [www.telediffusion.net.tn](https://www.telediffusion.net.tn/rech_freq2.php) | by hand (robots.txt) | no | not yet |
+| ONT | multiplex operator | [www.litaliaindigitale.it](https://www.litaliaindigitale.it/africa-in-digitale/mux-ont-tunisia/) | ok | unknown | 2026‑12‑29 |
+
+- **ONT**: [www.telediffusion.net.tn](https://www.telediffusion.net.tn/rech_freq2.php): search page: the digital stations per place with their channel. Terms: none for the content found; the site names law 2016-22 on open data. Note: robots.txt answers with HTTP 403; the maintainers deliver the feed tn-ont. [www.litaliaindigitale.it](https://www.litaliaindigitale.it/africa-in-digitale/mux-ont-tunisia/): list of volunteers of 17 September 2026: channels per transmitter. Terms: reproduction with the source named is allowed. Note: not taken: other channels than ONT in some governorates. It has four sites where the feed has nothing: Zarzis 28 and Beni Khedache 43 (Medenine), Remada 36 (Tataouine), Tamaghza 39 (Tozeur). Key: `TN-ont`.
+
+## Turkey
+
+| Operator | Role | Page | Access | GitHub Actions | Checked |
+|---|---|---|---|---|---|
+| RTÜK | regulator | [www.rtuk.gov.tr](https://www.rtuk.gov.tr/Media/FM/Birimler/iztah/brific_plan_revizyonu_10kasim2023.pdf) | ok | unknown | 2026‑12‑29 |
+| RTÜK | regulator | [arsivdosya.rtuk.gov.tr](https://arsivdosya.rtuk.gov.tr/assets/Icerik/AltSiteler/karasal-sayisal-televizyon-dvb-t2-ulusal-frekans-plani.pdf) | ok | unknown | 2026‑12‑29 |
+
+- **RTÜK**: a plan, not what is on the air, so Turkey keeps only its list of all possible channels. On the air is a trial: DVB-T2 with two multiplexes from the Çamlıca tower in Istanbul (trade association TÜYAD, September 2026), and that page names no channels. [www.rtuk.gov.tr](https://www.rtuk.gov.tr/Media/FM/Birimler/iztah/brific_plan_revizyonu_10kasim2023.pdf): revision of the national DVB-T2 frequency plan: channel per mast and multiplex (PDF, 10 November 2023 by its file name). Terms: not checked. [arsivdosya.rtuk.gov.tr](https://arsivdosya.rtuk.gov.tr/assets/Icerik/AltSiteler/karasal-sayisal-televizyon-dvb-t2-ulusal-frekans-plani.pdf): national DVB-T2 frequency plan: province, district, channel and multiplex per mast; 8 MHz in UHF, 7 MHz in VHF (PDF, no date). Terms: not checked. Key: `TR-rtuk`.
+
 ## United Kingdom
 
 | Operator | Role | Page | Access | GitHub Actions | Checked |
@@ -437,6 +484,14 @@ Generated from [operators.json](operators.json) by `scripts/docs/curated_md.py`:
 | Ålands Radio och TV | multiplex operator | [alandsradio.ax](https://alandsradio.ax/om-bolaget/frekvenser) | ok | unknown | 2026‑12‑23 |
 
 - **Ålands Radio och TV**: [alandsradio.ax](https://alandsradio.ax/om-bolaget/frekvenser): the two multiplexes of Smedsböle with channel, frequency and programmes (HTML, 2026). Terms: © Ålands Radio &amp; TV Ab; no licence stated. Key: `AX-alandsradioochtv`.
+
+## Looked up, without an entry
+
+| Country | Why |
+|---|---|
+| `EG` | on the air in DVB-T and DVB-T2, but no official list was found: only posts on forums and blogs of May and June 2019 that repeat each other, with mistakes |
+| `IR` | no page of IRIB could be read (its sites gave no answer); the list is from ostaniha, a Telegram channel of volunteers (the feed ir-ostaniha) |
+| `PK` | no DVB-T found: the trial of 2015 at Murree was in DTMB ([cpec.gov.pk](https://cpec.gov.pk/project-details/41)), which a DVB-T tuner can not receive |
 
 ## What the columns mean
 

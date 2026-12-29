@@ -35,10 +35,13 @@ Edit the JSON, never a page (`.md`): after a change run `python3 scripts/docs/cu
 | Greece, per area | `gr-channel-plan.json` | [`gr-channel-plan.md`](gr-channel-plan.md) |
 | Croatia, per digital region | `hr-channel-plan.json` | [`hr-channel-plan.md`](hr-channel-plan.md) |
 | Indonesia, per service area | `id-channel-plan.json` | [`id-channel-plan.md`](id-channel-plan.md) |
+| Algeria, per wilaya | `dz-channel-plan.json` | [`dz-channel-plan.md`](dz-channel-plan.md) |
+| Iran, per town | `ir-channel-plan.json` | [`ir-channel-plan.md`](ir-channel-plan.md) |
 | Italy, per group of provinces | `it-channel-plan.json` | [`it-channel-plan.md`](it-channel-plan.md) |
 | Kosovo, the whole country | `xk-channel-plan.json` | [`xk-channel-plan.md`](xk-channel-plan.md) |
 | Lesotho, the sites on air | `ls-channel-plan.json` | [`ls-channel-plan.md`](ls-channel-plan.md) |
 | Luxembourg, the whole country | `lu-channel-plan.json` | [`lu-channel-plan.md`](lu-channel-plan.md) |
+| Malta, one channel | `mt-channel-plan.json` | [`mt-channel-plan.md`](mt-channel-plan.md) |
 | Namibia, per site | `na-channel-plan.json` | [`na-channel-plan.md`](na-channel-plan.md) |
 | Serbia, per area | `rs-channel-plan.json` | [`rs-channel-plan.md`](rs-channel-plan.md) |
 | Slovenia, per programme area | `si-channel-plan.json` | [`si-channel-plan.md`](si-channel-plan.md) |

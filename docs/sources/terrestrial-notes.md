@@ -73,6 +73,22 @@ attribution.
 The maintainers deliver the feed, made from the workbook with the frequencies and the transmission modes on the page. Jersey, Guernsey (with
 Alderney) and the Isle of Man are in it, each with an area list of its own.
 
+### GR: ERT
+
+A table with the 173 transmitter sites of the public broadcaster: prefecture, channel and MHz of MUX 1 and, at 94 sites, MUX 2. Digea, the
+network of the private programmes, is not in it.
+
+- **It goes together with the [frequency map](cables-terrestrial-by-hand.md#gr-the-frequency-map)**, which has both networks per allotment
+  area. Those 31 areas stay the regions to choose for a short scan. A site of ERT is no region of its own.
+- **A list per prefecture** ("Greece: Attica, all sites") is for who does not know the area. It has the channels of the sites of ERT there and of
+  the areas the prefecture lies in, so also those of Digea. `areas` of `curated/terrestrial/regions.json` has the prefectures of every area: those where
+  ERT has a site on the channels it has in that area. Where two neighbouring areas fit, both count.
+- **No region twice:** a prefecture that would have the same name and channels as an area, such as Cyclades, has no list of its own.
+- A prefecture where ERT has no site (Boeotia, Kavala and others) has no list: use the area or the list of the country.
+- **The page names no system**, so "DVB-T or T2", as in the frequency map. All its channels are in the map; four sites are on a channel that no
+  neighbouring area has for ERT: Vasilaki (Arta) 22, Aidonia (Corinthia) 23 and 35, Pappadiana (Chania) 21 and Erateini (Phocis) 42.
+- **Evros:** ERT has 32 and 35 there, and 24 and 31 at Plaka. So the list does not say whether Digea uses 39 and 43 or 36 and 47.
+
 ### HU: NMHH
 
 Two pages: the national networks and the [local and regional
@@ -193,8 +209,10 @@ Looked at in December 2026, and not read.
 | AX | Traficom | lists no transmitters on Åland; the page of the broadcaster is used |
 | CH | BAKOM GE06 transmitter data | planning data, not the channels in use |
 | CY | Department of Electronic Communications, move to DVB-T2 (2026) | the announcement has no channels |
+| CY, the north | [announcement of the broadcasting authority there](https://haberkibris.com/yayincilikta-dvb-t-donemi-basladi-2019-04-01.html) (news article, April 2019) | DVB-T on channels 41 and 44, without a site, and nothing newer that confirms it |
 | FR | data.gouv.fr: frequency plans; ANFR installations above 5 W | the plans are gone (HTTP 410) and were of 2011 and 2012; the installations have only the band |
-| GR | Digea, frequencies per site | no data address found; the site answered HTTP 522 |
+| GR | [Digea, frequencies per site](https://www.digea.gr/el/tileoptikoi-stathmoi/syhnotites-ekpompis-tileoptikon-stathmon) | its [terms](https://www.digea.gr/el/oroi-hrisis) forbid copying and republishing |
+| IT | [RAS](https://www.ras.bz.it/de/fernsehen/sendernetz/), the local multiplexes of South Tyrol | the plan of AGCOM has its channels 21, 34 and 42. They are DVB-T today, and a move to DVB-T2 is to come, so the system stays open |
 | IT | AGCOM Catasto | a search application behind a firewall, no bulk export |
 | ME | EKIP, allotment plan | of 2011, with channels above 694 MHz |
 | MK | AEK, coverage report of 2017 | no channels |
@@ -204,3 +222,4 @@ Looked at in December 2026, and not read.
 | RS | ETV coverage maps | an embedded map, no list of channels |
 | SE | PTS | behind a bot protection; Teracom is used |
 | SI | RTV Slovenija, DVB-T | terms: no automated reading without consent; its list is [entered by hand](cables-terrestrial-by-hand.md) |
+| TR | RTÜK, national DVB-T2 plan ([2023](https://www.rtuk.gov.tr/Media/FM/Birimler/iztah/brific_plan_revizyonu_10kasim2023.pdf)) | a plan per mast; on the air is only a trial, first in Istanbul, and no official page names its channels |

@@ -45,7 +45,7 @@ BASIS = {
 FIELDS = {"about", "format", "country", "name", "system", "checked", "sources", "planned_note", "scan_list", "channels", "rows", "areas"}
 ROW_FIELDS = {"official", "multiplexes", "sites"}  # rows: how the document names the parts of a list for a whole country
 AREA_FIELDS = {"name", "number", "zone", "official", "area", "region", "places", "channels", "planned", "multiplexes", "sites", "final",
-	"first_phase", "note"}
+	"first_phase", "systems", "note"}
 SITE_FIELDS = {"number", "name", "official", "planned", "note"}  # and one capital letter per multiplex
 
 
@@ -176,7 +176,8 @@ def _area_table(plan, areas, group=""):
 	first = [[esc(a["name"]), p["multiplex"], plan.cell(a["name"], p["channel"]), esc(", ".join(p["sites"]))] for a in areas for p in a.get("first_phase", [])]
 	if first:
 		out += ["", "### Sites that start on another channel", "", *table(["Area", "Multiplex", "Channel", "Sites"], first)]
-	return out + _notes((a["name"], a.get("note")) for a in areas)
+	return out + _notes((a["name"], "; ".join(filter(None, [*(f"{system} on {', '.join(map(str, cs))}" for system, cs in a.get("systems", {}).items()),
+		a.get("note")]))) for a in areas)
 
 
 def _notes(items):

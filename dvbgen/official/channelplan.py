@@ -107,7 +107,7 @@ NAMIBIA = ChannelPlan("Namibia", (UHF_EUROPE, Band(5, 9, 138000, 8000, 174000, 2
 
 PLANS = {c: EUROPE for c in ("AD AL AT AX BA BE BG CH CY CZ DE DK EE ES FI FO FR GB GI GR HR HU IE IS IT LI LT LU LV MC ME "
 	"MK MT NL NO PL PT RO RS SE SI SK SM TR VA XK").split()}
-PLANS.update({c: EUROPE_UHF for c in "AM AZ BL BY EH GE GF GP ID LS MA MD MF MQ NC PF PM RE TN UA UZ VN WF YT ZA ZW".split()})
+PLANS.update({c: EUROPE_UHF for c in "AM AZ BL BY DZ EH GE GF GP ID IR LS MA MD MF MQ NC PF PM RE TN UA UZ VN WF YT ZA ZW".split()})
 PLANS.update({"AU": AUSTRALIA, "CO": COLOMBIA, "NA": NAMIBIA, "NZ": NEW_ZEALAND, "RU": RUSSIA, "TH": THAILAND, "TW": TAIWAN})
 TAG = "channelplan"  # the element of a plan in terrestrial.xml
 SUFFIXES = tuple(sorted({f" ({p.words})" for p in PLANS.values() if p.words}))

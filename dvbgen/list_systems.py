@@ -19,7 +19,7 @@ A PLP other than 0 is never lost: a scan of "DVB-T or T2" asks for PLP 0 only an
 such a PLP stays as it is, next to the "DVB-T or T2" line of that frequency, also when there are several PLPs; a DVB-T line with
 one (a mistake in a list) becomes "DVB-T or T2" with that PLP. enigma2 keeps and scans lines of one frequency with
 another PLP apart (eDVBFrontendParameters::calculateDifference). A line that already was "DVB-T or T2" is only touched when such a line joins it.
-Regions are not touched, except in a country that is changing to DVB-T2 (CHANGING): there the rule is for every region. Nor are countries that do not use DVB-T (OTHER_STANDARDS), whose lists have DVB-T only because
+Regions are not touched, except in a country where a region can have both systems and nothing says where (CHANGING): there the rule is for every region. Nor are countries that do not use DVB-T (OTHER_STANDARDS), whose lists have DVB-T only because
 enigma2 has no other value.
 """
 from collections import defaultdict
@@ -37,8 +37,9 @@ from .sources.e2networks import ALL_REGIONS, ALL_REGIONS_KEYS
 FORMER_PARTS = ("all", ALL_REGIONS)
 # ISDB-T, DTMB and ATSC countries.
 OTHER_STANDARDS = frozenset("AR BO BR BW CA CL CN CR CU DO EC GT HK HN JP KR MO MX NI PE PH PY SV US UY VE".split())
-# Countries that may change to DVB-T2 at any time, with no date known per area: Greece (allowed since January 2026).
-CHANGING = frozenset(("GR",))
+# Countries where a region can have DVB-T and DVB-T2 and no source says where: Greece may change at any time (allowed since January 2026, no date per
+# area), Iran has both next to each other and only the list for Tehran says which is which.
+CHANGING = frozenset(("GR", "IR"))
 AUTO = {f: getattr(TerrestrialTransponder(0), f) for f in (*SYSTEM_FIELDS[TERRESTRIAL], "plp_id", "system")}
 SYSTEM_VALUES = tuple(AUTO)
 
@@ -180,7 +181,7 @@ def markdown(done):
 	lines = ["### Terrestrial: DVB-T or DVB-T2 in the lists of a country", "",
 		"In the lists of a whole country a line has DVB-T or DVB-T2 only when an official source or a receiver says so; a system "
 		"that only the open lists give is \"DVB-T or T2\" there, so a scan tries both (dvbgen/list_systems.py). Regions keep "
-		"the values of their sources, except in a country that is changing to DVB-T2 (" + ", ".join(sorted(CHANGING)) + "). "
+		"the values of their sources, except in a country that can have both in one region (" + ", ".join(sorted(CHANGING)) + "). "
 		"A PLP other than 0 keeps its DVB-T2 line next to it.", ""]
 	if not done.lines and not done.with_plp:
 		return lines + ["None in this run.", ""]

@@ -2,7 +2,7 @@
 	"$schema": "https://json-schema.org/draft/2020-12/schema",
 	"$id": "dvb-tuning-cable-channel-list-v1",
 	"title": "The channels of one cable network: curated/cables/<cc>-<name>.json",
-	"description": "A list entered by hand from a document of the provider. The parser of the network in dvbgen/official/parsers/ decides.",
+	"description": "A list entered by hand from a document of the provider, or from the page that source names. The parser of the network in dvbgen/official/parsers/ decides.",
 	"x-files": ["curated/cables/[a-z][a-z]-*.json"],
 	"type": "object",
 	"required": ["about", "format", "country", "name", "checked", "source", "symbol_rate", "frequencies"],
@@ -23,6 +23,19 @@
 			"additionalProperties": false
 		},
 		"symbol_rate": {"type": "integer", "description": "The symbol rate in kBd.", "minimum": 1000, "maximum": 7200},
+		"other_symbol_rates": {
+			"type": "object",
+			"description": "Frequencies that have another symbol rate in a part of the network, per symbol rate in kBd. They stay in the list with symbol_rate too.",
+			"propertyNames": {"pattern": "^[1-7]\\d{3}$"},
+			"additionalProperties": {
+				"type": "array",
+				"description": "The frequencies in MHz.",
+				"items": {"type": "number", "minimum": 47, "maximum": 1218},
+				"minItems": 1,
+				"uniqueItems": true
+			},
+			"minProperties": 1
+		},
 		"frequencies": {
 			"type": "object",
 			"description": "The centre frequencies per modulation.",

@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "pl-telpol", "generated": "2026-12-29", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-29T00:00:00Z", "delivery": "cable", "attribution": "Source: Telpol", "terms": "no licence stated (© Telpol); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "PL-telpol", "name": "Telpol (start frequency)", "frequency": 610000, "symbol_rate": 6875000, "modulation": 5, "nid": 1}
+ ]}

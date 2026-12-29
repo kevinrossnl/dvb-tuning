@@ -44,9 +44,17 @@
 		},
 		"areas": {
 			"type": "object",
-			"description": "The area of sites the source places in none, by network key.",
+			"description": "The area of sites the source places in none, and the areas a region that is an area itself lies in, by network key.",
 			"propertyNames": {"pattern": "^[A-Z]{2}-[a-z0-9]+$"},
-			"additionalProperties": {"type": "string", "minLength": 1, "description": "The name of the area.", "maxLength": 100}
+			"additionalProperties": {
+				"type": ["string", "array"],
+				"minLength": 1,
+				"maxLength": 100,
+				"minItems": 1,
+				"uniqueItems": true,
+				"items": {"type": "string", "minLength": 1, "maxLength": 100, "description": "The name of an area."},
+				"description": "The name of the area; a list for a region that is an area itself and lies in all of these."
+			}
 		},
 		"same": {
 			"type": "object",

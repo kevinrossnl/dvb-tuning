@@ -1,7 +1,7 @@
 """The channels of a country, the same list everywhere or a few per area, kept by hand in curated/terrestrial/
-<cc>-channel-plan.json (terrestrial_ax_artv.py, terrestrial_be_rtbf.py, terrestrial_gi_freeview.py, terrestrial_lu_ilr.py, terrestrial_tw_moda.py, terrestrial_xk_ratel.py; per area
+<cc>-channel-plan.json (terrestrial_ax_artv.py, terrestrial_be_rtbf.py, terrestrial_gi_freeview.py, terrestrial_lu_ilr.py, terrestrial_mt_mca.py, terrestrial_tw_moda.py, terrestrial_xk_ratel.py; per area
 terrestrial_bg_vivacom.py, terrestrial_by_beltelecom.py, terrestrial_co_ane.py, terrestrial_cy_dvbt2.py, terrestrial_ge_comcom.py,
-terrestrial_gr_fek.py, terrestrial_id_komdigi.py, terrestrial_ls_lca.py, terrestrial_na_cran.py, terrestrial_rs_ratel.py, terrestrial_vn_mst.py, terrestrial_za_icasa.py):
+terrestrial_gr_fek.py, terrestrial_id_komdigi.py, terrestrial_ir_ostaniha.py, terrestrial_ls_lca.py, terrestrial_na_cran.py, terrestrial_rs_ratel.py, terrestrial_vn_mst.py, terrestrial_za_icasa.py):
 
 	{"about": "...", "format": 1, "country": "BE", "name": "<the network>", "system": "DVB-T" | "DVB-T2" | null,
 	 "checked": "YYYY-MM-DD", "sources": {...}, "channels": [42]}
@@ -13,6 +13,8 @@ or, per area, instead of "name" and "channels":
 where an area that is a transmitter site or a municipality can have the administrative area it is in, for the area lists of
 dvbgen/regions.py ("area": "Minsk Region", or the department of a municipality of Colombia);
 "places": the municipalities an area covers, only for the readable page;
+"systems": {"DVB-T": [22], "DVB-T2": [28]} of an area: the system of these channels, where the source says it for some places only; the
+others have "system" of the file;
 "planned": [28] of an area has the channels that are still to come (not assigned or not built yet), with the reason in
 "planned_note" of the file: they go to the feed with the status "planned" (dvbgen/status.py) and are in no list; an area can have
 only such channels ("channels": []);
@@ -60,8 +62,9 @@ def parse(data, stats, country):
 			raise ValueError(f"{area['name']}: planned channels need planned_note, the reason")
 		if "area" in area and not (isinstance(area["area"], str) and area["area"].strip()):
 			raise ValueError(f"{area['name']}: the area must be a name")
+		own = _systems(area, channels)
 		for n, channel in enumerate(channels):
-			values = terrestrial_values(channel=channel, system=SYSTEMS[doc.get("system")], country=country)
+			values = terrestrial_values(channel=channel, system=own.get(channel, SYSTEMS[doc.get("system")]), country=country)
 			if values is None:
 				raise ValueError(f"{channel!r} is no channel of {country}")
 			line = make_line(TERRESTRIAL, country, area["name"], values, area=area.get("area"))
@@ -71,6 +74,14 @@ def parse(data, stats, country):
 				left_out(stats, "planned channels", "planned", line, doc["planned_note"])
 	stats["channels"] += len(out)
 	return out + _scan_list(doc.get("scan_list"), country)
+
+
+def _systems(area, channels):
+	"""{channel: system} of "systems" of an area."""
+	found = [(c, SYSTEMS[name] if name in SYSTEMS else None) for name, cs in area.get("systems", {}).items() for c in cs]
+	if len(dict(found)) != len(found) or any(c not in channels or system is None for c, system in found):
+		raise ValueError(f"{area['name']}: systems needs DVB-T or DVB-T2 with channels of the area, each once")
+	return dict(found)
 
 
 def _scan_list(channels, country):

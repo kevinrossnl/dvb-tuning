@@ -13,7 +13,9 @@ from dvbgen.official.parsers import _startvalues
 
 ROOT = Path(__file__).resolve().parents[2]
 TEXT = (ROOT / _startvalues.FILE).read_text(encoding="utf-8")
-ENTRIES = {e["feed"]: e for e in json.loads(TEXT)["networks"]}
+ENTRIES = {}  # feed: its entries, one per network
+for e in json.loads(TEXT)["networks"]:
+	ENTRIES.setdefault(e["feed"], []).append(e)
 FEEDS = pytest.mark.parametrize("feed", list(ENTRIES))
 
 
@@ -33,35 +35,47 @@ def test_every_entry_is_a_feed_and_the_other_way_round():
 
 @FEEDS
 def test_the_name_says_that_it_is_the_start_frequency_only(feed):
-	line, = registry.BY_NAME[feed].parse(TEXT, Counter())
-	assert line.name == ENTRIES[feed]["name"] + " (start frequency)" and "start frequency only" in registry.BY_NAME[feed].title
-	country = ENTRIES[feed]["country"]
-	assert line.network == networks.network_key(country, line.name) == networks.network_key(country, ENTRIES[feed]["name"])
+	assert ("start frequency only" if len(ENTRIES[feed]) == 1 else "start frequencies only") in registry.BY_NAME[feed].title
+	for line, e in zip(registry.BY_NAME[feed].parse(TEXT, Counter()), ENTRIES[feed]):
+		assert line.name == e["name"] + " (start frequency)"
+		assert line.network == networks.network_key(e["country"], line.name) == networks.network_key(e["country"], e["name"])
 
 
 @FEEDS
 def test_it_is_kept_by_hand_and_not_complete(feed):
-	source, e = registry.BY_NAME[feed], ENTRIES[feed]
+	source = registry.BY_NAME[feed]
 	assert source in registry.MAINTAINERS and source.start_values and not source.complete
-	assert source.page == e["url"] and source.country == e["country"]
-	assert date.fromisoformat(e["checked"]) and (e["dated"] is None or date.fromisoformat(e["dated"]))
-	assert guard.read_baseline(guard.BASELINE)[source.feed] == {"transponders": 1, "networks": 1}
+	for e in ENTRIES[feed]:
+		assert source.page == e["url"] and source.country == e["country"]
+		assert date.fromisoformat(e["checked"]) and (e["dated"] is None or date.fromisoformat(e["dated"]))
+	assert guard.read_baseline(guard.BASELINE)[source.feed] == {"transponders": len(ENTRIES[feed]), "networks": len(ENTRIES[feed])}
 
 
 @FEEDS
 def test_the_feed_is_the_entry(feed):
 	source = registry.BY_NAME[feed]
 	header, lines = network_feed.read(str(ROOT / "inputs" / "feeds" / source.feed))
-	assert [network_feed.record(l) for l in lines] == [network_feed.record(l) for l in source.parse(TEXT, Counter())]
-	assert header["source_fetched"][:10] == ENTRIES[feed]["checked"] and header["source"] == feed
+	assert [network_feed.record(l) for l in lines] == [network_feed.record(l) for l in network_feed.unique(source.parse(TEXT, Counter()))]
+	assert {header["source_fetched"][:10]} == {e["checked"] for e in ENTRIES[feed]} and header["source"] == feed
 
 
 @pytest.mark.parametrize("change", [{"symbol_rate": None}, {"symbol_rate": 6875000}, {"frequency": 402}, {"qam": 257}, {"network_id": 0},
 	{"feed": "at-other"}], ids=["no symbol rate", "symbol rate in Bd", "MHz", "modulation", "network ID", "no entry"])
 def test_a_missing_or_wrong_value_is_refused(change):
-	doc = {"format": 1, "networks": [{**ENTRIES["at-kufnet"], **change}]}
+	doc = {"format": 1, "networks": [{**ENTRIES["at-kufnet"][0], **change}]}
 	with pytest.raises(ValueError):
 		_startvalues.parse(json.dumps(doc), Counter(), "at-kufnet")
 	for bad in ("x", "{}", "[]"):
 		with pytest.raises(ValueError):
 			_startvalues.parse(bad, Counter(), "at-kufnet")
+
+
+def test_a_network_that_is_there_twice_is_refused():
+	entry = ENTRIES["at-kufnet"][0]
+	for second, count in (({"name": "Other"}, 2), ({}, None)):
+		text = json.dumps({"format": 1, "networks": [entry, {**entry, **second}]})
+		if count:
+			assert len(_startvalues.parse(text, Counter(), "at-kufnet")) == count
+			continue
+		with pytest.raises(ValueError, match="twice"):
+			_startvalues.parse(text, Counter(), "at-kufnet")

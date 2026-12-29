@@ -2,7 +2,7 @@
 	"$schema": "https://json-schema.org/draft/2020-12/schema",
 	"$id": "dvb-tuning-cable-start-values-v1",
 	"title": "The start frequency of cable networks: curated/cables/start-values.json",
-	"description": "One entry per feed. dvbgen/official/parsers/_startvalues.py decides.",
+	"description": "One entry per network. dvbgen/official/parsers/_startvalues.py decides.",
 	"x-files": ["curated/cables/start-values.json"],
 	"type": "object",
 	"required": ["about", "format", "networks"],
@@ -17,9 +17,16 @@
 				"description": "A network.",
 				"required": ["feed", "country", "name", "frequency", "symbol_rate", "qam", "url", "dated", "checked"],
 				"properties": {
-					"feed": {"type": "string", "minLength": 1, "description": "The name of its feed in inputs/feeds/cables/.", "pattern": "^[a-z]{2}-[a-z0-9]+$"},
+					"feed": {"type": "string", "minLength": 1, "description": "The name of its feed in inputs/feeds/cables/; a provider with several networks has one feed.", "pattern": "^[a-z]{2}-[a-z0-9]+$"},
 					"country": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "The country, ISO 3166-1 alpha-2."},
-					"name": {"type": "string", "minLength": 1, "description": "The name of the provider."},
+					"name": {"type": "string", "minLength": 1, "description": "The name of the provider, and of the network when it has several."},
+					"places": {
+						"type": "array",
+						"description": "The places of the network as the page names them, when the name does not have them all.",
+						"items": {"type": "string", "minLength": 1, "description": "A place."},
+						"minItems": 1,
+						"uniqueItems": true
+					},
 					"frequency": {"type": "integer", "description": "The start frequency in kHz.", "minimum": 110000, "maximum": 1100000},
 					"symbol_rate": {"type": "integer", "description": "The symbol rate in kBd.", "minimum": 1000, "maximum": 7200},
 					"qam": {"enum": [16, 32, 64, 128, 256], "description": "The modulation."},

@@ -24,16 +24,19 @@ One list per provider, unless the second column says something else. No cable fe
 
 | Feed | What it has | Why it is not complete |
 |---|---|---|
-| `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-ziggo`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
+| `at-kufnet`, `be-telenet`, `be-telenetcompact`, `be-voo`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `hu-one`, `hu-tarr`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `nl-ziggo`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `ro-digi`, `se-koping`, `si-telemach` | one start frequency | the values for a network scan, not a list |
 | `at-magenta` | one start frequency per Magenta region | as the row above it |
 | `ch-leucom` | one start frequency for each of two networks | the same |
+| `nl-delta` | one start frequency for each of 21 networks | the same |
+| `pl-play` | one start frequency per voivodeship, 14 of the 16 | the same; the symbol rate is from another document of Play |
+| `nl-ziggoinuse` | the 27 frequencies in use in July 2025 | a post on a forum, not confirmed by Ziggo |
 | `at-ainet` | every frequency, also of radio and Sky | first a sample of the lines that would leave |
 | `at-hiway` | the frequencies of the listed programmes | only Kapfenberg and Frohnleiten, not Fölz and Vordernberg |
 | `at-kabelplus` | the television transponders | none with radio only; the open lists have more lines |
 | `at-karrernet` | the frequencies of the listed programmes | first a sample of the lines that would leave: the open lists have other frequencies and modulations |
 | `at-rkm`, `de-dachau` | the frequencies of the listed programmes | the frequencies with only programmes of Sky are not in it |
 | `at-salzburgag` | the frequencies of the listed programmes | only for Tennengau and the city of Salzburg |
-| `ax-alcom`, `de-barmstedt`, `de-engen`, `de-oschatz`, `fi-mpy`, `pl-zwmedia` | every frequency | not in the open lists, so there is nothing to remove |
+| `ax-alcom`, `de-barmstedt`, `de-engen`, `de-oschatz`, `fi-mpy`, `pl-grodzisk`, `pl-stella`, `pl-zwmedia` | every frequency | not in the open lists, so there is nothing to remove |
 | `de-dittersdorf` | every digital channel in use | the same; kept by hand |
 | `de-wilhelmtel` | every frequency | the open lists have it as WTNET, on another raster |
 | `de-mdcc` | every television frequency, one list per channel raster (new and old) | not in the open lists; radio has a list of its own, which is not read |
@@ -52,6 +55,7 @@ One list per provider, unless the second column says something else. No cable fe
 | `fi-lounea` | every frequency, one list per Lounea area | its areas are no networks of the open lists |
 | `fi-kaisanet` | the frequencies with a known symbol rate | the symbol rate is not confirmed by Kaisanet, so the ones above 458 MHz are missing |
 | `md-idc` | every row of the table | a document of 2015 |
+| `tr-turksat` | every frequency, one list for the whole country | the symbol rate is not confirmed by Türksat |
 | `ua-maxnet` | the frequencies for manual tuning | not in the open lists |
 
 ## Terrestrial
@@ -84,11 +88,14 @@ channel in it need not be on air.
 | `gb-ofcom` | site | **yes** | every site, with the national, commercial and local multiplexes |
 | `ge-comcom` | broadcasting zone | no | the three commercial multiplexes and a scan list; a plan (licences) |
 | `gi-freeview` | country | no | one channel, from an announcement of 2020; kept by hand |
-| `gr-fek` | allotment area | no | the frequency map of 2020; a plan |
+| `gr-ert` | site | no | the two multiplexes of ERT, not those of Digea; its sites go into a list per prefecture |
+| `gr-fek` | allotment area | no | the frequency map of 2020, with ERT and Digea; a plan |
 | `hr-hakom` | digital region | no | M1, M2 and two local networks, no pay multiplexes; a plan of 2019, compared every month with the overview of the network operator |
 | `hu-nmhh` | site | **yes** | the national and local networks. What it removes is above 694 MHz, from before that band was cleared |
 | `id-komdigi` | service area | no | the master plan of 2019; a plan |
 | `ie-2rn` | site | **yes** | MUX 1 and MUX 2 at each of the 66 sites |
+| `dz-mincom` | wilaya | no | the stations in service in two lists of the ministry of 2014; kept by hand |
+| `ir-ostaniha` | town | no | the list of volunteers of November and December 2026, not confirmed by IRIB; not every town of the country |
 | `is-fjarskiptastofa` | region | no | every UHF transmitter; the open lists have other regions, so no effect |
 | `it-agcom` | group of provinces | no | the national networks and the local ones of the first level, the second level in three areas; a plan |
 | `ls-lca` | site on air | no | one broadcaster in July 2022, and a scan list; kept by hand |
@@ -96,6 +103,7 @@ channel in it need not be on air.
 | `lu-ilr` | country | no | the one transmitter in the list of ILR; kept by hand |
 | `lv-lvrtc` | station | no | the six networks of LVRTC; first a sample of the lines that would leave. Other regions of the open lists combine several stations |
 | `ma-haca` | site | no | the three multiplexes; a plan (assigned frequencies) |
+| `mt-mca` | country | no | the one free multiplex, from a decision of the regulator of March 2023; kept by hand |
 | `na-cran` | site | no | the channelling plan of 2025; a plan |
 | `nl-rdi` | town | **yes** | every DVB-T2 multiplex at every site, 5 or 6 channels each |
 | `no-ntv` | transmitter or gap filler | no | the coverage map: four channels at a transmitter, one at a gap filler |
@@ -152,8 +160,9 @@ same as for the other feeds.
 | when the page has a new document | `id-komdigi`, `vn-mst` | HTTP 403 for a program |
 | when a new plan or edition comes | `zw-baz` | the site shows a bot check |
 | when a new plan, guide, licence or edition comes | `bg-vivacom`, `co-ane`, `de-dittersdorf`, `fr-arcom`, `ge-comcom`, `gr-fek`, `it-agcom`, `na-cran`, `rs-ratel`, `tw-moda`, `xk-ratel`, `za-icasa` | tables in documents, entered by hand |
-| by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `gi-freeview`, `ls-lca`, `lu-ilr`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
-| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `pl-toya`, `se-koping` | one line each, in `curated/cables/start-values.json` |
+| by hand | `ax-artv`, `be-rtbf`, `by-beltelecom`, `cy-dvbt2`, `dz-mincom`, `gi-freeview`, `ir-ostaniha`, `ls-lca`, `lu-ilr`, `mt-mca`, `si-rtvslo` | a few channels, or no list a program can read, entered by hand |
+| by hand | `nl-ziggoinuse` | a post on a forum, in `curated/cables/nl-ziggo-in-use.json` |
+| by hand | `at-kufnet`, `bg-vivacomcable`, `ch-breitband`, `dk-aura`, `dk-glenten`, `dk-jordrup`, `lt-balticum`, `lt-balticumregion`, `mc-monacotelecom`, `nl-delta`, `nl-harderwijk`, `nl-kabelnoord`, `nl-skp`, `nl-skv`, `nl-trined`, `pl-intelly`, `pl-koba`, `pl-petrus`, `pl-promax`, `pl-rtk`, `pl-telpol`, `pl-toya`, `se-koping` | one line per network, in `curated/cables/start-values.json` |
 
 ## The format
 

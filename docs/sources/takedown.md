@@ -153,6 +153,10 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | GNCC | `terrestrial_ge_comcom.py` | `terrestrial/ge-comcom.json` (maintainers) and `curated/terrestrial/ge-channel-plan.json` | GNCC (comcom.ge, contact) |
 | Gibraltar Chronicle | `terrestrial_gi_freeview.py` | `terrestrial/gi-freeview.json` (maintainers) and `curated/terrestrial/gi-channel-plan.json` | Gibraltar Chronicle (chronicle.gi, contact) |
 | Government Gazette (ΦΕΚ) | `terrestrial_gr_fek.py` | `terrestrial/gr-fek.json` (maintainers) and `curated/terrestrial/gr-channel-plan.json` | National Printing House (et.gr, contact) |
+| ERT | `terrestrial_gr_ert.py` | `terrestrial/gr-ert.json` | ERT (ert.gr, contact) |
+| Ministère de la Communication (Algeria) | `terrestrial_dz_mincom.py` | `terrestrial/dz-mincom.json` (maintainers) and `curated/terrestrial/dz-channel-plan.json` | the contact page of ministerecommunication.gov.dz |
+| ostaniha | `terrestrial_ir_ostaniha.py` | `terrestrial/ir-ostaniha.json` (maintainers) and `curated/terrestrial/ir-channel-plan.json` | the Telegram channel ostaniha |
+| MCA | `terrestrial_mt_mca.py` | `terrestrial/mt-mca.json` (maintainers) and `curated/terrestrial/mt-channel-plan.json` | MCA (mca.org.mt, contact) |
 | MST | `terrestrial_vn_mst.py` | `terrestrial/vn-mst.json` (maintainers) and `curated/terrestrial/vn-channel-plan.json` | the Official Gazette of Vietnam (congbao.chinhphu.vn, contact) |
 | ICASA | `terrestrial_za_icasa.py` | `terrestrial/za-icasa.json` (maintainers) and `curated/terrestrial/za-channel-plan.json` | ICASA (icasa.org.za, contact), GCIS (gov.za, contact) |
 | Komdigi | `terrestrial_id_komdigi.py` | `terrestrial/id-komdigi.json` (maintainers) and `curated/terrestrial/id-channel-plan.json` | Komdigi (komdigi.go.id, contact), JDIH BPK (peraturan.bpk.go.id, contact) |
@@ -185,9 +189,26 @@ For an official cable, terrestrial or ATSC source. The table at the end has the 
 | BAZ | `terrestrial_zw_baz.py` | `terrestrial/zw-baz.json` (maintainers) | BAZ (baz.co.zw, contact), ZBC (zbcnews.co.zw, contact) |
 | Tarr | `cables_hu_tarr.py` | `cables/hu-tarr.json` | the imprint of tarr.hu |
 | Dorfnetz | `cables_li_dorfnetz.py` | `cables/li-dorfnetz.json` | Dorfnetz / TV-COM AG (dorfnetz.li) |
+| DELTA | `cables_nl_delta.py` | `cables/nl-delta.json` (maintainers) and `curated/cables/start-values.json` | the contact page of delta.nl |
+| CAI Harderwijk | `cables_nl_harderwijk.py` | `cables/nl-harderwijk.json` (maintainers) and `curated/cables/start-values.json` | the contact page of caiharderwijk.nl |
+| Kabelnoord | `cables_nl_kabelnoord.py` | `cables/nl-kabelnoord.json` (maintainers) and `curated/cables/start-values.json` | the contact page of kabelnoord.nl |
+| SKP | `cables_nl_skp.py` | `cables/nl-skp.json` (maintainers) and `curated/cables/start-values.json` | the contact page of skpnet.nl |
+| SKV | `cables_nl_skv.py` | `cables/nl-skv.json` (maintainers) and `curated/cables/start-values.json` | the contact page of skv.nl |
+| TriNed | `cables_nl_trined.py` | `cables/nl-trined.json` (maintainers) and `curated/cables/start-values.json` | the contact page of trined.nl |
+| providerforum.nl (Ziggo, channels in use) | `cables_nl_ziggoinuse.py` | `cables/nl-ziggoinuse.json` (maintainers) and `curated/cables/nl-ziggo-in-use.json` | the contact page of providerforum.nl |
+| Grodziska Spółdzielnia Mieszkaniowa | `cables_pl_grodzisk.py` | `cables/pl-grodzisk.json` | the contact data on gsm-grodzisk.pl |
+| Intelly | `cables_pl_intelly.py` | `cables/pl-intelly.json` (maintainers) and `curated/cables/start-values.json` | the contact page of intelly.pl |
+| Koba | `cables_pl_koba.py` | `cables/pl-koba.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koba.pl |
+| Petrus | `cables_pl_petrus.py` | `cables/pl-petrus.json` (maintainers) and `curated/cables/start-values.json` | the contact page of petrus.pl |
+| Play (P4) | `cables_pl_play.py` | `cables/pl-play.json` | the contact page of play.pl |
+| Promax | `cables_pl_promax.py` | `cables/pl-promax.json` (maintainers) and `curated/cables/start-values.json` | the contact page of promax.media.pl |
+| RTK Nowy Sącz | `cables_pl_rtk.py` | `cables/pl-rtk.json` (maintainers) and `curated/cables/start-values.json` | the contact page of rtk.pl |
+| Stella | `cables_pl_stella.py` | `cables/pl-stella.json` | the contact page of stella.net.pl |
+| Telpol | `cables_pl_telpol.py` | `cables/pl-telpol.json` (maintainers) and `curated/cables/start-values.json` | the contact page of telpol.net.pl |
 | Toya | `cables_pl_toya.py` | `cables/pl-toya.json` (maintainers) and `curated/cables/start-values.json` | the contact page of toya.net.pl |
 | ZW Media | `cables_pl_zwmedia.py` | `cables/pl-zwmedia.json` | the contact data on zwmedia.pl |
 | Köpings Kabel-TV | `cables_se_koping.py` | `cables/se-koping.json` (maintainers) and `curated/cables/start-values.json` | the contact page of koping.net |
+| Türksat KabloTV | `cables_tr_turksat.py` | `cables/tr-turksat.json` | the contact page of turksatkablo.com.tr |
 | Maxnet | `cables_ua_maxnet.py` | `cables/ua-maxnet.json` | the contact page of maxnet.ua |
 | ISED | `atsc_ca_ised.py` | `atsc/ca-ised.json` | ISED (ised-isde.canada.ca, contact) |
 | INE | `atsc_mx_ine.py` | `atsc/mx-ine.json` (maintainers) | INE, Dirección Ejecutiva de Prerrogativas y Partidos Políticos (ine.mx) |

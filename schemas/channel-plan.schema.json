@@ -119,6 +119,19 @@
 					"items": {"type": "integer", "minimum": 1, "maximum": 69},
 					"uniqueItems": true
 				},
+				"systems": {
+					"type": "object",
+					"description": "The system of some channels, where the source says it only for this area. The others have \"system\" of the file.",
+					"propertyNames": {"enum": ["DVB-T", "DVB-T2"]},
+					"additionalProperties": {
+						"type": "array",
+						"items": {"type": "integer", "minimum": 1, "maximum": 69},
+						"minItems": 1,
+						"uniqueItems": true,
+						"description": "The channels with this system."
+					},
+					"minProperties": 1
+				},
 				"planned": {
 					"type": "array",
 					"description": "Channels that are still to come (not assigned or not built yet): in the feed, in no list.",

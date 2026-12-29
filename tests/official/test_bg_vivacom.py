@@ -49,14 +49,17 @@ def region(name, country, *mhz):
 		+ "".join(f'\t\t<transponder centre_frequency="{m}000000" bandwidth="0" system="0" />\n' for m in mhz) + "\t</terrestrial>\n")
 
 
-def run(tmp_path, monkeypatch, *regions, modules=(terrestrial_bg_vivacom, terrestrial_cy_dvbt2, terrestrial_gr_fek)):
-	"""terrestrial.xml of the feeds of the modules and an open list, with the settings of the repository. -> {region: [MHz]}, report"""
+def run(tmp_path, monkeypatch, *regions, modules=(terrestrial_bg_vivacom, terrestrial_cy_dvbt2, terrestrial_gr_fek), more=None):
+	"""terrestrial.xml of the feeds of the modules and an open list, with the settings of the repository. more: {feed: bytes},
+	other feeds. -> {region: [MHz]}, report"""
 	from dvbgen.__main__ import main
 	monkeypatch.setenv("CABLES_TERRESTRIAL_FEEDS_VOTE", "on")
 	feeds, src, out, report = tmp_path / "feeds", tmp_path / "src.xml", tmp_path / "out.xml", tmp_path / "out.md"
 	(feeds / "terrestrial").mkdir(parents=True)
 	for module in modules:
 		(feeds / module.FEED.feed).write_bytes((ROOT / "inputs" / "feeds" / module.FEED.feed).read_bytes())
+	for name, content in (more or {}).items():
+		(feeds / name).write_bytes(content)
 	src.write_text('<?xml version="1.0" encoding="UTF-8"?>\n<locations>\n' + "".join(regions) + region("Oslo", "NOR", 474) + "</locations>\n",
 		encoding="utf-8")
 	pages = tmp_path / "pages"
@@ -80,14 +83,14 @@ def test_bulgaria_has_twelve_areas_with_dvb_t():
 
 
 def test_the_regions(tmp_path, monkeypatch):
-	"""Bulgaria and Greece: a region per area and the country list. Cyprus: test_cy_dvbt2.py."""
+	"""Bulgaria and Greece: a region per area and the country list, and in Greece the lists per prefecture (test_gr_ert.py). Cyprus: test_cy_dvbt2.py."""
 	got, _ = run(tmp_path, monkeypatch)
 	assert got.pop("Bulgaria: channels in use") == sorted({m for mhz in BULGARIA.values() for m in mhz})
 	assert "Cyprus: channels in use" not in got
 	for name in ("Cyprus: all possible channels", "Cyprus: commercial channels", "Famagusta"):
 		del got[name]
 	assert got.pop("Greece: channels in use") == [306 + 8 * c for c in range(21, 49)]
-	assert got == {**BULGARIA, **GREECE}
+	assert {name: mhz for name, mhz in got.items() if not name.startswith("Greece: ")} == {**BULGARIA, **GREECE}
 
 
 def test_the_old_channel_of_sofia_leaves(tmp_path, monkeypatch):

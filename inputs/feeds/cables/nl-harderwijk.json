@@ -1,0 +1,4 @@
+{"format": "dvb-tuning-network-feed", "version": 1, "source": "nl-harderwijk", "generated": "2026-12-29", "weight_hint": 1.0, "schema_version": 3, "source_fetched": "2026-12-29T00:00:00Z", "delivery": "cable", "attribution": "Source: CAI Harderwijk", "terms": "terms of the site not read (© CAI Harderwijk); only facts are taken",
+ "observations": [
+  {"delivery": "cable", "network": "NL-caiharderwijk", "name": "CAI Harderwijk (start frequency)", "frequency": 456000, "symbol_rate": 6900000, "modulation": 3, "nid": 3355}
+ ]}

@@ -1,0 +1,12 @@
+{
+	"about": "Malta: the channel of the free multiplex of the public broadcaster PBS (a decision of the regulator MCA of 3 March 2023), entered by hand (dvbgen/official/parsers/terrestrial_mt_mca.py). Set \"checked\" after every comparison and write the feed again (docs/sources/cables-terrestrial-by-hand.md, \"MT\").",
+	"format": 1,
+	"country": "MT",
+	"name": "Malta",
+	"system": "DVB-T",
+	"checked": "2026-12-29",
+	"sources": {
+		"section 4.2 with note 50, page 27": "https://www.mca.org.mt/sites/default/files/Review%20of%20Must%20Carry%20Obligations%20-%20Decision%20Notice%20-%203%20March%202023_0.pdf"
+	},
+	"channels": [43]
+}

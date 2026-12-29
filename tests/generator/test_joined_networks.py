@@ -110,8 +110,9 @@ def values(net):
 	return [(t.frequency, t.symbol_rate, t.modulation) for t in net.transponders]
 
 
-def test_the_entries_of_the_repository_are_the_old_names_of_vodafone_and_no_others():
+def test_the_entries_of_the_repository_are_the_old_names_of_vodafone_and_rekam_and_no_others():
 	joined = joined_networks.read(str(CURATED / "joined-networks.json"))
+	assert joined.pop("NL-rekamcaiwgouda") == "NL-deltamiddengouda"
 	assert set(joined) == {*OLD.values(), "DE-vodafonekd", "DE-vodafoneold"} and set(joined.values()) == {"DE-vodafone"}
 
 
