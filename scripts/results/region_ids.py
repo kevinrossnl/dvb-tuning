@@ -129,6 +129,8 @@ def make_map(argv, found):
 	region_map.add_sources(data, sources)
 	before = region_map.of_before(load(first("--previous-map"), {}).get("countries", {}))
 	data["countries"], before = (region_map.join(rows, into, ids, name_of) for rows in (data["countries"], before))
+	if kind == "cables":
+		before = region_map.returned(before, {**region_ids.read(first("--ids")), **ids}, name_of)
 	absent |= {s for rows in before.values() for r in rows for s in r["sources"]} - {region_map.OWN} - set(lists)
 	region_map.rows_of_absent_lists(data, before, absent, name_of, gone)
 	# a region under a former key (region-ids.json) is the same region, also when it got another country and ID with it

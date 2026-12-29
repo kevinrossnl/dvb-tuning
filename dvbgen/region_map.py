@@ -19,7 +19,8 @@ channels. curated/terrestrial/region-overrides.json corrects a row by hand: {old
 
 Cable (cables-region-map.json, build_cables()): the providers of the image lists keep their network key, so a row is
 1:1 with the provider of that key, whatever its name is now. A provider that is gone is "dropped" to the scan list of its
-country; a country without one gives "<cc>:in-use", an ID no list has, so a client changes nothing. A provider of
+country; a country without one gives "<cc>:in-use", an ID no list has, so a client changes nothing. When it is in the list again,
+its row goes back to it (returned()). A provider of
 curated/cables/joined-networks.json goes to the network it is part of now (n:1), in every row and also as a former name of this
 project (join(), join_former()), but only while that network is in the list and the old one is not.
 
@@ -86,6 +87,15 @@ def join(countries, into, ids, names):
 		new = ids[into[r["key"]]]
 		return dict(r, kind="n:1", new=[new], likely=new, names=[names[new]])
 	return {cc: [sent(r) if r.get("key") in into else r for r in rows] for cc, rows in countries.items()}
+
+
+def returned(countries, ids, names):
+	"""The rows of before ({cc: [row]}) with the providers that left and are in the list again, also under a new key: their old name goes to
+	them, no longer to the scan list of the country. ids: {key, also a former one: ID}; names: {ID: name} of this run."""
+	def back(r):
+		ident = ids.get(r.get("key"))
+		return dict(r, kind="1:1", new=[ident], likely=ident, names=[names[ident]]) if r["kind"] == "dropped" and ident in names else r
+	return {cc: [back(r) for r in rows] for cc, rows in countries.items()}
 
 
 def join_former(previous, former, into, ids, recorded):

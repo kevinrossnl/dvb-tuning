@@ -110,7 +110,8 @@ or from `curated/<kind>/region-map.json` when there is none.
 <country>" goes to the country list or scan list. `curated/terrestrial/region-overrides.json` corrects a row by hand.
 
 **Cable:** a provider goes to the provider with the same key. A provider that is gone goes to the [scan list](scan-lists.md)
-of its country, and one that [went into another one](#joined-providers) goes there.
+of its country, and one that [went into another one](#joined-providers) goes there. When the list has the provider again, also under a new
+name, its old name leads to it again.
 
 ## Joined providers
 
