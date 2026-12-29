@@ -157,7 +157,9 @@ def receiver_texts(sources, trusted_path, today=None):
 			continue
 		scanned = scan_date(path)
 		if scan_counts(scanned, today):
-			scans.append((folder_account(path) or name.split("/", 1)[0].lower(), scanned, receiver_si.read(lamedb.description(path))))
+			about = lamedb.description(path)
+			if not lamedb.only_presence(about):
+				scans.append((folder_account(path) or name.split("/", 1)[0].lower(), scanned, receiver_si.read(about)))
 	return receiver_si.observations(scans, trusted_accounts(trusted_path))
 
 
@@ -403,7 +405,8 @@ def main(argv=None):
 		loaded = [o for o in load(kind, path, name) if o.delivery == SATELLITE]
 		if kind == "lamedb" and "/" in name:  # the signal values of a receiver scan (description format 2)
 			about = lamedb.description(path)
-			signal.attach(loaded, signal.read(about), about.get("tuner") if isinstance(about, dict) else None)
+			if not lamedb.only_presence(about):
+				signal.attach(loaded, signal.read(about), about.get("tuner") if isinstance(about, dict) else None)
 		found += loaded
 		if kind == "observations" and args.services:  # they only confirm channels, no list sees them
 			streams += feed.read(path, name, statuses=(status.STREAM,))

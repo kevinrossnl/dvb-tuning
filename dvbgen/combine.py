@@ -1,6 +1,6 @@
 """Combine observations from several sources into one list of satellites, and record where they disagree."""
 from collections import Counter, defaultdict
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 
 from . import gate
@@ -133,6 +133,12 @@ def account(source, config=None):
 def untrusted(source, config):
 	"""Whether source is a receiver scan (group member) of an account that is not trusted (Config.trusted)."""
 	return bool(config.groups.get(source)) and account(source, config) not in config.trusted
+
+
+def measured(observations):
+	"""The observations that say something about values: all but those that only show that the transponder is there
+	(Observation.presence)."""
+	return [o for o in observations if not getattr(o, "presence", False)]
 
 
 def silent(observations, config):
@@ -589,6 +595,12 @@ def rules_for(delivery):
 		raise UnknownDelivery(f"delivery system {delivery!r} is not supported yet (supported: {', '.join(sorted(DELIVERY_RULES))})") from None
 
 
+def _only_place(tp, other):
+	"""tp with only its place on the dial (frequency and symbol rate) and every other value of other: the values of a line
+	that only shows that a transponder is there must not choose which transponder that is."""
+	return replace(other, **{k: v for k, v in vars(tp).items() if k in ("frequency", "centre_frequency", "symbol_rate")})
+
+
 def cluster(observations, config):
 	"""Group observations of the same transponder: same position, polarization, MIS and PLP, frequency within the band
 	tolerance. A source can list several lines on one frequency (other symbol rate, FEC or system); those stay apart.
@@ -605,14 +617,16 @@ def cluster(observations, config):
 		# never start a group that the lines of the other sources join, or the grouping (and with it the output) would
 		# depend on it. Two such accounts still form their own groups, after all the others.
 		# A confirming source comes after the sources that can add a line, for the same reason.
-		obs.sort(key=lambda o: (untrusted(o.source, config), o.source in config.confirm_only, -config.weight(o), o.source, o.transponder.frequency))
+		# A line that only shows that a transponder is there comes last of all: its values are no measurement.
+		obs.sort(key=lambda o: (o.presence, untrusted(o.source, config), o.source in config.confirm_only, -config.weight(o), o.source, o.transponder.frequency))
 		local = []
 		for o in obs:
 			best, best_d = None, None
 			for c in local:
 				if any(x.source == o.source for x in c.observations):
 					continue
-				d = rules.distance(c.observations[0].transponder, o.transponder, config)
+				first = c.observations[0].transponder
+				d = rules.distance(first, _only_place(o.transponder, first) if o.presence else o.transponder, config)
 				if d is not None and (best_d is None or d < best_d):
 					best, best_d = c, d
 			if best is None:
@@ -624,10 +638,12 @@ def cluster(observations, config):
 
 
 def _voters(name, obs, config):
-	"""The observations that vote about field name: about the PLS (NONE_IS_A_VALUE) only sources that know it
+	"""The observations that vote about field name: never those that only show that the transponder is there
+	(Observation.presence), unless nothing else is there (the line then stays out, _inclusion). About the PLS (NONE_IS_A_VALUE) only sources that know it
 	(Observation.pls_known: a feed that gives the PLS on none of its lines would otherwise vote "gold 0" on every
 	line); when no source knows it, all of them (no PLS). One account that is not trusted, and a text that needs a source
 	outside the receivers (Observation.needs_outside), are no source that knows it: alone they would decide."""
+	obs = measured(obs) or obs
 	if name in NONE_IS_A_VALUE:
 		quiet = silent(obs, config)
 		known = [o for o in obs if o.pls_known]
@@ -720,9 +736,13 @@ def _inclusion(counted, config, lone=False):
 	"""(included, reason) for the observations that count as confirmation. The receiver group confirms with
 	group_strength(): one account that is not trusted does not count (lone=True: it counts as one account would, with
 	a third of the group weight; to see whether it alone would add the transponder, for the proposals). A text of accounts
-	that are not trusted counts only next to a source outside the receivers (Observation.needs_outside)."""
+	that are not trusted counts only next to a source outside the receivers (Observation.needs_outside), and so does a line
+	that only shows that the transponder is there (Observation.presence): its values must come from elsewhere."""
 	if not outside(counted, config):
 		counted = [o for o in counted if not getattr(o, "needs_outside", False)] or counted
+		counted = measured(counted)
+		if not counted:
+			return False, "only scans that show that it is there, not its values"
 	plain = [o for o in counted if not config.groups.get(o.source) and not config.joint.get(o.source)]
 	grouped, joint = defaultdict(list), defaultdict(list)
 	for o in counted:
@@ -798,7 +818,7 @@ def align(observations, config):
 	reported = defaultdict(Counter)
 	for o in observations:
 		b = band(o.transponder.frequency)
-		if untrusted(o.source, config) and len(others[(b, o.position)]) < 2:
+		if o.presence or (untrusted(o.source, config) and len(others[(b, o.position)]) < 2):
 			continue
 		reported[b][o.position] += 1
 	for o in observations:
@@ -840,9 +860,9 @@ def align(observations, config):
 
 def first_line(c, config):
 	"""The line of a cluster whose place in its source orders lines on one frequency: the heaviest one, never one of a
-	silent account."""
+	silent account, and one that only shows that the transponder is there last."""
 	quiet = silent(c.observations, config)
-	return min(c.observations, key=lambda o: (o.source in quiet, o.source in config.confirm_only, -config.weight(o), o.source))
+	return min(c.observations, key=lambda o: (o.presence, o.source in quiet, o.source in config.confirm_only, -config.weight(o), o.source))
 
 
 def name_key(config):
@@ -980,11 +1000,12 @@ def unseen_by_receivers(clusters, config, lists=CHECKED_LISTS):
 	lines of satellites.xml, so "no receiver reports it" means that no receiver locked it: candidates to check, not
 	proof that the line is gone. A scan with signal values (dvbgen/signal.py) only counts here when it locked another
 	transponder of the same position, polarisation and LNB band with enough margin (signal.absence_counts); a scan
-	without signal values counts as before. -> [Unseen], by position and frequency."""
+	without signal values counts as before, one that only shows that transponders are there (Observation.presence) not at
+	all. -> [Unseen], by position and frequency."""
 	receivers, output = defaultdict(list), defaultdict(list)
 	for c in clusters:
 		for o in c.observations:
-			if config.groups.get(o.source) and o.delivery == SATELLITE:
+			if config.groups.get(o.source) and o.delivery == SATELLITE and not o.presence:
 				receivers[c.position].append(o)
 		if c.included and c.transponder is not None:
 			output[c.position].append(c.transponder)

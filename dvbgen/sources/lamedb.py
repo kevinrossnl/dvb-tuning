@@ -46,7 +46,7 @@ from collections import Counter
 from .. import deliveries
 from ..formats import lamedb5 as lamedb5_reader
 from ..gate import real_tenths
-from ..model import CableTransponder, Observation, Service, TerrestrialTransponder, Transponder, cable_fec, normalize_pls, signed_position
+from ..model import TERRESTRIAL, CableTransponder, Observation, Service, TerrestrialTransponder, Transponder, cable_fec, normalize_pls, signed_position
 
 LAMEDB5 = re.compile(r"^t:[0-9a-f]{8}:[0-9a-f]{4}:[0-9a-f]{4},s:([-\d:]+)(?:,MIS/PLS:(-?\d+:\d+:\d+))?(?:,T2MI:(-?\d+:\d+))?\s*$", re.M)
 LAMEDB4 = re.compile(r"^[0-9a-f]{8}:[0-9a-f]{4}:[0-9a-f]{4}\s*\n\s+s ([-\d:]+)\s*\n/", re.M)  # NOSONAR - polynomial at worst; one block of a file of a size limit
@@ -73,6 +73,10 @@ LETTER = {d.key: d.letter for d in deliveries.NETWORKS if d.uploads}
 NAME_KEY = {d.key: d.unit for d in deliveries.NETWORKS if d.uploads}  # the name of the network in the description, per delivery system
 OTHER5 = re.compile(r"^t:([0-9a-f]{8}):([0-9a-f]{4}):([0-9a-f]{4}),([ct]):(-?\d+(?::-?\d+)*)\s*$", re.M)
 NAME_MAX = 40
+# Values of "tool" in the description of a scan whose lines only show that a transponder is there (Observation.presence).
+# TVHeadend keeps the FEC, modulation, roll-off and pilot it was given, also after a successful scan: often the values of
+# our own lists, which would come back as a measurement.
+PRESENCE_TOOLS = frozenset({"tvheadend"})
 TERRESTRIAL_FEC_AUTO, TERRESTRIAL_FEC_8_9 = 5, 7
 
 
@@ -100,6 +104,12 @@ def receiver_networks(meta):
 			continue
 		out[delivery] = (networks.network_key(country, name), name.strip())
 	return out
+
+
+def only_presence(meta):
+	"""Whether the description of a receiver upload names a program of PRESENCE_TOOLS."""
+	tool = meta.get("tool") if isinstance(meta, dict) else None
+	return isinstance(tool, str) and tool in PRESENCE_TOOLS
 
 
 def description(path):
@@ -260,11 +270,19 @@ def observations(path, name):
 		check_format(text)
 	except ValueError as e:
 		raise ValueError(f"{path}: {e}") from None
-	networks = receiver_networks(description(path)) if "/" in name else {}
+	meta = description(path) if "/" in name else None
+	networks = receiver_networks(meta)
 	other = skipped(text, READ | {LETTER[d] for d in networks})
 	if other:
 		counts = ", ".join(f"{n} {kind}" for kind, n in sorted(other.items()))
 		why = ("only satellite, and cable or terrestrial of a receiver upload with the opt-in of its description, are read"
 			if "/" in name else "only satellite is read from this source")
 		print(f"{path}: skipped {counts} transponders ({why})", file=sys.stderr)
-	return parse(text, name, name, networks)
+	found = parse(text, name, name, networks)
+	if only_presence(meta):
+		for o in found:
+			o.presence = True
+			# TVHeadend tunes a DVB-T2 multiplex without a PLP as well: 0 is then no PLP that was seen (networks.join_plp)
+			if o.delivery == TERRESTRIAL and not o.transponder.plp_id:
+				o.unstated = ("plp_id",)
+	return found

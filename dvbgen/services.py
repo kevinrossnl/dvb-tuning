@@ -32,7 +32,7 @@ from datetime import date
 from . import deliveries
 from . import namespace as ns
 from .checks import degrees
-from .combine import SatelliteRules, _inclusion, _vote, account, silent
+from .combine import SatelliteRules, _inclusion, _vote, account, measured, silent
 from .gate import real_tenths
 from .model import CABLE, FEC, FOLDERS, MODULATIONS, OPTIONAL, POL_LETTERS, SATELLITE, SYSTEMS, TERRESTRIAL
 
@@ -79,10 +79,14 @@ def transponder_record(delivery, position, tp):
 	return asdict(tp)  # cable / terrestrial: the enigma2 values of model.CableTransponder / TerrestrialTransponder
 
 
-def _ids_vote(obs, config):
+def _ids_vote(obs, config, present=()):
+	"""The (TSID, ONID) of obs. present: the observations that only show that the transponder is there (Observation.presence):
+	they help one of the IDs of obs; other IDs would leave the transponder without channels."""
 	with_ids = [o for o in obs if o.tsid is not None and o.onid is not None]
 	if not with_ids:
 		return None
+	given = {(o.tsid, o.onid) for o in with_ids}
+	with_ids += [o for o in present if (o.tsid, o.onid) in given]
 	votes = _vote("ids", with_ids, config, get=lambda o: (o.tsid, o.onid))
 	return votes[0].value
 
@@ -179,11 +183,13 @@ def entries(result, config, streams=()):
 		if not c.included or c.transponder is None:
 			continue
 		# One account that is not trusted has no say here either: no IDs, LCN, stored namespace or confirmation.
-		quiet = silent(c.observations, config)
-		obs = [o for o in c.observations if o.source not in quiet]
+		# Nor does a line that only shows that the transponder is there, apart from its IDs.
+		quiet = silent(measured(c.observations), config)
+		obs = [o for o in measured(c.observations) if o.source not in quiet]
 		if not any(o.tsid is not None or o.services for o in obs):
 			continue
-		ids = _ids_vote(obs, config)
+		quiet = silent(c.observations, config)
+		ids = _ids_vote(obs, config, [o for o in c.observations if o.presence and o.source not in quiet])
 		if ids is None:
 			continue
 		tsid, onid = ids

@@ -21,7 +21,7 @@ from dataclasses import dataclass, field, fields, replace
 from . import countries, deliveries
 from .formats import networkxml
 from .combine import (DELIVERY_RULES, Config, _inclusion, _vote, apply_removals, cluster, correction_effects,
-	expired, first_line, merge_identical, name_key, rules_for)
+	expired, first_line, measured, merge_identical, name_key, rules_for)
 from .model import ATSC, CABLE, FREQUENCY_LIMITS, SYMBOL_RATE_LIMITS, TERRESTRIAL, Network, within
 from .official.common import compact, latin
 
@@ -154,7 +154,8 @@ def decide(c, config, rules):
 	obs = c.observations
 	values = {}
 	for name in rules.FIELDS:
-		stating = [o for o in obs if name not in o.unstated]  # a field a source does not state is no vote
+		# A field a source does not state is no vote, nor is a line that only shows that the transponder is there.
+		stating = [o for o in measured(obs) if name not in o.unstated]
 		if not stating:  # nobody states it: enigma2's default ("auto"), named for no source
 			values[name] = _default(obs[0].transponder, name)
 			c.provenance[name] = []
@@ -226,7 +227,7 @@ def join_plp(obs, rules):
 	for o in obs:
 		if "plp_id" not in o.unstated:
 			continue
-		near = [x for x in by_network[o.network] if x is not o and "plp_id" not in x.unstated
+		near = [x for x in by_network[o.network] if x is not o and "plp_id" not in x.unstated and not x.presence
 			and abs(x.transponder.frequency - o.transponder.frequency) <= rules.TOLERANCE_KHZ]
 		if any(x.source == o.source for x in near):
 			continue

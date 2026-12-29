@@ -318,6 +318,9 @@ class Observation:
 	# A confirming text only accounts that are not trusted sent (dvbgen/receiver_si.py): it counts only for what a source
 	# outside the receivers says too, because the locks of the same accounts are no other source (combine.outside).
 	needs_outside: bool = field(default=False, compare=False, repr=False)
+	# True for a line of a scan by a program that repeats the values it was asked to tune (dvbgen/sources/lamedb.py
+	# PRESENCE_TOOLS): it shows that the transponder is there, with its TSID and ONID, and has no say about any value.
+	presence: bool = field(default=False, compare=False, repr=False)
 	# Feeds (dvbgen/status.py): what the line is (None: normal), why, and the fields no list uses. Only a reader that
 	# asks for more than the normal lines gives an observation with a status.
 	status: str = None
