@@ -21,7 +21,7 @@ def provider(key, name):
 
 @pytest.fixture
 def make(tmp_path):
-	def run(name, *nets, before=None, image=True):
+	def run(name, *nets, before=None, image=True, ids=None):
 		folder = tmp_path / name
 		folder.mkdir()
 		(folder / "cables.xml").write_text(networks.write(CABLE, list(nets)))
@@ -31,7 +31,8 @@ def make(tmp_path):
 		previous = [] if before is None else ["--previous-regions", str(tmp_path / before / "cables-regions.json"),
 			"--previous-map", str(tmp_path / before / "map.json")]
 		code = script.main(["map", *(str(folder / f) for f in ("cables.xml", "cables-regions.json", "map.json")),
-			"--old", f"oe-alliance={folder / 'image.xml'}", *previous])
+			"--old", f"oe-alliance={folder / 'image.xml'}", *previous,
+			*([] if ids is None else ["--ids", str(ids)])])
 		out = folder / "map.json"
 		return code, {r["old"]: r for rows in region_map.check(json.loads(out.read_text()))["countries"].values() for r in rows} \
 			if out.exists() else None
@@ -67,3 +68,23 @@ def test_the_rows_of_a_list_that_was_not_downloaded_stay(make):
 	assert code == 0 and rows["ONE"] == first["ONE"] and rows["Two"]["sources"] == ["own"]
 	# a region that is gone is no target
 	assert "ONE" not in make("three", provider("CH-two", "Zwei"), before="two", image=False)[1]
+
+
+def test_the_name_of_a_provider_that_is_back_leads_to_it_again(make):
+	"""A provider left the list and its name went to the scan list of the country. When a source gives the provider again, also under a
+	new name, the old name goes to it and not to the scan list."""
+	scan = provider("CH-allchannelsscanlist", networks.scan_list_name("CH"))
+	assert make("one", scan)[1]["ONE"]["kind"] == "dropped"
+	back = provider("CH-one", "One (start frequency)")
+	row = make("two", scan, back, before="one", image=False)[1]["ONE"]
+	assert (row["kind"], row["new"], row["likely"], row["names"]) == ("1:1", ["ch:cable:one"], "ch:cable:one", [back.name])
+
+
+def test_the_name_of_a_provider_that_is_back_under_a_new_key_leads_to_it(make, tmp_path):
+	scan = provider("CH-allchannelsscanlist", networks.scan_list_name("CH"))
+	make("one", scan)
+	ids = tmp_path / "ids.json"
+	ids.write_text(region_ids.dumps({"about": "", "format": 1, "regions": [
+		{"id": "ch:cable:new", "key": "CH-new", "former_keys": ["CH-one"]}]}), encoding="utf-8")
+	row = make("two", scan, provider("CH-new", "New"), before="one", image=False, ids=ids)[1]["ONE"]
+	assert (row["kind"], row["new"], row["names"]) == ("1:1", ["ch:cable:new"], ["New"])
