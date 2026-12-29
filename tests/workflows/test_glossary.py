@@ -21,7 +21,8 @@ REJECTED = {
 	r"\bmultiplex operators?\b": ("curated/terrestrial/operators.md",),  # generated: the values of "role"
 	r"\bthorough scans?\b": (),
 	r"\btransponder checks?\b": ("docs/plugin/automatic-scan.md",),  # says what the code calls it
-	r"\bmux(?:es)?\b": ("clients/tvheadend/README.md", "clients/README.md", "docs/data/formats/dvbv5.md"),  # TVHeadend's own word
+	r"\bmux(?:es)?\b": ("clients/tvheadend/README.md", "clients/README.md", "docs/data/formats/dvbv5.md",
+		"docs/users/contribute-tvheadend.md"),  # TVHeadend's own word
 }
 
 
