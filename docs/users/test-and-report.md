@@ -12,6 +12,10 @@ Something does not work? Open **Menu > Plugins > Channel Lists Update > Test and
 4. On your phone choose **Open a GitHub issue with this report**. Read the report before you send it: **an issue is
    public**. Is the report too long for the link? Choose **Copy report** first and paste it into the issue.
 
+After the self-test the screen looks like this:
+
+![The result of the self-test](images/self-test.png)
+
 Without OpenWebif the QR code opens a new issue with a short summary.
 
 ![Report a problem: the QR code for the report page](images/report-qr.png)

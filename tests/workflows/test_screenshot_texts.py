@@ -90,6 +90,19 @@ SCREENSHOTS = {
 		"The receiver scans by itself around the chosen time, only in standby. Not automatically: only when you press Scan now.",
 		"Last scan: never", "Next scheduled scan: 12/22 05:30", "Close", "Save", "Scan now",
 	], ["05:30"]),
+	"link-github.png": ([
+		"Contribute scans - step 2 of 2: link to GitHub", "1. Scan the code with your phone, or go to github.com/login/device",
+		"2. Log in to GitHub (or create a free account) and enter the code above.", "3. Press Authorize.",
+		"Why? Your scans go into the project as a proposal under your name. For that the receiver must be able to make a copy (fork) and a proposal for you.",
+		"Note: GitHub gives this link write access to all your public repositories. You can always revoke it: github.com > Settings > Applications.",
+		"Waiting for GitHub ... (14:54 left)", "Close", "Token on the TV", "Token via phone",
+	], ["ABCD-1234"]),
+	"self-test.png": (["Test and report a problem", "Everything OK (15 checks)", "Close", "Self-test", "Tune test", "Report", "Plugin version: 1.0"],
+		["Box: Vu+ Solo4K"]),
+	"token-on-tv.png": ([
+		"Access token", "The token is never shown, only dots. Type it with the number keys or a USB keyboard; easier: Token via phone.",
+		"Close", "Save",
+	], []),
 	"whats-new-note.png": (["Changed for your satellites and regions:", "1 changed"], ["28.2E"]),
 }
 
@@ -125,6 +138,12 @@ def is_plugin_text(text):
 	"""True when text is a line of a msgid; filled-in placeholders may make up at most 60 % of it (a msgid that is
 	only "%(name)s (%(code)s)" says nothing about a text)."""
 	return any(fixed >= max(3, 0.4 * len(text)) and p.fullmatch(text) for p, fixed in PATTERNS)
+
+
+def test_every_screenshot_is_on_a_page_of_the_user_guide():
+	folder = os.path.dirname(IMAGES)
+	pages = "".join(open(os.path.join(folder, n), encoding="utf-8").read() for n in os.listdir(folder) if n.endswith(".md"))
+	assert not [n for n in sorted(os.listdir(IMAGES)) if f"images/{n}" not in pages]
 
 
 @pytest.mark.parametrize("image", sorted(SCREENSHOTS))
