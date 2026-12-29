@@ -1,39 +1,53 @@
 # Sources and attribution
 
-Every source this project reads, with its URL, its licence or terms and the attribution it asks for. The results branch has the same list with the date every source was last read (`SOURCES.md`). How a source asks for its data to be removed: [takedown.md](takedown.md).
+Where does the data come from, and what may you do with it? This page names every source, with its address, its licence or terms, and the attribution: how the source wants to be named.
 
-This file is generated from the tables the generator uses: `python3 -m dvbgen attribution docs` (the tests check that it is current).
+- **You use the lists:** read [the licence of the output](#licence-of-the-output).
+- **You want to know when a source was last read:** [`SOURCES.md`](https://github.com/kevinrossnl/dvb-tuning/blob/results/SOURCES.md) on the results branch has the same list with dates.
+- **You own a source and want its data removed:** see [Removal requests](takedown.md).
+
+This page is made by a program, so do not edit it: `python3 -m dvbgen attribution docs`.
 
 ## Licence of the output
 
-The files this project makes (`satellites.xml`, `cables.xml`, `terrestrial.xml`, `atsc.xml`, the services in `services/`, the files of the other formats in `formats/` (dvbv5, Neutrino, VDR, DVBViewer/TransEdit, Kaffeine, Satlink ST-6986 and Satlook Micro), the report, `CHANGES.md`, `*-changes.json`, the files in `provenance/`) are published under the [GNU General Public License v2.0 or later (GPL-2.0-or-later)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), which fits the GPL-2.0 of dtv-scan-tables, a source of the cable, terrestrial and ATSC lists. The files per source in `sources/` of the results branch keep the licence or terms of their own source, named in the tables below and in each file. The code of this project is under the same licence (`LICENSE`).
+You may use, change and share the files this project makes under the [GNU General Public License v2.0 or later (GPL-2.0-or-later)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html), which fits the GPL-2.0 of dtv-scan-tables, a source of the cable, terrestrial and ATSC lists. That goes for:
 
-Only facts are taken from the sources: transponder and network parameters (frequency, polarization, symbol rate, modulation, IDs) and the names of satellites, networks and services. Where a source has terms of its own, they are named below and apply to its data.
+- the lists `satellites.xml`, `cables.xml`, `terrestrial.xml` and `atsc.xml`;
+- the same lists for other programs and meters, in `formats/`: dvbv5, Neutrino, VDR, DVBViewer/TransEdit, Kaffeine, Satlink ST-6986 and Satlook Micro;
+- the services in `services/`;
+- the report, `CHANGES.md`, `*-changes.json` and the files in `provenance/`;
+- the code of this project (`LICENSE`).
+
+**Not for the files per source**, in `sources/` of the results branch. Each of them keeps the licence or terms of its own source. The tables on this page and the file itself name them.
+
+**Only facts are taken from the sources:** the values that a receiver needs to tune (frequency, polarization, symbol rate, modulation, IDs), and the names of satellites, networks and services. When a source has terms of its own, they are in its row and apply to its data.
 
 ## Open lists
 
-Read at every results run (at most once per 24 hours). The downloaded files are kept in the GitHub Actions cache of the workflows and are not published; the output and the per-source files of the results branch hold only the values taken from them.
+Lists that anyone may download, and two that this project makes itself. Every results run reads them, at most once per 24 hours. The downloaded files are not published. The published files hold only the values taken from them.
 
 | Source | URL | Used for | Licence or terms | Attribution |
 |---|---|---|---|---|
 | tvheadend, dtv-scan-tables | [github.com](https://github.com/tvheadend/dtv-scan-tables) | cable (dvb-c/), terrestrial (dvb-t/) and ATSC (atsc/) lists | GPL-2.0, the licence of that repository | dtv-scan-tables |
 | dvb-tuning, TV channels per country with ATSC | `curated/atsc/plan.json` | atsc.xml (every channel of a country, from the references named in that file) | GPL-2.0-or-later, this project | none needed |
 | dvb-tuning, lists to search every channel | `docs/how-it-works/scan-lists.md` | cables.xml and terrestrial.xml (made by calculation, no data of others) | GPL-2.0-or-later, this project | none needed |
-| HansSettings (channel list) | [gitlab.openpli.org](https://gitlab.openpli.org/openpli/hanssettings) | the lamedb transponders of the channel list (a vote, weight 1.5 by default; never enough alone to put a transponder in satellites.xml, and left out of the files of every other format); the lamedb itself is not published | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), by HansSettings: attribution required, no commercial use | HansSettings |
+| HansSettings (channel list) | [gitlab.openpli.org](https://gitlab.openpli.org/openpli/hanssettings) | satellites.xml: the transponders of this channel list count as one vote (weight 1.5 by default), never enough alone to put a transponder in the list. They are left out of the files of every other format, and the channel list itself is not published | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), by HansSettings: attribution required, no commercial use | HansSettings |
 
 ## Satellite feeds
 
-The maintainers read these public websites (respecting robots.txt, never past a bot check) and the lists operators broadcast in the clear, and deliver the transponders and services as feeds; the generator weighs them like the other sources.
+A feed is a file with the transponders and services of one source. The maintainers make these feeds from public websites, and from the lists that operators broadcast unencrypted. They respect robots.txt and never go past a bot check. In the vote these feeds are weighed like the other sources.
 
 | Source | URL | Used for | Licence or terms | Attribution |
 |---|---|---|---|---|
 | LyngSat feed | [www.lyngsat.com](https://www.lyngsat.com) | transponders and services of the public website, delivered by the maintainers as a feed (`inputs/feeds/lyngsat.json`) | the terms of lyngsat.com apply to its data; the transponder parameters are shared as facts | Source: LyngSat (lyngsat.com) |
 | KingOfSat feed | [kingofsat.net](https://kingofsat.net) | transponders and services of the public website, delivered by the maintainers as a feed (`inputs/feeds/kingofsat.json`) | the terms of kingofsat.net apply to its data; the transponder parameters are shared as facts | Source: KingOfSat (kingofsat.net) |
-| Operators' lists from the signal | [www.ses.com](https://www.ses.com) | confirms transponders of the other sources (it adds none); read from the satellite signal by the maintainers and delivered as a feed (`inputs/feeds/sat-si.json`) | service information broadcast in the clear (ETSI EN 300 468); the transponder parameters are shared as facts | Source: service information broadcast by SES, M7 Group and the other operators of the transponders read |
+| Operators' lists from the signal | [www.ses.com](https://www.ses.com) | confirms transponders of the other sources and adds none; read from the satellite signal by the maintainers and delivered as a feed (`inputs/feeds/sat-si.json`) | service information broadcast in the clear (ETSI EN 300 468); the transponder parameters are shared as facts | Source: service information broadcast by SES, M7 Group and the other operators of the transponders read |
 
 ## Cable and terrestrial: official sources
 
-Regulators, network operators and cable providers (`dvbgen/official/`). They are in the report and vote only with the setting `CABLES_TERRESTRIAL_FEEDS_VOTE`; what is special about a source, and which sources are not used, is in the notes for [cable](cables-notes.md), [terrestrial](terrestrial-notes.md), [outside Europe](cables-terrestrial-overseas.md) and [ATSC](atsc-notes.md).
+Lists from the regulators, network operators and cable providers themselves. They are always in the report. They only count for the lists when the setting `CABLES_TERRESTRIAL_FEEDS_VOTE` is on.
+
+What is special about a source, and which sources are not used: the notes for [cable](cables-notes.md), [terrestrial](terrestrial-notes.md), [outside Europe](cables-terrestrial-overseas.md) and [ATSC](atsc-notes.md).
 
 - [Attribution: official cable sources](attribution-cable.md): 78 sources
 - [Attribution: official terrestrial sources](attribution-terrestrial.md): 59 sources
@@ -41,7 +55,7 @@ Regulators, network operators and cable providers (`dvbgen/official/`). They are
 
 ## Checks only
 
-Read for the checks in the report; nothing of them goes into the output files.
+The lists are compared with these sources, to find mistakes. Nothing of them goes into the published lists.
 
 | Source | URL | Used for | Licence or terms | Attribution |
 |---|---|---|---|---|
@@ -55,4 +69,4 @@ Read for the checks in the report; nothing of them goes into the output files.
 
 ## Receiver scans
 
-The scans that contributors send in by pull request (`inputs/receivers/` of the main branch) are published under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) by their contributors; they are the main source of the output.
+The main source of the lists: what the receivers of contributors measured themselves. The scans are in `inputs/receivers/` of the main branch. Their contributors publish them under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/): anyone may use them for anything.
