@@ -67,6 +67,21 @@ def test_valid_scan_passes(repo):
 	assert problems == [] and name == "satbox-test/vusolo4k"
 
 
+def test_a_scan_of_tvheadend_has_nothing_it_did_not_measure(repo):
+	"""TVHeadend repeats the values it was given, so its scan has no signal values, tuner or text of the provider."""
+	folder = "inputs/receivers/satbox-test/vusolo4k"
+	pr(repo, {folder + ".lamedb5": SCAN, folder + ".json": meta(tool="tvheadend")})
+	assert run()[0] == []
+	more = {"signal": [{"pos": 192, "freq": 11229000, "pol": 1, "sr": 22000000, "lock": 1}], "tuner": "AVL6222", "si": []}
+	pr(repo, {folder + ".lamedb5": SCAN, folder + ".json": meta(tool="tvheadend", format=2, dish=None,
+		dishes=[{"size": "80", "positions": [192, 282]}], **more)})
+	problems = run()[0]
+	for key in more:
+		assert f'"{key}" is not allowed with "tool": "tvheadend": that program does not measure it' in problems
+	pr(repo, {folder + ".lamedb5": SCAN, folder + ".json": meta(tool="TVHeadend")})
+	assert any(p.startswith('"tool" must be one of') for p in run()[0])
+
+
 def test_file_outside_receivers_fails(repo):
 	files = good()
 	files["dvbgen/combine.py"] = "evil\n"

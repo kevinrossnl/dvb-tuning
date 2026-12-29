@@ -92,11 +92,13 @@ SAT>IP modulations has only QPSK and 8PSK; 4.3), so such a mux does not lock thr
 values; with `AUTO` it sends no `mtype` and the server picks its default (minisatip: 8PSK). Local DVB tuners get the
 modulation as set.
 
-## Later
+## Send back what TVHeadend found
 
-Sending the muxes and services TVHeadend found back as a pull request, as the enigma2 plugin does with its scans.
+`clients/common/scan_import.py` sends the muxes and channels TVHeadend found to this project, as a pull request:
+[Contribute scans from TVHeadend](../../docs/users/contribute-tvheadend.md).
 
 ## Tests
 
 `tests/clients/tvheadend/test_tvheadend_client.py`: the conversion, also of every value the generator writes,
-the matching, and whole runs against a fake TVHeadend API with a local results folder.
+the matching, and whole runs against a fake TVHeadend API with a local results folder. `test_scan_import.py` next to it does the same
+for sending scans, with a fake GitHub.

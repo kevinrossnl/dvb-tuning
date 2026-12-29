@@ -29,7 +29,7 @@ another name. See [Receiver scans](../how-it-works/receiver-scans.md).
 | `region` | The country as an ISO 3166-1 code, for example `NL` |
 | `positions` | The positions of the transponders, in tenths of a degree; west is negative |
 | `scanned` | The date of the scan |
-| `tool` | `plugin` or `cron` |
+| `tool` | `plugin` or `cron`; `tvheadend` for a [scan from TVHeadend](../how-it-works/receiver-scans.md#scans-from-tvheadend) |
 | `format`, `version` | The format of this file, and the version of the plugin |
 | `dishes` | Format 2: every dish with its size and positions |
 | `signal` | Format 2, after a quick scan: the signal values per transponder |
