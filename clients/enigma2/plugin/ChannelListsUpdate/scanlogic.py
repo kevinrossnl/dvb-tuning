@@ -681,6 +681,20 @@ def _network_entry(out, rep, tsid, onid):
 	return out
 
 
+MEASURED_KEYS = ("constellation", "code_rate_hp", "code_rate_lp", "guard_interval", "transmission_mode")  # of a terrestrial signal
+
+
+def with_provider_system(entry, requested, reported, row):
+	"""A terrestrial result with the system (and the PLP) the provider broadcasts in it (row: its own row, or None), when the tuner
+	measured nothing: some drivers lock a DVB-T2 signal also when DVB-T is asked, and repeat what they were asked."""
+	rep = reported or {}
+	if entry["type"] != TERRESTRIAL_TYPE or not row or row.get("sys") not in (0, SYSTEM_DVB_T2):
+		return entry
+	if any(isinstance(rep.get(k), int) and rep[k] >= 0 and rep[k] != requested[k] for k in MEASURED_KEYS):
+		return entry
+	return dict(entry, system=row["sys"], plp_id=row.get("plp", entry["plp_id"]) if row["sys"] == SYSTEM_DVB_T2 else 0)
+
+
 def network_line(tp):
 	"""The lamedb5 line of a cable or terrestrial transponder (lib/dvb/db.cpp)."""
 	ids = "%04x:%04x" % (max(tp.get("tsid", -1), 0) & 0xFFFF, max(tp.get("onid", -1), 0) & 0xFFFF)
@@ -1192,6 +1206,7 @@ class TransponderCheck:
 		row = self.si_row
 		if row is not None and self.tsid in (-1, row["tsid"]) and self.onid in (-1, row["onid"]):
 			self.si.append(row)
+			entry = with_provider_system(entry, self.current, self.reported, row)
 		self.results.append(entry)
 		if entry.get("type") == TERRESTRIAL_TYPE and entry["system"] == SYSTEM_DVB_T2:
 			self.t2_frequencies.add(entry["frequency"])

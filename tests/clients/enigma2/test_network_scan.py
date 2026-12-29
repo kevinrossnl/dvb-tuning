@@ -697,6 +697,27 @@ def test_a_signal_counts_without_ids(status):
 	assert len(locked(CABLE_LINE, dict(NOTHING, **status), tsid_timeout=0, sends=2).results) == 1, "the driver gets time to measure"
 
 
+T2_ROW = {"type": "t", "sys": 1, "plp": 2, "t2id": 0, "tsid": 7, "onid": 7, "nid": 7}
+
+
+def test_the_provider_corrects_a_tuner_that_repeats_the_question():
+	"""Seen on a receiver: DVB-T is asked, the tuner locks the DVB-T2 signal, and reports DVB-T with every other value "auto"."""
+	check = locked(OPEN, SIGNAL, 7, T2_ROW, t2=True)
+	(tp,) = check.results
+	assert (tp["system"], tp["plp_id"]) == (1, 2) and check.si == [T2_ROW]
+	assert ",t:490000000:0:5:5:3:2:4:4:2:0:1:2\n" in sl.format_scan(check.results)
+	(tp,) = locked(OPEN, SIGNAL, 8, T2_ROW, t2=True).results
+	assert tp["system"] <= 0, "the row of another transponder says nothing"
+
+
+def test_a_measured_system_stays():
+	requested = sl.network_list([OPEN])[0]
+	entry = dict(requested, system=0)
+	assert sl.with_provider_system(entry, requested, {"system": 0, "constellation": 2}, T2_ROW) == entry
+	assert sl.with_provider_system(entry, requested, {"system": 0, "constellation": requested["constellation"]}, T2_ROW)["system"] == 1
+	assert sl.with_provider_system(entry, requested, None, None) == entry
+
+
 def test_the_row_of_the_provider_gives_the_ids():
 	row = {"type": "c", "tsid": 9, "onid": 8, "nid": 8, "freq": 73000, "sr": 6900000, "fec": 0, "mod": 5}
 	check = locked(CABLE_LINE, NOTHING, row=row)
