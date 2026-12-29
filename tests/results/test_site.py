@@ -291,7 +291,7 @@ def test_the_site_builds_offline_from_the_fixtures(built):
 	_, _, out, stats = built
 	for page in ("index.html", "how-to-use.html", "history.html", "satellites/index.html", "satellites/19.2e-ku.html",
 			"satellites/177.0w-c.html", "cables/index.html", "cables/de.html", "terrestrial/index.html", "terrestrial/gb.html",
-			"atsc/index.html", "atsc/us.html",
+			"atsc/index.html", "atsc/us.html", "map/index.html",
 			"meters/index.html", "meters/satlook.html", "meters/satlink.html",
 			"site.css", "feeds/all.atom", "feeds/satellites/19.2e-ku.atom", "feeds/countries/de.atom",
 			"sources/index.html", "search/index.html", "search/dvb-tuning.sqlite", "search/sqljs/sql-wasm.wasm", "json-draft/index.json",
@@ -301,7 +301,7 @@ def test_the_site_builds_offline_from_the_fixtures(built):
 	assert {p.parent.relative_to(out).as_posix() for p in _files(out, ".js")} == {"search", "search/sqljs"}
 	for page in _files(out, ".html"):
 		text = page.read_text()
-		if page.parent.name == "search":  # the one page with scripts, of the site itself
+		if page.parent.name == "search":  # with the maps (test_map_page.py) the one page with scripts, of the site itself
 			text = text.replace('<script src="search.js">', "")
 		assert "<script" not in text and "http://" not in text, page  # no scripts, no plain-http resources
 		assert not re.search(r"<link[^>]+href=\"https?:", text), page  # no external CSS or fonts

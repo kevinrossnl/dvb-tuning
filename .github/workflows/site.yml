@@ -1,5 +1,6 @@
 name: site
-# The website of the published data (docs/maintainers/website.md): pages per satellite position, per country and per satellite meter, change feeds
+# The website of the published data (docs/maintainers/website.md): pages per satellite position, per country and per satellite meter, maps of the
+# terrestrial regions, change feeds
 # (Atom), the history series, the quality per source, the JSON lists (a draft) and the search page with its
 # data set, built by dvbgen/site.py from the results branch and the history branch. Nothing it
 # builds is committed to a branch: the site is uploaded as the artifact "site" of the run (download it, open
@@ -14,8 +15,8 @@ on:
     branches: [main]
     paths: ["dvbgen/site.py", "dvbgen/site.css", "dvbgen/history.py", "dvbgen/atom.py", "dvbgen/changes.py",
       "dvbgen/layout.py", "dvbgen/dataset.py", "dvbgen/site_data.py", "dvbgen/markdown_html.py", "dvbgen/tuning_list.py", "dvbgen/tuning_site.py", "dvbgen/search_data.py",
-      "dvbgen/search/**", "docs/users/satlink.md", "docs/users/satlook.md", "dvbgen/source_quality.py", "schemas/json-api.schema.json", "tests/results/test_site.py", "tests/results/test_markdown_html.py",
-      "tests/results/test_tuning_site.py", "tests/results/test_search_data.py", ".github/workflows/site.yml"]
+      "dvbgen/search/**", "dvbgen/map_page.py", "dvbgen/map/**", "docs/users/satlink.md", "docs/users/satlook.md", "dvbgen/source_quality.py", "schemas/json-api.schema.json", "tests/results/test_site.py", "tests/results/test_markdown_html.py",
+      "tests/results/test_tuning_site.py", "tests/results/test_search_data.py", "tests/results/test_map_page.py", ".github/workflows/site.yml"]
   workflow_dispatch:
 permissions: {}
 jobs:
@@ -52,8 +53,8 @@ jobs:
         run: |
           pip install -q --require-hashes -r requirements-playwright.txt --only-binary ':all:'
           python3 -m playwright install --with-deps --only-shell chromium
-      - name: Tests of the site (links, feeds, no service or receiver names, the JSON files, the search page)
-        run: SQLJS_DIR="$PWD/sqljs" python3 -m pytest -q tests/results/test_site.py tests/results/test_markdown_html.py tests/results/test_tuning_site.py tests/results/test_search_data.py
+      - name: Tests of the site (links, feeds, no service or receiver names, the JSON files, the search page, the maps)
+        run: SQLJS_DIR="$PWD/sqljs" python3 -m pytest -q tests/results/test_site.py tests/results/test_markdown_html.py tests/results/test_tuning_site.py tests/results/test_search_data.py tests/results/test_map_page.py
       - name: The results branch and the history branch
         env:
           GH_TOKEN: ${{ github.token }}
