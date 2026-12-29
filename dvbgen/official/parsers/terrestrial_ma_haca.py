@@ -26,7 +26,8 @@ SYSTEMS = {"des deux multiplex (DVB-T)": SYSTEM_DVB_T, "du multiplex (DVB-T2)": 
 COLUMNS = {SYSTEM_DVB_T: re.compile(r"^\s*Multiplex n°1\s+Multiplex n°2\s*$", re.M), SYSTEM_DVB_T2: re.compile(r"^\s*Multiplex n°3 \(DVB-T2\)\s*$", re.M)}
 CELLS = {SYSTEM_DVB_T: 2, SYSTEM_DVB_T2: 1}
 CELL = re.compile(r"(\d{3}) MHz ?/ ?(\d{2})(?!\d)")
-ROW = re.compile(r"\s*(\S(?:.*?\S)?)\s{2,}(\d{3} MHz.*)")
+# The look ahead refuses a text of more than one line at once, not once per cell.
+ROW = re.compile(r"(?=.*\Z)\s*(\S(?:.*?\S)?)\s{2,}(\d{3} MHz.*)")
 
 
 def tables(text):
