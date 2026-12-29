@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Monday, 28th of December 2026 23:21:00 [UTC], commit 44898cfbc3e7f350378b624f4e6d532cd5bcf310
+	File created on Tuesday, 29th of December 2026 01:34:00 [UTC], commit 1de2fec5bd5f44f625791479c58ec62059b959ee
 -->
 <locations>
 	<channelplan id="australia">
@@ -13651,7 +13651,6 @@
 		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="650000000" bandwidth="0" constellation="2" transmission_mode="6" hierarchy_information="0" system="1" plp_id="1" />
-		<transponder centre_frequency="652000000" bandwidth="0" constellation="3" />
 		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" system="1" />
@@ -14306,7 +14305,6 @@
 		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="1" />
-		<transponder centre_frequency="652000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" system="1" />
 		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" system="1" />

@@ -2,16 +2,16 @@
  "format": 1,
  "delivery": "terrestrial",
  "file": "terrestrial.xml",
- "generated": "2026-12-27 22:24 UTC",
- "summary": "1 region changed: 1 changed transponders on Russia: channels in use.",
+ "generated": "2026-12-29 01:34 UTC",
+ "summary": "2 regions changed: 1 removed transponders on Russia: channels in use, 1 removed transponders on Russia: Республика Бурятия, all sites.",
  "first_version": false,
  "counts": {
-  "networks": 1,
+  "networks": 2,
   "new_networks": 0,
   "removed_networks": 0,
   "new_transponders": 0,
-  "removed_transponders": 0,
-  "changed_transponders": 1
+  "removed_transponders": 2,
+  "changed_transponders": 0
  },
  "networks": [
   {
@@ -19,12 +19,41 @@
    "name": "Russia: channels in use",
    "status": "changed",
    "new": 0,
-   "removed": 0,
-   "changed": 1,
+   "removed": 1,
+   "changed": 0,
    "lines": [
-    "Changed: 652 MHz system DVB-T2 → DVB-T/T2"
+    "Removed: 652 MHz"
+   ],
+   "why": [
+    {
+     "line": "652 MHz",
+     "reason": "too_few_sources",
+     "last_sources": [
+      "ru-rtrs"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "RU-respublikaburyatiyaallsites",
+   "name": "Russia: Республика Бурятия, all sites",
+   "status": "changed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed: 652 MHz"
+   ],
+   "why": [
+    {
+     "line": "652 MHz",
+     "reason": "too_few_sources",
+     "last_sources": [
+      "ru-rtrs"
+     ]
+    }
    ]
   }
  ],
- "checked": "2026-12-28 23:21 UTC"
+ "checked": "2026-12-29 01:34 UTC"
 }

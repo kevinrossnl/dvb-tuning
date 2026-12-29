@@ -2,6 +2,7 @@
 
 The last 100 runs that changed something, newest first. Every run, month by month: [changelog/](changelog/).
 
+- [2026-12-29 01:37 UTC](changelog/2026-12.md#2026-12-29-0137-utc): satellites 6 removed; terrestrial 2 removed
 - [2026-12-28 23:26 UTC](changelog/2026-12.md#2026-12-28-2326-utc): cables 628 new
 - [2026-12-28 23:01 UTC](changelog/2026-12.md#2026-12-28-2301-utc): cables 9 new, 11 changed
 - [2026-12-28 22:14 UTC](changelog/2026-12.md#2026-12-28-2214-utc): cables 73 new
