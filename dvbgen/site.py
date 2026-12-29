@@ -4,8 +4,9 @@
 		[--sqljs DIR]
 
 Built by .github/workflows/site.yml from a copy of the results branch and the history branch; nothing it writes is
-committed. Pages (English, no scripts but on the search page, one local CSS file, charts as inline SVG): a start page, one page per satellite
-position, one per country for cable and terrestrial, one per satellite meter (of docs/users/), the history and how to use the files. Feeds (Atom, dvbgen/atom.py):
+committed. Pages (English, no scripts but on the search page and the maps, one local CSS file, charts as inline SVG): a start page, one page per
+satellite position, one per country for cable and terrestrial, the maps to find a terrestrial region (dvbgen/map_page.py), one per satellite meter
+(of docs/users/), the history and how to use the files. Feeds (Atom, dvbgen/atom.py):
 all changes, one per satellite position and one per country (cable, terrestrial and ATSC together). Data: the series of
 dvbgen/history.py as CSV and JSON. dvbgen/site_data.py adds the pages per source (sources/), the JSON lists (json-draft/,
 a draft) and the search page with its data set (search/).
@@ -33,14 +34,14 @@ from dataclasses import replace
 from datetime import datetime, timezone
 from urllib.parse import quote
 
-from . import atom, changes, deliveries, history, markdown_html, provenance
+from . import atom, changes, deliveries, history, map_page, markdown_html, provenance
 from .formats import satxml
 from .checks import degrees
 from .countries import NO_COUNTRY
 from .dataset import JOINT, independent
 from .countries import plugin as _countries
 from .gate import real_tenths
-from .model import POL_LETTERS, SATELLITE, band
+from .model import POL_LETTERS, SATELLITE, TERRESTRIAL, band
 from .official.registry import basis
 
 CSS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site.css")
@@ -412,6 +413,7 @@ class Builder:
 		self.pages = 0
 		self.networks_cur = {d: data.changes.get(d) for d in deliveries.NETWORK_KEYS}
 		self.series = history.series(runs, history.network_runs(runs, self.networks_cur))
+		self.maps = map_page.countries(data, data.results)
 		self.entries = entries(data, runs, base)
 		for _, _, e in self.entries:
 			e["_page"] = e["link"][len(base):]
@@ -564,7 +566,8 @@ class Builder:
 				_num(sum(len(n.transponders) for n in nets))])
 			self.country(delivery, cc, nets)
 		body = (f"<h1>{DELIVERY_TITLE[delivery]}: {many} per country</h1>\n<p>{_num(len(d.networks[delivery]))} {many} "
-			f"in {FILE[delivery]}.</p>\n" + table(["Country", "Code", many.capitalize(), "Transponders"], rows, numeric=(2, 3)))
+			f"in {FILE[delivery]}.</p>\n" + ('<p>Which region has your town? <a href="../map/index.html">Find it on a map</a>.</p>\n'
+				if delivery == TERRESTRIAL else "") + table(["Country", "Code", many.capitalize(), "Transponders"], rows, numeric=(2, 3)))
 		self.write(f"{folder}/index.html", page(f"{DELIVERY_TITLE[delivery]} {many}", "../", body, "feeds/all.atom"))
 
 	def country(self, delivery, cc, nets):
@@ -587,7 +590,8 @@ class Builder:
 			"the air.</p>\n") if plans else ""
 		body = (f"<h1>{DELIVERY_TITLE[delivery]}: {esc(country_name(cc))}</h1>\n"
 			f"<p>{_num(len(nets))} {one if len(nets) == 1 else many}, {_num(sum(len(n.transponders) for n in nets))} "
-			f"transponders in {FILE[delivery]}.</p>\n" + planned
+			f"transponders in {FILE[delivery]}.</p>\n" + (f'<p>Which region has your town? <a href="../map/{cc.lower()}.html">Find it on the map</a>.</p>\n'
+				if delivery == TERRESTRIAL and cc in self.maps else "") + planned
 			+ table([one.capitalize(), *(["Places"] if with_sites else []), "Transponders", "Sources", "Lines with a disagreement",
 				"Kept, no longer confirmed", "Services (count)"], rows, numeric=[i + with_sites for i in (1, 3, 4, 5)]) +
 			f'\n<h2 id="changes">Recent changes</h2>\n{change_list(recent, "../", with_link=False)}\n'
@@ -635,6 +639,8 @@ class Builder:
 			"mv /tmp/satellites.xml /etc/enigma2/ &amp;&amp; init 4 &amp;&amp; sleep 5 &amp;&amp; init 3</pre>\n"
 			"<p>A download that fails changes nothing. The same for <code>cables.xml</code>, <code>terrestrial.xml</code> and "
 			"<code>atsc.xml</code>.</p>\n"
+			'<h2 id="region">Your terrestrial region</h2>\n<p>For television through an aerial the receiver asks for a region in the tuner '
+			'configuration: <a href="map/index.html">find the region of your town on a map</a>.</p>\n'
 			'<h2 id="formats">For other programs</h2>\n<p>The same lines in the format of other programs, one archive per '
 			f"format with a README; ProgDVB reads <code>satellites.xml</code> itself.</p>\n<ul>{downloads}</ul>\n"
 			'<p>For satellite meters: <a href="meters/index.html">how to load the list in a Satlook Micro or a Satlink ST-6986</a>.</p>\n'
@@ -720,6 +726,7 @@ class Builder:
 		self.satellites()
 		for delivery in deliveries.NETWORK_KEYS:
 			self.countries(delivery)
+		map_page.write(self, self.maps)
 		self.history_page()
 		self.how_to()
 		self.meters()

@@ -13,12 +13,14 @@ Nothing it builds is committed to a branch. Standard library only; the reference
   of services at that position, the reception reports, the recent changes and a chart of its transponders per day;
 - `cables/<country>.html`, `terrestrial/<country>.html` and `atsc/<country>.html`: the providers, regions or lists of a country with their number
   of transponders, their sources and the lines with a disagreement;
+- `map/index.html` and one page per country with a map (`map/nl.html`): find a terrestrial region by place
+  ([below](#the-maps));
 - `history.html`: charts of the transponders per day, DVB-S against DVB-S2, per band and the changes per week; the
   series as CSV and JSON in `data/`;
 - `sources/index.html` and one page per source: what it adds, its age, who reports a change first, and the numbers per
   week ([source-quality.md](../data/source-quality.md));
-- `search/index.html`: every line in one SQLite file, searched in the browser ([data-set.md](../data/data-set.md)); the only
-  page with scripts, all of them from the site itself. It needs a web server: opened as a file it says so;
+- `search/index.html`: every line in one SQLite file, searched in the browser ([data-set.md](../data/data-set.md)). Only this
+  page and the maps have scripts, all of them from the site itself. It needs a web server: opened as a file it says so;
 - `json-draft/`: the JSON lists for receivers and programs, a draft, with the sources of every line and the latest changes
   ([tuning-list.md](../data/tuning-list.md)). Not there when the lists have no IDs;
 - `meters/index.html` and one page per satellite meter (`meters/satlook.html`, `meters/satlink.html`): the text of the page in
@@ -41,6 +43,23 @@ A word of the texts, the guides or the lists is on both sites as often; a name t
 ordinary word as a name does not stop the site, and is still found when it leaks. Two limits, both about the free texts of the data
 (why a line is not listed): a word that is only there does stop the site, and a leaked ordinary word is not found there. Where the
 data name a source, every name is checked.
+
+## The maps
+
+`dvbgen/map_page.py` makes them. A country has a map when `dvbgen/map/shapes.json` has the outline of an area that is a region of
+`terrestrial.xml`. Now those are the countries with regions per province or county: Australia, Austria, Belarus, Colombia, Czechia, Finland, Germany,
+Hungary, Indonesia, Lithuania, the Netherlands, Norway, Poland, Romania, Slovakia, South Africa, Spain and Sweden. The other countries are
+on `map/index.html` with a link to their list.
+
+- **What a page shows:** per area the name of the region in the receiver, its channels, its places and the transmitters with a region of
+  their own. A region without an outline is below the map. The list works without the map and without scripts.
+- **What it does not show:** reception. The outline is that of the area, not of what a transmitter covers. There are no transmitter sites
+  on the map: some sources give their coordinates, but the feeds do not have them.
+- **The outlines** come from Natural Earth (public domain). Another country, or a new edition: put its codes in
+  `scripts/docs/map_shapes.py`, and run it with the folder that has `ne_10m_admin_1_states_provinces_lakes.shp` and `.dbf`:
+  `python3 scripts/docs/map_shapes.py DIR`. The website itself downloads nothing.
+- **Borders of before:** Natural Earth has the Norwegian counties of before 2018, and the script joins them to those of 2024. North
+  Kalimantan (Indonesia) is still a part of its neighbour, so it is under "Not on the map" on the page.
 
 ## Where the data come from
 

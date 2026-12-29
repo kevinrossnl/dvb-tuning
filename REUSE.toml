@@ -35,6 +35,12 @@ path = ["inputs/feeds/**", "inputs/fleets/**", "tests/data/cables-terrestrial/**
 SPDX-FileCopyrightText = "The sources named in docs/sources/attribution.md"
 SPDX-License-Identifier = "LicenseRef-Source-Terms"
 
+# The outlines of the maps of the website, made from Natural Earth, which is in the public domain
+[[annotations]]
+path = "dvbgen/map/shapes.json"
+SPDX-FileCopyrightText = "Made from Natural Earth (public domain, naturalearthdata.com)"
+SPDX-License-Identifier = "CC0-1.0"
+
 # Copies of the lists of other projects, for the tests
 [[annotations]]
 path = "tests/data/oe-alliance-satellites.xml"

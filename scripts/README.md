@@ -82,4 +82,5 @@ keeps this list complete.
 - `docs/testing_matrix.py`: writes the tables in `docs/maintainers/testing.md` from `docs/maintainers/testing-matrix.json` (by hand after a test; the tests run `--check`). With `--reports`, in the results workflow: the full tables in `reports/` of the branch `results`.
 - `docs/curated_md.py`: writes the readable pages of the data in `curated/` (channel plans, old and new names, band limits, operators); `--check` names the ones that are not up to date (by hand after an edit; the tests; docs/maintainers/readable-data.md).
 - `docs/channel_plans_md.py`: the pages of the channel plans, for `curated_md.py`.
+- `docs/map_shapes.py`: the outlines of the areas for the [maps of the website](../docs/maintainers/website.md#the-maps), from Natural Earth (by hand, for a new country or edition).
 - `docs/markdown_text.py`: escaping, links and tables, for `curated_md.py` and `channel_plans_md.py`.
