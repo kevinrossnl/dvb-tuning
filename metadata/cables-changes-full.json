@@ -2,51 +2,1877 @@
  "format": 1,
  "delivery": "cable",
  "file": "cables.xml",
- "generated": "2026-12-29 02:05 UTC",
- "summary": "1 provider changed: new provider VOO, Namur (January 2020) (23 transponders).",
+ "generated": "2026-12-30 05:12 UTC",
+ "summary": "9 providers changed: Hessen Unitymedia removed, iesy removed, Kabel BW removed, and 6 more.",
  "first_version": false,
  "counts": {
-  "networks": 1,
-  "new_networks": 1,
-  "removed_networks": 0,
-  "new_transponders": 23,
-  "removed_transponders": 0,
+  "networks": 9,
+  "new_networks": 0,
+  "removed_networks": 9,
+  "new_transponders": 0,
+  "removed_transponders": 235,
   "changed_transponders": 0
  },
  "networks": [
   {
-   "key": "BE-voonamur",
-   "name": "VOO, Namur (January 2020)",
-   "status": "new",
-   "new": 23,
-   "removed": 0,
+   "key": "DE-hessenunitymedia",
+   "name": "Hessen Unitymedia",
+   "status": "removed",
+   "new": 0,
+   "removed": 43,
    "changed": 0,
    "lines": [
-    "New: 118 MHz 6875 kS/s",
-    "New: 126 MHz 6875 kS/s",
-    "New: 134 MHz 6875 kS/s",
-    "New: 142 MHz 6875 kS/s",
-    "New: 150 MHz 6875 kS/s",
-    "New: 274 MHz 6875 kS/s",
-    "New: 282 MHz 6875 kS/s",
-    "New: 306 MHz 6875 kS/s",
-    "New: 314 MHz 6875 kS/s",
-    "New: 322 MHz 6875 kS/s",
-    "New: 330 MHz 6875 kS/s",
-    "New: 338 MHz 6875 kS/s",
-    "New: 346 MHz 6875 kS/s",
-    "New: 354 MHz 6875 kS/s",
-    "New: 362 MHz 6875 kS/s",
-    "New: 370 MHz 6875 kS/s",
-    "New: 378 MHz 6875 kS/s",
-    "New: 386 MHz 6875 kS/s",
-    "New: 394 MHz 6875 kS/s",
-    "New: 402 MHz 6875 kS/s",
-    "New: 410 MHz 6875 kS/s",
-    "New: 418 MHz 6875 kS/s",
-    "New: 434 MHz 6875 kS/s"
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "114 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "122 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "130 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "138 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "146 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "154 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "162 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "170 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "418 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "474 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "482 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "490 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "498 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "610 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "746 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "754 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "762 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "770 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "778 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "786 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "794 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "802 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "810 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "818 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "826 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "834 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "850 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    }
+   ]
+  },
+  {
+   "key": "DE-iesy",
+   "name": "iesy",
+   "status": "removed",
+   "new": 0,
+   "removed": 18,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "113 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "121 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DE-kabelbw",
+   "name": "Kabel BW",
+   "status": "removed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "114 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    }
+   ]
+  },
+  {
+   "key": "DE-kabelhannover",
+   "name": "Kabel Deutschland Hannover",
+   "status": "removed",
+   "new": 0,
+   "removed": 27,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "114 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "122 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "130 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "330 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "338 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "498 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "530 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "610 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "618 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "626 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    }
+   ]
+  },
+  {
+   "key": "DE-kabelvodafonedresden",
+   "name": "Kabel Vodafone Dresden",
+   "status": "removed",
+   "new": 0,
+   "removed": 33,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "330 MHz 6940 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "338 MHz 6897 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "418 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "474 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "482 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "490 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "498 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "530 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "546 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "554 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "562 MHz 6897 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "570 MHz 6940 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "578 MHz 6940 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "586 MHz 6940 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "594 MHz 6940 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "610 MHz 6940 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DE-nrwvodafone",
+   "name": "NRW Vodafone",
+   "status": "removed",
+   "new": 0,
+   "removed": 20,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "130 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "138 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "146 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "162 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "170 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "178 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "194 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "218 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "250 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "258 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "274 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "282 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "290 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "298 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "322 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "330 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "610 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DE-regensburgvodafone",
+   "name": "Regensburg Vodafone",
+   "status": "removed",
+   "new": 0,
+   "removed": 27,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "418 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "474 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "482 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "490 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "498 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "530 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "546 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "554 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "562 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "610 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "DE-unitymedia",
+   "name": "Unitymedia",
+   "status": "removed",
+   "new": 0,
+   "removed": 32,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "113 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "121 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "418 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "530 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "546 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "554 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "562 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "570 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "650 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "658 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "666 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "674 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "682 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "690 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "698 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    }
+   ]
+  },
+  {
+   "key": "DE-vodafonemuenchen",
+   "name": "Vodafone Muenchen",
+   "status": "removed",
+   "new": 0,
+   "removed": 34,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "de:cable:vodafone"
+   ],
+   "why": [
+    {
+     "line": "122 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "330 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "338 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "346 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "354 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "362 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "370 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "378 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "386 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "394 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "402 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "410 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "418 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "426 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "434 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "442 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "450 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "458 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "466 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "474 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "482 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "490 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "498 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "522 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "530 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "538 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "546 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "554 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "562 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    },
+    {
+     "line": "570 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "578 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "586 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "594 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of Vodafone Deutschland now"
+    },
+    {
+     "line": "610 MHz 6900 kS/s",
+     "reason": "region_moved",
+     "last_sources": [
+      "dtv-scan-tables"
+     ]
+    }
    ]
   }
  ],
- "checked": "2026-12-29 21:56 UTC"
+ "checked": "2026-12-30 05:12 UTC"
 }
