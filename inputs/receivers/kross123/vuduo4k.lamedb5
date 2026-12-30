@@ -754,19 +754,19 @@ s:1c66:00820000:1a90:fbff:25:0:0,"TV8 HD",p:SkyItalia
 s:2b16:00820000:1a90:fbff:25:0:0,"Sky Cinema Comedy",p:SkyItalia
 s:02c1:00820000:1b58:013e:1:0:0,"Al Jazeera Documentary",p:Telespazio
 s:02c2:00820000:1b58:013e:1:0:0,"Al Jazeera Live",p:Telespazio
-s:02c9:00820000:1b58:013e:1:0:0,"RTP International",p:Harmonic
-s:02ca:00820000:1b58:013e:2:0:0,"RDP Int",p:Telespazio
-s:02cb:00820000:1b58:013e:2:0:0,"Antena1",p:Telespazio
+s:02c9:00820000:1b58:013e:1:0:0,"RTP International",p:Telespazio
+s:02ca:00820000:1b58:013e:10:0:0,"RDP Int",p:Telespazio
+s:02cb:00820000:1b58:013e:10:0:0,"Antena1",p:Telespazio
 s:02dc:00820000:1b58:013e:2:0:0,"Radio Maria",p:Telespazio
-s:02e0:00820000:1b58:013e:2:0:0,"RDS",p:Telespazio
-s:02e1:00820000:1b58:013e:2:0:0,"DimSuono Roma",p:Telespazio
-s:02e2:00820000:1b58:013e:2:0:0,"Anni 60",p:Telespazio
-s:02e4:00820000:1b58:013e:2:0:0,"R. Italia S.m.i.",p:Telespazio
-s:02e6:00820000:1b58:013e:2:0:0,"Radio Kiss Kiss",p:Telespazio
-s:02f9:00820000:1b58:013e:2:0:0,"Radio RADICALE",p:Telespazio
-s:02fe:00820000:1b58:013e:2:0:0,"DimSuono Soft MI",p:Telespazio
-s:02ff:00820000:1b58:013e:2:0:0,"DimSuono Soft RM",p:Telespazio
-s:0300:00820000:1b58:013e:2:0:0,"Discoradio",p:Telespazio
+s:02e0:00820000:1b58:013e:10:0:0,"RDS",p:Telespazio
+s:02e1:00820000:1b58:013e:10:0:0,"DimSuono Roma",p:Telespazio
+s:02e2:00820000:1b58:013e:2:0:0,"ANNI 60",p:Telespazio
+s:02e4:00820000:1b58:013e:10:0:0,"R. Italia S.m.i.",p:Telespazio
+s:02e6:00820000:1b58:013e:10:0:0,"Radio Kiss Kiss",p:Telespazio
+s:02f9:00820000:1b58:013e:10:0:0,"Radio RADICALE",p:Telespazio
+s:02fe:00820000:1b58:013e:10:0:0,"DimSuono Soft MI",p:Telespazio
+s:02ff:00820000:1b58:013e:10:0:0,"DimSuono Soft RM",p:Telespazio
+s:0300:00820000:1b58:013e:10:0:0,"Discoradio",p:Telespazio
 s:0314:00820000:1b58:013e:1:0:0,"mta-muslim tv",p:Telespazio
 s:0315:00820000:1b58:013e:1:0:0,"MTA3 - Al Arabia",p:Telespazio
 s:3c8d:00820000:1bbc:013e:1:0:0,"Novacinema1HD Cy",p:NOVA
@@ -1623,7 +1623,7 @@ s:06ad:00820000:3138:013e:1:0:0,"service 1709",p:GLOBECAST
 s:06af:00820000:3138:013e:2:0:0,"Chaine 2",p:GLOBECAST
 s:06c3:00820000:3138:013e:2:0:0,"Chaine 3",p:GLOBECAST
 s:06d7:00820000:3138:013e:2:0:0,"Chaine 1",p:GLOBECAST
-s:06d8:00820000:3138:013e:2:0:0,"Bahai Radio",p:GLOBECAST
+s:06d8:00820000:3138:013e:2:0:0,"BAHAI RADIO",p:GLOBECAST
 s:06d9:00820000:3138:013e:1:0:0,"WRN Russkij",p:GLOBECAST
 s:06da:00820000:3138:013e:1:0:0,"WRN English Europe - Hotbird",p:GLOBECAST
 s:06db:00820000:3138:013e:1:0:0,"Radio Jahani",p:GLOBECAST
@@ -1641,7 +1641,7 @@ s:1c86:00820000:332c:013e:1:0:0,"Bloomberg European TV",p:Arqiva
 s:1c8a:00820000:332c:013e:25:0:0,"Al Jazeera English HD",p:Al Jazeera
 s:1c8b:00820000:332c:013e:1:0:0,"Iran International",p:Volant Media
 s:1c8c:00820000:332c:013e:1:0:0,"ARMPUB TV"
-s:1c8e:00820000:332c:013e:1:0:0,"Glorious TV"
+s:1c8e:00820000:332c:013e:1:0:0,"Glorious TV",p:FFmpeg
 s:1c99:00820000:332c:013e:1:0:0,"Eco TV",p:Harmonic
 s:1c9a:00820000:332c:013e:1:0:0,"MILADY TV",p:Harmonic
 s:1c9b:00820000:332c:013e:1:0:0,"Natali TV",p:Harmonic
@@ -3779,12 +3779,12 @@ s:0ee8:011a0000:07ee:0002:25:0:0,"SkyHallmark+HD",p:BSkyB
 s:0ee9:011a0000:07ee:0002:25:0:0,"Sky ScFi/HorHD",p:BSkyB
 s:0eeb:011a0000:07ee:0002:25:0:0,"Sky Comedy HD",p:BSkyB
 s:1447:011a0000:07ee:0002:25:0:0,"Disney+CineHD",p:BSkyB
-s:177e:011a0000:07ee:0002:25:0:0,"IndianaJonesHD",p:BSkyB
-s:1782:011a0000:07ee:0002:25:0:0,"SkyShaunHD",p:BSkyB
+s:177e:011a0000:07ee:0002:25:0:0,"Sky Action HD",p:BSkyB
+s:1782:011a0000:07ee:0002:25:0:0,"Sky Family HD",p:BSkyB
 s:1784:011a0000:07ee:0002:25:0:0,"Sky Christmas HD",p:BSkyB
 s:1785:011a0000:07ee:0002:25:0:0,"SkyPremiereHD",p:BSkyB
 s:1791:011a0000:07ee:0002:25:0:0,"SkyAnimationHD",p:BSkyB
-s:17ae:011a0000:07ee:0002:25:0:0,"Sky M:I HD",p:BSkyB
+s:17ae:011a0000:07ee:0002:25:0:0,"Sky Thriller HD",p:BSkyB
 s:1465:011a0000:07f0:0002:31:0:0,"5221",p:BSkyB
 s:264a:011a0000:07f0:0002:31:0:0,"SkySpDartsUHD",p:BSkyB
 s:2654:011a0000:07f0:0002:31:0:0,"SkySpDartsUHD",p:BSkyB
@@ -3887,7 +3887,7 @@ s:c491:011a0000:0811:0002:1:0:0,"NOW 70s",p:BSkyB
 s:c497:011a0000:0811:0002:1:0:0,"Rewind TV",p:BSkyB
 s:c49f:011a0000:0811:0002:1:0:0,"Sikh Channel",p:BSkyB
 s:c4ae:011a0000:0811:0002:1:0:0,"BLAZE",p:BSkyB
-s:c4b0:011a0000:0811:0002:1:0:0,"NOW XMAS",p:BSkyB
+s:c4b0:011a0000:0811:0002:1:0:0,"Clubland TV",p:BSkyB
 s:c4b3:011a0000:0811:0002:1:0:0,"NOW ROCK",p:BSkyB
 s:c4b5:011a0000:0811:0002:1:0:0,"NOW 90s & 00s",p:BSkyB
 s:c4b8:011a0000:0811:0002:1:0:0,"Zee TV",p:BSkyB
