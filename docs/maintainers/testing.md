@@ -10,13 +10,13 @@ and worked, the last one on that day, and that the code changed after those test
 wrote down which version ran. "In a container" means the software of the image on a PC: no screens, no tuner.
 
 <!-- BEGIN generated: python3 scripts/docs/testing_matrix.py -->
-Of the 916 combinations of a function with an image, tuner, receiver or program, 446 ran on a real receiver or in a real run: 43 with the code of today, 384 with older code, 16 with a version that was not written down and 3 with a known problem. Another 114 ran only in a container of the image (114 with older or unknown code), 193 only in automated tests, and 163 not at all.
+Of the 916 combinations of a function with an image, tuner, receiver or program, 446 ran on a real receiver or in a real run: 22 with the code of today, 401 with older code, 20 with a version that was not written down and 3 with a known problem. Another 114 ran only in a container of the image (114 with older or unknown code), 193 only in automated tests, and 163 not at all.
 
 | Image | Plugin | Script | Lite plugin |
 |---|---|---|---|
-| OpenATV 8.0 | 47 of 52: 9 code of today, 36 older code, 2 version unknown; last 2026-12-30 | 17 of 21: 5 code of today, 12 older code; last 2026-12-30 | 4 of 9, code of today; last 2026-12-30 |
+| OpenATV 8.0 | 47 of 52: 41 older code, 6 version unknown; last 2026-12-30 | 17 of 21: 5 code of today, 12 older code; last 2026-12-30 | 4 of 9, code of today; last 2026-12-30 |
 | OpenATV 7.x | 28 of 52, older code; last 2026-12-28 | 19 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
-| OpenPLi 9.2 | 26 of 52: 7 code of today, 19 older code; last 2026-12-30 | 18 of 21, older code; last 2026-12-28 | 8 of 9: 2 code of today, 6 older code; last 2026-12-30 |
+| OpenPLi 9.2 | 26 of 52, older code; last 2026-12-30 | 18 of 21, older code; last 2026-12-28 | 8 of 9: 2 code of today, 6 older code; last 2026-12-30 |
 | OpenViX 6.9 | 25 of 52, older code; last 2026-12-29 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
 | OpenBH | 25 of 52, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
 | Egami | 25 of 52, older code; last 2026-12-28 | 18 of 21, older code; last 2026-12-28 | 8 of 9, older code; last 2026-12-28 |
@@ -34,14 +34,14 @@ Of the 916 combinations of a function with an image, tuner, receiver or program,
 
 | Tuner | Plugin |
 |---|---|
-| DVB-S2 FBC | 6 of 6: 2 code of today, 4 older code; last 2026-12-30 |
+| DVB-S2 FBC | 6 of 6, older code; last 2026-12-30 |
 | DVB-S2, not FBC | Not yet |
 | Unicable / JESS | Not yet |
 | Positioner | Not yet |
 | Multistream / PLS | Not yet |
 | T2MI | Not yet |
 | DVB-C | 1 of 2, older code; last 2026-12-29 |
-| DVB-T/T2 | 2 of 3: 1 code of today, 1 older code; last 2026-12-30 |
+| DVB-T/T2 | 2 of 3, older code; last 2026-12-30 |
 | No tuner for it | 2 of 3, version unknown; last 2026-12-19 |
 
 | List | Read by a program |

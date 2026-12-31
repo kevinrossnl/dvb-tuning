@@ -273,6 +273,23 @@ def test_self_test_summary_counts_in_singular_and_plural():
 	assert layout.report_preview(report).startswith("1 OK, 1 warning, 1 failure\n")
 
 
+def test_self_test_a_missing_token_is_a_warning_and_a_bad_one_a_failure():
+	"""Contribute scans on without a token (not connected yet, or removed with the package): the lists still work, so a
+	warning. A token that GitHub refuses, or that can not be one, is a failure."""
+	def refused(method, url, headers, body, timeout):
+		return 401, b"{}"
+
+	ready = {"region": "NL", "name": "testbox"}
+	assert "token is missing" in up.settings_problem(up.normalize(ready))  # nothing else is missing
+	missing = selftest.token(up.normalize(ready), refused)
+	assert [r[:2] for r in missing] == [(selftest.WARN, "account")]
+	assert "the access token is missing" in missing[0][2]
+	assert selftest.token(up.normalize(dict(ready, token="github_pat_x y")), refused)[0][0] == selftest.FAIL
+	assert selftest.token(up.normalize(dict(ready, token="github_pat_abc")), refused)[0][0] == selftest.FAIL
+	no_country = selftest.token(up.normalize({"name": "testbox"}), refused)
+	assert no_country[0][0] == selftest.FAIL  # another setting is wrong: still a failure
+
+
 def test_self_test_warns_when_sync_fork_lacks_the_workflow_permission(monkeypatch):
 	"""Update my fork automatically on, token without "workflow": a WARN with the advice, not a failure."""
 	lines = [(True, "token accepted (user anna)"), (up.WARN, "Update my fork automatically is on, but the token has no workflow permission"),

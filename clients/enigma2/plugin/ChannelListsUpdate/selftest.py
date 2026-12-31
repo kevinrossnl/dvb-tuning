@@ -436,6 +436,8 @@ def network_repository(s, source=None, transport=uploader.urllib_transport, tune
 
 def token(s, transport=uploader.urllib_transport):
 	ok, lines = uploader.test_connection(s, transport)
+	if not ok and not s["token"] and [getattr(text, "field", None) for _state, text in lines] == ["token"]:
+		lines = [(uploader.WARN, lines[0][1])]  # not connected (yet): nothing is sent, but the lists work
 	out = [(WARN if state == uploader.WARN else OK if state else FAIL if state is False else INFO, "account",
 		text if hasattr(text, "template") else data(text)) for state, text in lines]
 	return out or [(FAIL if not ok else OK, "account", M(N_("connection test")))]
