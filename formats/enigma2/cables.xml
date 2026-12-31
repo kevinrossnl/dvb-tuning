@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-	File created on Wednesday, 30th of December 2026 08:37:00 [UTC], commit 84b34b26904bc00f3d59669411ecc8a847cc65b5
+	File created on Thursday, 31st of December 2026 05:10:00 [UTC], commit b40c718ac5305f4adec418359d6367e934f675b3
 -->
 <cables>
 	<cable name="CableBruteforce All" flags="9" id="xx:cable:cablebruteforceall">
@@ -10501,7 +10501,7 @@
 	<cable name="DELTA Maassluis (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway62276228maassluis" oldnames="Caiway 6227/6228 Maassluis">
 		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 	</cable>
-	<cable name="DELTA Midden-Holland (Gouda) (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway4683middengouda" oldnames="Caiway 4683 Midden-Holland/Gouda">
+	<cable name="DELTA Midden-Holland (Gouda) (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway4683middengouda" oldnames="Caiway 4683 Midden-Holland/Gouda|REKAM CAIW Gouda">
 		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 	</cable>
 	<cable name="DELTA Oss, Ravenstein, Heumen, Malden (start frequency)" flags="9" countrycode="NLD" id="nl:cable:caiway7524stkabeltelevisiebrabantgelderl" oldnames="Caiway 7524 St. Kabeltelevisie Brabant Gelderland">
@@ -10527,10 +10527,6 @@
 	</cable>
 	<cable name="Kabelnoord (start frequency)" flags="9" countrycode="NLD" id="nl:cable:kabelnoord" oldnames="kabelnoord">
 		<transponder frequency="306000" symbol_rate="6875000" fec_inner="0" modulation="5" />
-	</cable>
-	<cable name="REKAM CAIW Gouda" flags="9" countrycode="NLD" id="nl:cable:rekamcaiwgouda">
-		<transponder frequency="163000" symbol_rate="6875000" fec_inner="0" modulation="3" />
-		<transponder frequency="770000" symbol_rate="6900000" fec_inner="0" modulation="3" />
 	</cable>
 	<cable name="SKP Pijnacker (start frequency)" flags="9" countrycode="NLD" id="nl:cable:skppijnacker">
 		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
