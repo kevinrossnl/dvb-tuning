@@ -1,29 +1,29 @@
 {
  "format": 1,
- "generated": "2026-12-31 08:34 UTC",
- "commit": "b40c718ac5305f4adec418359d6367e934f675b3",
- "code": "b40c718ac5305f4adec418359d6367e934f675b3",
- "run": "52932328827",
+ "generated": "2027-01-01 08:54 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "code": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "run": "53115793477",
  "lists": {
   "satellites": {
    "entries": 210,
    "lines": 3348,
-   "sha256": "1ad400530b7fbd86dc2746466b627ca949ac353eee0370d726a610e71c40484a"
+   "sha256": "b68956c0411ce006a4e77690cc8bb2e7ad61e0d2aafec21d1ae8513587b5d483"
   },
   "cables": {
    "entries": 234,
    "lines": 11680,
-   "sha256": "df7b8b29347b5872984386e230b53e4b89f2a4c8e71028f8f029064123cbf0f6"
+   "sha256": "76fc8589045aca5bbb28d711715a299ae2ca84cb117d8712869811415dd33f22"
   },
   "terrestrial": {
    "entries": 1573,
    "lines": 15116,
-   "sha256": "03fa167c5085087baf16afe71e9e576cdc1f8973cc2fd40a70e64a3d8a293b8a"
+   "sha256": "94eec748295c64a4721d77da9ab23fafc5bfe42983bdd810c8a30889c89a477b"
   },
   "atsc": {
    "entries": 109,
    "lines": 3299,
-   "sha256": "0d8b73688fa393d490db229b29eaf5b096dba02c16ea1a4f4253d1413994b88f"
+   "sha256": "0a8c3c7d406c71163f50be12131ae26bd5118e36219f4be202073fc6e1c96e04"
   }
  },
  "sources": [
@@ -34,7 +34,7 @@
     "terrestrial",
     "atsc"
    ],
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "commit": "fdaa8671d55231a7b960a4c0432f1680860e9cd1"
   },
   {
@@ -42,7 +42,7 @@
    "lists": [
     "satellites"
    ],
-   "read": "2026-12-31",
+   "read": "2027-01-01",
    "commit": "f5c0103e"
   },
   {
@@ -1208,8 +1208,8 @@
    "lists": [
     "satellites"
    ],
-   "read": "2026-12-29",
-   "sha256": "b511f5d25f02f0adf2e62cbc0b048288ddf07ff10ff3d0b78d46d2080d48d0a4"
+   "read": "2027-01-01",
+   "sha256": "167b832b5cfe5b4e1c549d8a1a1b66494fd2e586a8ea8a680af43f1816a93607"
   }
  ]
 }
