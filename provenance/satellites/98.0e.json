@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "98.0e",
+ "satellites": [
+  {"position": 981, "name": "98.0E C-band ChinaSat 11", "changed": {"lyngsat": {"date": "2026-11-12"}}, "lines": [
+   {"line": "3975 V 34284 DVB-S2 8PSK 5/6", "frequency": 3975000, "symbol_rate": 34284000, "sources": ["lyngsat"]},
+   {"line": "4093 H 42855 DVB-S2 8PSK 3/4", "frequency": 4093000, "symbol_rate": 42855000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
