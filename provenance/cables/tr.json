@@ -1,0 +1,40 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "cable",
+ "code": "tr",
+ "networks": [
+  {"key": "TR-turksatkablotv", "name": "Türksat KabloTV", "lines": [
+   {"line": "298 MHz 6900 kS/s QAM256", "frequency": 298000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "314 MHz 6900 kS/s QAM256", "frequency": 314000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "322 MHz 6900 kS/s QAM256", "frequency": 322000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "330 MHz 6900 kS/s QAM256", "frequency": 330000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "338 MHz 6900 kS/s QAM256", "frequency": 338000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "346 MHz 6900 kS/s QAM256", "frequency": 346000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "354 MHz 6900 kS/s QAM256", "frequency": 354000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "362 MHz 6900 kS/s QAM256", "frequency": 362000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "370 MHz 6900 kS/s QAM256", "frequency": 370000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "378 MHz 6900 kS/s QAM256", "frequency": 378000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "386 MHz 6900 kS/s QAM256", "frequency": 386000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "394 MHz 6900 kS/s QAM256", "frequency": 394000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "402 MHz 6900 kS/s QAM256", "frequency": 402000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "410 MHz 6900 kS/s QAM256", "frequency": 410000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "418 MHz 6900 kS/s QAM256", "frequency": 418000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "426 MHz 6900 kS/s QAM256", "frequency": 426000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "434 MHz 6900 kS/s QAM256", "frequency": 434000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "442 MHz 6900 kS/s QAM256", "frequency": 442000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "450 MHz 6900 kS/s QAM256", "frequency": 450000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "458 MHz 6900 kS/s QAM256", "frequency": 458000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "466 MHz 6900 kS/s QAM256", "frequency": 466000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "474 MHz 6900 kS/s QAM256", "frequency": 474000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "482 MHz 6900 kS/s QAM256", "frequency": 482000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "490 MHz 6900 kS/s QAM256", "frequency": 490000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "498 MHz 6900 kS/s QAM256", "frequency": 498000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "506 MHz 6900 kS/s QAM256", "frequency": 506000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "514 MHz 6900 kS/s QAM256", "frequency": 514000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "522 MHz 6900 kS/s QAM256", "frequency": 522000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "530 MHz 6900 kS/s QAM256", "frequency": 530000, "symbol_rate": 6900000, "sources": ["tr-turksat"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
