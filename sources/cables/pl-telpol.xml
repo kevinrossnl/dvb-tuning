@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:44 [UTC] from the source pl-telpol only (cables.xml; licence: no licence stated (© Telpol); only facts are taken; Source: Telpol)
+-->
+<cables>
+	<cable name="Telpol (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="610000" symbol_rate="6875000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
