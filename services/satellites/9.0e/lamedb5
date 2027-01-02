@@ -1,0 +1,333 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 9.0E, generated 2027-01-02; 29 transponders, 301 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:005a0000:14b4:009c,s:11785000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:0001:0064,s:11823000:27500000:0:3:90:2:0
+t:005a0000:1644:009c,s:11861000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:c3aa:009e,s:11881000:30000000:1:3:90:2:0:1:2:0:2
+t:005a0000:170c:009e,s:11900000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:c3be:009e,s:11919000:30000000:1:3:90:2:0:1:2:0:2
+t:005a0000:0009:00aa,s:11938000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:1838:009e,s:11958000:27500000:1:2:90:2:0:1:2:0:2
+t:005a0000:1900:009c,s:11996000:27500000:1:3:90:2:0
+t:005a0000:1964:009c,s:12015000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:19c8:009e,s:12034000:27500000:1:3:90:2:0:1:2:0:2
+t:005a0000:0002:00aa,s:12054000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:0384:0110,s:12111000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:3:262140:1
+t:005a0000:0389:0110,s:12111000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:4:262140:1
+t:005a0000:0385:0110,s:12149000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:2:262140:1
+t:005a0000:0008:00aa,s:12169000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:68e1:217c,s:12226000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:19:262140:1
+t:005a0000:50e1:217c,s:12226000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:20:262140:1
+t:005a0000:1edc:009c,s:12245000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:80e1:217c,s:12303000:31400000:1:6:90:2:0:1:2:0:2,MIS/PLS:21:262140:1
+t:005a0000:80e3:217c,s:12303000:31400000:1:6:90:2:0:1:2:0:2,MIS/PLS:22:262140:1
+t:005a0000:0200:001d,s:12341000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:35:0:1
+t:005a0000:7918:217c,s:12341000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:36:0:1
+t:005a0000:70e1:217c,s:12380000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:24:262140:1
+t:005a0000:98e1:217c,s:12380000:31400000:1:2:90:2:0:1:4:0:2,MIS/PLS:25:262140:1
+t:005a0000:0006:00aa,s:12399000:27500000:0:2:90:2:0:1:2:0:2
+t:005a0000:28e1:217c,s:12466000:41950000:1:2:90:2:0:1:4:0:2,MIS/PLS:13:262140:1
+t:005a0000:48e1:217c,s:12466000:41950000:1:2:90:2:0:1:4:0:2,MIS/PLS:17:262140:1
+t:005a0000:60e1:217c,s:12466000:41950000:1:2:90:2:0:1:4:0:2,MIS/PLS:23:262140:1
+s:00d8:005a0000:14b4:009c:22:0:0,"Comedy Central Deutschland",p:Canal+ Germany
+s:065e:005a0000:0001:0064:2:0:0,"Radio Carrefour ipermercati",p:Skylogic
+s:0668:005a0000:0001:0064:2:0:0,"Radio Carrefour market",p:Skylogic
+s:0712:005a0000:0001:0064:22:0:0,"Sisal TV 1",p:Skylogic
+s:0726:005a0000:0001:0064:22:0:0,"Sisal TV 3",p:Skylogic
+s:0730:005a0000:0001:0064:22:0:0,"Sisal TV 4",p:Skylogic
+s:073a:005a0000:0001:0064:22:0:0,"Sisal TV 5",p:Skylogic
+s:0744:005a0000:0001:0064:22:0:0,"EuroNews Russkiy",p:Skylogic
+s:074e:005a0000:0001:0064:25:0:0,"GoldBet League",p:Skylogic
+s:0762:005a0000:0001:0064:25:0:0,"GoldBet Racing",p:Skylogic
+s:0780:005a0000:0001:0064:22:0:0,"AMC Ukraine",p:Skylogic
+s:00ec:005a0000:1644:009c:22:0:0,"BBC News Europe",p:Canal+ Germany
+s:1388:005a0000:c3aa:009e:25:0:0,"Travel Channel Europe",p:Skydance
+s:13ec:005a0000:c3aa:009e:25:0:0,"HGTV Pan Regional",p:Skydance
+s:1450:005a0000:c3aa:009e:25:0:0,"TLC Balkan",p:Skydance
+s:14b4:005a0000:c3aa:009e:25:0:0,"Discovery Channel Central Europe",p:Skydance
+s:1518:005a0000:c3aa:009e:25:0:0,"Animal Planet Europe",p:Skydance
+s:157c:005a0000:c3aa:009e:25:0:0,"Investigation Discovery Europe",p:Skydance
+s:15e0:005a0000:c3aa:009e:25:0:0,"TLC Pan Regional",p:Skydance
+s:1644:005a0000:c3aa:009e:25:0:0,"Discovery Science Europe",p:Skydance
+s:16a8:005a0000:c3aa:009e:25:0:0,"Food Network EMEA",p:Skydance
+s:170c:005a0000:c3aa:009e:25:0:0,"TLC Pan Regional",p:Skydance
+s:000e:005a0000:170c:009e:25:0:0,"Trace Sport Stars"
+s:000f:005a0000:170c:009e:25:0:0,"Trace Urban"
+s:0017:005a0000:170c:009e:22:0:0,"RTB TV"
+s:0018:005a0000:170c:009e:2:0:0,"RTB Radio"
+s:0019:005a0000:170c:009e:22:0:0,"RTI 1"
+s:001e:005a0000:170c:009e:22:0:0,"Télé Sahel"
+s:0067:005a0000:170c:009e:22:0:0,"JimJam Middle East"
+s:0068:005a0000:170c:009e:22:0:0,"JimJam Europe"
+s:0074:005a0000:170c:009e:22:0:0,"Bénin TV"
+s:0078:005a0000:170c:009e:2:0:0,"AFN The Eagle Atlantic"
+s:0087:005a0000:170c:009e:2:0:0,"AFN The Eagle Aviano"
+s:0088:005a0000:170c:009e:2:0:0,"AFN The Eagle Bavaria"
+s:0089:005a0000:170c:009e:2:0:0,"AFN The Eagle Benelux"
+s:008a:005a0000:170c:009e:2:0:0,"AFN The Eagle Incirlik"
+s:008b:005a0000:170c:009e:2:0:0,"AFN The Eagle Kaiserslautern"
+s:008c:005a0000:170c:009e:2:0:0,"AFN The Eagle Naples"
+s:008d:005a0000:170c:009e:2:0:0,"AFN The Eagle Rota"
+s:008e:005a0000:170c:009e:2:0:0,"AFN The Eagle Souda Bay"
+s:008f:005a0000:170c:009e:2:0:0,"AFN The Eagle Spangdahlem"
+s:0090:005a0000:170c:009e:2:0:0,"AFN The Eagle Stuttgart"
+s:0091:005a0000:170c:009e:2:0:0,"AFN The Eagle Vicenza"
+s:0092:005a0000:170c:009e:2:0:0,"AFN The Eagle Wiesbaden"
+s:0093:005a0000:170c:009e:2:0:0,"AFN The Eagle Bahrain"
+s:0094:005a0000:170c:009e:2:0:0,"AFN The Eagle Sembach"
+s:00e9:005a0000:170c:009e:25:0:0,"EBS"
+s:01b1:005a0000:170c:009e:25:0:0,"EBS+"
+s:17d4:005a0000:c3be:009e:25:0:0,"Cartoon Network Central & Eastern Europe",p:Skydance
+s:1838:005a0000:c3be:009e:25:0:0,"Discovery Channel Hungary",p:Skydance
+s:1900:005a0000:c3be:009e:25:0:0,"Cartoonito Central & Eastern Europe",p:Skydance
+s:1a2c:005a0000:c3be:009e:25:0:0,"Warner TV Czech",p:Skydance
+s:1a90:005a0000:c3be:009e:25:0:0,"Eurosport 1 France",p:Skydance
+s:1af4:005a0000:c3be:009e:25:0:0,"Eurosport 2 France",p:Skydance
+s:0470:005a0000:0009:00aa:22:0:0,"ERT Cosmos",p:Magenta TV
+s:0065:005a0000:1838:009e:25:0:0,"M1"
+s:0066:005a0000:1838:009e:25:0:0,"M2"
+s:0067:005a0000:1838:009e:25:0:0,"Duna TV"
+s:0068:005a0000:1838:009e:25:0:0,"M4 Sport"
+s:0069:005a0000:1838:009e:25:0:0,"Duna World"
+s:006a:005a0000:1838:009e:25:0:0,"M5"
+s:0097:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:0098:005a0000:1838:009e:2:0:0,"Petöfi Rádió"
+s:0099:005a0000:1838:009e:2:0:0,"Bartók Rádió"
+s:009a:005a0000:1838:009e:2:0:0,"Nemzetiségi Rádió"
+s:009b:005a0000:1838:009e:2:0:0,"Parlamenti Rádió"
+s:009c:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:009e:005a0000:1838:009e:2:0:0,"Magyar Katolikus Rádió"
+s:00a1:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:00a2:005a0000:1838:009e:2:0:0,"Petöfi Rádió"
+s:00a3:005a0000:1838:009e:2:0:0,"Bartók Rádió"
+s:00a6:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:00a7:005a0000:1838:009e:2:0:0,"Kossuth Rádió"
+s:00a8:005a0000:1838:009e:2:0:0,"Dankó Rádió"
+s:026b:005a0000:1900:009c:1:0:0,"CCTV 4 Europe",p:Globecast
+s:026c:005a0000:1900:009c:1:0:0,"CGTN Español",p:Globecast
+s:026d:005a0000:1900:009c:1:0:0,"CGTN Russkij",p:Globecast
+s:026e:005a0000:1900:009c:1:0:0,"CGTN Arabic",p:Globecast
+s:026f:005a0000:1900:009c:1:0:0,"CGTN Documentary",p:Globecast
+s:01a5:005a0000:1964:009c:22:0:0,"Nickelodeon Deutschland",p:Canal+ Germany
+s:00ca:005a0000:19c8:009e:25:0:0,"M6 Suisse",p:Globecast
+s:00cc:005a0000:19c8:009e:25:0:0,"6ter Suisse",p:Globecast
+s:00cd:005a0000:19c8:009e:25:0:0,"W9 Suisse",p:Globecast
+s:0161:005a0000:19c8:009e:1:0:0,"Phoenix InfoNews Channel",p:Globecast
+s:0162:005a0000:19c8:009e:22:0:0,"ORTM 1",p:Globecast
+s:03ed:005a0000:0002:00aa:25:0:0,"Vouli TV",p:Magenta TV
+s:03f4:005a0000:0002:00aa:22:0:0,"4E",p:Magenta TV
+s:1c00:005a0000:0384:0110:25:0:0,"Sicilia 242"
+s:1c01:005a0000:0384:0110:22:0:0,"Bom Channel 68"
+s:1c02:005a0000:0384:0110:22:0:0,"Príma Free"
+s:1c03:005a0000:0384:0110:25:0:0,"Canale 122"
+s:1c04:005a0000:0384:0110:22:0:0,"Fascino TV 157"
+s:1c06:005a0000:0384:0110:22:0:0,"Canale 165"
+s:1c07:005a0000:0384:0110:22:0:0,"Tesory Channel"
+s:1c08:005a0000:0384:0110:22:0:0,"María+Visión Italia"
+s:1c0b:005a0000:0384:0110:22:0:0,"Genius 240"
+s:1c0d:005a0000:0384:0110:22:0:0,"Canale 168"
+s:1c0e:005a0000:0384:0110:22:0:0,"Canale 169"
+s:1c0f:005a0000:0384:0110:22:0:0,"Orler TV"
+s:1c10:005a0000:0384:0110:22:0:0,"Linea Gem"
+s:1c11:005a0000:0384:0110:22:0:0,"Deluxe 139"
+s:1c12:005a0000:0384:0110:22:0:0,"ArteInvestimenti TV"
+s:1c13:005a0000:0384:0110:22:0:0,"Fascino TV 147"
+s:1c14:005a0000:0384:0110:22:0:0,"Equ TV"
+s:1c16:005a0000:0384:0110:2:0:0,"Radio Radio"
+s:1c18:005a0000:0384:0110:22:0:0,"Padre Pio TV"
+s:1c1f:005a0000:0384:0110:22:0:0,"AP Channel"
+s:1c20:005a0000:0384:0110:2:0:0,"Radio Margherita"
+s:1c26:005a0000:0384:0110:22:0:0,"Nexum TV"
+s:1c29:005a0000:0384:0110:22:0:0,"BeJoy Kids"
+s:1c2b:005a0000:0384:0110:22:0:0,"Parole di Vita"
+s:084c:005a0000:0389:0110:25:0:0,"Boing Italia"
+s:084d:005a0000:0389:0110:25:0:0,"Cartoonito Italia"
+s:084e:005a0000:0389:0110:22:0:0,"Boing Plus"
+s:0865:005a0000:0389:0110:25:0:0,"QVC Italia"
+s:0866:005a0000:0389:0110:25:0:0,"Top Crime"
+s:0867:005a0000:0389:0110:25:0:0,"Focus"
+s:0868:005a0000:0389:0110:25:0:0,"Cine 34"
+s:0065:005a0000:0385:0110:25:0:0,"R101 TV",p:Mediaset
+s:0066:005a0000:0385:0110:25:0:0,"La 5",p:Mediaset
+s:0067:005a0000:0385:0110:25:0:0,"Iris",p:Mediaset
+s:0068:005a0000:0385:0110:25:0:0,"Italia 2",p:Mediaset
+s:006a:005a0000:0385:0110:25:0:0,"27 Twentyseven",p:Mediaset
+s:0072:005a0000:0385:0110:25:0:0,"TGCom 24",p:Mediaset
+s:0074:005a0000:0385:0110:25:0:0,"Radio 105 TV",p:Mediaset
+s:0078:005a0000:0385:0110:2:0:0,"R101",p:Mediaset
+s:0079:005a0000:0385:0110:2:0:0,"Radio 105",p:Mediaset
+s:007a:005a0000:0385:0110:2:0:0,"Virgin Radio Italy",p:Mediaset
+s:007b:005a0000:0385:0110:2:0:0,"Radio Monte Carlo",p:Mediaset
+s:03fb:005a0000:0008:00aa:25:0:0,"Magenta TV Promo Channel",p:Magenta TV
+s:1a91:005a0000:68e1:217c:25:0:0,"Canale Dieci"
+s:1a92:005a0000:68e1:217c:25:0:0,"Gold TV Netweek"
+s:1a93:005a0000:68e1:217c:25:0:0,"Teleuniverso"
+s:1a94:005a0000:68e1:217c:25:0:0,"Lazio TV 13"
+s:1a95:005a0000:68e1:217c:25:0:0,"Radio Roma News TV"
+s:1a96:005a0000:68e1:217c:25:0:0,"Radio Roma TV"
+s:1a97:005a0000:68e1:217c:25:0:0,"Teleroma 56"
+s:1a98:005a0000:68e1:217c:22:0:0,"T9"
+s:1a99:005a0000:68e1:217c:22:0:0,"Teleroma 56 Sport"
+s:1a9a:005a0000:68e1:217c:22:0:0,"TRL"
+s:1a9b:005a0000:68e1:217c:25:0:0,"Mana' Mana' Sport"
+s:1a9c:005a0000:68e1:217c:22:0:0,"Canale Italia"
+s:1a9d:005a0000:68e1:217c:22:0:0,"Roma Sport 100%"
+s:1a9e:005a0000:68e1:217c:25:0:0,"7 Gold"
+s:1a9f:005a0000:68e1:217c:25:0:0,"Radio Globo TV"
+s:1aa0:005a0000:68e1:217c:22:0:0,"Teleregione 74"
+s:1aa3:005a0000:68e1:217c:22:0:0,"Teleitalia 41"
+s:1aa4:005a0000:68e1:217c:2:0:0,"Romantica Radio"
+s:1389:005a0000:50e1:217c:25:0:0,"RTV 38"
+s:138a:005a0000:50e1:217c:25:0:0,"Toscana TV"
+s:138b:005a0000:50e1:217c:25:0:0,"Noi TV"
+s:138c:005a0000:50e1:217c:25:0:0,"TV 9 Telemaremma"
+s:138d:005a0000:50e1:217c:25:0:0,"TVL"
+s:138e:005a0000:50e1:217c:22:0:0,"Granducato"
+s:138f:005a0000:50e1:217c:22:0:0,"Teletruria"
+s:1390:005a0000:50e1:217c:22:0:0,"TVR Teleitalia 7 Gold"
+s:1391:005a0000:50e1:217c:22:0:0,"50 Canale"
+s:1392:005a0000:50e1:217c:22:0:0,"Italia 7"
+s:1394:005a0000:50e1:217c:22:0:0,"Teleregione Toscana"
+s:1395:005a0000:50e1:217c:22:0:0,"TeleSanDomenico"
+s:1396:005a0000:50e1:217c:22:0:0,"Alert System 88"
+s:1397:005a0000:50e1:217c:25:0:0,"Canale 3 Toscana"
+s:139a:005a0000:50e1:217c:22:0:0,"Canale Italia"
+s:139b:005a0000:50e1:217c:22:0:0,"Radio Bruno TV"
+s:0134:005a0000:1edc:009c:22:0:0,"Voxup",p:Canal+ Germany
+s:1f41:005a0000:80e1:217c:25:0:0,"Canale 21"
+s:1f42:005a0000:80e1:217c:25:0:0,"Televomero"
+s:1f43:005a0000:80e1:217c:25:0:0,"Tele A"
+s:1f44:005a0000:80e1:217c:25:0:0,"Canale 9"
+s:1f45:005a0000:80e1:217c:25:0:0,"Canale 8 Campania"
+s:1f46:005a0000:80e1:217c:25:0:0,"Telecapri"
+s:1f47:005a0000:80e1:217c:25:0:0,"Otto Channel Canale 16"
+s:1f48:005a0000:80e1:217c:22:0:0,"Prima Tivvú"
+s:1f49:005a0000:80e1:217c:25:0:0,"Lira TV"
+s:1f4b:005a0000:80e1:217c:25:0:0,"Irpinia TV 75"
+s:1f4c:005a0000:80e1:217c:25:0:0,"Kiss Kiss Napoli TV"
+s:1f4d:005a0000:80e3:217c:25:0:0,"TeleClub"
+s:1f5f:005a0000:80e3:217c:25:0:0,"StileTV"
+s:1f60:005a0000:80e3:217c:22:0:0,"Canale Italia"
+s:1f61:005a0000:80e3:217c:22:0:0,"Canale 58"
+s:1f63:005a0000:80e3:217c:25:0:0,"TDS"
+s:1f64:005a0000:80e3:217c:25:0:0,"Telecapri Sport"
+s:1f65:005a0000:80e3:217c:22:0:0,"Videonola"
+s:1f66:005a0000:80e3:217c:22:0:0,"105 TV"
+s:1f68:005a0000:80e3:217c:25:0:0,"GT Channel"
+s:1f6a:005a0000:80e3:217c:22:0:0,"Telenostra"
+s:1f6d:005a0000:80e3:217c:25:0:0,"Radio Marte TV"
+s:1f70:005a0000:80e3:217c:22:0:0,"Tele Dehon"
+s:1f71:005a0000:80e3:217c:2:0:0,"Romantica Radio"
+s:000d:005a0000:0200:001d:2:0:0,"Radio Italia",p:Persidera
+s:0028:005a0000:0200:001d:25:0:0,"Super Tennis",p:Persidera
+s:0037:005a0000:0200:001d:25:0:0,"Super!",p:Persidera
+s:003c:005a0000:0200:001d:25:0:0,"Radio Italia TV",p:Persidera
+s:0046:005a0000:0200:001d:25:0:0,"TV 8",p:Persidera
+s:0050:005a0000:0200:001d:22:0:0,"Cielo",p:Persidera
+s:005a:005a0000:0200:001d:22:0:0,"Sky TG 24 Canale 50",p:Persidera
+s:0064:005a0000:0200:001d:25:0:0,"TV 2000",p:Persidera
+s:0068:005a0000:0200:001d:2:0:0,"InBlu 2000",p:Persidera
+s:0069:005a0000:0200:001d:2:0:0,"Radio Vaticana 5",p:Persidera
+s:006e:005a0000:0200:001d:25:0:0,"Kiss Kiss TV",p:Persidera
+s:0092:005a0000:0200:001d:25:0:0,"Frisbee",p:Persidera
+s:0097:005a0000:0200:001d:25:0:0,"K2",p:Persidera
+s:00a0:005a0000:0200:001d:25:0:0,"Radio 24 TV",p:Persidera
+s:0001:005a0000:7918:217c:25:0:0,"Nove",p:Persidera
+s:0002:005a0000:7918:217c:25:0:0,"Discovery Turbo Italia",p:Persidera
+s:0009:005a0000:7918:217c:2:0:0,"Radio Deejay",p:Persidera
+s:000a:005a0000:7918:217c:2:0:0,"Radio Capital",p:Persidera
+s:000b:005a0000:7918:217c:2:0:0,"M2o",p:Persidera
+s:000c:005a0000:7918:217c:2:0:0,"Radio Maria Italia",p:Persidera
+s:0019:005a0000:7918:217c:25:0:0,"HGTV Italia",p:Persidera
+s:0028:005a0000:7918:217c:25:0:0,"Deejay TV",p:Persidera
+s:0046:005a0000:7918:217c:22:0:0,"Casa Italia 53",p:Persidera
+s:004e:005a0000:7918:217c:22:0:0,"Club TV",p:Persidera
+s:0050:005a0000:7918:217c:25:0:0,"Sportitalia HD",p:Persidera
+s:0052:005a0000:7918:217c:22:0:0,"Alma TV",p:Persidera
+s:0054:005a0000:7918:217c:22:0:0,"Gold TV Italia",p:Persidera
+s:0055:005a0000:7918:217c:22:0:0,"La 4 Italia",p:Persidera
+s:0056:005a0000:7918:217c:22:0:0,"Gold Invest",p:Persidera
+s:0057:005a0000:7918:217c:22:0:0,"Rete Italia",p:Persidera
+s:0058:005a0000:7918:217c:22:0:0,"TV 153",p:Persidera
+s:0059:005a0000:7918:217c:22:0:0,"Canale 162",p:Persidera
+s:005a:005a0000:7918:217c:22:0:0,"Gold Invest",p:Persidera
+s:0062:005a0000:7918:217c:22:0:0,"StarMarket",p:Persidera
+s:008b:005a0000:7918:217c:22:0:0,"Italia Channel 123",p:Persidera
+s:0091:005a0000:7918:217c:25:0:0,"RDS Social TV",p:Persidera
+s:0092:005a0000:7918:217c:2:0:0,"Radio Dimensione Suono",p:Persidera
+s:1b59:005a0000:70e1:217c:25:0:0,"Rete 8"
+s:1b5a:005a0000:70e1:217c:25:0:0,"Telemolise"
+s:1b5b:005a0000:70e1:217c:22:0:0,"Laq TV"
+s:1b5c:005a0000:70e1:217c:25:0:0,"TV Sei"
+s:1b5e:005a0000:70e1:217c:25:0:0,"Info Media News"
+s:1b5f:005a0000:70e1:217c:22:0:0,"Super J"
+s:1b60:005a0000:70e1:217c:25:0:0,"TeleRegione Canale 17"
+s:1b61:005a0000:70e1:217c:25:0:0,"Diciotto"
+s:1b62:005a0000:70e1:217c:22:0:0,"Canale Italia"
+s:1b65:005a0000:70e1:217c:22:0:0,"Rete 8 Sport"
+s:1b67:005a0000:70e1:217c:25:0:0,"TLT Canale 77"
+s:1b69:005a0000:70e1:217c:25:0:0,"Vera TV Canale 79"
+s:1b6a:005a0000:70e1:217c:22:0:0,"TRSP"
+s:1b6b:005a0000:70e1:217c:22:0:0,"Radio Parsifal Radio Visione"
+s:2649:005a0000:98e1:217c:25:0:0,"Video Calabria"
+s:264a:005a0000:98e1:217c:25:0:0,"La C TV"
+s:264b:005a0000:98e1:217c:25:0:0,"Ten TV"
+s:264c:005a0000:98e1:217c:25:0:0,"Calabria TV"
+s:264d:005a0000:98e1:217c:22:0:0,"RTI Canale 14"
+s:264e:005a0000:98e1:217c:22:0:0,"Esperia TV"
+s:264f:005a0000:98e1:217c:25:0:0,"Telespazio TV"
+s:2650:005a0000:98e1:217c:25:0:0,"La C OnAir"
+s:2651:005a0000:98e1:217c:22:0:0,"Tele A1"
+s:2652:005a0000:98e1:217c:22:0:0,"Canale Italia"
+s:2653:005a0000:98e1:217c:22:0:0,"L'altro Corriere TV"
+s:2654:005a0000:98e1:217c:25:0:0,"Tele Mia"
+s:2655:005a0000:98e1:217c:25:0:0,"Reggio TV"
+s:2656:005a0000:98e1:217c:22:0:0,"RTC Telecalabria"
+s:2657:005a0000:98e1:217c:22:0:0,"Telemormanno"
+s:2658:005a0000:98e1:217c:22:0:0,"Jonica Radio TV"
+s:2659:005a0000:98e1:217c:25:0:0,"Eccellenza Calabria"
+s:265a:005a0000:98e1:217c:25:0:0,"Tele Dehon"
+s:265b:005a0000:98e1:217c:22:0:0,"Video Touring"
+s:265c:005a0000:98e1:217c:25:0:0,"GS Channel"
+s:265d:005a0000:98e1:217c:22:0:0,"Digital TV"
+s:265e:005a0000:98e1:217c:2:0:0,"Romantica Radio"
+s:0428:005a0000:0006:00aa:2:0:0,"Peiraiki Ekklisia 91.2 FM",p:Magenta TV
+s:0af1:005a0000:28e1:217c:25:0:0,"Trentino TV"
+s:0af2:005a0000:28e1:217c:22:0:0,"RTTR"
+s:0af3:005a0000:28e1:217c:25:0:0,"Telepace Trento"
+s:0af4:005a0000:28e1:217c:25:0:0,"7 Gold Telepadova"
+s:0af5:005a0000:28e1:217c:22:0:0,"Telenuovo"
+s:0af6:005a0000:28e1:217c:25:0:0,"A3"
+s:0af8:005a0000:28e1:217c:25:0:0,"Tele Chiara"
+s:0af9:005a0000:28e1:217c:25:0:0,"TV 33"
+s:0afa:005a0000:28e1:217c:22:0:0,"TV 7 Triveneta"
+s:0afb:005a0000:28e1:217c:22:0:0,"Canale Italia"
+s:0afc:005a0000:28e1:217c:25:0:0,"ORF 1 Südtirol"
+s:0afd:005a0000:28e1:217c:25:0:0,"ORF Sport +"
+s:12c1:005a0000:48e1:217c:25:0:0,"TRC Modena"
+s:12c2:005a0000:48e1:217c:25:0:0,"TRC Bologna"
+s:12c3:005a0000:48e1:217c:25:0:0,"TeleReggio"
+s:12c4:005a0000:48e1:217c:25:0:0,"12 TV Parma"
+s:12c5:005a0000:48e1:217c:22:0:0,"TV Qui"
+s:12c6:005a0000:48e1:217c:25:0:0,"Teleromagna"
+s:12c7:005a0000:48e1:217c:22:0:0,"TR 24"
+s:12c9:005a0000:48e1:217c:22:0:0,"Telestense"
+s:12ca:005a0000:48e1:217c:22:0:0,"Teletricolore"
+s:12cb:005a0000:48e1:217c:25:0:0,"7 Gold"
+s:12cc:005a0000:48e1:217c:25:0:0,"Radio Bruno TV"
+s:12cd:005a0000:48e1:217c:22:0:0,"Canale Italia"
+s:12ce:005a0000:48e1:217c:22:0:0,"Icaro TV"
+s:12cf:005a0000:48e1:217c:22:0:0,"VideoRegione"
+s:12d0:005a0000:48e1:217c:2:0:0,"Radio Studio Delta"
+s:12d1:005a0000:48e1:217c:25:0:0,"ÈTV Rete 7"
+s:1771:005a0000:60e1:217c:25:0:0,"TV Centro Marche"
+s:1772:005a0000:60e1:217c:25:0:0,"Vera TV"
+s:1773:005a0000:60e1:217c:25:0:0,"ÈTV Marche"
+s:1774:005a0000:60e1:217c:25:0:0,"TVRS"
+s:1775:005a0000:60e1:217c:22:0:0,"Canale Italia"
+s:1776:005a0000:60e1:217c:25:0:0,"7 Gold Marche"
+s:1777:005a0000:60e1:217c:25:0:0,"Fano TV 19"
+s:1778:005a0000:60e1:217c:22:0:0,"Info 2000"
+s:1779:005a0000:60e1:217c:25:0:0,"Rossini TV"
+s:177e:005a0000:60e1:217c:25:0:0,"ÈTV +"
