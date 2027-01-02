@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<locations>
+	<terrestrial name="Algeria: channels in use (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:in-use" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Algeria: all possible channels (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:possible" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="746000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="778000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="794000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="802000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="810000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="818000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="826000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="834000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="842000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="850000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="858000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Adrar (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:adrar" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="722000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ain Defla (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:aindefla" channelplan="europe-uhf-only">
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Alger (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:alger" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="754000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Annaba (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:annaba" channelplan="europe-uhf-only">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="690000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Batna (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:batna" channelplan="europe-uhf-only">
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bechar (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:bechar" channelplan="europe-uhf-only">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bejaia (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:bejaia" channelplan="europe-uhf-only">
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Blida (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:blida" channelplan="europe-uhf-only">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bordj Bou Arreridj (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:bordjbouarreridj" channelplan="europe-uhf-only">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Bouira (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:bouira" channelplan="europe-uhf-only">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Boumerdes (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:boumerdes" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Constantine (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:constantine" channelplan="europe-uhf-only">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="706000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="730000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Djelfa (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:djelfa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="698000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="El Oued (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:eloued" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="El Tarf (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:eltarf" channelplan="europe-uhf-only">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="714000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ghardaia (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:ghardaia" channelplan="europe-uhf-only">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Guelma (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:guelma" channelplan="europe-uhf-only">
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Illizi (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:illizi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Jijel (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:jijel" channelplan="europe-uhf-only">
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Khenchela (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:khenchela" channelplan="europe-uhf-only">
+		<transponder centre_frequency="738000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Laghouat (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:laghouat" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="M'Sila (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:msila" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mascara (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:mascara" channelplan="europe-uhf-only">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="682000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="762000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Medea (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:medea" channelplan="europe-uhf-only">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mila (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:mila" channelplan="europe-uhf-only">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="674000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="786000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mostaganem (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:mostaganem" channelplan="europe-uhf-only">
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Naama (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:naama" channelplan="europe-uhf-only">
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Oran (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:oran" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ouargla (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:ouargla" channelplan="europe-uhf-only">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Oum El Bouaghi (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:oumelbouaghi" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="522000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Relizane (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:relizane" channelplan="europe-uhf-only">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Saida (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:saida" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="770000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Setif (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:setif" channelplan="europe-uhf-only">
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sidi Bel Abbes (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:sidibelabbes" channelplan="europe-uhf-only">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skikda (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:skikda" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Souk Ahras (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:soukahras" channelplan="europe-uhf-only">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tamanrasset (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:tamanrasset" channelplan="europe-uhf-only">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tebessa (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:tebessa" channelplan="europe-uhf-only">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tindouf (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:tindouf" channelplan="europe-uhf-only">
+		<transponder centre_frequency="666000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tipaza (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:tipaza" channelplan="europe-uhf-only">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tizi Ouzou (Europe DVB-T)" flags="5" countrycode="DZA" id="dz:mincom:tiziouzou" channelplan="europe-uhf-only">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
