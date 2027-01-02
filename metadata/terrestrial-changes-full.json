@@ -1,0 +1,31 @@
+{
+ "format": 1,
+ "delivery": "terrestrial",
+ "file": "terrestrial.xml",
+ "generated": "2026-12-29 16:58 UTC",
+ "summary": "1 region changed: new region Monaco: channels in use (2 transponders).",
+ "first_version": false,
+ "counts": {
+  "networks": 1,
+  "new_networks": 1,
+  "removed_networks": 0,
+  "new_transponders": 2,
+  "removed_transponders": 0,
+  "changed_transponders": 0
+ },
+ "networks": [
+  {
+   "key": "MC-allchannelsinuse",
+   "name": "Monaco: channels in use",
+   "status": "new",
+   "new": 2,
+   "removed": 0,
+   "changed": 0,
+   "lines": [
+    "New: 546 MHz",
+    "New: 586 MHz"
+   ]
+  }
+ ],
+ "checked": "2027-01-02 08:28 UTC"
+}
