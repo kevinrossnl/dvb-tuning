@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "135.0w",
+ "satellites": [
+  {"position": -1351, "name": "135.0W C-band SES 19", "changed": {"lyngsat": {"date": "2026-11-15"}}, "lines": [
+   {"line": "4050 H 15000 DVB-S2 8PSK 5/6", "frequency": 4050000, "symbol_rate": 15000000, "sources": ["lyngsat"]},
+   {"line": "4075 H 7500 DVB-S2 8PSK 5/6", "frequency": 4075000, "symbol_rate": 7500000, "sources": ["lyngsat"]},
+   {"line": "4100 H 30000 DVB-S2 8PSK 5/6", "frequency": 4100000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
