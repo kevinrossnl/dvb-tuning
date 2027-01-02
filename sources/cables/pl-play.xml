@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:44 [UTC] from the source pl-play only (cables.xml; licence: no licence stated (© P4 Sp. z o.o.); only facts are taken; the symbol rate and modulation are not on the page but in the manual of the same module of 2024-07-01; Source: Play (P4 Sp. z o.o.))
+-->
+<cables>
+	<cable name="Play Dolnośląskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Kujawsko-Pomorskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Lubelskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Lubuskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Mazowieckie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Małopolskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Opolskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Podkarpackie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Pomorskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Wielkopolskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="458000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Zachodniopomorskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Łódzkie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Śląskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="418000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+	<cable name="Play Świętokrzyskie (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
