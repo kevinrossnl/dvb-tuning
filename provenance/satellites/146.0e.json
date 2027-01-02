@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "146.0e",
+ "satellites": [
+  {"position": 1461, "name": "146.0E C-band Nusantara Satu", "changed": {"lyngsat": {"date": "2026-04-09"}}, "lines": [
+   {"line": "3579 V 17985 DVB-S QPSK 5/6", "frequency": 3579000, "symbol_rate": 17985000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
