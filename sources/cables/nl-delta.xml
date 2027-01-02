@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:44 [UTC] from the source nl-delta only (cables.xml; licence: disclaimer: no copying, and no storing in a database, without consent (© DELTA); only facts are taken; Source: DELTA)
+-->
+<cables>
+	<cable name="DELTA Aalsmeer, Kudelstaart, Uithoorn (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Albrandswaard (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="325000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Borculo, Geesteren, Gelselaar, Haarlo (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="369000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Capelle aan den IJssel (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Den Haag (Wateringse Veld), Midden-Delfland, Westland (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Doorn (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Harderwijk, Hierden (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="456000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Hendrik-Ido-Ambacht (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="325000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Hilvarenbeek (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="444000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA IJsselstein (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Krimpen aan den IJssel (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="338000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Loenen (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Maassluis (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Midden-Holland (Gouda) (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="538000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Oss, Ravenstein, Heumen, Malden (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="316000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Oudenbosch (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Schiedam (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="554000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Schouwen-Duiveland, Tholen, Noord- en Zuid-Beveland (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Twente (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="369000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Walcheren (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+	<cable name="DELTA Zeeuws-Vlaanderen (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="402000" symbol_rate="6875000" fec_inner="0" modulation="3" />
+	</cable>
+</cables>
