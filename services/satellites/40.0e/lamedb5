@@ -1,0 +1,6 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 40.0E, generated 2027-01-02; 1 transponders, 2 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:01910000:0023:0001,s:3933000:2693000:2:3:401:2:0:1:2:0:2
+s:0001:01910000:0023:0001:22:0:0,"Osetiya-Iryston"
+s:0002:01910000:0023:0001:22:0:0,"GTRK IR"
