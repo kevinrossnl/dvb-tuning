@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "cable",
+ "code": "si",
+ "networks": [
+  {"key": "SI-telemach", "name": "Telemach (start frequency)", "lines": [
+   {"line": "434 MHz 6875 kS/s QAM64", "frequency": 434000, "symbol_rate": 6875000, "sources": ["si-telemach"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
