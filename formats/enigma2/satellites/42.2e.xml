@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<satellites>
+	<sat name="42.0E Ka-band Türksat 3A/4A/5B/6A" flags="1" position="422">
+		<transponder frequency="18634000" symbol_rate="7000000" polarization="2" fec_inner="2" system="1" modulation="1" />
+		<transponder frequency="18658000" symbol_rate="4800000" polarization="2" fec_inner="4" system="1" modulation="2" />
+	</sat>
+</satellites>
