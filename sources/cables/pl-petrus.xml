@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:44 [UTC] from the source pl-petrus only (cables.xml; licence: no licence stated (© Petrus); only facts are taken; Source: Petrus)
+-->
+<cables>
+	<cable name="Petrus (start frequency)" flags="9" countrycode="POL">
+		<transponder frequency="442000" symbol_rate="6900000" fec_inner="0" modulation="5" />
+	</cable>
+</cables>
