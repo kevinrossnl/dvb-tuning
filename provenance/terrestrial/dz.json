@@ -1,0 +1,297 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "terrestrial",
+ "code": "dz",
+ "site_names": {
+  "DZ-adrar": "Adrar",
+  "DZ-aindefla": "Ain Defla",
+  "DZ-alger": "Alger",
+  "DZ-annaba": "Annaba",
+  "DZ-batna": "Batna",
+  "DZ-bechar": "Bechar",
+  "DZ-bejaia": "Bejaia",
+  "DZ-blida": "Blida",
+  "DZ-bordjbouarreridj": "Bordj Bou Arreridj",
+  "DZ-bouira": "Bouira",
+  "DZ-boumerdes": "Boumerdes",
+  "DZ-constantine": "Constantine",
+  "DZ-djelfa": "Djelfa",
+  "DZ-eloued": "El Oued",
+  "DZ-eltarf": "El Tarf",
+  "DZ-ghardaia": "Ghardaia",
+  "DZ-guelma": "Guelma",
+  "DZ-illizi": "Illizi",
+  "DZ-jijel": "Jijel",
+  "DZ-khenchela": "Khenchela",
+  "DZ-laghouat": "Laghouat",
+  "DZ-mascara": "Mascara",
+  "DZ-medea": "Medea",
+  "DZ-mila": "Mila",
+  "DZ-mostaganem": "Mostaganem",
+  "DZ-msila": "M'Sila",
+  "DZ-naama": "Naama",
+  "DZ-oran": "Oran",
+  "DZ-ouargla": "Ouargla",
+  "DZ-oumelbouaghi": "Oum El Bouaghi",
+  "DZ-relizane": "Relizane",
+  "DZ-saida": "Saida",
+  "DZ-setif": "Setif",
+  "DZ-sidibelabbes": "Sidi Bel Abbes",
+  "DZ-skikda": "Skikda",
+  "DZ-soukahras": "Souk Ahras",
+  "DZ-tamanrasset": "Tamanrasset",
+  "DZ-tebessa": "Tebessa",
+  "DZ-tindouf": "Tindouf",
+  "DZ-tipaza": "Tipaza",
+  "DZ-tiziouzou": "Tizi Ouzou"
+ },
+ "networks": [
+  {"key": "DZ-allchannelsinuse", "name": "Algeria: channels in use (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-adrar", "DZ-tamanrasset"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-adrar", "DZ-eloued", "DZ-skikda", "DZ-tamanrasset", "DZ-tebessa"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-laghouat", "DZ-oran", "DZ-oumelbouaghi", "DZ-tiziouzou"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-alger", "DZ-mascara", "DZ-skikda"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bouira", "DZ-eltarf"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-jijel", "DZ-oumelbouaghi"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-constantine"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bordjbouarreridj"]}]},
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-alger", "DZ-msila", "DZ-saida", "DZ-tipaza", "DZ-tiziouzou"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bejaia"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bechar", "DZ-ghardaia"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-medea", "DZ-naama"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-medea", "DZ-mila", "DZ-tipaza"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bechar", "DZ-tipaza"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-saida"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bouira", "DZ-tipaza"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-annaba", "DZ-relizane", "DZ-setif"]}]},
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-bechar", "DZ-boumerdes", "DZ-illizi", "DZ-mascara", "DZ-soukahras"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-blida", "DZ-sidibelabbes"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-guelma", "DZ-mascara"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-annaba", "DZ-mascara", "DZ-ouargla", "DZ-soukahras", "DZ-tindouf"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-mascara", "DZ-mila"]}]},
+   {"line": "682 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-mascara"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-alger", "DZ-annaba"]}]},
+   {"line": "698 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-djelfa"]}]},
+   {"line": "706 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-constantine"]}]},
+   {"line": "714 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-aindefla", "DZ-eltarf"]}]},
+   {"line": "722 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-adrar"]}]},
+   {"line": "730 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-constantine"]}]},
+   {"line": "738 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-aindefla", "DZ-khenchela"]}]},
+   {"line": "754 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-alger"]}]},
+   {"line": "762 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-mascara"]}]},
+   {"line": "770 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-mostaganem", "DZ-saida"]}]},
+   {"line": "786 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["dz-mincom"], "keys": ["DZ-alger", "DZ-batna", "DZ-bejaia", "DZ-mila"]}]}
+  ]},
+  {"key": "DZ-allchannelsscanlist", "name": "Algeria: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "698 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "706 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "714 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "722 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "730 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "738 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "746 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "754 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "762 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "770 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "778 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "786 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "794 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "802 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "810 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "818 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "826 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "834 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "842 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "850 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "858 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "DZ-adrar", "name": "Adrar (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-aindefla", "name": "Ain Defla (Europe DVB-T)", "lines": [
+   {"line": "714 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "738 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-alger", "name": "Alger (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "786 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-annaba", "name": "Annaba (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-batna", "name": "Batna (Europe DVB-T)", "lines": [
+   {"line": "786 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-bechar", "name": "Bechar (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-bejaia", "name": "Bejaia (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "786 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-blida", "name": "Blida (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-bordjbouarreridj", "name": "Bordj Bou Arreridj (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-bouira", "name": "Bouira (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-boumerdes", "name": "Boumerdes (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-constantine", "name": "Constantine (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "730 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-djelfa", "name": "Djelfa (Europe DVB-T)", "lines": [
+   {"line": "698 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-eloued", "name": "El Oued (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-eltarf", "name": "El Tarf (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "714 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-ghardaia", "name": "Ghardaia (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-guelma", "name": "Guelma (Europe DVB-T)", "lines": [
+   {"line": "658 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-illizi", "name": "Illizi (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-jijel", "name": "Jijel (Europe DVB-T)", "lines": [
+   {"line": "522 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-khenchela", "name": "Khenchela (Europe DVB-T)", "lines": [
+   {"line": "738 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-laghouat", "name": "Laghouat (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-msila", "name": "M'Sila (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-mascara", "name": "Mascara (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "762 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-medea", "name": "Medea (Europe DVB-T)", "lines": [
+   {"line": "586 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-mila", "name": "Mila (Europe DVB-T)", "lines": [
+   {"line": "594 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "786 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-mostaganem", "name": "Mostaganem (Europe DVB-T)", "lines": [
+   {"line": "770 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-naama", "name": "Naama (Europe DVB-T)", "lines": [
+   {"line": "586 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-oran", "name": "Oran (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-ouargla", "name": "Ouargla (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-oumelbouaghi", "name": "Oum El Bouaghi (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-relizane", "name": "Relizane (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-saida", "name": "Saida (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-setif", "name": "Setif (Europe DVB-T)", "lines": [
+   {"line": "634 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-sidibelabbes", "name": "Sidi Bel Abbes (Europe DVB-T)", "lines": [
+   {"line": "650 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-skikda", "name": "Skikda (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-soukahras", "name": "Souk Ahras (Europe DVB-T)", "lines": [
+   {"line": "642 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-tamanrasset", "name": "Tamanrasset (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-tebessa", "name": "Tebessa (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-tindouf", "name": "Tindouf (Europe DVB-T)", "lines": [
+   {"line": "666 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-tipaza", "name": "Tipaza (Europe DVB-T)", "lines": [
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "DZ-tiziouzou", "name": "Tizi Ouzou (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["dz-mincom"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
