@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "67.0w",
+ "satellites": [
+  {"position": -670, "name": "67.0W SES 10", "changed": {"lyngsat": {"date": "2026-10-23"}}, "lines": [
+   {"line": "11480 V 30000 DVB-S2 8PSK 2/3", "frequency": 11480000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11930 V 28800 DVB-S2 8PSK 2/3", "frequency": 11930000, "symbol_rate": 28800000, "sources": ["lyngsat"]},
+   {"line": "11979 V 2200 DVB-S QPSK auto", "frequency": 11979000, "symbol_rate": 2200000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
