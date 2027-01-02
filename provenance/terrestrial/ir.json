@@ -1,0 +1,555 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "terrestrial",
+ "code": "ir",
+ "site_names": {
+  "IR-abadan": "Abadan",
+  "IR-ahar": "Ahar",
+  "IR-ahvaz": "Ahvaz",
+  "IR-andika": "Andika",
+  "IR-arak": "Arak",
+  "IR-ardabil": "Ardabil",
+  "IR-ardakanyazd": "Ardakan (Yazd)",
+  "IR-baghmalek": "Baghmalek",
+  "IR-bandarabbas": "Bandar Abbas",
+  "IR-birjand": "Birjand",
+  "IR-bojnurd": "Bojnurd",
+  "IR-bostan": "Bostan",
+  "IR-bushehr": "Bushehr",
+  "IR-chitgarwestoftehran": "Chitgar (west of Tehran)",
+  "IR-dezful": "Dezful",
+  "IR-gorgan": "Gorgan",
+  "IR-haftkel": "Haftkel",
+  "IR-hamadan": "Hamadan",
+  "IR-hashtrud": "Hashtrud",
+  "IR-ilam": "Ilam",
+  "IR-isfahan": "Isfahan",
+  "IR-izeh": "Izeh",
+  "IR-karaj": "Karaj",
+  "IR-kazerun": "Kazerun",
+  "IR-kerman": "Kerman",
+  "IR-kermanshah": "Kermanshah",
+  "IR-khorramabad": "Khorramabad",
+  "IR-kish": "Kish",
+  "IR-mahabad": "Mahabad",
+  "IR-mashhad": "Mashhad",
+  "IR-miyaneh": "Miyaneh",
+  "IR-natanz": "Natanz",
+  "IR-parchineastoftehran": "Parchin (east of Tehran)",
+  "IR-qazvin": "Qazvin",
+  "IR-qom": "Qom",
+  "IR-rasht": "Rasht",
+  "IR-salmas": "Salmas",
+  "IR-sanandaj": "Sanandaj",
+  "IR-sari": "Sari",
+  "IR-semnan": "Semnan",
+  "IR-seydun": "Seydun",
+  "IR-shiraz": "Shiraz",
+  "IR-tabriz": "Tabriz",
+  "IR-tehran": "Tehran",
+  "IR-urmia": "Urmia",
+  "IR-yasuj": "Yasuj",
+  "IR-yazd": "Yazd",
+  "IR-zahedan": "Zahedan",
+  "IR-zanjan": "Zanjan",
+  "IR-zarand": "Zarand"
+ },
+ "networks": [
+  {"key": "IR-allchannelsinuse", "name": "Iran: channels in use (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2026-11-24"}}, "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-baghmalek", "IR-bushehr", "IR-gorgan", "IR-isfahan", "IR-kerman", "IR-khorramabad", "IR-semnan", "IR-shiraz", "IR-tabriz", "IR-zahedan"]}]},
+   {"line": "482 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bojnurd", "IR-haftkel", "IR-mashhad", "IR-rasht", "IR-tabriz", "IR-yasuj", "IR-yazd"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}]},
+   {"line": "490 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahar", "IR-ahvaz", "IR-ardakanyazd", "IR-gorgan", "IR-isfahan", "IR-karaj", "IR-kerman", "IR-miyaneh", "IR-natanz", "IR-urmia"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-kermanshah"]}]},
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-arak", "IR-birjand", "IR-hashtrud", "IR-khorramabad", "IR-mahabad", "IR-mashhad", "IR-qom", "IR-sanandaj", "IR-sari", "IR-zarand"]}]},
+   {"line": "506 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bostan", "IR-hamadan", "IR-isfahan", "IR-qazvin", "IR-semnan", "IR-urmia"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}]},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahvaz", "IR-andika", "IR-arak", "IR-ardabil", "IR-bandarabbas", "IR-bojnurd", "IR-hashtrud", "IR-khorramabad", "IR-mashhad", "IR-parchineastoftehran", "IR-salmas", "IR-seydun"]}]},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-baghmalek", "IR-gorgan", "IR-hamadan", "IR-isfahan", "IR-kerman", "IR-mahabad", "IR-semnan", "IR-shiraz", "IR-zahedan"]}]},
+   {"line": "530 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": ["ir-ostaniha"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-abadan", "IR-haftkel", "IR-mashhad", "IR-rasht", "IR-tabriz", "IR-yasuj", "IR-yazd", "IR-zanjan"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}], "sites_disputed": {"IR-tehran": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}}},
+   {"line": "538 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahar", "IR-ardakanyazd", "IR-gorgan", "IR-isfahan", "IR-karaj", "IR-kerman", "IR-miyaneh", "IR-natanz", "IR-urmia"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-kermanshah"]}]},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-andika", "IR-arak", "IR-birjand", "IR-hashtrud", "IR-ilam", "IR-khorramabad", "IR-mahabad", "IR-mashhad", "IR-qom", "IR-sanandaj", "IR-sari", "IR-zanjan", "IR-zarand"]}]},
+   {"line": "554 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": ["ir-ostaniha"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bostan", "IR-dezful", "IR-hamadan", "IR-qazvin", "IR-shiraz", "IR-urmia", "IR-yasuj", "IR-zahedan"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}], "sites_disputed": {"IR-tehran": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahar", "IR-ahvaz", "IR-arak", "IR-ardabil", "IR-bandarabbas", "IR-bojnurd", "IR-khorramabad", "IR-parchineastoftehran", "IR-salmas", "IR-seydun"]}]},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-baghmalek", "IR-bushehr", "IR-chitgarwestoftehran", "IR-gorgan", "IR-hamadan", "IR-kazerun", "IR-kerman", "IR-mahabad", "IR-semnan", "IR-shiraz", "IR-zahedan"]}]},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-haftkel", "IR-izeh", "IR-kish", "IR-mahabad", "IR-mashhad", "IR-rasht", "IR-tabriz", "IR-yazd", "IR-zanjan"]}]},
+   {"line": "586 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "system": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahar", "IR-ardakanyazd", "IR-bushehr", "IR-gorgan", "IR-isfahan", "IR-karaj", "IR-kerman", "IR-miyaneh", "IR-natanz", "IR-urmia"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-kermanshah"]}]},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-abadan", "IR-andika", "IR-arak", "IR-birjand", "IR-hashtrud", "IR-ilam", "IR-khorramabad", "IR-mashhad", "IR-qom", "IR-sanandaj", "IR-sari", "IR-semnan", "IR-zarand"]}]},
+   {"line": "602 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-dezful", "IR-hamadan", "IR-isfahan", "IR-qazvin", "IR-shiraz", "IR-urmia"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}]},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-arak", "IR-ardabil", "IR-bojnurd", "IR-izeh", "IR-parchineastoftehran", "IR-salmas", "IR-seydun"]}]},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-baghmalek", "IR-bandarabbas", "IR-chitgarwestoftehran", "IR-gorgan", "IR-hamadan", "IR-isfahan", "IR-kazerun", "IR-kerman", "IR-mahabad", "IR-semnan", "IR-shiraz", "IR-zahedan"]}]},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-arak", "IR-bushehr", "IR-haftkel", "IR-rasht", "IR-tabriz", "IR-yazd", "IR-zanjan"]}]},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahar", "IR-ardakanyazd", "IR-bushehr", "IR-isfahan", "IR-karaj", "IR-kerman", "IR-kermanshah", "IR-miyaneh", "IR-natanz", "IR-urmia"]}]},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-abadan", "IR-andika", "IR-arak", "IR-birjand", "IR-hashtrud", "IR-khorramabad", "IR-mahabad", "IR-qom", "IR-sanandaj", "IR-sari", "IR-zarand"]}]},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bostan", "IR-dezful", "IR-hamadan", "IR-isfahan", "IR-qazvin", "IR-shiraz"]}]},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahvaz", "IR-bandarabbas", "IR-bojnurd", "IR-parchineastoftehran", "IR-salmas", "IR-seydun"]}]},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-chitgarwestoftehran", "IR-hamadan", "IR-isfahan", "IR-kazerun", "IR-mahabad", "IR-miyaneh"]}]},
+   {"line": "674 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": ["ir-ostaniha"], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-arak", "IR-bushehr", "IR-ilam", "IR-rasht", "IR-tabriz"]}, {"sources": ["dtv-scan-tables", "ir-ostaniha"], "keys": ["IR-tehran"]}], "sites_disputed": {"IR-tehran": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}}},
+   {"line": "682 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ardabil", "IR-karaj", "IR-kerman", "IR-kish"]}]},
+   {"line": "690 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-hashtrud", "IR-mahabad", "IR-mashhad", "IR-sanandaj"]}]},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bostan", "IR-bushehr", "IR-dezful", "IR-isfahan", "IR-qazvin", "IR-shiraz"]}]},
+   {"line": "706 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ahvaz", "IR-ardabil", "IR-khorramabad", "IR-kish"]}]},
+   {"line": "714 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-chitgarwestoftehran", "IR-kazerun"]}]},
+   {"line": "722 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-ilam", "IR-rasht", "IR-tabriz", "IR-yasuj"]}]},
+   {"line": "730 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-kish"]}]},
+   {"line": "738 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-qom"]}]},
+   {"line": "746 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-shiraz", "IR-urmia"]}]},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-abadan", "IR-bushehr", "IR-khorramabad", "IR-kish", "IR-rasht"]}]},
+   {"line": "762 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-izeh"]}]},
+   {"line": "770 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-arak", "IR-chitgarwestoftehran", "IR-rasht"]}]},
+   {"line": "778 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-tabriz"]}]},
+   {"line": "786 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-izeh"]}]},
+   {"line": "794 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-zanjan"]}]},
+   {"line": "802 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-abadan"]}]},
+   {"line": "818 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bandarabbas", "IR-hamadan", "IR-yasuj"]}]},
+   {"line": "826 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-bushehr", "IR-kermanshah", "IR-semnan"]}]},
+   {"line": "834 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-birjand", "IR-ilam", "IR-khorramabad", "IR-sari"]}]},
+   {"line": "842 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-tabriz", "IR-yazd"]}]},
+   {"line": "858 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}, "sites": [{"sources": ["ir-ostaniha"], "keys": ["IR-gorgan"]}]}
+  ]},
+  {"key": "IR-allchannelsscanlist", "name": "Iran: all possible channels (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "482 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "490 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "498 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "506 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "514 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "522 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "530 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "538 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "546 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "554 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "562 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "570 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "578 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "586 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "594 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "602 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "610 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "618 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "626 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "634 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "642 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "650 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "658 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "666 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "674 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "682 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "690 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "698 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "706 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "714 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "722 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "730 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "738 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "746 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "754 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "762 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "770 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "778 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "786 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "794 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "802 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "810 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "818 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "826 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "834 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "842 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "850 MHz 8 MHz", "sources": ["scan-lists"]},
+   {"line": "858 MHz 8 MHz", "sources": ["scan-lists"]}
+  ]},
+  {"key": "IR-abadan", "name": "Abadan (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "802 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-ahar", "name": "Ahar (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-ahvaz", "name": "Ahvaz (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-andika", "name": "Andika (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-arak", "name": "Arak (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-ardabil", "name": "Ardabil (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-ardakanyazd", "name": "Ardakan (Yazd) (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-baghmalek", "name": "Baghmalek (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-bandarabbas", "name": "Bandar Abbas (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "818 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-birjand", "name": "Birjand (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "834 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-bojnurd", "name": "Bojnurd (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-bostan", "name": "Bostan (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-bushehr", "name": "Bushehr (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "826 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-chitgarwestoftehran", "name": "Chitgar (west of Tehran) (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "714 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-dezful", "name": "Dezful (Europe DVB-T)", "lines": [
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-gorgan", "name": "Gorgan (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "858 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-haftkel", "name": "Haftkel (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-hamadan", "name": "Hamadan (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "818 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-hashtrud", "name": "Hashtrud (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-ilam", "name": "Ilam (Europe DVB-T)", "lines": [
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "834 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-isfahan", "name": "Isfahan (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-izeh", "name": "Izeh (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "762 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "786 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-karaj", "name": "Karaj (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-kazerun", "name": "Kazerun (Europe DVB-T)", "lines": [
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "714 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-kerman", "name": "Kerman (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-kermanshah", "name": "Kermanshah (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2026-07-01"}}, "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "826 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-khorramabad", "name": "Khorramabad (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "834 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-kish", "name": "Kish (Europe DVB-T)", "lines": [
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "682 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "706 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "730 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-mahabad", "name": "Mahabad (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-mashhad", "name": "Mashhad (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-miyaneh", "name": "Miyaneh (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "666 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-natanz", "name": "Natanz (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-parchineastoftehran", "name": "Parchin (east of Tehran) (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-qazvin", "name": "Qazvin (Europe DVB-T)", "lines": [
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-qom", "name": "Qom (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "738 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-rasht", "name": "Rasht (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "754 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "770 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-salmas", "name": "Salmas (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-sanandaj", "name": "Sanandaj (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "690 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-sari", "name": "Sari (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "834 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-semnan", "name": "Semnan (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "826 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-seydun", "name": "Seydun (Europe DVB-T)", "lines": [
+   {"line": "514 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "562 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "610 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "658 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-shiraz", "name": "Shiraz (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "650 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "698 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "746 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-tabriz", "name": "Tabriz (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "674 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "778 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "842 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-tehran", "name": "Tehran (Europe DVB-T)", "changed": {"dtv-scan-tables": {"date": "2026-11-24"}}, "lines": [
+   {"line": "482 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "506 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "530 MHz 8 MHz DVB-T2", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "plp_id": []}, "disputed": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}},
+   {"line": "554 MHz 8 MHz DVB-T2", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "plp_id": []}, "disputed": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}},
+   {"line": "602 MHz 8 MHz DVB-T QAM64 hierarchy none", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": ["dtv-scan-tables"], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": ["dtv-scan-tables"], "inversion": ["dtv-scan-tables"], "plp_id": []}},
+   {"line": "674 MHz 8 MHz DVB-T2", "sources": ["dtv-scan-tables", "ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": ["dtv-scan-tables"], "code_rate_lp": ["dtv-scan-tables"], "guard_interval": ["dtv-scan-tables"], "transmission_mode": ["dtv-scan-tables"], "hierarchy_information": [], "inversion": ["dtv-scan-tables"], "plp_id": []}, "disputed": {"constellation": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "QAM64", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "hierarchy_information": [{"value": "auto", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "none", "weight": 1.0, "sources": ["dtv-scan-tables"]}], "system": [{"value": "DVB-T2", "weight": 2.0, "sources": ["ir-ostaniha"]}, {"value": "DVB-T", "weight": 1.0, "sources": ["dtv-scan-tables"]}]}}
+  ]},
+  {"key": "IR-urmia", "name": "Urmia (Europe DVB-T)", "lines": [
+   {"line": "490 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "506 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "538 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "586 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "602 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "634 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "746 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-yasuj", "name": "Yasuj (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "722 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "818 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-yazd", "name": "Yazd (Europe DVB-T)", "lines": [
+   {"line": "482 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "842 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-zahedan", "name": "Zahedan (Europe DVB-T)", "lines": [
+   {"line": "474 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "522 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "554 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "570 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "618 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-zanjan", "name": "Zanjan (Europe DVB-T)", "lines": [
+   {"line": "530 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "578 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "626 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "794 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]},
+  {"key": "IR-zarand", "name": "Zarand (Europe DVB-T)", "lines": [
+   {"line": "498 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "546 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "594 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}},
+   {"line": "642 MHz 8 MHz", "sources": ["ir-ostaniha"], "fields": {"constellation": [], "code_rate_hp": [], "code_rate_lp": [], "guard_interval": [], "transmission_mode": [], "hierarchy_information": [], "inversion": [], "system": [], "plp_id": []}}
+  ]}
+ ]
+}
