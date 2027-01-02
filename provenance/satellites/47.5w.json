@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "47.5w",
+ "satellites": [
+  {"position": -476, "name": "47.5W C-band SES 14", "changed": {"lyngsat": {"date": "2026-06-03"}}, "lines": [
+   {"line": "3834 R 15000 DVB-S2 8PSK 2/3", "frequency": 3834000, "symbol_rate": 15000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}},
+   {"line": "4015 R 340 DVB-S QPSK 1/2", "frequency": 4015400, "symbol_rate": 340000, "sources": ["lyngsat"]},
+   {"line": "4016 R 340 DVB-S QPSK 1/2", "frequency": 4016700, "symbol_rate": 340000, "sources": ["lyngsat"]},
+   {"line": "4095 L 30000 DVB-S2 8PSK 2/3", "frequency": 4095000, "symbol_rate": 30000000, "sources": ["kingofsat", "lyngsat"], "fields": {"pls_mode": ["lyngsat"], "pls_code": ["lyngsat"]}}
+  ]}
+ ]
+}
