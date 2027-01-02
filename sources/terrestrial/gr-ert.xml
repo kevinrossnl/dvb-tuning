@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:58 [UTC] from the source gr-ert only (terrestrial.xml; licence: © ERT, no terms for the table found; only facts are taken; Source: ERT (Ελληνική Ραδιοφωνία Τηλεόραση, ert.gr))
+-->
+<locations>
+	<terrestrial name="Achentrias" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aetos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Agioi Pantes" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Agios Athanasios" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aidonia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aigina" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ainos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Akarnanika" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Alexandra" flags="5" countrycode="GRC">
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Amari" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Amfilochia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Amorgos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Analipsi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Anavryti" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Anavyssos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Andros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ano Doliana" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ano Mera" flags="5" countrycode="GRC">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ano Poli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Anthrakia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aridaia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Aroi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Artemonas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Asea" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Asprangeloi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Astypalaia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Atalanti" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Avlona" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chalkida" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chamezi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chlomo" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Chortiatis" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Damatsa" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Darditsa (Achladitsa)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Didyma" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Didymoteicho" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Domnista" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Dovroutsi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Emporeio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Erateini" flags="5" countrycode="GRC">
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Exomvourgo" flags="5" countrycode="GRC">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Faliraki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Faneromeni (Irakleio)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Faneromeni (Lasithi)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Farmakovouni" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Filippeio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Filoti" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Foinikas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fournoi (Ikaria)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fragkista" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fragkopidima" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Fyteies" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Gerakas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Geraneia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Granitsopoula" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Igoumenitsa" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ikaria" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ios" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ithaki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kagias" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kalampaka" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kalavryta" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kalythies" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kamares" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kamari" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karfas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karlovasi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karousades" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Karpathos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kasos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kastellorizo" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Katara (Metsovo)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kato Ravenia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Katsikas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kefalas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kefalos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kelli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kipoi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kleidi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kleisoura" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Korfovouni" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Koryvolos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kotsyfiana" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Krikelo" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Kythira" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lachanias" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lakka-Souli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="490000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lavrio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lefki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lefkimi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Levidi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lichada" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lidoriki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lindos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lingiades" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithines" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Lithotopos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Livadia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Loutraki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Malaxa" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Mesta" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Metaxas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Milos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Molyvos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Monte Smith" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Myrina" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nafplio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nea Makri" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nevrokopi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Nisyros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Oktonia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Olympos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Othos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pagondas" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Palaiokastritsa" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Palatanos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pantokratoras" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pappadiana" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Parnitha" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Paros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Patmos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="642000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pentalofos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Peristeras" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Petalidi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pilio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pines" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plaka" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Plakalona" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Polygyros (Chalkidiki)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="594000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Polygyros (Ioannina)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Potamia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Prasino" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Profitis Ilias (Dodecanese)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Profitis Ilias (Lesbos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Psaka" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="634000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pyli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Pythio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Reichea" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="626000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Rodia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Roussopouli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Siteia" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skiathos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skopelos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Skyros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Smerna" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="570000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Soros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Soufli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="562000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Sounio" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Stavros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Styra" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Syros" flags="5" countrycode="GRC">
+		<transponder centre_frequency="514000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Thasos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Thira-Santorini" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tholo Potami" flags="5" countrycode="GRC">
+		<transponder centre_frequency="506000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Tsotyli" flags="5" countrycode="GRC">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vari" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vasilaki" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vasiliko" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vathy (Kalymnos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vathy (Samos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vathy (Sifnos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Verdikousa" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="554000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vigla (Chania)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vigla (Kalymnos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vigla (Rodos)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vigla (Symi)" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vounia Lefkon" flags="5" countrycode="GRC">
+		<transponder centre_frequency="610000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Vourliotes" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="578000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Voutyro" flags="5" countrycode="GRC">
+		<transponder centre_frequency="498000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Xanthi" flags="5" countrycode="GRC">
+		<transponder centre_frequency="482000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="602000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Xylokastro" flags="5" countrycode="GRC">
+		<transponder centre_frequency="618000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="658000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ydatopyrgos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="538000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+	<terrestrial name="Ymittos" flags="5" countrycode="GRC">
+		<transponder centre_frequency="474000000" bandwidth="0" constellation="3" />
+		<transponder centre_frequency="530000000" bandwidth="0" constellation="3" />
+	</terrestrial>
+</locations>
