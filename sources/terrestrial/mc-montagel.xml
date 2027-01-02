@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:58 [UTC] from the source mc-montagel only (terrestrial.xml; licence: terms of the forum not read; only facts are taken; not confirmed by the operator; Source: a member of regardtv.net (unofficial))
+-->
+<locations>
+	<terrestrial name="Monaco" flags="5" countrycode="MCO">
+		<transponder centre_frequency="546000000" bandwidth="0" constellation="3" system="0" />
+		<transponder centre_frequency="586000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
