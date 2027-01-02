@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "150.5e",
+ "satellites": [
+  {"position": 1506, "name": "150.5E C-band BRIsat", "changed": {"lyngsat": {"date": "2024-03-04"}}, "lines": [
+   {"line": "3532 H 13330 DVB-S2 8PSK 3/5", "frequency": 3532000, "symbol_rate": 13330000, "sources": ["lyngsat"]},
+   {"line": "3855 V 13330 DVB-S2 8PSK 3/5", "frequency": 3855000, "symbol_rate": 13330000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
