@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "89.0w",
+ "satellites": [
+  {"position": -891, "name": "89.0W C-band Galaxy 36", "changed": {"lyngsat": {"date": "2026-09-14"}}, "lines": [
+   {"line": "4120 V 30000 DVB-S2 8PSK 5/6", "frequency": 4120000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "4160 V 30000 DVB-S2 8PSK 5/6", "frequency": 4160000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
