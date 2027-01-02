@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "73.9w",
+ "satellites": [
+  {"position": -739, "name": "73.9W Hispasat 74W-1", "changed": {"lyngsat": {"date": "2026-12-15"}}, "lines": [
+   {"line": "12270 V 30000 DVB-S2 8PSK 2/3", "frequency": 12270000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12310 V 30000 DVB-S2 8PSK 2/3", "frequency": 12310000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "12350 V 30000 DVB-S2 QPSK 1/2", "frequency": 12350000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
