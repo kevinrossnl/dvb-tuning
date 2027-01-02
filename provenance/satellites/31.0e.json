@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "31.0e",
+ "satellites": [
+  {"position": 310, "name": "31.0E Türksat 5A", "changed": {"lyngsat": {"date": "2026-09-09"}}, "lines": [
+   {"line": "10992 V 2220 DVB-S QPSK 3/4", "frequency": 10992000, "symbol_rate": 2220000, "sources": ["kingofsat", "lyngsat", "settings-openpli-community"], "fields": {"pls_mode": ["lyngsat", "settings-openpli-community"], "pls_code": ["lyngsat", "settings-openpli-community"]}}
+  ]}
+ ]
+}
