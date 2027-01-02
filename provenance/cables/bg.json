@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "cable",
+ "code": "bg",
+ "networks": [
+  {"key": "BG-vivacom", "name": "Vivacom (start frequency)", "lines": [
+   {"line": "183 MHz 6875 kS/s QAM256", "frequency": 183000, "symbol_rate": 6875000, "sources": ["bg-vivacomcable"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
