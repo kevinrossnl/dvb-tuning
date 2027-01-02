@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<satellites>
+	<sat name="139.0W C-band SES 22" flags="1" position="-1391">
+		<transponder frequency="4048000" symbol_rate="500000" polarization="0" fec_inner="3" system="0" modulation="1" />
+		<transponder frequency="4056000" symbol_rate="13250000" polarization="0" fec_inner="3" system="0" modulation="1" />
+	</sat>
+</satellites>
