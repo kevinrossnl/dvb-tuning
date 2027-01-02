@@ -1,0 +1,12 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "107.3w",
+ "satellites": [
+  {"position": -1074, "name": "107.3W C-band Anik F1R/G1", "changed": {"lyngsat": {"date": "2026-10-19"}}, "lines": [
+   {"line": "3724 V 1936 DVB-S2 8PSK 5/6", "frequency": 3724000, "symbol_rate": 1936000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
