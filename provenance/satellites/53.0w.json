@@ -1,0 +1,13 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "53.0w",
+ "satellites": [
+  {"position": -530, "name": "53.0W Intelsat 23", "changed": {"lyngsat": {"date": "2013-06-25"}}, "lines": [
+   {"line": "11911 V 2821 DVB-S QPSK 3/4", "frequency": 11911000, "symbol_rate": 2821000, "sources": ["lyngsat"]},
+   {"line": "12138 H 3111 DVB-S QPSK 3/4", "frequency": 12138000, "symbol_rate": 3111000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
