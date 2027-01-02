@@ -1,0 +1,22 @@
+# dvb-tuning-services v1: satellite 40.0E, generated 2027-01-02; 2 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json (docs/data/services.md); no PIDs: dvbv5-zap reads them from the PMT with SERVICE_ID
+
+[Osetiya-Iryston]
+	SERVICE_ID = 1
+	DELIVERY_SYSTEM = DVBS2
+	FREQUENCY = 3933000
+	POLARIZATION = LEFT
+	SYMBOL_RATE = 2693000
+	INNER_FEC = 3/4
+	MODULATION = PSK/8
+	INVERSION = AUTO
+
+[GTRK IR]
+	SERVICE_ID = 2
+	DELIVERY_SYSTEM = DVBS2
+	FREQUENCY = 3933000
+	POLARIZATION = LEFT
+	SYMBOL_RATE = 2693000
+	INNER_FEC = 3/4
+	MODULATION = PSK/8
+	INVERSION = AUTO
