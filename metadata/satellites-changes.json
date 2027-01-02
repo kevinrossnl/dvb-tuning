@@ -1,0 +1,79 @@
+{
+ "format": 1,
+ "generated": "2026-12-29 01:34 UTC",
+ "old_created": "Monday, 28th of December 2026 23:21:00 [UTC]",
+ "new_created": "Tuesday, 29th of December 2026 01:34:00 [UTC]",
+ "summary": "5 satellites changed: 1 removed transponder on Astra 4A & SES 5 4.8E (Ku-band), 1 removed transponder on NigComSat 1R 42.5E (Ku-band), 1 removed transponder on NSS 12 57.0E (C-band), and 2 more.",
+ "first_version": false,
+ "counts": {
+  "satellites": 5,
+  "new_transponders": 0,
+  "removed_transponders": 6,
+  "changed_transponders": 0,
+  "new_satellites": 0,
+  "removed_satellites": 1,
+  "renamed_satellites": 0
+ },
+ "satellites": [
+  {
+   "position": 48,
+   "name": "Astra 4A & SES 5 4.8E (Ku-band)",
+   "status": "changed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed: 11727 H (DVB-S2, 27500)"
+   ]
+  },
+  {
+   "position": 425,
+   "name": "NigComSat 1R 42.5E (Ku-band)",
+   "status": "changed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed: 12578 V (DVB-S2, 4800)"
+   ]
+  },
+  {
+   "position": 571,
+   "name": "NSS 12 57.0E (C-band)",
+   "status": "changed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed: 3941 L (DVB-S2, 3585)"
+   ]
+  },
+  {
+   "position": 865,
+   "name": "KazSat 2 86.5E",
+   "status": "removed",
+   "new": 0,
+   "removed": 2,
+   "changed": 0,
+   "lines": [
+    "Removed from satellites.xml."
+   ]
+  },
+  {
+   "position": 1251,
+   "name": "ChinaSat 6D 125.0E (C-band)",
+   "status": "changed",
+   "new": 0,
+   "removed": 1,
+   "changed": 0,
+   "lines": [
+    "Removed: 3886 V (DVB-S2, 5960)"
+   ]
+  }
+ ],
+ "kept": 0,
+ "remove_after_days": 3,
+ "checked": "2027-01-02 08:28 UTC",
+ "full_file": "metadata/satellites-changes-full.json",
+ "not_listed": 0
+}
