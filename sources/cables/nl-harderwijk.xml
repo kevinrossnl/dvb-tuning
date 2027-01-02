@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:44 [UTC] from the source nl-harderwijk only (cables.xml; licence: terms of the site not read (© CAI Harderwijk); only facts are taken; Source: CAI Harderwijk)
+-->
+<cables>
+	<cable name="CAI Harderwijk (start frequency)" flags="9" countrycode="NLD">
+		<transponder frequency="456000" symbol_rate="6900000" fec_inner="0" modulation="3" />
+	</cable>
+</cables>
