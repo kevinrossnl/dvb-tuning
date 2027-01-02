@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<satellites>
+	<sat name="172.0E Ku-band Eutelsat 172B" flags="1" position="1720">
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="123" />
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="124" />
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="126" />
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="132" />
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="133" />
+		<transponder frequency="11044000" symbol_rate="45500000" polarization="1" fec_inner="8" system="1" modulation="4" is_id="135" />
+		<transponder frequency="12611000" symbol_rate="30000000" polarization="0" fec_inner="3" system="1" modulation="2" />
+	</sat>
+</satellites>
