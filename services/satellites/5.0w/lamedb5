@@ -1,0 +1,291 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 5.0W, generated 2027-01-02; 18 transponders, 270 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:0dde0000:4fb0:055f,s:11096000:29950000:1:3:-50:2:0:1:2:0:2
+t:0dde0000:4e84:055f,s:11471000:29950000:1:3:-50:2:0:1:2:0:2
+t:0dde0000:32d2:055f,s:11472000:9900000:0:8:-50:2:0:1:1:0:2
+t:0dde0000:4f4c:055f,s:11554000:29950000:1:3:-50:2:0:1:2:0:2
+t:0dde0000:00cb:217c,s:12536000:35300000:0:2:-50:2:0:1:2:0:2,MIS/PLS:4:131070:1
+t:0dde0000:8800:217c,s:12536000:35300000:0:2:-50:2:0:1:2:0:2,MIS/PLS:9:131070:1
+t:0dde0000:00b7:217c,s:12564000:35300000:1:3:-50:2:0:1:2:0:2,MIS/PLS:3:131070:1
+t:0dde0000:007b:217c,s:12564000:35300000:1:3:-50:2:0:1:2:0:2,MIS/PLS:5:131070:1
+t:0dde0000:a801:217c,s:12585000:35500000:0:2:-50:2:0:1:2:0:2,MIS/PLS:11:262140:1
+t:0dde3153:0001:0001,s:12627000:35295000:0:2:-50:2:0:1:2:0:2,MIS/PLS:2:131070:1
+t:0dde0000:008f:217c,s:12627000:35295000:0:2:-50:2:0:1:2:0:2,MIS/PLS:3:131070:1
+t:0dde0000:00ad:217c,s:12627000:35295000:0:2:-50:2:0:1:2:0:2,MIS/PLS:5:131070:1
+t:0dde0000:0002:20fa,s:12648000:29500000:1:6:-50:2:0:1:2:0:2,MIS/PLS:2:121212:1
+t:0dde0000:0085:217c,s:12690000:35296000:1:2:-50:2:0:1:2:0:2,MIS/PLS:7:131070:1
+t:0dde0000:00c1:217c,s:12690000:35296000:1:2:-50:2:0:1:2:0:2,MIS/PLS:8:131070:1
+t:0dde0000:00d5:217c,s:12690000:35296000:1:2:-50:2:0:1:2:0:2,MIS/PLS:10:131070:1
+t:0dde0000:0004:20fa,s:12732000:29500000:1:6:-50:2:0:1:2:0:2,MIS/PLS:4:50416:1
+t:0dde0000:0006:20fa,s:12732000:29500000:1:6:-50:2:0:1:2:0:2,MIS/PLS:6:50416:1
+s:01aa:0dde0000:4fb0:055f:22:0:0,"Vosges TV",p:Fransat
+s:01ab:0dde0000:4fb0:055f:1:0:0,"KTO",p:Fransat
+s:0bcc:0dde0000:4e84:055f:2:0:0,"Ici Paris Île-de-France",p:Fransat
+s:0bcd:0dde0000:4e84:055f:2:0:0,"Ici Alsace",p:Fransat
+s:0bce:0dde0000:4e84:055f:2:0:0,"Ici Armorique",p:Fransat
+s:0bcf:0dde0000:4e84:055f:2:0:0,"Ici Auxerre",p:Fransat
+s:0bd0:0dde0000:4e84:055f:2:0:0,"Ici Azur",p:Fransat
+s:0bd1:0dde0000:4e84:055f:2:0:0,"Ici Normandie Calvados - Orne",p:Fransat
+s:0bd2:0dde0000:4e84:055f:2:0:0,"Ici Béarn Bigorre",p:Fransat
+s:0bd3:0dde0000:4e84:055f:2:0:0,"Ici Belfort-Montbéliard",p:Fransat
+s:0bd4:0dde0000:4e84:055f:2:0:0,"Ici Berry",p:Fransat
+s:0bd5:0dde0000:4e84:055f:2:0:0,"Ici Besançon",p:Fransat
+s:0bd6:0dde0000:4e84:055f:2:0:0,"Ici Bourgogne",p:Fransat
+s:0bd7:0dde0000:4e84:055f:2:0:0,"Ici Breizh Izel",p:Fransat
+s:0bd8:0dde0000:4e84:055f:2:0:0,"Ici Champagne-Ardenne",p:Fransat
+s:0bd9:0dde0000:4e84:055f:2:0:0,"Ici Cotentin",p:Fransat
+s:0bda:0dde0000:4e84:055f:2:0:0,"Ici Creuse",p:Fransat
+s:0bdb:0dde0000:4e84:055f:2:0:0,"Ici Drôme Ardèche",p:Fransat
+s:0bdc:0dde0000:4e84:055f:2:0:0,"Ici RCFM",p:Fransat
+s:0bdd:0dde0000:4e84:055f:2:0:0,"Ici Gard Lozère",p:Fransat
+s:0bde:0dde0000:4e84:055f:2:0:0,"Ici Gascogne",p:Fransat
+s:0bdf:0dde0000:4e84:055f:2:0:0,"Ici Gironde",p:Fransat
+s:0be0:0dde0000:4e84:055f:2:0:0,"Ici Normandie Seine-Maritime - Eure",p:Fransat
+s:0be1:0dde0000:4e84:055f:2:0:0,"Ici Hérault",p:Fransat
+s:0be2:0dde0000:4e84:055f:2:0:0,"Ici Isère",p:Fransat
+s:0be3:0dde0000:4e84:055f:2:0:0,"Ici La Rochelle",p:Fransat
+s:0be4:0dde0000:4e84:055f:2:0:0,"Ici Limousin",p:Fransat
+s:0be5:0dde0000:4e84:055f:2:0:0,"Ici Loire Océan",p:Fransat
+s:0be6:0dde0000:4e84:055f:2:0:0,"Ici Lorraine Moselle et Pays Haut",p:Fransat
+s:0be7:0dde0000:4e84:055f:2:0:0,"Ici Maine",p:Fransat
+s:0be8:0dde0000:4e84:055f:2:0:0,"Ici Mayenne",p:Fransat
+s:0be9:0dde0000:4e84:055f:2:0:0,"Ici Nord",p:Fransat
+s:0bea:0dde0000:4e84:055f:2:0:0,"Ici Orléans",p:Fransat
+s:0beb:0dde0000:4e84:055f:2:0:0,"Ici Pays Basque",p:Fransat
+s:0bec:0dde0000:4e84:055f:2:0:0,"Ici Pays d'Auvergne",p:Fransat
+s:0bed:0dde0000:4e84:055f:2:0:0,"Ici Pays de Savoie",p:Fransat
+s:0bee:0dde0000:4e84:055f:2:0:0,"Ici Périgord",p:Fransat
+s:0bef:0dde0000:4e84:055f:2:0:0,"Ici Picardie",p:Fransat
+s:0bf0:0dde0000:4e84:055f:2:0:0,"Ici Poitou",p:Fransat
+s:0bf1:0dde0000:4e84:055f:2:0:0,"Ici Provence",p:Fransat
+s:0bf2:0dde0000:4e84:055f:2:0:0,"Ici Roussillon",p:Fransat
+s:0bf3:0dde0000:4e84:055f:2:0:0,"Ici Saint-Étienne Loire",p:Fransat
+s:0bf4:0dde0000:4e84:055f:2:0:0,"Ici Lorraine Meurthe-et-Moselle et Vosges",p:Fransat
+s:0bf5:0dde0000:4e84:055f:2:0:0,"Ici Occitanie",p:Fransat
+s:0bf6:0dde0000:4e84:055f:2:0:0,"Ici Touraine",p:Fransat
+s:0bf7:0dde0000:4e84:055f:2:0:0,"Ici Vaucluse",p:Fransat
+s:0bf8:0dde0000:4e84:055f:2:0:0,"France Inter",p:Fransat
+s:0bf9:0dde0000:4e84:055f:2:0:0,"France Culture",p:Fransat
+s:0bfa:0dde0000:4e84:055f:2:0:0,"France Musique",p:Fransat
+s:0bfb:0dde0000:4e84:055f:2:0:0,"FIP",p:Fransat
+s:0bfc:0dde0000:4e84:055f:2:0:0,"Franceinfo:",p:Fransat
+s:0c00:0dde0000:4e84:055f:2:0:0,"Nostalgie",p:Fransat
+s:0c01:0dde0000:4e84:055f:2:0:0,"NRJ France",p:Fransat
+s:0c02:0dde0000:4e84:055f:2:0:0,"Rire & Chansons",p:Fransat
+s:0c03:0dde0000:4e84:055f:2:0:0,"Chérie FM",p:Fransat
+s:0c04:0dde0000:4e84:055f:2:0:0,"Europe 1",p:Fransat
+s:0c05:0dde0000:4e84:055f:2:0:0,"Europe 2",p:Fransat
+s:0c06:0dde0000:4e84:055f:2:0:0,"RFM",p:Fransat
+s:0c07:0dde0000:4e84:055f:2:0:0,"Africa Radio",p:Fransat
+s:0c08:0dde0000:4e84:055f:2:0:0,"Radio Nova",p:Fransat
+s:0064:0dde0000:32d2:055f:2:0:0,"Ici Paris Île-de-France"
+s:0065:0dde0000:32d2:055f:2:0:0,"Ici Alsace"
+s:0066:0dde0000:32d2:055f:2:0:0,"Ici Armorique"
+s:0067:0dde0000:32d2:055f:2:0:0,"Ici Auxerre"
+s:0068:0dde0000:32d2:055f:2:0:0,"Ici Azur"
+s:0069:0dde0000:32d2:055f:2:0:0,"Ici Normandie Calvados - Orne"
+s:006a:0dde0000:32d2:055f:2:0:0,"Ici Béarn Bigorre"
+s:006b:0dde0000:32d2:055f:2:0:0,"Ici Belfort-Montbéliard"
+s:006c:0dde0000:32d2:055f:2:0:0,"Ici Berry"
+s:006d:0dde0000:32d2:055f:2:0:0,"Ici Besançon"
+s:006e:0dde0000:32d2:055f:2:0:0,"Ici Bourgogne"
+s:006f:0dde0000:32d2:055f:2:0:0,"Ici Breizh Izel"
+s:0070:0dde0000:32d2:055f:2:0:0,"Ici Champagne-Ardenne"
+s:0071:0dde0000:32d2:055f:2:0:0,"Ici Cotentin"
+s:0072:0dde0000:32d2:055f:2:0:0,"Ici Creuse"
+s:0073:0dde0000:32d2:055f:2:0:0,"Ici Drôme Ardèche"
+s:0074:0dde0000:32d2:055f:2:0:0,"Ici RCFM"
+s:0075:0dde0000:32d2:055f:2:0:0,"Ici Gard Lozère"
+s:0076:0dde0000:32d2:055f:2:0:0,"Ici Gascogne"
+s:0077:0dde0000:32d2:055f:2:0:0,"Ici Gironde"
+s:0078:0dde0000:32d2:055f:2:0:0,"Ici Normandie Seine-Maritime - Eure"
+s:0079:0dde0000:32d2:055f:2:0:0,"Ici Hérault"
+s:007a:0dde0000:32d2:055f:2:0:0,"Ici Isère"
+s:007b:0dde0000:32d2:055f:2:0:0,"Ici La Rochelle"
+s:007c:0dde0000:32d2:055f:2:0:0,"Ici Limousin"
+s:007d:0dde0000:32d2:055f:2:0:0,"Ici Loire Océan"
+s:007e:0dde0000:32d2:055f:2:0:0,"Ici Lorraine Moselle et Pays Haut"
+s:007f:0dde0000:32d2:055f:2:0:0,"Ici Maine"
+s:0080:0dde0000:32d2:055f:2:0:0,"Ici Mayenne"
+s:0081:0dde0000:32d2:055f:2:0:0,"Ici National"
+s:0082:0dde0000:32d2:055f:2:0:0,"Ici Nord"
+s:0083:0dde0000:32d2:055f:2:0:0,"Ici Orléans"
+s:0084:0dde0000:32d2:055f:2:0:0,"Ici Pays Basque"
+s:0085:0dde0000:32d2:055f:2:0:0,"Ici Pays d'Auvergne"
+s:0086:0dde0000:32d2:055f:2:0:0,"Ici Pays de Savoie"
+s:0087:0dde0000:32d2:055f:2:0:0,"Ici Périgord"
+s:0088:0dde0000:32d2:055f:2:0:0,"Ici Picardie"
+s:0089:0dde0000:32d2:055f:2:0:0,"Ici Poitou"
+s:008a:0dde0000:32d2:055f:2:0:0,"Ici Provence"
+s:008b:0dde0000:32d2:055f:2:0:0,"Ici Roussillon"
+s:008c:0dde0000:32d2:055f:2:0:0,"Ici Saint-Étienne Loire"
+s:008d:0dde0000:32d2:055f:2:0:0,"Ici Lorraine Meurthe-et-Moselle et Vosges"
+s:008e:0dde0000:32d2:055f:2:0:0,"Ici Occitanie"
+s:008f:0dde0000:32d2:055f:2:0:0,"Ici Touraine"
+s:0090:0dde0000:32d2:055f:2:0:0,"Ici Vaucluse"
+s:0096:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame National"
+s:0097:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Pays de l'Ain"
+s:0099:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Alpes-Provence"
+s:009a:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Orne"
+s:009c:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame en Berry"
+s:009d:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame en Bourgogne"
+s:009e:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Besançon"
+s:009f:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Drôme"
+s:00a0:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Bordeaux"
+s:00a1:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Alpha"
+s:00a2:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Touraine"
+s:00a3:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Isère"
+s:00a4:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Loir-et-Cher"
+s:00a5:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Loire"
+s:00a6:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Anjou"
+s:00a7:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Reims-Ardennes"
+s:00a8:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Cœur de Champagne"
+s:00a9:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Lyon"
+s:00aa:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Savoie"
+s:00ab:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Savoie"
+s:00ac:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Haute-Normandie"
+s:00ad:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Vaucluse"
+s:00ae:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Vendée"
+s:00af:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Poitou"
+s:00b0:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Limousin"
+s:00b2:0dde0000:32d2:055f:2:0:0,"RCF Notre Dame Jerico Moselle"
+s:00c2:0dde0000:32d2:055f:2:0:0,"Radio Espérance"
+s:00c3:0dde0000:32d2:055f:2:0:0,"Radio Norba"
+s:0142:0dde0000:4f4c:055f:25:0:0,"Fransat promo",p:Fransat
+s:060f:0dde0000:00cb:217c:25:0:0,"Rai 1",p:RAI mux MR 10
+s:0610:0dde0000:00cb:217c:25:0:0,"Rai 2",p:RAI mux MR 10
+s:0611:0dde0000:00cb:217c:22:0:0,"Rai News 24",p:RAI mux MR 10
+s:0618:0dde0000:00cb:217c:25:0:0,"Rai 3",p:RAI mux MR 10
+s:0619:0dde0000:00cb:217c:25:0:0,"Rai 3 Sicilia",p:RAI mux MR 10
+s:061a:0dde0000:00cb:217c:25:0:0,"Rai 3 Calabria",p:RAI mux MR 10
+s:061b:0dde0000:00cb:217c:25:0:0,"Rai 3 Basilicata",p:RAI mux MR 10
+s:004a:0dde0000:8800:217c:25:0:0,"TeleNorba",p:Puglia/Basilcata Locale 1
+s:004b:0dde0000:8800:217c:25:0:0,"TeleDue",p:Puglia/Basilcata Locale 1
+s:004c:0dde0000:8800:217c:25:0:0,"Antenna Sud",p:Puglia/Basilcata Locale 1
+s:004d:0dde0000:8800:217c:25:0:0,"TG Norba 24",p:Puglia/Basilcata Locale 1
+s:004e:0dde0000:8800:217c:25:0:0,"Radio Norba TV",p:Puglia/Basilcata Locale 1
+s:004f:0dde0000:8800:217c:25:0:0,"TRM h24",p:Puglia/Basilcata Locale 1
+s:0050:0dde0000:8800:217c:25:0:0,"Telesveva",p:Puglia/Basilcata Locale 1
+s:0051:0dde0000:8800:217c:25:0:0,"Telerama",p:Puglia/Basilcata Locale 1
+s:0052:0dde0000:8800:217c:25:0:0,"Telebari",p:Puglia/Basilcata Locale 1
+s:0054:0dde0000:8800:217c:25:0:0,"Padre Pio TV",p:Puglia/Basilcata Locale 1
+s:0055:0dde0000:8800:217c:25:0:0,"Tele Dehon",p:Puglia/Basilcata Locale 1
+s:0056:0dde0000:8800:217c:25:0:0,"La Nuova TV",p:Puglia/Basilcata Locale 1
+s:0057:0dde0000:8800:217c:25:0:0,"Canale 7",p:Puglia/Basilcata Locale 1
+s:0058:0dde0000:8800:217c:25:0:0,"Foggia TV",p:Puglia/Basilcata Locale 1
+s:0096:0dde0000:8800:217c:25:0:0,"Teleregione Color",p:Puglia/Basilcata Locale 1
+s:0097:0dde0000:8800:217c:22:0:0,"Cittadella TV",p:Puglia/Basilcata Locale 1
+s:05ab:0dde0000:00b7:217c:25:0:0,"Rai 1",p:RAI mux MR 8
+s:05ac:0dde0000:00b7:217c:25:0:0,"Rai 2",p:RAI mux MR 8
+s:05ad:0dde0000:00b7:217c:22:0:0,"Rai News 24",p:RAI mux MR 8
+s:05b4:0dde0000:00b7:217c:25:0:0,"Rai 3",p:RAI mux MR 8
+s:05b5:0dde0000:00b7:217c:25:0:0,"Rai 3 Liguria",p:RAI mux MR 8
+s:05b6:0dde0000:00b7:217c:25:0:0,"Rai 3 Sardegna",p:RAI mux MR 8
+s:05b7:0dde0000:00b7:217c:25:0:0,"Rai 3 Toscana",p:RAI mux MR 8
+s:047f:0dde0000:007b:217c:25:0:0,"Rai 1",p:RAI mux MR 2
+s:0480:0dde0000:007b:217c:25:0:0,"Rai 2",p:RAI mux MR 2
+s:0481:0dde0000:007b:217c:22:0:0,"Rai News 24",p:RAI mux MR 2
+s:0488:0dde0000:007b:217c:25:0:0,"Rai 3",p:RAI mux MR 2
+s:0489:0dde0000:007b:217c:25:0:0,"Rai 3 Trentino-Alto Adige Trento",p:RAI mux MR 2
+s:048a:0dde0000:007b:217c:25:0:0,"Rai 3 Trentino-Alto Adige Bolzano",p:RAI mux MR 2
+s:048b:0dde0000:007b:217c:25:0:0,"Rai Südtirol",p:RAI mux MR 2
+s:26ad:0dde0000:a801:217c:25:0:0,"Videolina",p:Sardegna Locale 1
+s:26ae:0dde0000:a801:217c:25:0:0,"L'Unione TV",p:Sardegna Locale 1
+s:26af:0dde0000:a801:217c:25:0:0,"Sardegna 1",p:Sardegna Locale 1
+s:26b0:0dde0000:a801:217c:25:0:0,"Tele Costa Smeralda",p:Sardegna Locale 1
+s:26b1:0dde0000:a801:217c:25:0:0,"Radio Ondasarda TV",p:Sardegna Locale 1
+s:26b2:0dde0000:a801:217c:25:0:0,"Terranova TV Sardegna",p:Sardegna Locale 1
+s:26b3:0dde0000:a801:217c:25:0:0,"Teleregione Live",p:Sardegna Locale 1
+s:26b4:0dde0000:a801:217c:25:0:0,"Telesardegna",p:Sardegna Locale 1
+s:26b5:0dde0000:a801:217c:22:0:0,"Uno 4",p:Sardegna Locale 1
+s:26b6:0dde0000:a801:217c:25:0:0,"Catalan TV",p:Sardegna Locale 1
+s:26b7:0dde0000:a801:217c:22:0:0,"Gallura TV",p:Sardegna Locale 1
+s:26b8:0dde0000:a801:217c:25:0:0,"Radio TV Sarda",p:Sardegna Locale 1
+s:26b9:0dde0000:a801:217c:22:0:0,"Canale Italia",p:Sardegna Locale 1
+s:26ba:0dde0000:a801:217c:22:0:0,"Canale Italia Sardegna",p:Sardegna Locale 1
+s:26bb:0dde0000:a801:217c:25:0:0,"Aristanis TV",p:Sardegna Locale 1
+s:26bc:0dde0000:a801:217c:22:0:0,"Odeon 24 Netweek",p:Sardegna Locale 1
+s:26bd:0dde0000:a801:217c:2:0:0,"Radio Sintony",p:Sardegna Locale 1
+s:0001:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Lazio",p:RAI
+s:0002:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Valle d'Aosta",p:RAI
+s:0003:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Marche",p:RAI
+s:0004:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Puglia",p:RAI
+s:0005:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Emilia Romagna",p:RAI
+s:0006:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Alto Adige",p:RAI
+s:0007:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Sardegna",p:RAI
+s:0008:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Molise",p:RAI
+s:0009:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Calabria",p:RAI
+s:000a:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Toscana",p:RAI
+s:000b:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Liguria",p:RAI
+s:000c:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Lombardia",p:RAI
+s:000d:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Campania",p:RAI
+s:000e:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Sicilia",p:RAI
+s:000f:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Abruzzo",p:RAI
+s:0010:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Umbria",p:RAI
+s:0011:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Basilicata",p:RAI
+s:0012:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Trentino Alto Adige",p:RAI
+s:0013:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Piemonte",p:RAI
+s:0014:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Friuli Venezia Giulia",p:RAI
+s:0015:0dde3153:0001:0001:2:0:0,"Rai Radio 1 Veneto",p:RAI
+s:0016:0dde3153:0001:0001:2:0:0,"Rai Radio Südtirol",p:RAI
+s:0017:0dde3153:0001:0001:2:0:0,"Rai Radio Trst A",p:RAI
+s:0038:0dde3153:0001:0001:2:0:0,"Rai Radio 1",p:RAI
+s:0039:0dde3153:0001:0001:2:0:0,"Rai Radio 3",p:RAI
+s:003a:0dde3153:0001:0001:2:0:0,"Rai Gr Parlamento",p:RAI
+s:003b:0dde3153:0001:0001:2:0:0,"Rai Radio 2",p:RAI
+s:003c:0dde3153:0001:0001:2:0:0,"Rai Radio 3 Classica",p:RAI
+s:003d:0dde3153:0001:0001:2:0:0,"Rai Isoradio",p:RAI
+s:006f:0dde3153:0001:0001:2:0:0,"Rai Radio 2 Trentino Alto Adige",p:RAI
+s:04e3:0dde0000:008f:217c:25:0:0,"Rai 1",p:RAI mux MR 4
+s:04e4:0dde0000:008f:217c:25:0:0,"Rai 2",p:RAI mux MR 4
+s:04e5:0dde0000:008f:217c:22:0:0,"Rai News 24",p:RAI mux MR 4
+s:04ec:0dde0000:008f:217c:25:0:0,"Rai 3",p:RAI mux MR 4
+s:04ed:0dde0000:008f:217c:25:0:0,"Rai 3 Lazio",p:RAI mux MR 4
+s:04ee:0dde0000:008f:217c:25:0:0,"Rai 3 Toscana",p:RAI mux MR 4
+s:04ef:0dde0000:008f:217c:25:0:0,"Rai 3 Umbria",p:RAI mux MR 4
+s:0579:0dde0000:00ad:217c:25:0:0,"Rai 1",p:RAI mux MR 7
+s:057a:0dde0000:00ad:217c:25:0:0,"Rai 2",p:RAI mux MR 7
+s:057b:0dde0000:00ad:217c:22:0:0,"Rai News 24",p:RAI mux MR 7
+s:0582:0dde0000:00ad:217c:25:0:0,"Rai 3",p:RAI mux MR 7
+s:0583:0dde0000:00ad:217c:25:0:0,"Rai 3 Friuli Venezia Giulia",p:RAI mux MR 7
+s:0584:0dde0000:00ad:217c:22:0:0,"Rai 3 Bis",p:RAI mux MR 7
+s:0585:0dde0000:00ad:217c:25:0:0,"Rai 3 Valle d'Aosta",p:RAI mux MR 7
+s:0203:0dde0000:0002:20fa:25:0:0,"BFM TV"
+s:0204:0dde0000:0002:20fa:25:0:0,"C News"
+s:0205:0dde0000:0002:20fa:25:0:0,"C Star"
+s:0206:0dde0000:0002:20fa:25:0:0,"Gulli"
+s:0207:0dde0000:0002:20fa:25:0:0,"T18"
+s:0208:0dde0000:0002:20fa:25:0:0,"Novo 19"
+s:04b1:0dde0000:0085:217c:25:0:0,"Rai 1",p:RAI mux MR 3
+s:04b2:0dde0000:0085:217c:25:0:0,"Rai 2",p:RAI mux MR 3
+s:04b3:0dde0000:0085:217c:22:0:0,"Rai News 24",p:RAI mux MR 3
+s:04ba:0dde0000:0085:217c:25:0:0,"Rai 3",p:RAI mux MR 3
+s:04bb:0dde0000:0085:217c:25:0:0,"Rai 3 Abruzzo",p:RAI mux MR 3
+s:04bc:0dde0000:0085:217c:25:0:0,"Rai 3 Molise",p:RAI mux MR 3
+s:04bd:0dde0000:0085:217c:25:0:0,"Rai 3 Lazio",p:RAI mux MR 3
+s:05dd:0dde0000:00c1:217c:25:0:0,"Rai 1",p:RAI mux MR 9
+s:05de:0dde0000:00c1:217c:25:0:0,"Rai 2",p:RAI mux MR 9
+s:05df:0dde0000:00c1:217c:22:0:0,"Rai News 24",p:RAI mux MR 9
+s:05e6:0dde0000:00c1:217c:25:0:0,"Rai 3",p:RAI mux MR 9
+s:05e7:0dde0000:00c1:217c:25:0:0,"Rai 3 Marche",p:RAI mux MR 9
+s:05e8:0dde0000:00c1:217c:25:0:0,"Rai 3 Umbria",p:RAI mux MR 9
+s:05e9:0dde0000:00c1:217c:25:0:0,"Rai 3 Abruzzo",p:RAI mux MR 9
+s:0641:0dde0000:00d5:217c:25:0:0,"Rai 1",p:RAI mux MR 11
+s:0642:0dde0000:00d5:217c:25:0:0,"Rai 2",p:RAI mux MR 11
+s:0643:0dde0000:00d5:217c:22:0:0,"Rai News 24",p:RAI mux MR 11
+s:064a:0dde0000:00d5:217c:25:0:0,"Rai 3",p:RAI mux MR 11
+s:064b:0dde0000:00d5:217c:25:0:0,"Rai 3 Campania",p:RAI mux MR 11
+s:064c:0dde0000:00d5:217c:25:0:0,"Rai 3 Basilicata",p:RAI mux MR 11
+s:064d:0dde0000:00d5:217c:25:0:0,"Rai 3 Calabria",p:RAI mux MR 11
+s:0401:0dde0000:0004:20fa:25:0:0,"M6"
+s:0402:0dde0000:0004:20fa:25:0:0,"W9"
+s:0407:0dde0000:0004:20fa:25:0:0,"ARTE Français"
+s:0415:0dde0000:0004:20fa:25:0:0,"France 5"
+s:0416:0dde0000:0004:20fa:25:0:0,"6ter"
+s:041a:0dde0000:0004:20fa:25:0:0,"Paris Première"
+s:0601:0dde0000:0006:20fa:25:0:0,"TF 1"
+s:0606:0dde0000:0006:20fa:25:0:0,"TMC"
+s:0608:0dde0000:0006:20fa:25:0:0,"TFX"
+s:0609:0dde0000:0006:20fa:25:0:0,"LCP Assemblée Nationale"
+s:060a:0dde0000:0006:20fa:25:0:0,"LCI"
