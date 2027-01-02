@@ -1,0 +1,17 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "cable",
+ "code": "ua",
+ "networks": [
+  {"key": "UA-maxnet", "name": "Maxnet", "lines": [
+   {"line": "274 MHz 6875 kS/s QAM256", "frequency": 274000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "282 MHz 6875 kS/s QAM256", "frequency": 282000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "290 MHz 6875 kS/s QAM256", "frequency": 290000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "298 MHz 6875 kS/s QAM256", "frequency": 298000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "306 MHz 6875 kS/s QAM256", "frequency": 306000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}},
+   {"line": "314 MHz 6875 kS/s QAM256", "frequency": 314000, "symbol_rate": 6875000, "sources": ["ua-maxnet"], "fields": {"fec_inner": [], "inversion": [], "system": []}}
+  ]}
+ ]
+}
