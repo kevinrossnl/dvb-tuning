@@ -1,0 +1,51 @@
+{
+ "format": 1,
+ "delivery": "cable",
+ "file": "cables.xml",
+ "generated": "2026-12-31 05:10 UTC",
+ "summary": "1 provider changed: REKAM CAIW Gouda removed.",
+ "first_version": false,
+ "counts": {
+  "networks": 1,
+  "new_networks": 0,
+  "removed_networks": 1,
+  "new_transponders": 0,
+  "removed_transponders": 2,
+  "changed_transponders": 0
+ },
+ "networks": [
+  {
+   "key": "NL-rekamcaiwgouda",
+   "name": "REKAM CAIW Gouda",
+   "status": "removed",
+   "new": 0,
+   "removed": 2,
+   "changed": 0,
+   "lines": [
+    "Removed from cables.xml."
+   ],
+   "now_in": [
+    "nl:cable:caiway4683middengouda"
+   ],
+   "why": [
+    {
+     "line": "163 MHz 6875 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of DELTA Midden-Holland (Gouda) (start frequency) now"
+    },
+    {
+     "line": "770 MHz 6900 kS/s",
+     "reason": "correction",
+     "last_sources": [
+      "dtv-scan-tables"
+     ],
+     "note": "this network is part of DELTA Midden-Holland (Gouda) (start frequency) now"
+    }
+   ]
+  }
+ ],
+ "checked": "2027-01-02 08:28 UTC"
+}
