@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<satellites>
+	<sat name="154.0E C-band JCSAT 2B" flags="1" position="1541">
+		<transponder frequency="4144000" symbol_rate="2577000" polarization="0" fec_inner="2" system="1" modulation="2" />
+	</sat>
+</satellites>
