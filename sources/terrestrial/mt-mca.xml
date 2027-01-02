@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:58 [UTC] from the source mt-mca only (terrestrial.xml; licence: the document states no terms; only facts are taken; Source: Malta Communications Authority (MCA), decision MCA/D/23-4884)
+-->
+<locations>
+	<terrestrial name="Malta" flags="5" countrycode="MLT">
+		<transponder centre_frequency="650000000" bandwidth="0" constellation="3" system="0" />
+	</terrestrial>
+</locations>
