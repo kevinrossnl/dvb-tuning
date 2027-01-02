@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	File created on Saturday, 2nd of January 2027 08:28:00 [UTC], commit a8fbd55100db08efe9c54ada393b67cb60c253de
+-->
+<satellites>
+	<sat name="57.0E C-band NSS 12" flags="1" position="571">
+		<transponder frequency="3833000" symbol_rate="2400000" polarization="2" fec_inner="3" system="1" modulation="1" />
+		<transponder frequency="4095000" symbol_rate="11000000" polarization="2" fec_inner="1" system="1" modulation="1" />
+		<transponder frequency="4095000" symbol_rate="30000000" polarization="3" fec_inner="3" system="1" modulation="1" />
+	</sat>
+</satellites>
