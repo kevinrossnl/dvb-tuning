@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "generated": "2027-01-02 08:28 UTC",
+ "commit": "a8fbd55100db08efe9c54ada393b67cb60c253de",
+ "delivery": "satellite",
+ "code": "81.0w",
+ "satellites": [
+  {"position": -810, "name": "81.0W Arsat 2", "changed": {"lyngsat": {"date": "2026-12-20"}}, "lines": [
+   {"line": "11559 H 30000 DVB-S2 8PSK 2/3", "frequency": 11559000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11599 H 30000 DVB-S2 8PSK 2/3", "frequency": 11599000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11639 H 30000 DVB-S2 8PSK 2/3", "frequency": 11639000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11679 H 30000 DVB-S2 8PSK 2/3", "frequency": 11679000, "symbol_rate": 30000000, "sources": ["lyngsat"]},
+   {"line": "11679 V 30000 DVB-S2 8PSK 2/3", "frequency": 11679000, "symbol_rate": 30000000, "sources": ["lyngsat"]}
+  ]}
+ ]
+}
