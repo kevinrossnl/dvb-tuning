@@ -1,0 +1,71 @@
+eDVB services /5/
+# dvb-tuning-services v1: satellite 10.0E, generated 2027-01-02; 6 transponders, 62 services (0 new, 0 gone since the previous version), confirmed by 0 receivers
+# made from services.json; names and IDs are facts, see docs/data/services.md
+t:00658f15:0000:0000,s:3861000:4042000:3:2:101:2:0:1:2:0:2
+t:00650000:0001:03e8,s:3870000:3333000:3:2:101:2:0:1:2:0:2
+t:00650000:1000:2000,s:3949000:1212000:3:3:101:2:0:1:2:0:2
+t:00650000:0004:0001,s:4011000:23330000:3:6:101:2:0:1:2:0:2
+t:00658fc7:0001:0001,s:4039000:3333000:3:3:101:2:0:1:2:0:2
+t:00650000:0003:0001,s:4065000:3400000:3:3:101:2:0:1:2:0:2
+s:0001:00658f15:0000:0000:25:0:0,"Télé Tchad"
+s:0001:00650000:0001:03e8:1:0:0,"Rwanda TV",p:Rwanda TV
+s:0002:00650000:0001:03e8:22:0:0,"KC2",p:Rwanda TV
+s:0001:00650000:1000:2000:22:0:0,"Hip TV"
+s:000a:00650000:0004:0001:22:0:0,"Capuchin TV",p:StarTimes TV Kenya
+s:0018:00650000:0004:0001:22:0:0,"Family TV",p:StarTimes TV Kenya
+s:0066:00650000:0004:0001:22:0:0,"NTV",p:StarTimes TV Kenya
+s:0067:00650000:0004:0001:22:0:0,"KTN Home",p:StarTimes TV Kenya
+s:0068:00650000:0004:0001:22:0:0,"K24",p:StarTimes TV Kenya
+s:0069:00650000:0004:0001:22:0:0,"Shifu TV",p:StarTimes TV Kenya
+s:006a:00650000:0004:0001:22:0:0,"KBC Channel 1",p:StarTimes TV Kenya
+s:006b:00650000:0004:0001:22:0:0,"Zee Dunia",p:StarTimes TV Kenya
+s:006c:00650000:0004:0001:22:0:0,"Bliss TV",p:StarTimes TV Kenya
+s:006e:00650000:0004:0001:22:0:0,"Aviation TV",p:StarTimes TV Kenya
+s:0070:00650000:0004:0001:22:0:0,"Al Huda TV",p:StarTimes TV Kenya
+s:0074:00650000:0004:0001:22:0:0,"Sporty TV Kenya",p:StarTimes TV Kenya
+s:0075:00650000:0004:0001:22:0:0,"Citizen TV",p:StarTimes TV Kenya
+s:0076:00650000:0004:0001:22:0:0,"MBCI TV",p:StarTimes TV Kenya
+s:0077:00650000:0004:0001:22:0:0,"ST Rembo TV",p:StarTimes TV Kenya
+s:0078:00650000:0004:0001:22:0:0,"PPP TV",p:StarTimes TV Kenya
+s:007a:00650000:0004:0001:22:0:0,"Jamia TV",p:StarTimes TV Kenya
+s:007b:00650000:0004:0001:22:0:0,"Akili TV",p:StarTimes TV Kenya
+s:007d:00650000:0004:0001:2:0:0,"Kameme FM",p:StarTimes TV Kenya
+s:007e:00650000:0004:0001:2:0:0,"Milele FM",p:StarTimes TV Kenya
+s:007f:00650000:0004:0001:2:0:0,"Emoo FM",p:StarTimes TV Kenya
+s:0080:00650000:0004:0001:2:0:0,"Mayian FM",p:StarTimes TV Kenya
+s:0081:00650000:0004:0001:2:0:0,"Meru FM",p:StarTimes TV Kenya
+s:0083:00650000:0004:0001:2:0:0,"Msenangu FM",p:StarTimes TV Kenya
+s:0084:00650000:0004:0001:22:0:0,"Kameme TV",p:StarTimes TV Kenya
+s:0087:00650000:0004:0001:22:0:0,"Nabii TV",p:StarTimes TV Kenya
+s:008b:00650000:0004:0001:22:0:0,"World Evangelism TV",p:StarTimes TV Kenya
+s:008d:00650000:0004:0001:22:0:0,"ST Rembo Plus",p:StarTimes TV Kenya
+s:008e:00650000:0004:0001:22:0:0,"Mwasky TV",p:StarTimes TV Kenya
+s:008f:00650000:0004:0001:22:0:0,"StarTimes TV Guide Kenya",p:StarTimes TV Kenya
+s:0091:00650000:0004:0001:22:0:0,"Tinker TV",p:StarTimes TV Kenya
+s:00a3:00650000:0004:0001:22:0:0,"Mahdi TV",p:StarTimes TV Kenya
+s:00b4:00650000:0004:0001:22:0:0,"TV 47",p:StarTimes TV Kenya
+s:00c3:00650000:0004:0001:22:0:0,"JCC TV",p:StarTimes TV Kenya
+s:00c4:00650000:0004:0001:22:0:0,"Agano TV",p:StarTimes TV Kenya
+s:00e8:00650000:0004:0001:22:0:0,"CCTV 4 Europe",p:StarTimes TV Kenya
+s:01c2:00650000:0004:0001:22:0:0,"Furahia TV",p:StarTimes TV Kenya
+s:01d6:00650000:0004:0001:22:0:0,"Nuru TV",p:StarTimes TV Kenya
+s:0245:00650000:0004:0001:2:0:0,"Radio Maisha",p:StarTimes TV Kenya
+s:0246:00650000:0004:0001:2:0:0,"Spice FM",p:StarTimes TV Kenya
+s:0250:00650000:0004:0001:22:0:0,"Urejesho TV",p:StarTimes TV Kenya
+s:0276:00650000:0004:0001:22:0:0,"Dunny TV",p:StarTimes TV Kenya
+s:0278:00650000:0004:0001:22:0:0,"Moja 1 TV",p:StarTimes TV Kenya
+s:027f:00650000:0004:0001:22:0:0,"Vika TV",p:StarTimes TV Kenya
+s:0297:00650000:0004:0001:22:0:0,"Zeze TV",p:StarTimes TV Kenya
+s:0298:00650000:0004:0001:22:0:0,"Flora TV",p:StarTimes TV Kenya
+s:0299:00650000:0004:0001:22:0:0,"Vidtribe TV",p:StarTimes TV Kenya
+s:029d:00650000:0004:0001:22:0:0,"Kirk TV",p:StarTimes TV Kenya
+s:03e7:00650000:0004:0001:22:0:0,"Ramogi TV",p:StarTimes TV Kenya
+s:0001:00658fc7:0001:0001:25:0:0,"TVT",p:TVT
+s:0002:00658fc7:0001:0001:25:0:0,"TVT",p:TVT
+s:0003:00658fc7:0001:0001:2:0:0,"Radio Lomé",p:TVT
+s:0004:00658fc7:0001:0001:2:0:0,"Radio Kara",p:TVT
+s:0001:00650000:0003:0001:22:0:0,"Antenne TV A"
+s:0002:00650000:0003:0001:22:0:0,"Cinarc TV"
+s:0003:00650000:0003:0001:22:0:0,"RTNC"
+s:0004:00650000:0003:0001:22:0:0,"B-One TV"
+s:0007:00650000:0003:0001:22:0:0,"Moliere TV"
